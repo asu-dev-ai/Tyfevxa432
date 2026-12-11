@@ -1,0 +1,242 @@
+[
+ {
+  "time": 0.0,
+  "type": "scene_in",
+  "label": "scene in on 'Tumhare'"
+ },
+ {
+  "time": 0.15,
+  "type": "phone_slide",
+  "label": "phone card slides in on 'phone'"
+ },
+ {
+  "time": 2.65,
+  "type": "hook_stamp",
+  "label": "hook line stamps on 'Kodak'"
+ },
+ {
+  "time": 4.26,
+  "type": "hook_x",
+  "label": "red X drops on 'dafna'"
+ },
+ {
+  "time": 5.39,
+  "type": "scene_in",
+  "label": "scene in on 'Nineteen'"
+ },
+ {
+  "time": 5.39,
+  "type": "blueprint_typing",
+  "label": "blueprint lines draw (quiet texture)"
+ },
+ {
+  "time": 7.36,
+  "type": "sasson_pop",
+  "label": "Sasson card pops on 'Kodak'"
+ },
+ {
+  "time": 5.89,
+  "type": "prototype_flip",
+  "label": "prototype card flips in (early, fills right column)"
+ },
+ {
+  "time": 11.11,
+  "type": "date_stamp",
+  "label": "DECEMBER 1975 stamp lands on 'camera'"
+ },
+ {
+  "time": 11.8,
+  "type": "scene_in",
+  "label": "scene in on 'Nineteen'"
+ },
+ {
+  "time": 11.8,
+  "type": "boxcam_slide",
+  "label": "1888 box camera card slides in"
+ },
+ {
+  "time": 12.1,
+  "type": "brownie_slide",
+  "label": "Brownie card slides in"
+ },
+ {
+  "time": 13.38,
+  "type": "counter_90pct",
+  "label": "90% counter 0-90 rolls 13.38-15.98 (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "time": 19.04,
+  "type": "counter_16b",
+  "label": "$16B counter $0-16B rolls 19.04-20.81 (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "time": 20.16,
+  "type": "layout_lock",
+  "label": "layout locks on 'dollars'"
+ },
+ {
+  "time": 21.01,
+  "type": "scene_in",
+  "label": "scene in on 'Camera'"
+ },
+ {
+  "time": 21.01,
+  "type": "shutter",
+  "label": "prototype scales in with shutter click"
+ },
+ {
+  "time": 21.36,
+  "type": "spec_8lb",
+  "label": "8 LB spec pops in"
+ },
+ {
+  "time": 21.61,
+  "type": "spec_mp",
+  "label": "0.01 MP spec pops in (chirp variant)"
+ },
+ {
+  "time": 21.86,
+  "type": "spec_23sec",
+  "label": "23 SEC spec pops in"
+ },
+ {
+  "time": 26.57,
+  "type": "drawer_shut",
+  "label": "drawer slides shut over prototype on 'almari'"
+ },
+ {
+  "time": 27.46,
+  "type": "lock_in",
+  "label": "lock-in click on 'band'"
+ },
+ {
+  "time": 28.2,
+  "type": "scene_in",
+  "label": "scene in on 'Kyun'"
+ },
+ {
+  "time": 28.96,
+  "type": "pie_fill",
+  "label": "pie chart fills on 'Film' (soft)"
+ },
+ {
+  "time": 29.44,
+  "type": "coin_flow",
+  "label": "gold-coin flow pulse on 'seventy'"
+ },
+ {
+  "time": 32.4,
+  "type": "sensor_x",
+  "label": "red X drops on sensor on 'Digital'"
+ },
+ {
+  "time": 34.37,
+  "type": "trap_alert",
+  "label": "alert ping on the trap line 'dukaan'"
+ },
+ {
+  "time": 34.9,
+  "type": "scene_in",
+  "label": "scene in on 'Phir'"
+ },
+ {
+  "time": 35.49,
+  "type": "shelf_slide",
+  "label": "shelf card slides in on 'Kodak'"
+ },
+ {
+  "time": 36.41,
+  "type": "badge_stamp",
+  "label": "#1 badge stamps on 'number'"
+ },
+ {
+  "time": 36.41,
+  "type": "chart_up",
+  "label": "bar chart rises, chart_up v1 ONCE at draw start, no tiling"
+ },
+ {
+  "time": 41.89,
+  "type": "hollow_chime",
+  "label": "muted badge lock on 'Kodak' (hollow victory)"
+ },
+ {
+  "time": 42.65,
+  "type": "scene_in",
+  "label": "scene in on 'Lekin'"
+ },
+ {
+  "time": 44.48,
+  "type": "chart_down",
+  "label": "line chart draws down, chart_down v1 ONCE at draw start, no tiling"
+ },
+ {
+  "time": 44.48,
+  "type": "counter_27_7",
+  "label": "27->7 counter rolls 44.48-48.32 (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "time": 47.72,
+  "type": "seven_circle",
+  "label": "quiet error on the 7% circle, on 'percent'"
+ },
+ {
+  "time": 48.52,
+  "type": "scene_in",
+  "label": "scene in on 'Nineteen'"
+ },
+ {
+  "time": 48.62,
+  "type": "doc_drop",
+  "label": "bankruptcy document drops on 'January'"
+ },
+ {
+  "time": 52.0,
+  "type": "chapter11_stamp",
+  "label": "CHAPTER 11 stamp slams on 'bankruptcy' (heavy)"
+ },
+ {
+  "time": 55.02,
+  "type": "scene_in",
+  "label": "scene in on 'Blockbuster'"
+ },
+ {
+  "time": 55.02,
+  "type": "card_blockbuster",
+  "label": "Blockbuster card stamps on 'Blockbuster'"
+ },
+ {
+  "time": 55.17,
+  "type": "x_blockbuster",
+  "label": "X drops on Blockbuster card (quiet)"
+ },
+ {
+  "time": 58.6,
+  "type": "card_nokia",
+  "label": "Nokia card stamps on 'Nokia'"
+ },
+ {
+  "time": 58.75,
+  "type": "x_nokia",
+  "label": "X drops on Nokia card (quiet)"
+ },
+ {
+  "time": 60.38,
+  "type": "card_kodak",
+  "label": "Kodak card stamps on 'Kodak'"
+ },
+ {
+  "time": 60.53,
+  "type": "x_kodak",
+  "label": "X drops on Kodak card (quiet)"
+ },
+ {
+  "time": 61.52,
+  "type": "question_pop",
+  "label": "AGLA KAUN? card pops on 'Agla'"
+ },
+ {
+  "time": 63.0,
+  "type": "subscribe_bell",
+  "label": "subscribe bell on 'Subscribe' (DRY \u2014 beats /s/ masking)"
+ }
+]

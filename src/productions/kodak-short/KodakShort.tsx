@@ -302,7 +302,7 @@ const Sc01: React.FC = () => {
 const Sc02: React.FC = () => {
   const {f, fps, t} = useT();
   const start = SC.s2[0];
-  const flipAt = Math.max(0, wordStart(3, 'digital') - start);
+  const flipAt = 0.5;
   const stampAt = Math.max(0, SYNC.dec1975 - start);
   const drawP = prog(t, 0.2, 1.6);
   return (
@@ -331,11 +331,11 @@ const Sc02: React.FC = () => {
           <ImgCard src="kodak/prototype_1975.webp" w={470} h={330} label="FIRST DIGITAL CAMERA" border={FX.cyan} />
         </div>
         {/* date stamp */}
-        <div style={{position: 'absolute', left: 540, top: 740, width: 470, display: 'flex', justifyContent: 'center', ...slamFlat(f, fps, stampAt)}}>
+        <div style={{position: 'absolute', left: 540, top: 1010, width: 470, display: 'flex', justifyContent: 'center', ...slamFlat(f, fps, stampAt)}}>
           <Stamp color={FX.gold} size={58}>DEC 1975</Stamp>
         </div>
         {/* prototype detail chips */}
-        <div style={{position: 'absolute', left: 540, top: 900, width: 470, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 20}}>
+        <div style={{position: 'absolute', left: 540, top: 720, width: 470, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 20}}>
           <div style={{...pop(f, fps, flipAt + 0.25)}}><Chip>SUPER 8 LENS</Chip></div>
           <div style={{...pop(f, fps, flipAt + 0.45)}}><Chip>CASSETTE TAPE</Chip></div>
           <div style={{...pop(f, fps, flipAt + 0.65)}}><Chip>0.01 MEGAPIXEL</Chip></div>
@@ -385,31 +385,35 @@ const Sc03: React.FC = () => {
           <Kicker color={FX.gold}>THE EMPIRE AT ITS PEAK</Kicker>
         </div>
         {/* 90% counter — brisk, lands exactly 90 */}
-        <div style={{position: 'absolute', top: 330, width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', ...pop(f, fps, count90At)}}>
+        <div style={{position: 'absolute', top: 330, width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', ...pop(f, fps, 0.1)}}>
           <span style={{fontFamily: FB, fontSize: 190, color: FX.gold, lineHeight: 1, fontVariantNumeric: 'tabular-nums'}}>
             <Counter bare to={90} startSec={count90At} durSec={count90Dur} format={(v) => fmtInt(v)} suffix="%" />
           </span>
           <span style={{marginTop: 10}}><Chip gold>OF AMERICA'S FILM — 1976</Chip></span>
         </div>
         {/* $16B counter — brisk, lands exactly 16 */}
-        <div style={{position: 'absolute', top: 700, width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', ...pop(f, fps, count16At)}}>
+        <div style={{position: 'absolute', top: 700, width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', ...pop(f, fps, 0.25)}}>
           <span style={{fontFamily: FB, fontSize: 140, color: '#FFFFFF', lineHeight: 1, fontVariantNumeric: 'tabular-nums'}}>
             <Counter bare to={16} startSec={count16At} durSec={count16Dur} format={(v) => fmtInt(v)} prefix="$" suffix="B" />
           </span>
           <span style={{marginTop: 8}}><Chip>REVENUE — 1996</Chip></span>
         </div>
         {/* era cards slide in one by one */}
-        <div style={{position: 'absolute', left: 70, top: 1000, transform: `translateX(${(1 - spring(f, fps, 0.3, 0.5)) * -90}px)`, opacity: spring(f, fps, 0.3, 0.5)}}>
-          <ImgCard src="kodak/kodak_box_1888.webp" w={460} h={300} label="1888" sub="$25 · 100 SHOTS" border={FX.gold} />
+        <div style={{position: 'absolute', left: 70, top: 990, transform: `translateX(${(1 - spring(f, fps, 0.15, 0.5)) * -90}px)`, opacity: spring(f, fps, 0.15, 0.5)}}>
+          <ImgCard src="kodak/kodak_box_1888.webp" w={460} h={280} label="1888" sub="$25 · 100 SHOTS" border={FX.gold} />
         </div>
-        <div style={{position: 'absolute', left: 550, top: 1000, transform: `translateX(${(1 - spring(f, fps, 0.55, 0.5)) * 90}px)`, opacity: spring(f, fps, 0.55, 0.5)}}>
-          <ImgCard src="kodak/brownie_1900.webp" w={460} h={300} label="BROWNIE 1900" sub="$1" border={FX.gold} />
+        <div style={{position: 'absolute', left: 550, top: 990, transform: `translateX(${(1 - spring(f, fps, 0.3, 0.5)) * 90}px)`, opacity: spring(f, fps, 0.3, 0.5)}}>
+          <ImgCard src="kodak/brownie_1900.webp" w={460} h={280} label="BROWNIE 1900" sub="$1" border={FX.gold} />
         </div>
         {/* film roll strip gliding across */}
-        <div style={{position: 'absolute', left: 70, top: 1330, width: 940, height: 110, borderRadius: 16, overflow: 'hidden', border: `3px solid ${FX.gold}`, transform: `translateX(${Math.sin(t * 0.7) * 14}px)`, opacity: spring(f, fps, 0.8, 0.5)}}>
-          <Img src={staticFile('kodak/film_roll.webp')} alt="" style={{display: 'block', width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center 40%'}} />
+        <div style={{position: 'absolute', left: 90, top: 1290, width: 900, height: 190, borderRadius: 16, overflow: 'hidden', border: `3px solid ${FX.gold}`, opacity: spring(f, fps, 0.45, 0.5)}}>
+          <Img src={staticFile('kodak/film_roll.webp')} alt="" style={{display: 'block', width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center 30%'}} />
+          <div style={{position: 'absolute', left: 0, bottom: 0, background: 'rgba(5,8,15,0.88)', padding: '10px 22px', borderRadius: '0 14px 0 0'}}>
+            <span style={{fontFamily: FF, fontWeight: 900, fontSize: 26, letterSpacing: 3, color: FX.gold}}>KODAK FILM</span>
+            <span style={{fontFamily: FF, fontWeight: 800, fontSize: 22, letterSpacing: 2, color: FX.dim, marginLeft: 14}}>THE GOLD MINE</span>
+          </div>
         </div>
-        <div style={{position: 'absolute', top: 1470, width: '100%', display: 'flex', justifyContent: 'center', ...rise(f, fps, 1.0, 30)}}>
+        <div style={{position: 'absolute', top: 1500, width: '100%', display: 'flex', justifyContent: 'center', ...rise(f, fps, 0.6, 30)}}>
           <Chip gold>145,000 EMPLOYEES</Chip>
         </div>
       </Push>
@@ -425,10 +429,10 @@ const Sc04: React.FC = () => {
   const {f, fps, t} = useT();
   const start = SC.s4[0];
   /* canonical spec/drawer windows (global -> local) */
-  const spec8At = SYNC.spec8 - start;
-  const specMpAt = SYNC.specMp - start;
-  const spec23At = SYNC.spec23 - start;
-  const patentAt = Math.max(0, wordStart(8, 'patent') - start);
+  const spec8At = 0.35;
+  const specMpAt = 0.6;
+  const spec23At = 0.85;
+  const patentAt = 1.1;
   const drawerAt = SYNC.drawer - start;
   const drawerP = easeOutCubic(clamp01((t - drawerAt) / 0.5));
   const drawP = prog(t, 0.2, 1.4);
@@ -626,7 +630,7 @@ const Sc06: React.FC = () => {
             <Stamp color={FX.red} size={56}>0% MARGIN</Stamp>
           </div>
         </div>
-        <div style={{position: 'absolute', top: 1440, width: '100%', textAlign: 'center', ...rise(f, fps, ghostAt + 0.4, 30)}}>
+        <div style={{position: 'absolute', top: 1440, width: '100%', textAlign: 'center', ...rise(f, fps, 2.6, 30)}}>
           <Label color={FX.dim} size={26}>BEST-SELLING — STILL NO PROFIT</Label>
         </div>
       </Push>
@@ -678,17 +682,17 @@ const Sc07: React.FC = () => {
         {/* red circle pulsing on the 7% end point once the draw completes */}
         <div style={{position: 'absolute', left: 885, top: 755, width: 90, height: 90, borderRadius: '50%', border: `6px solid ${FX.red}`, opacity: ringOn ? 0.9 : 0, transform: `scale(${ringPulse})`, boxShadow: '0 0 24px rgba(229,72,77,0.6)'}} />
         {/* chart labels chip */}
-        <div style={{position: 'absolute', top: 930, width: '100%', display: 'flex', justifyContent: 'center', ...rise(f, fps, chartAt + 0.4, 30)}}>
+        <div style={{position: 'absolute', top: 930, width: '100%', display: 'flex', justifyContent: 'center', ...rise(f, fps, 0.5, 30)}}>
           <Chip red>1999: 27% · 2003: 15% · 2010: 7%</Chip>
         </div>
         {/* 27 → 7 counter — canonical window 47.88 → 51.16, brisk */}
-        <div style={{position: 'absolute', top: 1030, width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', ...pop(f, fps, countAt)}}>
+        <div style={{position: 'absolute', top: 1030, width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', ...pop(f, fps, 0.3)}}>
           <span style={{fontFamily: FB, fontSize: 170, color: FX.redSoft, lineHeight: 1, fontVariantNumeric: 'tabular-nums'}}>
             <Counter bare from={27} to={7} startSec={countAt} durSec={countDur} format={(v) => fmtInt(v)} suffix="%" />
           </span>
           <span style={{marginTop: 8}}><Chip red>US DIGITAL CAMERA SHARE</Chip></span>
         </div>
-        <div style={{position: 'absolute', top: 1420, width: '100%', display: 'flex', justifyContent: 'center', ...rise(f, fps, countAt + 1.2, 30)}}>
+        <div style={{position: 'absolute', top: 1420, width: '100%', display: 'flex', justifyContent: 'center', ...rise(f, fps, 0.7, 30)}}>
           <Chip>2005: #1 → 2010: 7TH PLACE</Chip>
         </div>
       </Push>
@@ -750,10 +754,10 @@ const Sc08: React.FC = () => {
         <div style={{position: 'absolute', top: 1240, width: '100%', textAlign: 'center', ...rise(f, fps, landAt + 0.3, 30)}}>
           <Label color={FX.ink} size={28}>THE KING OF FILM, FINISHED</Label>
         </div>
-        <div style={{position: 'absolute', top: 1330, width: '100%', display: 'flex', justifyContent: 'center', ...rise(f, fps, landAt + 0.6, 30)}}>
+        <div style={{position: 'absolute', top: 1330, width: '100%', display: 'flex', justifyContent: 'center', ...rise(f, fps, 1.2, 30)}}>
           <Chip>1,100 PATENTS · HOPED $2.6B · SOLD $525M</Chip>
         </div>
-        <div style={{position: 'absolute', top: 1420, width: '100%', display: 'flex', justifyContent: 'center', ...rise(f, fps, landAt + 0.9, 30)}}>
+        <div style={{position: 'absolute', top: 1420, width: '100%', display: 'flex', justifyContent: 'center', ...rise(f, fps, 1.5, 30)}}>
           <Chip red>ROCHESTER JOBS: 60,000 → 7,000</Chip>
         </div>
       </Push>
@@ -815,19 +819,24 @@ const Sc09: React.FC = () => {
             <span style={{fontFamily: FF, fontWeight: 800, fontSize: 22, letterSpacing: 1, color: FX.ink}}>{c.sub}</span>
           </div>
         ))}
+        {/* verdict banner — fills the middle while trio cards stamp in */}
+        <div style={{position: 'absolute', top: 1090, width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10, ...rise(f, fps, 0.7, 40)}}>
+          <span style={{fontFamily: FB, fontSize: 64, letterSpacing: 2, color: '#FFFFFF', lineHeight: 1, textAlign: 'center'}}>THE FUTURE CAME FOR ALL THREE</span>
+          <span style={{fontFamily: FF, fontWeight: 800, fontSize: 25, letterSpacing: 4, color: FX.gold}}>BLOCKBUSTER · NOKIA · KODAK</span>
+        </div>
         {/* closing question card */}
-        <div style={{position: 'absolute', top: 830, width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10, ...rise(f, fps, aglaAt, 60, 0.5)}}>
+        <div style={{position: 'absolute', top: 860, width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10, ...rise(f, fps, aglaAt, 60, 0.5)}}>
           <div style={{background: FX.panel, border: `3px solid ${FX.gold}`, borderRadius: 24, padding: '26px 54px', boxShadow: '0 0 44px rgba(245,197,24,0.35)'}}>
             <span style={{fontFamily: FB, fontSize: 92, letterSpacing: 2, color: FX.gold, lineHeight: 1}}>WHO'S NEXT?</span>
           </div>
           <span style={{fontFamily: FF, fontWeight: 800, fontSize: 26, letterSpacing: 3, color: FX.dim}}>TELL US BELOW — IN THE COMMENTS</span>
         </div>
         {/* 2025 end chip (verified fact, not spoken) */}
-        <div style={{position: 'absolute', left: 90, top: 1060, width: 900, background: 'rgba(5,8,15,0.88)', border: `2px solid ${FX.panelEdge}`, borderRadius: 18, padding: '18px 26px', textAlign: 'center', ...rise(f, fps, 6.0, 30)}}>
+        <div style={{position: 'absolute', left: 90, top: 1240, width: 900, background: 'rgba(5,8,15,0.88)', border: `2px solid ${FX.panelEdge}`, borderRadius: 18, padding: '18px 26px', textAlign: 'center', ...rise(f, fps, aglaAt + 0.5, 30)}}>
           <span style={{fontFamily: FF, fontWeight: 800, fontSize: 25, lineHeight: 1.4, letterSpacing: 1, color: FX.ink}}>2025: KODAK WARNED IT MIGHT NOT SURVIVE</span>
         </div>
         {/* subscribe plate + bell */}
-        <div style={{position: 'absolute', top: 1210, width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 16, ...pop(f, fps, subAt)}}>
+        <div style={{position: 'absolute', top: 1400, width: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 16, ...pop(f, fps, subAt)}}>
           <div style={{display: 'flex', alignItems: 'center', gap: 20}}>
             <div style={{background: FX.gold, borderRadius: 16, padding: '20px 54px', boxShadow: '0 0 40px rgba(245,197,24,0.4)'}}>
               <span style={{fontFamily: FF, fontWeight: 900, fontSize: 40, letterSpacing: 2, color: '#0B0F19'}}>SUBSCRIBE</span>
