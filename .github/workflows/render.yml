@@ -1,0 +1,168 @@
+# Full pipeline on a 4-core GitHub-hosted runner: render -> VO/SFX mix -> QC.
+# Triggered manually (workflow_dispatch) — locally via the GitHub API once
+# the repo is handed over. Produces the FINAL MP4 + QC_REPORT.md as artifacts.
+# Mirrors the local house process: house mixer tools/sfx/mix-sfx.mjs
+# (sidechain-ducked SFX under VO, loudnorm target), then tools/qc/qc.py
+# (loudness/TP gate with two-pass mastering fix, full decode, freeze scan,
+# SFX audibility gate). QC failure fails the job; artifacts still upload
+# so the report and MP4 can be inspected.
+name: render
+
+on:
+  workflow_dispatch:
+    inputs:
+      entry:
+        description: "Entry point, e.g. src/productions/oracle-long/index.tsx"
+        required: true
+        type: string
+      composition:
+        description: "Composition id, e.g. OracleLong"
+        required: true
+        type: string
+      output:
+        description: "Final MP4 filename, e.g. Oracle_300_Billion_Bet_60FPS.mp4"
+        required: true
+        type: string
+      audio_dir:
+        description: "Audio inputs dir in repo, e.g. audio/oracle-long (vo_full.wav, sfx-map.json, gate_events.json, gate_windows.json). Empty = render only, no mix/QC"
+        required: false
+        type: string
+        default: ""
+      target:
+        description: "Mix loudness target: long (-16 LUFS) or shorts (-14 LUFS)"
+        required: false
+        type: choice
+        options: [long, shorts]
+        default: long
+      expected_frames:
+        description: "Expected total frames for QC frame-count check (empty = skip)"
+        required: false
+        type: string
+        default: ""
+      frames:
+        description: "Optional frame range a-b (empty = full composition)"
+        required: false
+        type: string
+        default: ""
+      concurrency:
+        description: "Render concurrency (4 cores on ubuntu-latest)"
+        required: false
+        type: string
+        default: "4"
+      crf:
+        description: "H.264 CRF (16 = visually lossless for our graphics)"
+        required: false
+        type: string
+        default: "16"
+
+# One pipeline run at a time; extra dispatches queue instead of colliding.
+concurrency:
+  group: remotion-render
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node 24 (matches local v24)
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+
+      - name: Setup Python (QC scripts)
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Chrome system dependencies + ffmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y \
+            libnss3 libdbus-1-3 libatk1.0-0 libatk-bridge2.0-0 \
+            libgbm-dev libasound2t64 libxrandr2 libxkbcommon-dev \
+            libxfixes3 libxcomposite1 libxdamage1 libpango-1.0-0 \
+            libcairo2 libcups2 ffmpeg
+          ffmpeg -version | head -1
+
+      - name: Install dependencies
+        run: |
+          npm ci
+          python -m pip install --quiet numpy
+
+      - name: Ensure Remotion browser
+        run: npx remotion browser ensure
+
+      - name: Render (silent MP4)
+        env:
+          ENTRY: ${{ inputs.entry }}
+          COMPOSITION: ${{ inputs.composition }}
+          FRAMES: ${{ inputs.frames }}
+          CONCURRENCY: ${{ inputs.concurrency }}
+          CRF: ${{ inputs.crf }}
+        run: |
+          mkdir -p out
+          ARGS=(render "$ENTRY" "$COMPOSITION" "out/silent.mp4"
+                --codec=h264 --crf="$CRF" --concurrency="$CONCURRENCY"
+                --log=verbose)
+          if [ -n "$FRAMES" ]; then
+            ARGS+=(--frames="$FRAMES")
+          fi
+          echo "npx remotion ${ARGS[*]}"
+          npx remotion "${ARGS[@]}"
+          ls -lh out/
+
+      - name: Mix VO + SFX (house mixer, ducked, loudnorm target)
+        if: inputs.audio_dir != ''
+        env:
+          AUDIO_DIR: ${{ inputs.audio_dir }}
+          OUTPUT: ${{ inputs.output }}
+          TARGET: ${{ inputs.target }}
+        run: |
+          test -f "$AUDIO_DIR/vo_full.wav"
+          test -f "$AUDIO_DIR/sfx-map.json"
+          node tools/sfx/mix-sfx.mjs \
+            --video out/silent.mp4 \
+            --vo "$AUDIO_DIR/vo_full.wav" \
+            --map "$AUDIO_DIR/sfx-map.json" \
+            --out "out/$OUTPUT" \
+            --target "$TARGET" --report
+          ls -lh out/
+
+      - name: QC gate (loudness/TP + mastering fix, decode, freeze, SFX gate)
+        if: inputs.audio_dir != ''
+        env:
+          AUDIO_DIR: ${{ inputs.audio_dir }}
+          OUTPUT: ${{ inputs.output }}
+          TARGET: ${{ inputs.target }}
+          EXPECTED_FRAMES: ${{ inputs.expected_frames }}
+        run: |
+          LUFS=-16; [ "$TARGET" = "shorts" ] && LUFS=-14
+          ARGS=(--mp4 "out/$OUTPUT" --audio-dir "$AUDIO_DIR"
+                --target-lufs "$LUFS" --report out/QC_REPORT.md)
+          if [ -n "$EXPECTED_FRAMES" ]; then
+            ARGS+=(--expected-frames "$EXPECTED_FRAMES")
+          fi
+          python tools/qc/qc.py "${ARGS[@]}"
+          cat out/QC_REPORT.md
+
+      - name: Render-only output (no audio_dir given)
+        if: inputs.audio_dir == ''
+        env:
+          OUTPUT: ${{ inputs.output }}
+        run: mv out/silent.mp4 "out/$OUTPUT"
+
+      - name: Upload final MP4 + QC report artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.output }}
+          path: |
+            out/${{ inputs.output }}
+            out/QC_REPORT.md
+          retention-days: 7
+          if-no-files-found: error

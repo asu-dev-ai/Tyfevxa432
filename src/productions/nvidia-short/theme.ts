@@ -1,0 +1,15 @@
+export const NV = {
+  bg: '#070B08',
+  bgGlow: 'rgba(118,185,0,0.13)',
+  panel: '#0E150C',
+  panelEdge: '#2A3A22',
+  ink: '#F2F5E9',
+  dim: '#9DB38A',
+  green: '#76B900',
+  greenHi: '#B7E04A',
+  gold: '#FFC53D',
+  red: '#E5484D',
+  redSoft: '#FF7A72',
+  teal: '#39D0C4',
+  grey: '#5A6650',
+};

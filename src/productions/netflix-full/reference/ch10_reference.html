@@ -1,0 +1,498 @@
+<!-- V6 PORT REFERENCE — givemotion chapter 10 (part D). CSS = the part stylesheet (shared). -->
+<style>  :root {
+    --bg: #0B0F19; --ink: #F5EFE0; --red: #E50914; --amber: #FFC46B;
+    --loss: #FF6B4A; --green: #3ED598; --muted: #9AA3B5; --card: #111A2C; --card2: #0E1626;
+  }
+  body { background: var(--bg); color: var(--ink); font-family: Nunito, sans-serif; margin: 0; overflow: hidden; }
+  .scene { position: absolute; inset: 0; overflow: hidden; }
+  .chapter { position: absolute; inset: 0; overflow: hidden; }
+
+  /* ---------- living background ---------- */
+  #dotgrid { position: absolute; inset: -90px; opacity: .07;
+    background: radial-gradient(circle, #8FA3C8 1.6px, transparent 1.7px) 0 0 / 46px 46px;
+    mask-image: radial-gradient(ellipse 65% 62% at 50% 46%, #000 25%, transparent 100%); }
+  .orb { position: absolute; border-radius: 50%; pointer-events: none; }
+  #orb1 { width: 1250px; height: 1250px; left: -420px; top: -560px; opacity: .16;
+    background: radial-gradient(closest-side, #E50914, transparent); }
+  #orb2 { width: 1050px; height: 1050px; left: 1180px; top: 420px; opacity: .17;
+    background: radial-gradient(closest-side, #27407A, transparent); }
+  #orb3 { width: 820px; height: 820px; left: 620px; top: -460px; opacity: .10;
+    background: radial-gradient(closest-side, #FFC46B, transparent); }
+  #dots { position: absolute; inset: 0; }
+  #dots i { position: absolute; width: 5px; height: 5px; border-radius: 50%; background: #C9D6F2; }
+  #grain { position: absolute; inset: 0; opacity: .045; mix-blend-mode: overlay; pointer-events: none;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E"); }
+  #vig { position: absolute; inset: 0; pointer-events: none;
+    background: radial-gradient(ellipse 90% 88% at 50% 46%, transparent 62%, rgba(2,4,9,.5) 100%); }
+
+  /* ---------- progress timeline ---------- */
+  #tl { position: absolute; left: 0; right: 0; bottom: 0; height: 64px; z-index: 40; pointer-events: none; }
+  #tlTrack { position: absolute; left: 140px; top: 40px; width: 1640px; height: 4px; border-radius: 3px; background: rgba(245,239,224,.14); }
+  #tlFill { position: absolute; left: 0; top: 0; height: 100%; width: 100%; border-radius: 3px; transform-origin: left; transform: scaleX(0);
+    background: linear-gradient(90deg, var(--red), var(--amber)); box-shadow: 0 0 14px rgba(255,196,107,.5); }
+  .tlMark { position: absolute; top: 35px; width: 13px; height: 13px; margin-left: -6px; border-radius: 50%;
+    background: #2A3852; border: 2px solid rgba(245,239,224,.35); }
+  .tlMark.lit { background: var(--amber); border-color: var(--amber); box-shadow: 0 0 12px rgba(255,196,107,.8); }
+  .tlLab { position: absolute; top: 2px; font-size: 21px; font-weight: 800; letter-spacing: .14em; color: var(--muted); transform: translateX(-50%); }
+  #tlYear { position: absolute; top: -6px; font-size: 30px; font-weight: 900; color: var(--amber);
+    transform: translateX(-50%); text-shadow: 0 0 18px rgba(255,196,107,.55); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  #tlHead { position: absolute; top: 33px; width: 19px; height: 19px; margin-left: -9px; border-radius: 50%;
+    background: var(--amber); box-shadow: 0 0 22px 6px rgba(255,196,107,.55); }
+
+  /* ---------- chapter card ---------- */
+  .chcard { position: absolute; inset: 0; z-index: 30; overflow: hidden; }
+  .chcard .plate { position: absolute; inset: 0; background: linear-gradient(115deg, #0D1322 55%, #131E36); }
+  .chcard .ghost { position: absolute; right: 30px; top: 40px; font-size: 560px; font-weight: 900; line-height: .8;
+    color: transparent; -webkit-text-stroke: 3px rgba(245,239,224,.13); }
+  .chcard .kick { position: absolute; left: 150px; top: 300px; font-size: 34px; font-weight: 800;
+    letter-spacing: .42em; color: var(--red); }
+  .chcard .ttl { position: absolute; left: 146px; top: 356px; width: 1560px; font-size: 108px; font-weight: 900;
+    line-height: 1.04; letter-spacing: -.01em; }
+  .chcard .ttl .w { display: inline-block; }
+  .chcard .ttl .acc { color: var(--amber); }
+  .chcard .rule { position: absolute; left: 150px; top: 640px; width: 560px; height: 8px; border-radius: 4px;
+    background: var(--red); transform-origin: left; box-shadow: 0 0 24px rgba(229,9,20,.6); }
+  .chcard .era { position: absolute; left: 150px; top: 678px; font-size: 40px; font-weight: 800;
+    letter-spacing: .3em; color: var(--muted); }
+  .streak { position: absolute; top: 0; width: 340px; height: 100%; pointer-events: none;
+    background: linear-gradient(100deg, transparent, rgba(245,239,224,.13), transparent); }
+
+  /* ---------- shared components ---------- */
+  .kicker { position: absolute; left: 0; width: 1920px; top: 96px; text-align: center;
+    font-size: 50px; font-weight: 800; letter-spacing: .34em; text-indent: .34em; color: var(--ink); }
+  .kicker .gm-char { display: inline-block; }
+  .card { position: absolute; border-radius: 22px; background: var(--card); padding: 40px 50px;
+    box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  .card .sub { font-size: 27px; font-weight: 800; letter-spacing: .2em; margin-top: 14px; color: var(--muted); }
+  .wm { font-weight: 900; line-height: 1.05; white-space: nowrap; }
+  .heroNum { font-weight: 900; line-height: 1.02; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .lab { font-size: 30px; font-weight: 800; letter-spacing: .3em; text-indent: .3em; color: var(--muted); }
+  .stamp { position: absolute; padding: 12px 38px 18px; border: 7px solid var(--red); border-radius: 14px;
+    color: var(--red); font-weight: 900; letter-spacing: .04em; background: rgba(11,15,25,.4); opacity: 0; white-space: nowrap; }
+  .kline { position: absolute; left: 0; width: 1920px; text-align: center; font-weight: 900; letter-spacing: .02em; opacity: 0; }
+  .kline .w { display: inline-block; }
+  .amb { color: var(--amber); } .rd { color: var(--red); } .grn { color: var(--green); } .org { color: var(--loss); }
+  .tag { position: absolute; padding: 16px 34px; border-radius: 16px; background: var(--card);
+    font-weight: 900; box-shadow: 0 18px 44px rgba(0,0,0,.4); white-space: nowrap; }
+  .chartBox { position: absolute; }
+  .chartBox .gm-chart-line { stroke-width: 7px; }
+  .chartBox .gm-chart-label { font-family: Nunito, sans-serif; font-weight: 800; fill: var(--muted); font-size: 25px; }
+  .chartBox .gm-chart-tick { font-family: Nunito, sans-serif; font-weight: 800; fill: var(--muted); font-size: 24px; }
+  .rider { font-size: 34px; font-weight: 900; color: var(--ink); white-space: nowrap;
+    text-shadow: 0 2px 14px rgba(0,0,0,.7); }
+  .rider b { color: var(--amber); }
+
+  /* ---------- captions ---------- */
+  .cap { position: absolute; left: 110px; width: 1700px; bottom: 92px; text-align: center; z-index: 45;
+    font-size: 44px; font-weight: 800; line-height: 1.3; opacity: 0; }
+  .cap .line { display: inline-block; background: rgba(7,11,20,.66); border-radius: 24px; padding: 14px 34px 18px; text-wrap: balance; }
+  .cap .acc { color: var(--amber); }
+
+  /* part A specifics */
+  #bbCard1 { left: 120px; top: 252px; width: 860px; border: 3px solid var(--amber); }
+  .crackSvg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+  #nfCard1 { left: 1170px; top: 252px; width: 560px; border: 3px solid var(--red); }
+  #offer1 { position: absolute; left: 1120px; top: 520px; width: 660px; text-align: center; }
+  #stamp1 { left: 1185px; top: 512px; transform: rotate(-12deg); }
+  #tenYears1 { position: absolute; left: 0; width: 1920px; top: 420px; text-align: center; font-size: 118px; font-weight: 900; letter-spacing: .04em; opacity: 0; z-index: 6; }
+  #flashDim1 { position: absolute; inset: 0; background: var(--bg); opacity: 0; z-index: 5; }
+  #bankrupt1 { position: absolute; left: 110px; top: 640px; width: 900px; opacity: 0; }
+  #bankrupt1 .who { font-size: 36px; font-weight: 900; color: var(--amber); letter-spacing: .14em; text-decoration: line-through; text-decoration-thickness: 5px; }
+  #bankrupt1 .big { font-size: 84px; font-weight: 900; color: var(--red); line-height: 1.05; white-space: nowrap; text-shadow: 0 0 44px rgba(229,9,20,.45); }
+  .mini2 { position: absolute; width: 300px; height: 380px; background: var(--ink); border-radius: 8px; opacity: 0;
+    box-shadow: 0 16px 44px rgba(0,0,0,.45); }
+  #receipt2 { position: absolute; left: 690px; top: 176px; width: 540px; box-sizing: border-box; background: var(--ink); color: #1B1B24;
+    border-radius: 10px; padding: 38px 44px 30px; transform: rotate(-3deg); box-shadow: 0 30px 80px rgba(0,0,0,.5); }
+  #receipt2 .rhead { text-align: center; font-size: 36px; font-weight: 900; letter-spacing: .18em; }
+  #receipt2 .rsub { text-align: center; font-size: 21px; font-weight: 800; letter-spacing: .3em; color: #6B6B78; margin-top: 4px; }
+  #receipt2 .dash { border-top: 3px dashed #B9B3A4; margin: 22px 0; }
+  #receipt2 .row { display: flex; justify-content: space-between; font-size: 28px; font-weight: 800; margin: 10px 0; }
+  #receipt2 .row .k { color: #6B6B78; }
+  #receipt2 .feeRow { display: flex; justify-content: space-between; align-items: baseline; margin-top: 6px; }
+  #receipt2 .feeLab { font-size: 34px; font-weight: 900; letter-spacing: .08em; }
+  #feeNum2 { font-size: 88px; font-weight: 900; color: var(--red); font-variant-numeric: tabular-nums; }
+  #receipt2 .rfoot { text-align: center; font-size: 20px; font-weight: 800; letter-spacing: .3em; color: #6B6B78; margin-top: 14px; }
+  #lateStamp2 { position: absolute; right: 26px; top: 118px; padding: 4px 18px 8px; border: 5px solid var(--red); border-radius: 10px;
+    color: var(--red); font-size: 40px; font-weight: 900; transform: rotate(10deg); opacity: 0; }
+  #polishTag { opacity: 0; border: 2px solid rgba(255,196,107,.5); }
+  #angerLine { position: absolute; left: 0; width: 1920px; top: 856px; text-align: center; font-size: 46px; font-weight: 900;
+    color: var(--loss); letter-spacing: .06em; opacity: 0; }
+  #wallGroup2 { position: absolute; left: 520px; top: 268px; width: 1340px; text-align: center; opacity: 0; }
+  #wallNum2 { font-size: 196px; font-weight: 900; color: var(--red); line-height: 1.1; font-variant-numeric: tabular-nums; text-shadow: 0 0 54px rgba(229,9,20,.35); }
+  #bizLine2 { font-size: 42px; font-weight: 900; color: var(--amber); letter-spacing: .1em; margin-top: 34px; opacity: 0; }
+  #dateGroup2 { position: absolute; left: 0; width: 1920px; top: 0; text-align: center; opacity: 0; }
+  #bigDate2 { margin-top: 238px; font-size: 128px; font-weight: 900; letter-spacing: .02em; line-height: 1; }
+  #bigDate2 .gm-char { display: inline-block; }
+  #locLine2 { margin-top: 30px; font-size: 42px; font-weight: 800; letter-spacing: .34em; text-indent: .34em; color: var(--muted); opacity: 0; }
+  #founders2 { margin-top: 92px; font-size: 78px; font-weight: 900; white-space: nowrap; }
+  #founders2 .fname { display: inline-block; }
+  #founders2 .plus { color: var(--red); margin: 0 30px; }
+  #envWrap2 { position: absolute; left: 650px; top: 218px; width: 620px; height: 400px; opacity: 0; }
+  #killLine2 { position: absolute; left: 0; width: 1920px; top: 706px; text-align: center; font-size: 74px; font-weight: 900; letter-spacing: .02em; opacity: 0; }
+  #killLine2 .w { display: inline-block; } #killLine2 .rd { color: var(--red); }
+  #dvdWrap { position: absolute; left: 745px; top: 235px; width: 430px; text-align: center; opacity: 0; }
+  #dvdLab { margin-top: 18px; font-size: 40px; font-weight: 900; letter-spacing: .3em; text-indent: .3em; color: var(--ink); }
+  .trait { opacity: 0; }
+  #openGroup { position: absolute; left: 0; width: 1920px; top: 0; text-align: center; opacity: 0; }
+  #openDate { margin-top: 150px; font-size: 104px; font-weight: 900; line-height: 1; }
+  #openDate .gm-char { display: inline-block; }
+  #openSite { margin-top: 26px; font-size: 44px; font-weight: 900; letter-spacing: .26em; text-indent: .26em; color: var(--red); opacity: 0; }
+  #openNums { margin-top: 84px; display: flex; justify-content: center; gap: 190px; }
+  #calWrap { position: absolute; left: 660px; top: 300px; width: 600px; height: 420px; opacity: 0; }
+  .calPage { position: absolute; inset: 0; background: var(--card); border: 3px solid #2A3852; border-radius: 20px;
+    display: grid; place-items: center; font-size: 64px; font-weight: 900; letter-spacing: .06em; transform-origin: top center;
+    box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  #calFinal { background: #182540; border-color: var(--red); display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  #calFinal .mo { font-size: 84px; color: var(--ink); } #calFinal .yr { font-size: 120px; color: var(--red); line-height: 1; }
+  #priceGroup { position: absolute; left: 0; width: 1920px; top: 330px; text-align: center; opacity: 0; }
+  #oldPrice { position: relative; display: inline-block; font-size: 84px; font-weight: 900; color: var(--muted); }
+  #strike { position: absolute; left: -14px; top: 52%; width: calc(100% + 28px); height: 9px; background: var(--loss); border-radius: 5px;
+    transform-origin: left; transform: scaleX(0); }
+  #newPrice { margin-top: 56px; font-size: 96px; font-weight: 900; opacity: 0; }
+  .noslam { opacity: 0; border: 3px solid var(--red); color: var(--ink); }
+  #everWord { position: absolute; left: 0; width: 1920px; top: 380px; text-align: center; font-size: 210px; font-weight: 900;
+    color: var(--red); opacity: 0; text-shadow: 0 0 70px rgba(229,9,20,.5); }
+  #routeSvg { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; }
+  .envS { position: absolute; width: 120px; opacity: 0; filter: drop-shadow(0 14px 24px rgba(0,0,0,.5)); }
+  #envS1 { left: 130px; top: 760px; } #envS2 { left: 900px; top: 800px; } #envS3 { left: 1640px; top: 730px; }
+
+  /* part B specifics */
+  #cashBox { position: absolute; left: 0; width: 1920px; top: 300px; text-align: center; opacity: 0; }
+  #cashSub { font-size: 34px; font-weight: 800; letter-spacing: .3em; text-indent: .3em; color: var(--muted); margin-top: 10px; }
+  #dallasCard { left: 480px; top: 240px; width: 960px; border: 3px solid var(--amber); text-align: center; opacity: 0; }
+  #haGroup { position: absolute; left: 0; width: 1920px; top: 720px; text-align: center; }
+  .ha { display: inline-block; font-weight: 900; color: var(--amber); opacity: 0; margin: 0 26px; }
+  #ha1 { font-size: 70px; } #ha2 { font-size: 100px; } #ha3 { font-size: 140px; color: var(--loss); }
+  .cutchip { opacity: 0; }
+  #staffBox { position: absolute; left: 1060px; top: 300px; width: 560px; opacity: 0; }
+  #staffBarWrap { margin-top: 26px; width: 560px; height: 54px; border-radius: 12px; background: rgba(245,239,224,.12); overflow: hidden; }
+  #staffBar { width: 100%; height: 100%; background: var(--amber); transform-origin: left; }
+  #envB1 { left: 180px; top: 800px; } #envB2 { left: 880px; top: 800px; } #envB3 { left: 1560px; top: 800px; }
+  #ipoGroup { position: absolute; left: 0; width: 1920px; top: 0; text-align: center; opacity: 0; }
+  #ipoDate { margin-top: 130px; font-size: 104px; font-weight: 900; line-height: 1; }
+  #ipoDate .gm-char { display: inline-block; }
+  #ipoNums { margin-top: 70px; display: flex; justify-content: center; gap: 190px; }
+  #subBox { position: absolute; left: 0; width: 1920px; top: 240px; text-align: center; opacity: 0; }
+  #subRing { position: absolute; left: 50%; top: 46%; width: 700px; height: 700px; margin: -350px;
+    border: 5px solid var(--red); border-radius: 50%; opacity: 0; }
+  #profitBox { position: absolute; left: 560px; top: 620px; width: 800px; opacity: 0; }
+  #profitFace { background: var(--card); border-radius: 20px; padding: 30px 44px; text-align: center; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  #pinsBox { position: absolute; left: 0; width: 1920px; top: 200px; text-align: center; opacity: 0; }
+  #pins { display: flex; flex-wrap: wrap; gap: 16px; width: 1050px; margin: 0 auto; justify-content: center; }
+  .pin { width: 58px; height: 58px; border-radius: 12px; background: var(--amber); opacity: 0;
+    box-shadow: 0 0 18px rgba(255,196,107,.35); }
+  #pinsLab { margin-top: 44px; font-size: 44px; font-weight: 900; letter-spacing: .18em; color: var(--amber); }
+  #lateTag { position: relative; display: inline-block; margin-top: 36px; opacity: 0; }
+  #billionBox { position: absolute; left: 330px; top: 330px; display: flex; align-items: center; gap: 70px; opacity: 0; }
+  #destroyGroup { position: absolute; left: 0; width: 1920px; top: 380px; text-align: center; opacity: 0; }
+  #destroySmall { font-size: 48px; font-weight: 800; letter-spacing: .14em; color: var(--muted); }
+  #destroyBig { margin-top: 30px; font-size: 130px; font-weight: 900; }
+  #morphBox { position: absolute; left: 790px; top: 210px; width: 340px; height: 340px; opacity: 0; }
+  #playBtn { position: absolute; inset: 0; margin: auto; width: 300px; height: 300px; border-radius: 50%;
+    background: var(--red); box-shadow: 0 0 90px rgba(229,9,20,.55); opacity: 0; }
+  #playTri { position: absolute; left: 112px; top: 88px; border-left: 105px solid #F5EFE0;
+    border-top: 62px solid transparent; border-bottom: 62px solid transparent; }
+  .pring { position: absolute; inset: 0; border: 5px solid rgba(229,9,20,.7); border-radius: 50%; opacity: 0; }
+  #streamWord { position: absolute; left: 0; width: 1920px; top: 620px; text-align: center; font-size: 120px;
+    font-weight: 900; letter-spacing: .06em; color: var(--ink); opacity: 0; }
+  #streamWord .gm-char { display: inline-block; }
+  .flawchip { opacity: 0; border: 2px solid rgba(255,107,74,.55); }
+  #criticCard { left: 360px; top: 570px; width: 1200px; text-align: center; opacity: 0; border: 2px solid #2A3852; }
+  #criticTxt { margin-top: 22px; font-size: 62px; font-weight: 900; line-height: 1.25; }
+  #criticTxt .w { display: inline-block; }
+  #dieLine { position: absolute; left: 0; width: 1920px; top: 850px; text-align: center; font-size: 54px;
+    font-weight: 900; letter-spacing: .08em; opacity: 0; }
+
+  /* part C specifics */
+  #date7, #date9 { position: absolute; left: 0; width: 1920px; top: 120px; text-align: center; font-size: 92px; font-weight: 900; line-height: 1; }
+  #date7 .gm-char, #date9 .gm-char { display: inline-block; }
+  #bbFall { position: absolute; left: 510px; top: 300px; width: 900px; text-align: center; opacity: 0; }
+  #bbFallWm { font-size: 96px; color: var(--amber); }
+  #bbFallSub { margin-top: 14px; font-size: 30px; font-weight: 800; letter-spacing: .22em; color: var(--muted); }
+  #bankrupt7 { position: absolute; left: 0; width: 1920px; top: 420px; text-align: center; font-size: 150px; font-weight: 900;
+    color: var(--red); opacity: 0; text-shadow: 0 0 60px rgba(229,9,20,.5); }
+  #storeBox { position: absolute; left: 0; width: 1920px; top: 300px; text-align: center; opacity: 0; }
+  #mapBox7 { position: absolute; left: 360px; top: 215px; width: 1200px; opacity: 0; }
+  .mdot { fill: #22314F; opacity: .18; }
+  .m7-usa { fill: #E50914; } .m7-can { fill: #FFC46B; }
+  #mapLab7 { margin-top: 16px; text-align: center; font-size: 42px; font-weight: 900; letter-spacing: .2em; }
+  #mapCan { opacity: 0; margin-left: 26px; }
+  #fiftyCard { position: absolute; left: 520px; top: 92px; width: 880px; text-align: center; padding: 18px 0 22px;
+    background: var(--card); border-radius: 16px; font-size: 38px; font-weight: 900; opacity: 0; box-shadow: 0 18px 44px rgba(0,0,0,.4); }
+  #fiftyCard .fcCheck { color: var(--green); margin-left: 20px; }
+  #priceTag8 { position: absolute; left: 460px; top: 290px; width: 1000px; text-align: center; background: var(--card);
+    border-radius: 22px; padding: 44px 0 40px; opacity: 0; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  #priceRow { margin-top: 20px; font-size: 108px; font-weight: 900; font-variant-numeric: tabular-nums; }
+  #priceOld { color: var(--muted); } #priceArrow { color: var(--muted); margin: 0 28px; font-size: 80px; }
+  #priceNew { color: var(--red); opacity: 0; }
+  #pricePct { margin-top: 8px; font-size: 118px; font-weight: 900; color: var(--loss); opacity: 0; }
+  #splitBox { position: absolute; left: 260px; top: 330px; width: 1400px; height: 320px; opacity: 0; }
+  .splitHalf { position: absolute; top: 0; width: 560px; background: var(--card); border-radius: 20px; padding: 36px 0 30px;
+    box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  #splitL { left: 300px; text-align: right; } #splitL .wm { margin-right: 6px; }
+  #splitR { left: 940px; text-align: left; } #splitR .wm { margin-left: 6px; }
+  .splitHalf .sub { font-size: 26px; font-weight: 800; letter-spacing: .22em; margin-top: 12px; color: var(--muted); }
+  #splitL .sub { text-align: right; margin-right: 10px; } #splitR .sub { text-align: left; margin-left: 10px; }
+  #qwikName { position: absolute; left: -260px; top: 252px; width: 1920px; text-align: center; font-size: 96px; font-weight: 900;
+    color: var(--loss); letter-spacing: .05em; opacity: 0; text-shadow: 0 0 40px rgba(255,107,74,.4); }
+  #twoGroup { position: absolute; left: 0; width: 1920px; top: 360px; text-align: center; }
+  .twoTag { position: relative; display: inline-block; margin: 0 16px; opacity: 0; }
+  #revoltLine { margin-top: 64px; font-size: 84px; font-weight: 900; color: var(--red); opacity: 0; letter-spacing: .03em; }
+  #bleedBox, #stockBox8, #daysBox { position: absolute; left: 0; width: 1920px; top: 310px; text-align: center; opacity: 0; }
+  #date9 { top: 110px; }
+  #hocTitle { position: absolute; left: 0; width: 1920px; top: 300px; text-align: center; font-size: 132px; font-weight: 900; opacity: 0; }
+  #hocTitle .w { display: inline-block; }
+  #bidBox { position: absolute; left: 210px; top: 290px; width: 1500px; display: flex; gap: 44px; justify-content: center; align-items: stretch; opacity: 0; }
+  .bidCard { background: var(--card); border-radius: 20px; padding: 38px 48px 34px; text-align: center; width: 580px; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  .bidCard .sub { font-size: 25px; font-weight: 800; letter-spacing: .18em; margin-top: 12px; color: var(--muted); }
+  #bidVs { align-self: center; font-size: 62px; font-weight: 900; color: var(--amber); opacity: 0; }
+  #dataBox { position: absolute; left: 510px; top: 235px; width: 900px; opacity: 0; }
+  .dnode { fill: var(--amber); } .dlink { stroke: #3A4E7A; stroke-width: 3; fill: none; }
+  #dataTags { margin-top: 24px; text-align: center; }
+  .dtag { position: relative; display: inline-block; margin: 0 10px; opacity: 0; }
+  #dataLab { text-align: center; margin-top: 30px; font-size: 37px; font-weight: 800; letter-spacing: .18em; color: var(--muted); opacity: 0; }
+  #tilesBox { position: absolute; left: 310px; top: 290px; width: 1300px; text-align: center; opacity: 0; }
+  #tiles { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; width: 1150px; margin: 0 auto; }
+  .tile { width: 150px; height: 100px; background: var(--card); border: 2px solid #2A3852; border-radius: 12px;
+    display: grid; place-items: center; font-size: 30px; font-weight: 900; color: var(--muted); }
+  #tilesLab { margin-top: 34px; font-size: 44px; font-weight: 900; letter-spacing: .2em; opacity: 0; }
+  #studioBox { position: absolute; left: 0; width: 1920px; top: 370px; text-align: center; }
+  #delivLine { font-size: 62px; font-weight: 900; opacity: 0; }
+  #studioStamp { display: inline-block; margin-top: 38px; transform: rotate(-8deg); }
+
+  /* part D specifics */
+  #mapBox10 { position: absolute; left: 360px; top: 225px; width: 1200px; opacity: 0; }
+  .mdot10 { fill: #E50914; opacity: .13; }
+  #k10 { top: 84px; }
+  #bigBtn { position: absolute; left: 810px; top: 330px; width: 300px; height: 300px; opacity: 0; }
+  #btnCore { position: absolute; inset: 0; border-radius: 50%; background: radial-gradient(circle at 36% 30%, #FF4D55, #B00610);
+    box-shadow: 0 24px 70px rgba(229,9,20,.45), inset 0 -14px 30px rgba(0,0,0,.35); }
+  .bring { position: absolute; inset: 0; border: 5px solid rgba(229,9,20,.75); border-radius: 50%; opacity: 0; }
+  #countBox10 { position: absolute; left: 0; width: 1920px; top: 300px; text-align: center; opacity: 0; }
+  .cityTag { position: absolute; padding: 14px 30px; border-radius: 14px; background: rgba(17,26,44,.92); border: 2px solid var(--amber);
+    font-size: 42px; font-weight: 900; letter-spacing: .12em; color: var(--amber); opacity: 0; box-shadow: 0 16px 40px rgba(0,0,0,.45); }
+  #doorBox { position: absolute; left: 660px; top: 130px; width: 600px; height: 800px; opacity: 0; }
+  #doorPanel { position: absolute; inset: 0; background: linear-gradient(120deg, #1A2742, #111A2C); border: 4px solid #2A3852;
+    border-radius: 14px; box-shadow: 0 30px 80px rgba(0,0,0,.55); }
+  #doorKnob { position: absolute; right: 44px; top: 400px; width: 34px; height: 34px; border-radius: 50%; background: var(--amber); }
+  #doorStamp { position: absolute; left: 70px; top: 300px; padding: 12px 30px 16px; border: 6px solid var(--loss); border-radius: 12px;
+    color: var(--loss); font-size: 54px; font-weight: 900; transform: rotate(-9deg); opacity: 0; letter-spacing: .03em; }
+  #surgeTag { opacity: 0; border: 2px solid rgba(62,213,152,.55); }
+  #odoBox { position: absolute; left: 0; width: 1920px; top: 330px; text-align: center; opacity: 0; }
+  #billCard { position: absolute; left: 690px; top: 190px; width: 540px; box-sizing: border-box; background: var(--ink); color: #1B1B24;
+    border-radius: 10px; padding: 38px 44px 30px; transform: rotate(2deg); box-shadow: 0 30px 80px rgba(0,0,0,.5); opacity: 0; }
+  #billCard .rhead { text-align: center; font-size: 38px; font-weight: 900; letter-spacing: .2em; color: var(--red); }
+  #billCard .dash { border-top: 3px dashed #B9B3A4; margin: 22px 0; }
+  #billCard .row { display: flex; justify-content: space-between; font-size: 28px; font-weight: 800; margin: 12px 0; }
+  #billCard .row .k { color: #6B6B78; }
+  #billCard .rfoot { text-align: center; font-size: 20px; font-weight: 800; letter-spacing: .3em; color: #6B6B78; margin-top: 14px; }
+  #billLine { position: absolute; left: 0; width: 1920px; top: 800px; text-align: center; font-size: 72px; font-weight: 900; opacity: 0; }
+  #mktBox { position: absolute; left: 0; width: 1920px; top: 300px; text-align: center; opacity: 0; }
+  .rivalCard { position: absolute; width: 520px; padding: 30px 0 34px; text-align: center; background: var(--card);
+    border: 3px solid #2A3852; border-radius: 18px; font-size: 58px; font-weight: 900; letter-spacing: .06em;
+    opacity: 0; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  #pwBox { position: absolute; left: 0; width: 1920px; top: 330px; text-align: center; opacity: 0; }
+  #pwField { display: inline-flex; align-items: center; gap: 30px; background: var(--card); border: 3px solid #2A3852;
+    border-radius: 16px; padding: 30px 44px; }
+  #pwLab { font-size: 36px; font-weight: 800; letter-spacing: .26em; color: var(--muted); }
+  #pwDots { font-size: 44px; letter-spacing: .18em; color: var(--ink); min-width: 340px; text-align: left; }
+  #pwLine { margin-top: 48px; font-size: 58px; font-weight: 900; }
+  .obitCard { position: absolute; width: 480px; background: #EDE6D6; color: #1B1B24; border-radius: 6px; padding: 28px 34px 32px;
+    opacity: 0; box-shadow: 0 24px 60px rgba(0,0,0,.5); }
+  .obitHead { font-size: 24px; font-weight: 900; letter-spacing: .3em; color: #6B6B78; border-bottom: 3px solid #1B1B24; padding-bottom: 12px; }
+  .obitTxt { margin-top: 18px; font-size: 46px; font-weight: 900; line-height: 1.15; }
+  #neverLine { position: absolute; left: 0; width: 1920px; top: 420px; text-align: center; font-size: 110px; font-weight: 900; opacity: 0; }
+  #neverRing { position: absolute; left: 50%; top: 475px; width: 640px; height: 640px; margin: -320px;
+    border: 5px solid var(--red); border-radius: 50%; opacity: 0; }
+
+  /* part E specifics */
+  #pwBox13 { position: absolute; left: 0; width: 1920px; top: 300px; text-align: center; opacity: 0; }
+  #pwField13 { display: inline-flex; align-items: center; gap: 30px; background: var(--card); border: 3px solid #2A3852;
+    border-radius: 16px; padding: 30px 44px; position: relative; }
+  #pwLab13 { font-size: 36px; font-weight: 800; letter-spacing: .26em; color: var(--muted); }
+  #pwDots13 { font-size: 44px; letter-spacing: .18em; color: var(--ink); }
+  #pwX { font-size: 120px; font-weight: 900; color: var(--red); line-height: .8; opacity: 0;
+    text-shadow: 0 0 40px rgba(229,9,20,.6); }
+  #paidTag { position: relative; display: inline-block; margin-top: 44px; opacity: 0; }
+  #adsCard { left: 460px; top: 560px; width: 1000px; text-align: center; opacity: 0; border: 2px solid rgba(255,196,107,.5); }
+  #disasterLine { position: absolute; left: 0; width: 1920px; top: 430px; text-align: center; font-size: 84px;
+    font-weight: 900; color: var(--muted); opacity: 0; }
+  #disasterStrike { position: absolute; left: 50%; top: 54%; width: 1240px; height: 10px; margin-left: -620px;
+    background: var(--loss); border-radius: 5px; transform-origin: left; transform: scaleX(0); }
+  #envWrap13 { position: absolute; left: 650px; top: 190px; width: 620px; height: 400px; opacity: 0; }
+  #postmark { position: absolute; right: -30px; top: 24px; padding: 8px 22px 11px; border: 5px solid var(--amber); border-radius: 10px;
+    color: var(--amber); font-size: 36px; font-weight: 900; transform: rotate(9deg); opacity: 0; background: rgba(11,15,25,.35); }
+  #envLab13 { position: absolute; left: 0; width: 1920px; top: 640px; text-align: center; font-size: 54px; font-weight: 900;
+    letter-spacing: .14em; opacity: 0; }
+  #discBox { position: absolute; left: 0; width: 1920px; top: 730px; text-align: center; opacity: 0; }
+  #finalNums { position: absolute; left: 0; width: 1920px; top: 210px; display: flex; justify-content: center; gap: 210px; opacity: 0; }
+  .eventCard { position: absolute; width: 580px; padding: 28px 0 32px; text-align: center; background: var(--card);
+    border: 3px solid var(--amber); border-radius: 18px; font-size: 46px; font-weight: 900; letter-spacing: .05em;
+    opacity: 0; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  #newsBanner { position: absolute; left: 0; top: 120px; width: 1920px; text-align: center; opacity: 0; }
+  #newsTag { background: var(--red); color: var(--ink); font-size: 40px; font-weight: 900; letter-spacing: .2em;
+    padding: 12px 30px 15px; border-radius: 10px; margin-right: 28px; }
+  #newsDate { font-size: 54px; font-weight: 900; letter-spacing: .14em; }
+  #wbStage { position: absolute; left: 0; width: 1920px; top: 215px; text-align: center; opacity: 0; }
+  #wbNf { font-size: 120px; color: var(--red); text-shadow: 0 0 60px rgba(229,9,20,.45); }
+  #wbCards { margin-top: 44px; display: flex; justify-content: center; align-items: center; gap: 34px; }
+  .wbCard { background: var(--card); border: 3px solid var(--amber); border-radius: 18px; padding: 26px 46px 30px;
+    font-size: 58px; font-weight: 900; color: var(--amber); letter-spacing: .04em; opacity: 0; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  .wbPlus { font-size: 58px; font-weight: 900; color: var(--ink); opacity: 0; }
+  #wbNum { margin-top: 52px; }
+  #wbLine { margin-top: 20px; font-size: 42px; font-weight: 900; letter-spacing: .22em; color: var(--muted); opacity: 0; }
+  #miniOffer { position: absolute; left: 0; width: 1920px; top: 330px; text-align: center; opacity: 0; }
+  #miniOffer .moOld { display: inline-block; font-size: 54px; font-weight: 900; color: var(--muted);
+    text-decoration: line-through; text-decoration-color: var(--loss); text-decoration-thickness: 6px; }
+  #miniOffer .moArrow { font-size: 70px; color: var(--amber); margin: 26px 0; }
+  #miniOffer .moNew { font-size: 68px; font-weight: 900; }
+  #fullTl { position: absolute; left: 200px; top: 470px; width: 1520px; opacity: 0; }
+  #fullTlBar { position: relative; width: 1520px; height: 8px; border-radius: 4px; transform-origin: left; transform: scaleX(0);
+    background: linear-gradient(90deg, var(--red), var(--amber)); box-shadow: 0 0 24px rgba(255,196,107,.55); }
+  #fullTlHead { position: absolute; top: -11px; left: 0; width: 30px; height: 30px; border-radius: 50%;
+    background: var(--amber); box-shadow: 0 0 30px 10px rgba(255,196,107,.65); }
+  .ftLab { position: absolute; top: 30px; font-size: 30px; font-weight: 800; color: var(--muted); letter-spacing: .12em; }
+  #finalStack { position: absolute; left: 0; width: 1920px; top: 210px; text-align: center; opacity: 0; }
+  #crownBox { position: absolute; left: 0; width: 1920px; top: 300px; text-align: center; opacity: 0; }
+  #crownLine { margin-top: 26px; font-size: 66px; font-weight: 900; }
+  #envWrap14 { position: absolute; left: 680px; top: 330px; width: 560px; height: 362px; opacity: 0; }
+  #endCard { position: absolute; left: 0; width: 1920px; top: 300px; text-align: center; opacity: 0; }
+  #endSub { margin-top: 24px; font-size: 40px; font-weight: 800; letter-spacing: .3em; text-indent: .3em; color: var(--muted); }
+  #subTag { position: relative; display: inline-block; margin-top: 52px; border: 3px solid var(--red); }
+  /* ===== V3 environments ===== */
+  #riv1 { border-color: #3E6FA8; } #riv2 { border-color: #8E9BB5; } #riv3 { border-color: #E8A33D; }
+  .house { position: absolute; top: 836px; width: 300px; opacity: 0; }
+  .house .hRoof { height: 54px; background: #22355E; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+  .house .hBody { height: 116px; background: linear-gradient(180deg, #1B2947, #101A2E); border: 2px solid #31456E; border-top: none; }
+  .house .hWin { display: inline-block; width: 52px; height: 58px; margin: 26px 0 0 42px; border-radius: 4px; background: #3A4A6B; }
+  .phouse { position: absolute; width: 200px; opacity: 0; }
+  .phouse .hRoof { height: 38px; background: #22355E; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+  .phouse .hBody { height: 84px; background: linear-gradient(180deg, #1B2947, #101A2E); border: 2px solid #31456E; border-top: none; }
+  .phouse .hWin { display: inline-block; width: 36px; height: 40px; margin: 20px 0 0 30px; border-radius: 4px; background: #3A4A6B; }
+  #pwLinks { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+</style>
+
+<!-- ===== CHAPTER HTML ===== -->
+<div class="chapter" id="ch10" data-start="0" data-duration="29.24">
+    <div class="chWrap">
+      <div id="mapBox10">
+        <svg id="mapSvg10" viewBox="0 0 1200 560"><circle class="mdot10 w1" cx="90" cy="39" r="5.5"/><circle class="mdot10 w1" cx="110" cy="39" r="5.5"/><circle class="mdot10 w1" cx="130" cy="39" r="5.5"/><circle class="mdot10 w1" cx="150" cy="39" r="5.5"/><circle class="mdot10 w1" cx="170" cy="39" r="5.5"/><circle class="mdot10 w1" cx="190" cy="39" r="5.5"/><circle class="mdot10 w1" cx="210" cy="39" r="5.5"/><circle class="mdot10 w1" cx="230" cy="39" r="5.5"/><circle class="mdot10 w1" cx="250" cy="39" r="5.5"/><circle class="mdot10 w1" cx="270" cy="39" r="5.5"/><circle class="mdot10 w1" cx="290" cy="39" r="5.5"/><circle class="mdot10 w2" cx="670" cy="39" r="5.5"/><circle class="mdot10 w2" cx="690" cy="39" r="5.5"/><circle class="mdot10 w2" cx="710" cy="39" r="5.5"/><circle class="mdot10 w2" cx="730" cy="39" r="5.5"/><circle class="mdot10 w2" cx="750" cy="39" r="5.5"/><circle class="mdot10 w2" cx="770" cy="39" r="5.5"/><circle class="mdot10 w2" cx="790" cy="39" r="5.5"/><circle class="mdot10 w3" cx="810" cy="39" r="5.5"/><circle class="mdot10 w3" cx="830" cy="39" r="5.5"/><circle class="mdot10 w3" cx="850" cy="39" r="5.5"/><circle class="mdot10 w3" cx="870" cy="39" r="5.5"/><circle class="mdot10 w3" cx="890" cy="39" r="5.5"/><circle class="mdot10 w3" cx="910" cy="39" r="5.5"/><circle class="mdot10 w3" cx="930" cy="39" r="5.5"/><circle class="mdot10 w3" cx="950" cy="39" r="5.5"/><circle class="mdot10 w3" cx="970" cy="39" r="5.5"/><circle class="mdot10 w3" cx="990" cy="39" r="5.5"/><circle class="mdot10 w1" cx="50" cy="64" r="5.5"/><circle class="mdot10 w1" cx="70" cy="64" r="5.5"/><circle class="mdot10 w1" cx="90" cy="64" r="5.5"/><circle class="mdot10 w1" cx="110" cy="64" r="5.5"/><circle class="mdot10 w1" cx="130" cy="64" r="5.5"/><circle class="mdot10 w1" cx="150" cy="64" r="5.5"/><circle class="mdot10 w1" cx="170" cy="64" r="5.5"/><circle class="mdot10 w1" cx="190" cy="64" r="5.5"/><circle class="mdot10 w1" cx="210" cy="64" r="5.5"/><circle class="mdot10 w1" cx="230" cy="64" r="5.5"/><circle class="mdot10 w1" cx="250" cy="64" r="5.5"/><circle class="mdot10 w1" cx="270" cy="64" r="5.5"/><circle class="mdot10 w1" cx="290" cy="64" r="5.5"/><circle class="mdot10 w1" cx="310" cy="64" r="5.5"/><circle class="mdot10 w1" cx="330" cy="64" r="5.5"/><circle class="mdot10 w1" cx="350" cy="64" r="5.5"/><circle class="mdot10 w2" cx="450" cy="64" r="5.5"/><circle class="mdot10 w2" cx="470" cy="64" r="5.5"/><circle class="mdot10 w2" cx="490" cy="64" r="5.5"/><circle class="mdot10 w2" cx="510" cy="64" r="5.5"/><circle class="mdot10 w2" cx="530" cy="64" r="5.5"/><circle class="mdot10 w2" cx="610" cy="64" r="5.5"/><circle class="mdot10 w2" cx="630" cy="64" r="5.5"/><circle class="mdot10 w2" cx="650" cy="64" r="5.5"/><circle class="mdot10 w2" cx="670" cy="64" r="5.5"/><circle class="mdot10 w2" cx="690" cy="64" r="5.5"/><circle class="mdot10 w2" cx="710" cy="64" r="5.5"/><circle class="mdot10 w2" cx="730" cy="64" r="5.5"/><circle class="mdot10 w2" cx="750" cy="64" r="5.5"/><circle class="mdot10 w2" cx="770" cy="64" r="5.5"/><circle class="mdot10 w2" cx="790" cy="64" r="5.5"/><circle class="mdot10 w3" cx="810" cy="64" r="5.5"/><circle class="mdot10 w3" cx="830" cy="64" r="5.5"/><circle class="mdot10 w3" cx="850" cy="64" r="5.5"/><circle class="mdot10 w3" cx="870" cy="64" r="5.5"/><circle class="mdot10 w3" cx="890" cy="64" r="5.5"/><circle class="mdot10 w3" cx="910" cy="64" r="5.5"/><circle class="mdot10 w3" cx="930" cy="64" r="5.5"/><circle class="mdot10 w3" cx="950" cy="64" r="5.5"/><circle class="mdot10 w3" cx="970" cy="64" r="5.5"/><circle class="mdot10 w3" cx="990" cy="64" r="5.5"/><circle class="mdot10 w3" cx="1010" cy="64" r="5.5"/><circle class="mdot10 w3" cx="1030" cy="64" r="5.5"/><circle class="mdot10 w1" cx="50" cy="89" r="5.5"/><circle class="mdot10 w1" cx="70" cy="89" r="5.5"/><circle class="mdot10 w1" cx="90" cy="89" r="5.5"/><circle class="mdot10 w1" cx="110" cy="89" r="5.5"/><circle class="mdot10 w1" cx="130" cy="89" r="5.5"/><circle class="mdot10 w1" cx="150" cy="89" r="5.5"/><circle class="mdot10 w1" cx="170" cy="89" r="5.5"/><circle class="mdot10 w1" cx="190" cy="89" r="5.5"/><circle class="mdot10 w1" cx="210" cy="89" r="5.5"/><circle class="mdot10 w1" cx="230" cy="89" r="5.5"/><circle class="mdot10 w1" cx="250" cy="89" r="5.5"/><circle class="mdot10 w1" cx="270" cy="89" r="5.5"/><circle class="mdot10 w1" cx="290" cy="89" r="5.5"/><circle class="mdot10 w1" cx="310" cy="89" r="5.5"/><circle class="mdot10 w1" cx="330" cy="89" r="5.5"/><circle class="mdot10 w1" cx="350" cy="89" r="5.5"/><circle class="mdot10 w1" cx="370" cy="89" r="5.5"/><circle class="mdot10 w2" cx="430" cy="89" r="5.5"/><circle class="mdot10 w2" cx="450" cy="89" r="5.5"/><circle class="mdot10 w2" cx="470" cy="89" r="5.5"/><circle class="mdot10 w2" cx="490" cy="89" r="5.5"/><circle class="mdot10 w2" cx="510" cy="89" r="5.5"/><circle class="mdot10 w2" cx="530" cy="89" r="5.5"/><circle class="mdot10 w2" cx="550" cy="89" r="5.5"/><circle class="mdot10 w2" cx="570" cy="89" r="5.5"/><circle class="mdot10 w2" cx="630" cy="89" r="5.5"/><circle class="mdot10 w2" cx="650" cy="89" r="5.5"/><circle class="mdot10 w2" cx="670" cy="89" r="5.5"/><circle class="mdot10 w2" cx="690" cy="89" r="5.5"/><circle class="mdot10 w2" cx="710" cy="89" r="5.5"/><circle class="mdot10 w2" cx="730" cy="89" r="5.5"/><circle class="mdot10 w2" cx="750" cy="89" r="5.5"/><circle class="mdot10 w2" cx="770" cy="89" r="5.5"/><circle class="mdot10 w2" cx="790" cy="89" r="5.5"/><circle class="mdot10 w3" cx="810" cy="89" r="5.5"/><circle class="mdot10 w3" cx="830" cy="89" r="5.5"/><circle class="mdot10 w3" cx="850" cy="89" r="5.5"/><circle class="mdot10 w3" cx="870" cy="89" r="5.5"/><circle class="mdot10 w3" cx="890" cy="89" r="5.5"/><circle class="mdot10 w3" cx="910" cy="89" r="5.5"/><circle class="mdot10 w3" cx="930" cy="89" r="5.5"/><circle class="mdot10 w3" cx="950" cy="89" r="5.5"/><circle class="mdot10 w3" cx="970" cy="89" r="5.5"/><circle class="mdot10 w3" cx="990" cy="89" r="5.5"/><circle class="mdot10 w3" cx="1010" cy="89" r="5.5"/><circle class="mdot10 w3" cx="1030" cy="89" r="5.5"/><circle class="mdot10 w3" cx="1050" cy="89" r="5.5"/><circle class="mdot10 w3" cx="1070" cy="89" r="5.5"/><circle class="mdot10 w1" cx="70" cy="114" r="5.5"/><circle class="mdot10 w1" cx="90" cy="114" r="5.5"/><circle class="mdot10 w1" cx="110" cy="114" r="5.5"/><circle class="mdot10 w1" cx="130" cy="114" r="5.5"/><circle class="mdot10 w1" cx="150" cy="114" r="5.5"/><circle class="mdot10 w1" cx="170" cy="114" r="5.5"/><circle class="mdot10 w1" cx="190" cy="114" r="5.5"/><circle class="mdot10 w1" cx="210" cy="114" r="5.5"/><circle class="mdot10 w1" cx="230" cy="114" r="5.5"/><circle class="mdot10 w1" cx="250" cy="114" r="5.5"/><circle class="mdot10 w1" cx="270" cy="114" r="5.5"/><circle class="mdot10 w1" cx="290" cy="114" r="5.5"/><circle class="mdot10 w1" cx="310" cy="114" r="5.5"/><circle class="mdot10 w1" cx="330" cy="114" r="5.5"/><circle class="mdot10 w1" cx="350" cy="114" r="5.5"/><circle class="mdot10 w2" cx="450" cy="114" r="5.5"/><circle class="mdot10 w2" cx="470" cy="114" r="5.5"/><circle class="mdot10 w2" cx="490" cy="114" r="5.5"/><circle class="mdot10 w2" cx="510" cy="114" r="5.5"/><circle class="mdot10 w2" cx="530" cy="114" r="5.5"/><circle class="mdot10 w2" cx="550" cy="114" r="5.5"/><circle class="mdot10 w2" cx="570" cy="114" r="5.5"/><circle class="mdot10 w2" cx="670" cy="114" r="5.5"/><circle class="mdot10 w2" cx="690" cy="114" r="5.5"/><circle class="mdot10 w2" cx="710" cy="114" r="5.5"/><circle class="mdot10 w2" cx="730" cy="114" r="5.5"/><circle class="mdot10 w2" cx="750" cy="114" r="5.5"/><circle class="mdot10 w2" cx="770" cy="114" r="5.5"/><circle class="mdot10 w2" cx="790" cy="114" r="5.5"/><circle class="mdot10 w3" cx="810" cy="114" r="5.5"/><circle class="mdot10 w3" cx="830" cy="114" r="5.5"/><circle class="mdot10 w3" cx="850" cy="114" r="5.5"/><circle class="mdot10 w3" cx="870" cy="114" r="5.5"/><circle class="mdot10 w3" cx="890" cy="114" r="5.5"/><circle class="mdot10 w3" cx="910" cy="114" r="5.5"/><circle class="mdot10 w3" cx="930" cy="114" r="5.5"/><circle class="mdot10 w3" cx="950" cy="114" r="5.5"/><circle class="mdot10 w3" cx="970" cy="114" r="5.5"/><circle class="mdot10 w3" cx="990" cy="114" r="5.5"/><circle class="mdot10 w3" cx="1010" cy="114" r="5.5"/><circle class="mdot10 w3" cx="1030" cy="114" r="5.5"/><circle class="mdot10 w3" cx="1050" cy="114" r="5.5"/><circle class="mdot10 w3" cx="1070" cy="114" r="5.5"/><circle class="mdot10 w1" cx="90" cy="139" r="5.5"/><circle class="mdot10 w1" cx="110" cy="139" r="5.5"/><circle class="mdot10 w1" cx="130" cy="139" r="5.5"/><circle class="mdot10 w1" cx="150" cy="139" r="5.5"/><circle class="mdot10 w1" cx="170" cy="139" r="5.5"/><circle class="mdot10 w1" cx="190" cy="139" r="5.5"/><circle class="mdot10 w1" cx="210" cy="139" r="5.5"/><circle class="mdot10 w1" cx="230" cy="139" r="5.5"/><circle class="mdot10 w1" cx="250" cy="139" r="5.5"/><circle class="mdot10 w1" cx="270" cy="139" r="5.5"/><circle class="mdot10 w1" cx="290" cy="139" r="5.5"/><circle class="mdot10 w1" cx="310" cy="139" r="5.5"/><circle class="mdot10 w2" cx="450" cy="139" r="5.5"/><circle class="mdot10 w2" cx="470" cy="139" r="5.5"/><circle class="mdot10 w2" cx="490" cy="139" r="5.5"/><circle class="mdot10 w2" cx="510" cy="139" r="5.5"/><circle class="mdot10 w2" cx="530" cy="139" r="5.5"/><circle class="mdot10 w2" cx="690" cy="139" r="5.5"/><circle class="mdot10 w2" cx="710" cy="139" r="5.5"/><circle class="mdot10 w2" cx="730" cy="139" r="5.5"/><circle class="mdot10 w2" cx="750" cy="139" r="5.5"/><circle class="mdot10 w2" cx="770" cy="139" r="5.5"/><circle class="mdot10 w2" cx="790" cy="139" r="5.5"/><circle class="mdot10 w3" cx="810" cy="139" r="5.5"/><circle class="mdot10 w3" cx="830" cy="139" r="5.5"/><circle class="mdot10 w3" cx="850" cy="139" r="5.5"/><circle class="mdot10 w3" cx="870" cy="139" r="5.5"/><circle class="mdot10 w3" cx="890" cy="139" r="5.5"/><circle class="mdot10 w3" cx="910" cy="139" r="5.5"/><circle class="mdot10 w3" cx="930" cy="139" r="5.5"/><circle class="mdot10 w3" cx="950" cy="139" r="5.5"/><circle class="mdot10 w3" cx="970" cy="139" r="5.5"/><circle class="mdot10 w3" cx="990" cy="139" r="5.5"/><circle class="mdot10 w3" cx="1010" cy="139" r="5.5"/><circle class="mdot10 w3" cx="1030" cy="139" r="5.5"/><circle class="mdot10 w1" cx="90" cy="164" r="5.5"/><circle class="mdot10 w1" cx="110" cy="164" r="5.5"/><circle class="mdot10 w1" cx="130" cy="164" r="5.5"/><circle class="mdot10 w1" cx="150" cy="164" r="5.5"/><circle class="mdot10 w1" cx="170" cy="164" r="5.5"/><circle class="mdot10 w1" cx="190" cy="164" r="5.5"/><circle class="mdot10 w1" cx="210" cy="164" r="5.5"/><circle class="mdot10 w1" cx="230" cy="164" r="5.5"/><circle class="mdot10 w1" cx="250" cy="164" r="5.5"/><circle class="mdot10 w1" cx="270" cy="164" r="5.5"/><circle class="mdot10 w1" cx="290" cy="164" r="5.5"/><circle class="mdot10 w1" cx="310" cy="164" r="5.5"/><circle class="mdot10 w2" cx="750" cy="164" r="5.5"/><circle class="mdot10 w2" cx="770" cy="164" r="5.5"/><circle class="mdot10 w2" cx="790" cy="164" r="5.5"/><circle class="mdot10 w3" cx="810" cy="164" r="5.5"/><circle class="mdot10 w3" cx="830" cy="164" r="5.5"/><circle class="mdot10 w3" cx="850" cy="164" r="5.5"/><circle class="mdot10 w3" cx="870" cy="164" r="5.5"/><circle class="mdot10 w3" cx="890" cy="164" r="5.5"/><circle class="mdot10 w3" cx="910" cy="164" r="5.5"/><circle class="mdot10 w3" cx="930" cy="164" r="5.5"/><circle class="mdot10 w3" cx="950" cy="164" r="5.5"/><circle class="mdot10 w3" cx="970" cy="164" r="5.5"/><circle class="mdot10 w3" cx="990" cy="164" r="5.5"/><circle class="mdot10 w3" cx="1010" cy="164" r="5.5"/><circle class="mdot10 w3" cx="1030" cy="164" r="5.5"/><circle class="mdot10 w1" cx="110" cy="189" r="5.5"/><circle class="mdot10 w1" cx="130" cy="189" r="5.5"/><circle class="mdot10 w1" cx="150" cy="189" r="5.5"/><circle class="mdot10 w1" cx="170" cy="189" r="5.5"/><circle class="mdot10 w1" cx="190" cy="189" r="5.5"/><circle class="mdot10 w1" cx="210" cy="189" r="5.5"/><circle class="mdot10 w1" cx="230" cy="189" r="5.5"/><circle class="mdot10 w1" cx="250" cy="189" r="5.5"/><circle class="mdot10 w1" cx="270" cy="189" r="5.5"/><circle class="mdot10 w1" cx="290" cy="189" r="5.5"/><circle class="mdot10 w2" cx="770" cy="189" r="5.5"/><circle class="mdot10 w2" cx="790" cy="189" r="5.5"/><circle class="mdot10 w3" cx="810" cy="189" r="5.5"/><circle class="mdot10 w3" cx="830" cy="189" r="5.5"/><circle class="mdot10 w3" cx="850" cy="189" r="5.5"/><circle class="mdot10 w3" cx="870" cy="189" r="5.5"/><circle class="mdot10 w3" cx="890" cy="189" r="5.5"/><circle class="mdot10 w3" cx="910" cy="189" r="5.5"/><circle class="mdot10 w3" cx="930" cy="189" r="5.5"/><circle class="mdot10 w3" cx="950" cy="189" r="5.5"/><circle class="mdot10 w3" cx="970" cy="189" r="5.5"/><circle class="mdot10 w3" cx="990" cy="189" r="5.5"/><circle class="mdot10 w1" cx="110" cy="214" r="5.5"/><circle class="mdot10 w1" cx="130" cy="214" r="5.5"/><circle class="mdot10 w1" cx="150" cy="214" r="5.5"/><circle class="mdot10 w1" cx="170" cy="214" r="5.5"/><circle class="mdot10 w1" cx="190" cy="214" r="5.5"/><circle class="mdot10 w1" cx="210" cy="214" r="5.5"/><circle class="mdot10 w1" cx="230" cy="214" r="5.5"/><circle class="mdot10 w1" cx="250" cy="214" r="5.5"/><circle class="mdot10 w1" cx="270" cy="214" r="5.5"/><circle class="mdot10 w2" cx="490" cy="214" r="5.5"/><circle class="mdot10 w2" cx="510" cy="214" r="5.5"/><circle class="mdot10 w2" cx="530" cy="214" r="5.5"/><circle class="mdot10 w2" cx="550" cy="214" r="5.5"/><circle class="mdot10 w2" cx="570" cy="214" r="5.5"/><circle class="mdot10 w2" cx="590" cy="214" r="5.5"/><circle class="mdot10 w2" cx="610" cy="214" r="5.5"/><circle class="mdot10 w2" cx="630" cy="214" r="5.5"/><circle class="mdot10 w2" cx="750" cy="214" r="5.5"/><circle class="mdot10 w2" cx="770" cy="214" r="5.5"/><circle class="mdot10 w2" cx="790" cy="214" r="5.5"/><circle class="mdot10 w3" cx="810" cy="214" r="5.5"/><circle class="mdot10 w3" cx="830" cy="214" r="5.5"/><circle class="mdot10 w3" cx="850" cy="214" r="5.5"/><circle class="mdot10 w3" cx="870" cy="214" r="5.5"/><circle class="mdot10 w3" cx="890" cy="214" r="5.5"/><circle class="mdot10 w3" cx="910" cy="214" r="5.5"/><circle class="mdot10 w1" cx="130" cy="239" r="5.5"/><circle class="mdot10 w1" cx="150" cy="239" r="5.5"/><circle class="mdot10 w1" cx="170" cy="239" r="5.5"/><circle class="mdot10 w1" cx="190" cy="239" r="5.5"/><circle class="mdot10 w1" cx="210" cy="239" r="5.5"/><circle class="mdot10 w1" cx="230" cy="239" r="5.5"/><circle class="mdot10 w1" cx="250" cy="239" r="5.5"/><circle class="mdot10 w2" cx="470" cy="239" r="5.5"/><circle class="mdot10 w2" cx="490" cy="239" r="5.5"/><circle class="mdot10 w2" cx="510" cy="239" r="5.5"/><circle class="mdot10 w2" cx="530" cy="239" r="5.5"/><circle class="mdot10 w2" cx="550" cy="239" r="5.5"/><circle class="mdot10 w2" cx="570" cy="239" r="5.5"/><circle class="mdot10 w2" cx="590" cy="239" r="5.5"/><circle class="mdot10 w2" cx="610" cy="239" r="5.5"/><circle class="mdot10 w2" cx="630" cy="239" r="5.5"/><circle class="mdot10 w2" cx="650" cy="239" r="5.5"/><circle class="mdot10 w2" cx="770" cy="239" r="5.5"/><circle class="mdot10 w2" cx="790" cy="239" r="5.5"/><circle class="mdot10 w3" cx="850" cy="239" r="5.5"/><circle class="mdot10 w3" cx="870" cy="239" r="5.5"/><circle class="mdot10 w3" cx="890" cy="239" r="5.5"/><circle class="mdot10 w1" cx="130" cy="264" r="5.5"/><circle class="mdot10 w1" cx="150" cy="264" r="5.5"/><circle class="mdot10 w1" cx="170" cy="264" r="5.5"/><circle class="mdot10 w1" cx="190" cy="264" r="5.5"/><circle class="mdot10 w1" cx="210" cy="264" r="5.5"/><circle class="mdot10 w1" cx="230" cy="264" r="5.5"/><circle class="mdot10 w2" cx="470" cy="264" r="5.5"/><circle class="mdot10 w2" cx="490" cy="264" r="5.5"/><circle class="mdot10 w2" cx="510" cy="264" r="5.5"/><circle class="mdot10 w2" cx="530" cy="264" r="5.5"/><circle class="mdot10 w2" cx="550" cy="264" r="5.5"/><circle class="mdot10 w2" cx="570" cy="264" r="5.5"/><circle class="mdot10 w2" cx="590" cy="264" r="5.5"/><circle class="mdot10 w2" cx="610" cy="264" r="5.5"/><circle class="mdot10 w2" cx="630" cy="264" r="5.5"/><circle class="mdot10 w2" cx="650" cy="264" r="5.5"/><circle class="mdot10 w2" cx="670" cy="264" r="5.5"/><circle class="mdot10 w2" cx="770" cy="264" r="5.5"/><circle class="mdot10 w3" cx="850" cy="264" r="5.5"/><circle class="mdot10 w3" cx="870" cy="264" r="5.5"/><circle class="mdot10 w3" cx="890" cy="264" r="5.5"/><circle class="mdot10 w1" cx="170" cy="289" r="5.5"/><circle class="mdot10 w1" cx="190" cy="289" r="5.5"/><circle class="mdot10 w1" cx="210" cy="289" r="5.5"/><circle class="mdot10 w2" cx="470" cy="289" r="5.5"/><circle class="mdot10 w2" cx="490" cy="289" r="5.5"/><circle class="mdot10 w2" cx="510" cy="289" r="5.5"/><circle class="mdot10 w2" cx="530" cy="289" r="5.5"/><circle class="mdot10 w2" cx="550" cy="289" r="5.5"/><circle class="mdot10 w2" cx="570" cy="289" r="5.5"/><circle class="mdot10 w2" cx="590" cy="289" r="5.5"/><circle class="mdot10 w2" cx="610" cy="289" r="5.5"/><circle class="mdot10 w2" cx="630" cy="289" r="5.5"/><circle class="mdot10 w2" cx="650" cy="289" r="5.5"/><circle class="mdot10 w3" cx="850" cy="289" r="5.5"/><circle class="mdot10 w3" cx="870" cy="289" r="5.5"/><circle class="mdot10 w3" cx="890" cy="289" r="5.5"/><circle class="mdot10 w1" cx="270" cy="314" r="5.5"/><circle class="mdot10 w1" cx="290" cy="314" r="5.5"/><circle class="mdot10 w1" cx="310" cy="314" r="5.5"/><circle class="mdot10 w1" cx="330" cy="314" r="5.5"/><circle class="mdot10 w1" cx="350" cy="314" r="5.5"/><circle class="mdot10 w1" cx="370" cy="314" r="5.5"/><circle class="mdot10 w2" cx="470" cy="314" r="5.5"/><circle class="mdot10 w2" cx="490" cy="314" r="5.5"/><circle class="mdot10 w2" cx="510" cy="314" r="5.5"/><circle class="mdot10 w2" cx="530" cy="314" r="5.5"/><circle class="mdot10 w2" cx="550" cy="314" r="5.5"/><circle class="mdot10 w2" cx="570" cy="314" r="5.5"/><circle class="mdot10 w2" cx="590" cy="314" r="5.5"/><circle class="mdot10 w2" cx="610" cy="314" r="5.5"/><circle class="mdot10 w2" cx="630" cy="314" r="5.5"/><circle class="mdot10 w1" cx="270" cy="339" r="5.5"/><circle class="mdot10 w1" cx="290" cy="339" r="5.5"/><circle class="mdot10 w1" cx="310" cy="339" r="5.5"/><circle class="mdot10 w1" cx="330" cy="339" r="5.5"/><circle class="mdot10 w1" cx="350" cy="339" r="5.5"/><circle class="mdot10 w1" cx="370" cy="339" r="5.5"/><circle class="mdot10 w1" cx="390" cy="339" r="5.5"/><circle class="mdot10 w2" cx="490" cy="339" r="5.5"/><circle class="mdot10 w2" cx="510" cy="339" r="5.5"/><circle class="mdot10 w2" cx="530" cy="339" r="5.5"/><circle class="mdot10 w2" cx="550" cy="339" r="5.5"/><circle class="mdot10 w2" cx="570" cy="339" r="5.5"/><circle class="mdot10 w2" cx="590" cy="339" r="5.5"/><circle class="mdot10 w2" cx="610" cy="339" r="5.5"/><circle class="mdot10 w2" cx="630" cy="339" r="5.5"/><circle class="mdot10 w1" cx="290" cy="364" r="5.5"/><circle class="mdot10 w1" cx="310" cy="364" r="5.5"/><circle class="mdot10 w1" cx="330" cy="364" r="5.5"/><circle class="mdot10 w1" cx="350" cy="364" r="5.5"/><circle class="mdot10 w1" cx="370" cy="364" r="5.5"/><circle class="mdot10 w1" cx="390" cy="364" r="5.5"/><circle class="mdot10 w2" cx="510" cy="364" r="5.5"/><circle class="mdot10 w2" cx="530" cy="364" r="5.5"/><circle class="mdot10 w2" cx="550" cy="364" r="5.5"/><circle class="mdot10 w2" cx="570" cy="364" r="5.5"/><circle class="mdot10 w2" cx="590" cy="364" r="5.5"/><circle class="mdot10 w2" cx="610" cy="364" r="5.5"/><circle class="mdot10 w2" cx="630" cy="364" r="5.5"/><circle class="mdot10 w1" cx="290" cy="389" r="5.5"/><circle class="mdot10 w1" cx="310" cy="389" r="5.5"/><circle class="mdot10 w1" cx="330" cy="389" r="5.5"/><circle class="mdot10 w1" cx="350" cy="389" r="5.5"/><circle class="mdot10 w1" cx="370" cy="389" r="5.5"/><circle class="mdot10 w2" cx="510" cy="389" r="5.5"/><circle class="mdot10 w2" cx="530" cy="389" r="5.5"/><circle class="mdot10 w2" cx="550" cy="389" r="5.5"/><circle class="mdot10 w2" cx="570" cy="389" r="5.5"/><circle class="mdot10 w2" cx="590" cy="389" r="5.5"/><circle class="mdot10 w2" cx="610" cy="389" r="5.5"/><circle class="mdot10 w2" cx="630" cy="389" r="5.5"/><circle class="mdot10 w3" cx="830" cy="389" r="5.5"/><circle class="mdot10 w3" cx="850" cy="389" r="5.5"/><circle class="mdot10 w3" cx="870" cy="389" r="5.5"/><circle class="mdot10 w3" cx="890" cy="389" r="5.5"/><circle class="mdot10 w3" cx="910" cy="389" r="5.5"/><circle class="mdot10 w1" cx="290" cy="414" r="5.5"/><circle class="mdot10 w1" cx="310" cy="414" r="5.5"/><circle class="mdot10 w1" cx="330" cy="414" r="5.5"/><circle class="mdot10 w1" cx="350" cy="414" r="5.5"/><circle class="mdot10 w1" cx="370" cy="414" r="5.5"/><circle class="mdot10 w2" cx="530" cy="414" r="5.5"/><circle class="mdot10 w2" cx="550" cy="414" r="5.5"/><circle class="mdot10 w2" cx="570" cy="414" r="5.5"/><circle class="mdot10 w2" cx="590" cy="414" r="5.5"/><circle class="mdot10 w2" cx="610" cy="414" r="5.5"/><circle class="mdot10 w3" cx="810" cy="414" r="5.5"/><circle class="mdot10 w3" cx="830" cy="414" r="5.5"/><circle class="mdot10 w3" cx="850" cy="414" r="5.5"/><circle class="mdot10 w3" cx="870" cy="414" r="5.5"/><circle class="mdot10 w3" cx="890" cy="414" r="5.5"/><circle class="mdot10 w3" cx="910" cy="414" r="5.5"/><circle class="mdot10 w3" cx="930" cy="414" r="5.5"/><circle class="mdot10 w3" cx="950" cy="414" r="5.5"/><circle class="mdot10 w1" cx="310" cy="439" r="5.5"/><circle class="mdot10 w1" cx="330" cy="439" r="5.5"/><circle class="mdot10 w1" cx="350" cy="439" r="5.5"/><circle class="mdot10 w2" cx="550" cy="439" r="5.5"/><circle class="mdot10 w2" cx="570" cy="439" r="5.5"/><circle class="mdot10 w2" cx="590" cy="439" r="5.5"/><circle class="mdot10 w2" cx="790" cy="439" r="5.5"/><circle class="mdot10 w3" cx="810" cy="439" r="5.5"/><circle class="mdot10 w3" cx="830" cy="439" r="5.5"/><circle class="mdot10 w3" cx="850" cy="439" r="5.5"/><circle class="mdot10 w3" cx="870" cy="439" r="5.5"/><circle class="mdot10 w3" cx="890" cy="439" r="5.5"/><circle class="mdot10 w3" cx="910" cy="439" r="5.5"/><circle class="mdot10 w3" cx="930" cy="439" r="5.5"/><circle class="mdot10 w3" cx="950" cy="439" r="5.5"/><circle class="mdot10 w1" cx="310" cy="464" r="5.5"/><circle class="mdot10 w1" cx="330" cy="464" r="5.5"/><circle class="mdot10 w1" cx="350" cy="464" r="5.5"/><circle class="mdot10 w2" cx="570" cy="464" r="5.5"/><circle class="mdot10 w2" cx="590" cy="464" r="5.5"/><circle class="mdot10 w3" cx="810" cy="464" r="5.5"/><circle class="mdot10 w3" cx="830" cy="464" r="5.5"/><circle class="mdot10 w3" cx="850" cy="464" r="5.5"/><circle class="mdot10 w3" cx="870" cy="464" r="5.5"/><circle class="mdot10 w3" cx="890" cy="464" r="5.5"/><circle class="mdot10 w3" cx="910" cy="464" r="5.5"/><circle class="mdot10 w1" cx="310" cy="489" r="5.5"/><circle class="mdot10 w1" cx="330" cy="489" r="5.5"/><circle class="mdot10 w1" cx="310" cy="514" r="5.5"/><circle class="mdot10 w1" cx="330" cy="514" r="5.5"/><circle class="mdot10 w1" cx="310" cy="539" r="5.5"/><circle class="mdot10 w1" cx="330" cy="539" r="5.5"/><path id="arcSeoul" d="M210,180 Q560,60 880,265" fill="none" stroke="#FFC46B" stroke-width="3.5" stroke-linecap="round" opacity="0.85"/><path id="arcSP" d="M210,180 Q240,330 330,440" fill="none" stroke="#FFC46B" stroke-width="3.5" stroke-linecap="round" opacity="0.85"/><path id="arcMum" d="M210,180 Q470,140 700,300" fill="none" stroke="#FFC46B" stroke-width="3.5" stroke-linecap="round" opacity="0.85"/><path id="arcBer" d="M210,180 Q385,60 560,150" fill="none" stroke="#FFC46B" stroke-width="3.5" stroke-linecap="round" opacity="0.85"/><circle id="pulSeoul" cx="880" cy="265" r="10" fill="none" stroke="#FFC46B" stroke-width="3" opacity="0"/><circle id="pulSP" cx="330" cy="440" r="10" fill="none" stroke="#FFC46B" stroke-width="3" opacity="0"/><circle id="pulMum" cx="700" cy="300" r="10" fill="none" stroke="#FFC46B" stroke-width="3" opacity="0"/><circle id="pulBer" cx="560" cy="150" r="10" fill="none" stroke="#FFC46B" stroke-width="3" opacity="0"/></svg>
+      </div>
+      <div class="kicker" id="k10" data-split="chars">LAS VEGAS · JANUARY 6 · 2016</div>
+      <div id="bigBtn"><div id="btnCore"></div><div class="bring" id="bring1"></div><div class="bring" id="bring2"></div></div>
+      <div id="countBox10">
+        <div class="heroNum" id="countNum10" style="font-size:200px;color:var(--red)">0</div>
+        <div class="lab" id="countLab10" style="font-size:38px;color:var(--ink)">COUNTRIES · ONE DAY</div>
+      </div>
+      <div class="cityTag" id="city1" style="left:1330px;top:270px">SEOUL</div>
+      <div class="cityTag" id="city2" style="left:210px;top:700px">SÃO PAULO</div>
+      <div class="cityTag" id="city3" style="left:1080px;top:640px">MUMBAI</div>
+      <div class="cityTag" id="city4" style="left:830px;top:180px">BERLIN</div>
+      <div class="kline" id="localLine" style="top:706px;font-size:58px"><span class="w">LOCAL</span> <span class="w">STORIES,</span> <span class="w amb">EVERYWHERE.</span></div>
+    </div>
+    <div class="chcard"><div class="plate"></div><div class="ghost">10</div><div class="kick">CHAPTER 10</div>
+      <div class="ttl"><span class="w">ONE</span> <span class="w">DAY,</span> <span class="w">THE</span> <span class="w acc">WHOLE</span> <span class="w acc">WORLD</span></div>
+      <div class="rule"></div><div class="era">JANUARY 6 · 2016</div><div class="streak"></div></div>
+  </div>
+
+<!-- ===== SHARED JS HELPERS (chapterCard / chapterExit / counters) ===== -->
+<script>
+/* chapter card: variant wipe | zoom | slide. Local times; beats start ~1.5. */
+  function chapterCard(scope, variant) {
+    const tl = gm.timeline(scope);
+    const plate = scope + ' .chcard .plate', card = scope + ' .chcard';
+    if (variant === 'wipe') {
+      tl.fromTo(plate, { clipPath: 'inset(0 100% 0 0)' }, { clipPath: 'inset(0 0% 0 0)', duration: .5, ease: 'power3.inOut' }, 0)
+        .to(plate, { clipPath: 'inset(0 0 0 100%)', duration: .5, ease: 'power3.inOut' }, 1.55);
+    } else if (variant === 'zoom') {
+      tl.fromTo(card, { scale: 1.28, filter: 'blur(16px)', opacity: 0 }, { scale: 1, filter: 'blur(0px)', opacity: 1, duration: .5, ease: 'power3.out' }, 0)
+        .to(card, { scale: .9, filter: 'blur(10px)', opacity: 0, duration: .45, ease: 'power2.in' }, 1.6);
+    } else { /* slide */
+      tl.fromTo(card, { y: -1120 }, { y: 0, duration: .5, ease: 'power3.out' }, 0)
+        .to(card, { y: 1120, duration: .5, ease: 'power3.in' }, 1.55);
+    }
+    tl.fromTo(scope + ' .chcard .kick', { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: .4, ease: 'expo.out' }, .3)
+      .from(scope + ' .chcard .ttl .w', { y: 90, opacity: 0, filter: 'blur(10px)', duration: .5, ease: 'expo.out', stagger: .07 }, .42)
+      .fromTo(scope + ' .chcard .rule', { scaleX: 0 }, { scaleX: 1, duration: .55, ease: 'expo.out' }, .85)
+      .fromTo(scope + ' .chcard .era', { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: .4, ease: 'expo.out' }, 1.0)
+      .fromTo(scope + ' .chcard .ghost', { opacity: 0, x: 120 }, { opacity: 1, x: 0, duration: .8, ease: 'power2.out' }, .2)
+      .fromTo(scope + ' .chcard .streak', { x: -420 }, { x: 2100, duration: .9, ease: 'power2.inOut' }, .55)
+      .set(card, { visibility: 'hidden' }, 2.15);
+    return tl;
+  }
+  /* chapter exit: push | whip | zoomout, at local time `at` */
+  function chapterExit(scope, kind, at) {
+    const tl = gm.timeline(scope), w = scope + ' .chWrap';
+    if (kind === 'push') tl.to(w, { y: -140, opacity: 0, duration: .65, ease: 'power2.in' }, at);
+    else if (kind === 'whip') tl.to(w, { x: -420, opacity: 0, filter: 'blur(8px)', duration: .5, ease: 'power3.in' }, at);
+    else tl.to(w, { scale: .9, opacity: 0, filter: 'blur(6px)', duration: .6, ease: 'power2.in' }, at);
+  }
+
+  /* captions: whole-unit fades on the absolute (scene) clock */
+  const ct = gm.timeline('#stage');
+  (window.CAPS || []).forEach(([sel, a, b]) => {
+    ct.fromTo(sel, { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: .25, ease: 'sine.out' }, a)
+      .to(sel, { opacity: 0, y: -12, duration: .3, ease: 'power1.in' }, Math.max(b - .3, a + .3));
+  });
+
+  /* ================= charts ================= */
+  gm.chart.line('#chart11', { values: [139, 167, 193, 204], labels: ['2018', '2019', 'MID 2020', 'END 2020'],
+    delay: 5.6, duration: 8.5, axis: 'none', area: true, format: v => Math.round(v) + 'M' });
+  gm.chart.line('#chart12', { values: [180, 204, 222, 221], labels: ['2019', '2020', '2021', '2022'],
+    delay: 1.8, duration: 6.6, axis: 'none', area: true, colors: { '2022': '#FF6B4A' }, format: v => Math.round(v) + 'M' });
+  const tsD = gm.timeline('#stage');
+  tsD.to('#chart11', { opacity: 0, duration: .4, ease: 'power2.in' }, 43.54)
+     .to('#chart12', { opacity: 0, duration: .4, ease: 'power2.in' }, 67.92);
+
+  
+</script>
+
+<!-- ===== CHAPTER JS TIMELINE (local seconds) ===== -->
+<script>
+/* ================= CH 10 (local 0-29.24) ================= */
+  chapterCard('#ch10', 'wipe');
+  const t10 = gm.timeline('#ch10');
+  t10.from('#k10 .gm-char', { y: 60, opacity: 0, filter: 'blur(10px)', duration: .55, ease: 'expo.out', stagger: .03 }, 1.6)
+    .fromTo('#bigBtn', { opacity: 0, scale: .7 }, { opacity: 1, scale: 1, duration: .55, ease: 'back.out(1.6)' }, 2.2)
+    .to('#btnCore', { keyframes: [{ scale: .93, duration: .5, ease: 'sine.inOut' }, { scale: 1, duration: .5, ease: 'sine.inOut' }, { scale: .93, duration: .5, ease: 'sine.inOut' }, { scale: 1, duration: .5, ease: 'sine.inOut' }] }, 3.0)
+    .to('#btnCore', { keyframes: [{ scale: .84, duration: .12, ease: 'power2.in' }, { scale: 1, duration: .3, ease: 'back.out(3)' }] }, 5.5)
+    .fromTo('#bring1', { opacity: .9, scale: .8 }, { opacity: 0, scale: 1.9, duration: .85, ease: 'expo.out' }, 5.58)
+    .fromTo('#bring2', { opacity: .9, scale: .8 }, { opacity: 0, scale: 2.3, duration: 1.0, ease: 'expo.out' }, 5.78)
+    .fromTo('#mapBox10', { opacity: 0, scale: .96 }, { opacity: 1, scale: 1, duration: 1.1, ease: 'expo.out' }, 5.8)
+    .to('#ch10 .w1', { opacity: 1, duration: .4, ease: 'sine.out', stagger: .004 }, 6.1)
+    .to('#ch10 .w2', { opacity: 1, duration: .4, ease: 'sine.out', stagger: .004 }, 7.6)
+    .to('#ch10 .w3', { opacity: 1, duration: .4, ease: 'sine.out', stagger: .004 }, 9.1)
+    .to(['#bigBtn', '#k10'], { opacity: 0, scale: 1.25, duration: .5, ease: 'power2.in' }, 6.35)
+    .to('#mapBox10', { opacity: .5, duration: .6, ease: 'sine.inOut' }, 6.6)
+    .fromTo('#countBox10', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: .5, ease: 'expo.out' }, 6.6)
+    .to('#countBox10', { opacity: 0, y: -30, duration: .4, ease: 'power2.in' }, 18.5)
+    .to('#mapBox10', { opacity: 1, duration: .6, ease: 'sine.inOut' }, 18.6)
+    .fromTo('#city1', { opacity: 0, scale: 1.6 }, { opacity: 1, scale: 1, duration: .3, ease: 'back.out(2)' }, 19.3)
+    .to('#city1', { opacity: 0, duration: .3 }, 21.0)
+    .fromTo('#city2', { opacity: 0, scale: 1.6 }, { opacity: 1, scale: 1, duration: .3, ease: 'back.out(2)' }, 21.3)
+    .to('#city2', { opacity: 0, duration: .3 }, 23.0)
+    .fromTo('#city3', { opacity: 0, scale: 1.6 }, { opacity: 1, scale: 1, duration: .3, ease: 'back.out(2)' }, 23.3)
+    .to('#city3', { opacity: 0, duration: .3 }, 25.0)
+    .fromTo('#city4', { opacity: 0, scale: 1.6 }, { opacity: 1, scale: 1, duration: .3, ease: 'back.out(2)' }, 25.3)
+    .to('#city4', { opacity: 0, duration: .3 }, 27.0)
+    .fromTo('#localLine', { opacity: 0 }, { opacity: 1, duration: .2 }, 27.3)
+    .from('#localLine .w', { y: 48, opacity: 0, filter: 'blur(8px)', duration: .42, ease: 'expo.out', stagger: .08 }, 27.3);
+  /* ===== V3 Ch10: expansion arcs from the USA to each city beat ===== */
+  t10.fromTo('#arcSeoul', { draw: 0 }, { draw: 1, duration: .6, ease: 'power2.inOut' }, 18.7)
+    .fromTo('#pulSeoul', { scale: .4, opacity: .9, transformOrigin: 'center' }, { scale: 1.7, opacity: 0, duration: .8, ease: 'sine.out' }, 19.3)
+    .fromTo('#arcSP', { draw: 0 }, { draw: 1, duration: .6, ease: 'power2.inOut' }, 20.7)
+    .fromTo('#pulSP', { scale: .4, opacity: .9, transformOrigin: 'center' }, { scale: 1.7, opacity: 0, duration: .8, ease: 'sine.out' }, 21.3)
+    .fromTo('#arcMum', { draw: 0 }, { draw: 1, duration: .6, ease: 'power2.inOut' }, 22.7)
+    .fromTo('#pulMum', { scale: .4, opacity: .9, transformOrigin: 'center' }, { scale: 1.7, opacity: 0, duration: .8, ease: 'sine.out' }, 23.3)
+    .fromTo('#arcBer', { draw: 0 }, { draw: 1, duration: .6, ease: 'power2.inOut' }, 24.7)
+    .fromTo('#pulBer', { scale: .4, opacity: .9, transformOrigin: 'center' }, { scale: 1.7, opacity: 0, duration: .8, ease: 'sine.out' }, 25.3);
+  shake(t10, '#ch10 .chWrap', 5.62, 7);
+  const cNum10 = document.getElementById('countNum10'), cLab10 = document.getElementById('countLab10');
+  gm.onFrame('#ch10', (t) => {
+    if (t < 13.2) { const v = gm.interpolate(t, [6.8, 11.6], [0, 130], { easing: 'out-cubic' }); cNum10.textContent = Math.round(v) + '+'; cLab10.textContent = 'COUNTRIES · ONE DAY'; }
+    else { const v = gm.interpolate(t, [13.4, 17.6], [130, 190], { easing: 'out-cubic' }); cNum10.textContent = Math.round(v) + '+'; cLab10.textContent = 'COUNTRIES · TOTAL'; }
+  });
+  chapterExit('#ch10', 'push', 28.55);
+
+  
+</script>

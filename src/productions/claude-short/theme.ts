@@ -1,0 +1,15 @@
+export const CL = {
+  bg: '#141110',
+  bgGlow: 'rgba(217,119,87,0.13)',
+  panel: '#1E1917',
+  panelEdge: '#4A3A33',
+  ink: '#F5EFE8',
+  dim: '#B8A294',
+  coral: '#D97757',
+  coralHi: '#F09872',
+  cream: '#EFE3D0',
+  gold: '#E8B34B',
+  teal: '#5EC8B4',
+  red: '#E5484D',
+  grey: '#6E5F55',
+};

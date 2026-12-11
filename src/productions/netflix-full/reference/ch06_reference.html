@@ -1,0 +1,537 @@
+<!-- V6 PORT REFERENCE — givemotion chapter 6 (part B). CSS = the part stylesheet (shared). -->
+<style>  :root {
+    --bg: #0B0F19; --ink: #F5EFE0; --red: #E50914; --amber: #FFC46B;
+    --loss: #FF6B4A; --green: #3ED598; --muted: #9AA3B5; --card: #111A2C; --card2: #0E1626;
+  }
+  body { background: var(--bg); color: var(--ink); font-family: Nunito, sans-serif; margin: 0; overflow: hidden; }
+  .scene { position: absolute; inset: 0; overflow: hidden; }
+  .chapter { position: absolute; inset: 0; overflow: hidden; }
+
+  /* ---------- living background ---------- */
+  #dotgrid { position: absolute; inset: -90px; opacity: .07;
+    background: radial-gradient(circle, #8FA3C8 1.6px, transparent 1.7px) 0 0 / 46px 46px;
+    mask-image: radial-gradient(ellipse 65% 62% at 50% 46%, #000 25%, transparent 100%); }
+  .orb { position: absolute; border-radius: 50%; pointer-events: none; }
+  #orb1 { width: 1250px; height: 1250px; left: -420px; top: -560px; opacity: .16;
+    background: radial-gradient(closest-side, #E50914, transparent); }
+  #orb2 { width: 1050px; height: 1050px; left: 1180px; top: 420px; opacity: .17;
+    background: radial-gradient(closest-side, #27407A, transparent); }
+  #orb3 { width: 820px; height: 820px; left: 620px; top: -460px; opacity: .10;
+    background: radial-gradient(closest-side, #FFC46B, transparent); }
+  #dots { position: absolute; inset: 0; }
+  #dots i { position: absolute; width: 5px; height: 5px; border-radius: 50%; background: #C9D6F2; }
+  #grain { position: absolute; inset: 0; opacity: .045; mix-blend-mode: overlay; pointer-events: none;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E"); }
+  #vig { position: absolute; inset: 0; pointer-events: none;
+    background: radial-gradient(ellipse 90% 88% at 50% 46%, transparent 62%, rgba(2,4,9,.5) 100%); }
+
+  /* ---------- progress timeline ---------- */
+  #tl { position: absolute; left: 0; right: 0; bottom: 0; height: 64px; z-index: 40; pointer-events: none; }
+  #tlTrack { position: absolute; left: 140px; top: 40px; width: 1640px; height: 4px; border-radius: 3px; background: rgba(245,239,224,.14); }
+  #tlFill { position: absolute; left: 0; top: 0; height: 100%; width: 100%; border-radius: 3px; transform-origin: left; transform: scaleX(0);
+    background: linear-gradient(90deg, var(--red), var(--amber)); box-shadow: 0 0 14px rgba(255,196,107,.5); }
+  .tlMark { position: absolute; top: 35px; width: 13px; height: 13px; margin-left: -6px; border-radius: 50%;
+    background: #2A3852; border: 2px solid rgba(245,239,224,.35); }
+  .tlMark.lit { background: var(--amber); border-color: var(--amber); box-shadow: 0 0 12px rgba(255,196,107,.8); }
+  .tlLab { position: absolute; top: 2px; font-size: 21px; font-weight: 800; letter-spacing: .14em; color: var(--muted); transform: translateX(-50%); }
+  #tlYear { position: absolute; top: -6px; font-size: 30px; font-weight: 900; color: var(--amber);
+    transform: translateX(-50%); text-shadow: 0 0 18px rgba(255,196,107,.55); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  #tlHead { position: absolute; top: 33px; width: 19px; height: 19px; margin-left: -9px; border-radius: 50%;
+    background: var(--amber); box-shadow: 0 0 22px 6px rgba(255,196,107,.55); }
+
+  /* ---------- chapter card ---------- */
+  .chcard { position: absolute; inset: 0; z-index: 30; overflow: hidden; }
+  .chcard .plate { position: absolute; inset: 0; background: linear-gradient(115deg, #0D1322 55%, #131E36); }
+  .chcard .ghost { position: absolute; right: 30px; top: 40px; font-size: 560px; font-weight: 900; line-height: .8;
+    color: transparent; -webkit-text-stroke: 3px rgba(245,239,224,.13); }
+  .chcard .kick { position: absolute; left: 150px; top: 300px; font-size: 34px; font-weight: 800;
+    letter-spacing: .42em; color: var(--red); }
+  .chcard .ttl { position: absolute; left: 146px; top: 356px; width: 1560px; font-size: 108px; font-weight: 900;
+    line-height: 1.04; letter-spacing: -.01em; }
+  .chcard .ttl .w { display: inline-block; }
+  .chcard .ttl .acc { color: var(--amber); }
+  .chcard .rule { position: absolute; left: 150px; top: 640px; width: 560px; height: 8px; border-radius: 4px;
+    background: var(--red); transform-origin: left; box-shadow: 0 0 24px rgba(229,9,20,.6); }
+  .chcard .era { position: absolute; left: 150px; top: 678px; font-size: 40px; font-weight: 800;
+    letter-spacing: .3em; color: var(--muted); }
+  .streak { position: absolute; top: 0; width: 340px; height: 100%; pointer-events: none;
+    background: linear-gradient(100deg, transparent, rgba(245,239,224,.13), transparent); }
+
+  /* ---------- shared components ---------- */
+  .kicker { position: absolute; left: 0; width: 1920px; top: 96px; text-align: center;
+    font-size: 50px; font-weight: 800; letter-spacing: .34em; text-indent: .34em; color: var(--ink); }
+  .kicker .gm-char { display: inline-block; }
+  .card { position: absolute; border-radius: 22px; background: var(--card); padding: 40px 50px;
+    box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  .card .sub { font-size: 27px; font-weight: 800; letter-spacing: .2em; margin-top: 14px; color: var(--muted); }
+  .wm { font-weight: 900; line-height: 1.05; white-space: nowrap; }
+  .heroNum { font-weight: 900; line-height: 1.02; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .lab { font-size: 30px; font-weight: 800; letter-spacing: .3em; text-indent: .3em; color: var(--muted); }
+  .stamp { position: absolute; padding: 12px 38px 18px; border: 7px solid var(--red); border-radius: 14px;
+    color: var(--red); font-weight: 900; letter-spacing: .04em; background: rgba(11,15,25,.4); opacity: 0; white-space: nowrap; }
+  .kline { position: absolute; left: 0; width: 1920px; text-align: center; font-weight: 900; letter-spacing: .02em; opacity: 0; }
+  .kline .w { display: inline-block; }
+  .amb { color: var(--amber); } .rd { color: var(--red); } .grn { color: var(--green); } .org { color: var(--loss); }
+  .tag { position: absolute; padding: 16px 34px; border-radius: 16px; background: var(--card);
+    font-weight: 900; box-shadow: 0 18px 44px rgba(0,0,0,.4); white-space: nowrap; }
+  .chartBox { position: absolute; }
+  .chartBox .gm-chart-line { stroke-width: 7px; }
+  .chartBox .gm-chart-label { font-family: Nunito, sans-serif; font-weight: 800; fill: var(--muted); font-size: 25px; }
+  .chartBox .gm-chart-tick { font-family: Nunito, sans-serif; font-weight: 800; fill: var(--muted); font-size: 24px; }
+  .rider { font-size: 34px; font-weight: 900; color: var(--ink); white-space: nowrap;
+    text-shadow: 0 2px 14px rgba(0,0,0,.7); }
+  .rider b { color: var(--amber); }
+
+  /* ---------- captions ---------- */
+  .cap { position: absolute; left: 110px; width: 1700px; bottom: 92px; text-align: center; z-index: 45;
+    font-size: 44px; font-weight: 800; line-height: 1.3; opacity: 0; }
+  .cap .line { display: inline-block; background: rgba(7,11,20,.66); border-radius: 24px; padding: 14px 34px 18px; text-wrap: balance; }
+  .cap .acc { color: var(--amber); }
+
+  /* part A specifics */
+  #bbCard1 { left: 120px; top: 252px; width: 860px; border: 3px solid var(--amber); }
+  .crackSvg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+  #nfCard1 { left: 1170px; top: 252px; width: 560px; border: 3px solid var(--red); }
+  #offer1 { position: absolute; left: 1120px; top: 520px; width: 660px; text-align: center; }
+  #stamp1 { left: 1185px; top: 512px; transform: rotate(-12deg); }
+  #tenYears1 { position: absolute; left: 0; width: 1920px; top: 420px; text-align: center; font-size: 118px; font-weight: 900; letter-spacing: .04em; opacity: 0; z-index: 6; }
+  #flashDim1 { position: absolute; inset: 0; background: var(--bg); opacity: 0; z-index: 5; }
+  #bankrupt1 { position: absolute; left: 110px; top: 640px; width: 900px; opacity: 0; }
+  #bankrupt1 .who { font-size: 36px; font-weight: 900; color: var(--amber); letter-spacing: .14em; text-decoration: line-through; text-decoration-thickness: 5px; }
+  #bankrupt1 .big { font-size: 84px; font-weight: 900; color: var(--red); line-height: 1.05; white-space: nowrap; text-shadow: 0 0 44px rgba(229,9,20,.45); }
+  .mini2 { position: absolute; width: 300px; height: 380px; background: var(--ink); border-radius: 8px; opacity: 0;
+    box-shadow: 0 16px 44px rgba(0,0,0,.45); }
+  #receipt2 { position: absolute; left: 690px; top: 176px; width: 540px; box-sizing: border-box; background: var(--ink); color: #1B1B24;
+    border-radius: 10px; padding: 38px 44px 30px; transform: rotate(-3deg); box-shadow: 0 30px 80px rgba(0,0,0,.5); }
+  #receipt2 .rhead { text-align: center; font-size: 36px; font-weight: 900; letter-spacing: .18em; }
+  #receipt2 .rsub { text-align: center; font-size: 21px; font-weight: 800; letter-spacing: .3em; color: #6B6B78; margin-top: 4px; }
+  #receipt2 .dash { border-top: 3px dashed #B9B3A4; margin: 22px 0; }
+  #receipt2 .row { display: flex; justify-content: space-between; font-size: 28px; font-weight: 800; margin: 10px 0; }
+  #receipt2 .row .k { color: #6B6B78; }
+  #receipt2 .feeRow { display: flex; justify-content: space-between; align-items: baseline; margin-top: 6px; }
+  #receipt2 .feeLab { font-size: 34px; font-weight: 900; letter-spacing: .08em; }
+  #feeNum2 { font-size: 88px; font-weight: 900; color: var(--red); font-variant-numeric: tabular-nums; }
+  #receipt2 .rfoot { text-align: center; font-size: 20px; font-weight: 800; letter-spacing: .3em; color: #6B6B78; margin-top: 14px; }
+  #lateStamp2 { position: absolute; right: 26px; top: 118px; padding: 4px 18px 8px; border: 5px solid var(--red); border-radius: 10px;
+    color: var(--red); font-size: 40px; font-weight: 900; transform: rotate(10deg); opacity: 0; }
+  #polishTag { opacity: 0; border: 2px solid rgba(255,196,107,.5); }
+  #angerLine { position: absolute; left: 0; width: 1920px; top: 856px; text-align: center; font-size: 46px; font-weight: 900;
+    color: var(--loss); letter-spacing: .06em; opacity: 0; }
+  #wallGroup2 { position: absolute; left: 520px; top: 268px; width: 1340px; text-align: center; opacity: 0; }
+  #wallNum2 { font-size: 196px; font-weight: 900; color: var(--red); line-height: 1.1; font-variant-numeric: tabular-nums; text-shadow: 0 0 54px rgba(229,9,20,.35); }
+  #bizLine2 { font-size: 42px; font-weight: 900; color: var(--amber); letter-spacing: .1em; margin-top: 34px; opacity: 0; }
+  #dateGroup2 { position: absolute; left: 0; width: 1920px; top: 0; text-align: center; opacity: 0; }
+  #bigDate2 { margin-top: 238px; font-size: 128px; font-weight: 900; letter-spacing: .02em; line-height: 1; }
+  #bigDate2 .gm-char { display: inline-block; }
+  #locLine2 { margin-top: 30px; font-size: 42px; font-weight: 800; letter-spacing: .34em; text-indent: .34em; color: var(--muted); opacity: 0; }
+  #founders2 { margin-top: 92px; font-size: 78px; font-weight: 900; white-space: nowrap; }
+  #founders2 .fname { display: inline-block; }
+  #founders2 .plus { color: var(--red); margin: 0 30px; }
+  #envWrap2 { position: absolute; left: 650px; top: 218px; width: 620px; height: 400px; opacity: 0; }
+  #killLine2 { position: absolute; left: 0; width: 1920px; top: 706px; text-align: center; font-size: 74px; font-weight: 900; letter-spacing: .02em; opacity: 0; }
+  #killLine2 .w { display: inline-block; } #killLine2 .rd { color: var(--red); }
+  #dvdWrap { position: absolute; left: 745px; top: 235px; width: 430px; text-align: center; opacity: 0; }
+  #dvdLab { margin-top: 18px; font-size: 40px; font-weight: 900; letter-spacing: .3em; text-indent: .3em; color: var(--ink); }
+  .trait { opacity: 0; }
+  #openGroup { position: absolute; left: 0; width: 1920px; top: 0; text-align: center; opacity: 0; }
+  #openDate { margin-top: 150px; font-size: 104px; font-weight: 900; line-height: 1; }
+  #openDate .gm-char { display: inline-block; }
+  #openSite { margin-top: 26px; font-size: 44px; font-weight: 900; letter-spacing: .26em; text-indent: .26em; color: var(--red); opacity: 0; }
+  #openNums { margin-top: 84px; display: flex; justify-content: center; gap: 190px; }
+  #calWrap { position: absolute; left: 660px; top: 300px; width: 600px; height: 420px; opacity: 0; }
+  .calPage { position: absolute; inset: 0; background: var(--card); border: 3px solid #2A3852; border-radius: 20px;
+    display: grid; place-items: center; font-size: 64px; font-weight: 900; letter-spacing: .06em; transform-origin: top center;
+    box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  #calFinal { background: #182540; border-color: var(--red); display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  #calFinal .mo { font-size: 84px; color: var(--ink); } #calFinal .yr { font-size: 120px; color: var(--red); line-height: 1; }
+  #priceGroup { position: absolute; left: 0; width: 1920px; top: 330px; text-align: center; opacity: 0; }
+  #oldPrice { position: relative; display: inline-block; font-size: 84px; font-weight: 900; color: var(--muted); }
+  #strike { position: absolute; left: -14px; top: 52%; width: calc(100% + 28px); height: 9px; background: var(--loss); border-radius: 5px;
+    transform-origin: left; transform: scaleX(0); }
+  #newPrice { margin-top: 56px; font-size: 96px; font-weight: 900; opacity: 0; }
+  .noslam { opacity: 0; border: 3px solid var(--red); color: var(--ink); }
+  #everWord { position: absolute; left: 0; width: 1920px; top: 380px; text-align: center; font-size: 210px; font-weight: 900;
+    color: var(--red); opacity: 0; text-shadow: 0 0 70px rgba(229,9,20,.5); }
+  #routeSvg { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; }
+  .envS { position: absolute; width: 120px; opacity: 0; filter: drop-shadow(0 14px 24px rgba(0,0,0,.5)); }
+  #envS1 { left: 130px; top: 760px; } #envS2 { left: 900px; top: 800px; } #envS3 { left: 1640px; top: 730px; }
+
+  /* part B specifics */
+  #cashBox { position: absolute; left: 0; width: 1920px; top: 300px; text-align: center; opacity: 0; }
+  #cashSub { font-size: 34px; font-weight: 800; letter-spacing: .3em; text-indent: .3em; color: var(--muted); margin-top: 10px; }
+  #dallasCard { left: 480px; top: 240px; width: 960px; border: 3px solid var(--amber); text-align: center; opacity: 0; }
+  #haGroup { position: absolute; left: 0; width: 1920px; top: 720px; text-align: center; }
+  .ha { display: inline-block; font-weight: 900; color: var(--amber); opacity: 0; margin: 0 26px; }
+  #ha1 { font-size: 70px; } #ha2 { font-size: 100px; } #ha3 { font-size: 140px; color: var(--loss); }
+  .cutchip { opacity: 0; }
+  #staffBox { position: absolute; left: 1060px; top: 300px; width: 560px; opacity: 0; }
+  #staffBarWrap { margin-top: 26px; width: 560px; height: 54px; border-radius: 12px; background: rgba(245,239,224,.12); overflow: hidden; }
+  #staffBar { width: 100%; height: 100%; background: var(--amber); transform-origin: left; }
+  #envB1 { left: 180px; top: 800px; } #envB2 { left: 880px; top: 800px; } #envB3 { left: 1560px; top: 800px; }
+  #ipoGroup { position: absolute; left: 0; width: 1920px; top: 0; text-align: center; opacity: 0; }
+  #ipoDate { margin-top: 130px; font-size: 104px; font-weight: 900; line-height: 1; }
+  #ipoDate .gm-char { display: inline-block; }
+  #ipoNums { margin-top: 70px; display: flex; justify-content: center; gap: 190px; }
+  #subBox { position: absolute; left: 0; width: 1920px; top: 240px; text-align: center; opacity: 0; }
+  #subRing { position: absolute; left: 50%; top: 46%; width: 700px; height: 700px; margin: -350px;
+    border: 5px solid var(--red); border-radius: 50%; opacity: 0; }
+  #profitBox { position: absolute; left: 560px; top: 620px; width: 800px; opacity: 0; }
+  #profitFace { background: var(--card); border-radius: 20px; padding: 30px 44px; text-align: center; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  #pinsBox { position: absolute; left: 0; width: 1920px; top: 200px; text-align: center; opacity: 0; }
+  #pins { display: flex; flex-wrap: wrap; gap: 16px; width: 1050px; margin: 0 auto; justify-content: center; }
+  .pin { width: 58px; height: 58px; border-radius: 12px; background: var(--amber); opacity: 0;
+    box-shadow: 0 0 18px rgba(255,196,107,.35); }
+  #pinsLab { margin-top: 44px; font-size: 44px; font-weight: 900; letter-spacing: .18em; color: var(--amber); }
+  #lateTag { position: relative; display: inline-block; margin-top: 36px; opacity: 0; }
+  #billionBox { position: absolute; left: 330px; top: 330px; display: flex; align-items: center; gap: 70px; opacity: 0; }
+  #destroyGroup { position: absolute; left: 0; width: 1920px; top: 380px; text-align: center; opacity: 0; }
+  #destroySmall { font-size: 48px; font-weight: 800; letter-spacing: .14em; color: var(--muted); }
+  #destroyBig { margin-top: 30px; font-size: 130px; font-weight: 900; }
+  #morphBox { position: absolute; left: 790px; top: 210px; width: 340px; height: 340px; opacity: 0; }
+  #playBtn { position: absolute; inset: 0; margin: auto; width: 300px; height: 300px; border-radius: 50%;
+    background: var(--red); box-shadow: 0 0 90px rgba(229,9,20,.55); opacity: 0; }
+  #playTri { position: absolute; left: 112px; top: 88px; border-left: 105px solid #F5EFE0;
+    border-top: 62px solid transparent; border-bottom: 62px solid transparent; }
+  .pring { position: absolute; inset: 0; border: 5px solid rgba(229,9,20,.7); border-radius: 50%; opacity: 0; }
+  #streamWord { position: absolute; left: 0; width: 1920px; top: 620px; text-align: center; font-size: 120px;
+    font-weight: 900; letter-spacing: .06em; color: var(--ink); opacity: 0; }
+  #streamWord .gm-char { display: inline-block; }
+  .flawchip { opacity: 0; border: 2px solid rgba(255,107,74,.55); }
+  #criticCard { left: 360px; top: 570px; width: 1200px; text-align: center; opacity: 0; border: 2px solid #2A3852; }
+  #criticTxt { margin-top: 22px; font-size: 62px; font-weight: 900; line-height: 1.25; }
+  #criticTxt .w { display: inline-block; }
+  #dieLine { position: absolute; left: 0; width: 1920px; top: 850px; text-align: center; font-size: 54px;
+    font-weight: 900; letter-spacing: .08em; opacity: 0; }
+
+  /* part C specifics */
+  #date7, #date9 { position: absolute; left: 0; width: 1920px; top: 120px; text-align: center; font-size: 92px; font-weight: 900; line-height: 1; }
+  #date7 .gm-char, #date9 .gm-char { display: inline-block; }
+  #bbFall { position: absolute; left: 510px; top: 300px; width: 900px; text-align: center; opacity: 0; }
+  #bbFallWm { font-size: 96px; color: var(--amber); }
+  #bbFallSub { margin-top: 14px; font-size: 30px; font-weight: 800; letter-spacing: .22em; color: var(--muted); }
+  #bankrupt7 { position: absolute; left: 0; width: 1920px; top: 420px; text-align: center; font-size: 150px; font-weight: 900;
+    color: var(--red); opacity: 0; text-shadow: 0 0 60px rgba(229,9,20,.5); }
+  #storeBox { position: absolute; left: 0; width: 1920px; top: 300px; text-align: center; opacity: 0; }
+  #mapBox7 { position: absolute; left: 360px; top: 215px; width: 1200px; opacity: 0; }
+  .mdot { fill: #22314F; opacity: .18; }
+  .m7-usa { fill: #E50914; } .m7-can { fill: #FFC46B; }
+  #mapLab7 { margin-top: 16px; text-align: center; font-size: 42px; font-weight: 900; letter-spacing: .2em; }
+  #mapCan { opacity: 0; margin-left: 26px; }
+  #fiftyCard { position: absolute; left: 520px; top: 856px; width: 880px; text-align: center; padding: 18px 0 22px;
+    background: var(--card); border-radius: 16px; font-size: 38px; font-weight: 900; opacity: 0; box-shadow: 0 18px 44px rgba(0,0,0,.4); }
+  #fiftyCard .fcCheck { color: var(--green); margin-left: 20px; }
+  #priceTag8 { position: absolute; left: 460px; top: 290px; width: 1000px; text-align: center; background: var(--card);
+    border-radius: 22px; padding: 44px 0 40px; opacity: 0; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  #priceRow { margin-top: 20px; font-size: 108px; font-weight: 900; font-variant-numeric: tabular-nums; }
+  #priceOld { color: var(--muted); } #priceArrow { color: var(--muted); margin: 0 28px; font-size: 80px; }
+  #priceNew { color: var(--red); opacity: 0; }
+  #pricePct { margin-top: 8px; font-size: 118px; font-weight: 900; color: var(--loss); opacity: 0; }
+  #splitBox { position: absolute; left: 260px; top: 330px; width: 1400px; height: 320px; opacity: 0; }
+  .splitHalf { position: absolute; top: 0; width: 640px; background: var(--card); border-radius: 20px; padding: 36px 0 30px;
+    box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  #splitL { left: 280px; text-align: right; } #splitL .wm { margin-right: 6px; }
+  #splitR { left: 1000px; text-align: left; } #splitR .wm { margin-left: 6px; }
+  .splitHalf .sub { font-size: 26px; font-weight: 800; letter-spacing: .22em; margin-top: 12px; color: var(--muted); }
+  #splitL .sub { text-align: right; margin-right: 10px; } #splitR .sub { text-align: left; margin-left: 10px; }
+  #qwikName { position: absolute; left: -260px; top: 92px; width: 1920px; text-align: center; font-size: 96px; font-weight: 900;
+    color: var(--loss); letter-spacing: .05em; opacity: 0; text-shadow: 0 0 40px rgba(255,107,74,.4); }
+  #twoGroup { position: absolute; left: 0; width: 1920px; top: 360px; text-align: center; }
+  .twoTag { position: relative; display: inline-block; margin: 0 16px; opacity: 0; }
+  #revoltLine { margin-top: 64px; font-size: 84px; font-weight: 900; color: var(--red); opacity: 0; letter-spacing: .03em; }
+  #bleedBox, #stockBox8, #daysBox { position: absolute; left: 0; width: 1920px; top: 310px; text-align: center; opacity: 0; }
+  #date9 { top: 110px; }
+  #hocTitle { position: absolute; left: 0; width: 1920px; top: 300px; text-align: center; font-size: 132px; font-weight: 900; opacity: 0; }
+  #hocTitle .w { display: inline-block; }
+  #bidBox { position: absolute; left: 210px; top: 290px; width: 1500px; display: flex; gap: 44px; justify-content: center; align-items: stretch; opacity: 0; }
+  .bidCard { background: var(--card); border-radius: 20px; padding: 38px 48px 34px; text-align: center; width: 580px; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  .bidCard .sub { font-size: 25px; font-weight: 800; letter-spacing: .18em; margin-top: 12px; color: var(--muted); }
+  #bidVs { align-self: center; font-size: 62px; font-weight: 900; color: var(--amber); opacity: 0; }
+  #dataBox { position: absolute; left: 510px; top: 235px; width: 900px; opacity: 0; }
+  .dnode { fill: var(--amber); } .dlink { stroke: #3A4E7A; stroke-width: 3; fill: none; }
+  #dataTags { margin-top: 24px; text-align: center; }
+  .dtag { position: relative; display: inline-block; margin: 0 10px; opacity: 0; }
+  #dataLab { text-align: center; margin-top: 30px; font-size: 37px; font-weight: 800; letter-spacing: .18em; color: var(--muted); opacity: 0; }
+  #tilesBox { position: absolute; left: 310px; top: 290px; width: 1300px; text-align: center; opacity: 0; }
+  #tiles { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; width: 1150px; margin: 0 auto; }
+  .tile { width: 150px; height: 100px; background: var(--card); border: 2px solid #2A3852; border-radius: 12px;
+    display: grid; place-items: center; font-size: 30px; font-weight: 900; color: var(--muted); }
+  #tilesLab { margin-top: 34px; font-size: 44px; font-weight: 900; letter-spacing: .2em; opacity: 0; }
+  #studioBox { position: absolute; left: 0; width: 1920px; top: 370px; text-align: center; }
+  #delivLine { font-size: 62px; font-weight: 900; opacity: 0; }
+  #studioStamp { display: inline-block; margin-top: 38px; transform: rotate(-8deg); }
+
+  /* part D specifics */
+  #mapBox10 { position: absolute; left: 360px; top: 225px; width: 1200px; opacity: 0; }
+  .mdot10 { fill: #E50914; opacity: .13; }
+  #k10 { top: 84px; }
+  #bigBtn { position: absolute; left: 810px; top: 330px; width: 300px; height: 300px; opacity: 0; }
+  #btnCore { position: absolute; inset: 0; border-radius: 50%; background: radial-gradient(circle at 36% 30%, #FF4D55, #B00610);
+    box-shadow: 0 24px 70px rgba(229,9,20,.45), inset 0 -14px 30px rgba(0,0,0,.35); }
+  .bring { position: absolute; inset: 0; border: 5px solid rgba(229,9,20,.75); border-radius: 50%; opacity: 0; }
+  #countBox10 { position: absolute; left: 0; width: 1920px; top: 300px; text-align: center; opacity: 0; }
+  .cityTag { position: absolute; padding: 14px 30px; border-radius: 14px; background: rgba(17,26,44,.92); border: 2px solid var(--amber);
+    font-size: 42px; font-weight: 900; letter-spacing: .12em; color: var(--amber); opacity: 0; box-shadow: 0 16px 40px rgba(0,0,0,.45); }
+  #doorBox { position: absolute; left: 660px; top: 130px; width: 600px; height: 800px; opacity: 0; }
+  #doorPanel { position: absolute; inset: 0; background: linear-gradient(120deg, #1A2742, #111A2C); border: 4px solid #2A3852;
+    border-radius: 14px; box-shadow: 0 30px 80px rgba(0,0,0,.55); }
+  #doorKnob { position: absolute; right: 44px; top: 400px; width: 34px; height: 34px; border-radius: 50%; background: var(--amber); }
+  #doorStamp { position: absolute; left: 70px; top: 300px; padding: 12px 30px 16px; border: 6px solid var(--loss); border-radius: 12px;
+    color: var(--loss); font-size: 54px; font-weight: 900; transform: rotate(-9deg); opacity: 0; letter-spacing: .03em; }
+  #surgeTag { opacity: 0; border: 2px solid rgba(62,213,152,.55); }
+  #odoBox { position: absolute; left: 0; width: 1920px; top: 330px; text-align: center; opacity: 0; }
+  #billCard { position: absolute; left: 690px; top: 190px; width: 540px; box-sizing: border-box; background: var(--ink); color: #1B1B24;
+    border-radius: 10px; padding: 38px 44px 30px; transform: rotate(2deg); box-shadow: 0 30px 80px rgba(0,0,0,.5); opacity: 0; }
+  #billCard .rhead { text-align: center; font-size: 38px; font-weight: 900; letter-spacing: .2em; color: var(--red); }
+  #billCard .dash { border-top: 3px dashed #B9B3A4; margin: 22px 0; }
+  #billCard .row { display: flex; justify-content: space-between; font-size: 28px; font-weight: 800; margin: 12px 0; }
+  #billCard .row .k { color: #6B6B78; }
+  #billCard .rfoot { text-align: center; font-size: 20px; font-weight: 800; letter-spacing: .3em; color: #6B6B78; margin-top: 14px; }
+  #billLine { position: absolute; left: 0; width: 1920px; top: 800px; text-align: center; font-size: 72px; font-weight: 900; opacity: 0; }
+  #mktBox { position: absolute; left: 0; width: 1920px; top: 300px; text-align: center; opacity: 0; }
+  .rivalCard { position: absolute; width: 520px; padding: 30px 0 34px; text-align: center; background: var(--card);
+    border: 3px solid #2A3852; border-radius: 18px; font-size: 58px; font-weight: 900; letter-spacing: .06em;
+    opacity: 0; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  #pwBox { position: absolute; left: 0; width: 1920px; top: 330px; text-align: center; opacity: 0; }
+  #pwField { display: inline-flex; align-items: center; gap: 30px; background: var(--card); border: 3px solid #2A3852;
+    border-radius: 16px; padding: 30px 44px; }
+  #pwLab { font-size: 36px; font-weight: 800; letter-spacing: .26em; color: var(--muted); }
+  #pwDots { font-size: 44px; letter-spacing: .18em; color: var(--ink); min-width: 340px; text-align: left; }
+  #pwLine { margin-top: 48px; font-size: 58px; font-weight: 900; }
+  .obitCard { position: absolute; width: 480px; background: #EDE6D6; color: #1B1B24; border-radius: 6px; padding: 28px 34px 32px;
+    opacity: 0; box-shadow: 0 24px 60px rgba(0,0,0,.5); }
+  .obitHead { font-size: 24px; font-weight: 900; letter-spacing: .3em; color: #6B6B78; border-bottom: 3px solid #1B1B24; padding-bottom: 12px; }
+  .obitTxt { margin-top: 18px; font-size: 46px; font-weight: 900; line-height: 1.15; }
+  #neverLine { position: absolute; left: 0; width: 1920px; top: 420px; text-align: center; font-size: 110px; font-weight: 900; opacity: 0; }
+  #neverRing { position: absolute; left: 50%; top: 475px; width: 640px; height: 640px; margin: -320px;
+    border: 5px solid var(--red); border-radius: 50%; opacity: 0; }
+
+  /* part E specifics */
+  #pwBox13 { position: absolute; left: 0; width: 1920px; top: 300px; text-align: center; opacity: 0; }
+  #pwField13 { display: inline-flex; align-items: center; gap: 30px; background: var(--card); border: 3px solid #2A3852;
+    border-radius: 16px; padding: 30px 44px; position: relative; }
+  #pwLab13 { font-size: 36px; font-weight: 800; letter-spacing: .26em; color: var(--muted); }
+  #pwDots13 { font-size: 44px; letter-spacing: .18em; color: var(--ink); }
+  #pwX { font-size: 120px; font-weight: 900; color: var(--red); line-height: .8; opacity: 0;
+    text-shadow: 0 0 40px rgba(229,9,20,.6); }
+  #paidTag { position: relative; display: inline-block; margin-top: 44px; opacity: 0; }
+  #adsCard { left: 460px; top: 560px; width: 1000px; text-align: center; opacity: 0; border: 2px solid rgba(255,196,107,.5); }
+  #disasterLine { position: absolute; left: 0; width: 1920px; top: 430px; text-align: center; font-size: 84px;
+    font-weight: 900; color: var(--muted); opacity: 0; }
+  #disasterStrike { position: absolute; left: 50%; top: 54%; width: 1240px; height: 10px; margin-left: -620px;
+    background: var(--loss); border-radius: 5px; transform-origin: left; transform: scaleX(0); }
+  #envWrap13 { position: absolute; left: 650px; top: 190px; width: 620px; height: 400px; opacity: 0; }
+  #postmark { position: absolute; right: -30px; top: 24px; padding: 8px 22px 11px; border: 5px solid var(--amber); border-radius: 10px;
+    color: var(--amber); font-size: 36px; font-weight: 900; transform: rotate(9deg); opacity: 0; background: rgba(11,15,25,.35); }
+  #envLab13 { position: absolute; left: 0; width: 1920px; top: 640px; text-align: center; font-size: 54px; font-weight: 900;
+    letter-spacing: .14em; opacity: 0; }
+  #discBox { position: absolute; left: 0; width: 1920px; top: 730px; text-align: center; opacity: 0; }
+  #finalNums { position: absolute; left: 0; width: 1920px; top: 210px; display: flex; justify-content: center; gap: 210px; opacity: 0; }
+  .eventCard { position: absolute; width: 580px; padding: 28px 0 32px; text-align: center; background: var(--card);
+    border: 3px solid var(--amber); border-radius: 18px; font-size: 46px; font-weight: 900; letter-spacing: .05em;
+    opacity: 0; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  #newsBanner { position: absolute; left: 0; top: 120px; width: 1920px; text-align: center; opacity: 0; }
+  #newsTag { background: var(--red); color: var(--ink); font-size: 40px; font-weight: 900; letter-spacing: .2em;
+    padding: 12px 30px 15px; border-radius: 10px; margin-right: 28px; }
+  #newsDate { font-size: 54px; font-weight: 900; letter-spacing: .14em; }
+  #wbStage { position: absolute; left: 0; width: 1920px; top: 215px; text-align: center; opacity: 0; }
+  #wbNf { font-size: 120px; color: var(--red); text-shadow: 0 0 60px rgba(229,9,20,.45); }
+  #wbCards { margin-top: 44px; display: flex; justify-content: center; align-items: center; gap: 34px; }
+  .wbCard { background: var(--card); border: 3px solid var(--amber); border-radius: 18px; padding: 26px 46px 30px;
+    font-size: 58px; font-weight: 900; color: var(--amber); letter-spacing: .04em; opacity: 0; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  .wbPlus { font-size: 58px; font-weight: 900; color: var(--ink); opacity: 0; }
+  #wbNum { margin-top: 52px; }
+  #wbLine { margin-top: 20px; font-size: 42px; font-weight: 900; letter-spacing: .22em; color: var(--muted); opacity: 0; }
+  #miniOffer { position: absolute; left: 0; width: 1920px; top: 330px; text-align: center; opacity: 0; }
+  #miniOffer .moOld { display: inline-block; font-size: 54px; font-weight: 900; color: var(--muted);
+    text-decoration: line-through; text-decoration-color: var(--loss); text-decoration-thickness: 6px; }
+  #miniOffer .moArrow { font-size: 70px; color: var(--amber); margin: 26px 0; }
+  #miniOffer .moNew { font-size: 68px; font-weight: 900; }
+  #fullTl { position: absolute; left: 200px; top: 470px; width: 1520px; opacity: 0; }
+  #fullTlBar { position: relative; width: 1520px; height: 8px; border-radius: 4px; transform-origin: left; transform: scaleX(0);
+    background: linear-gradient(90deg, var(--red), var(--amber)); box-shadow: 0 0 24px rgba(255,196,107,.55); }
+  #fullTlHead { position: absolute; top: -11px; left: 0; width: 30px; height: 30px; border-radius: 50%;
+    background: var(--amber); box-shadow: 0 0 30px 10px rgba(255,196,107,.65); }
+  .ftLab { position: absolute; top: 30px; font-size: 30px; font-weight: 800; color: var(--muted); letter-spacing: .12em; }
+  #finalStack { position: absolute; left: 0; width: 1920px; top: 210px; text-align: center; opacity: 0; }
+  #crownBox { position: absolute; left: 0; width: 1920px; top: 300px; text-align: center; opacity: 0; }
+  #crownLine { margin-top: 26px; font-size: 66px; font-weight: 900; }
+  #envWrap14 { position: absolute; left: 680px; top: 330px; width: 560px; height: 362px; opacity: 0; }
+  #endCard { position: absolute; left: 0; width: 1920px; top: 300px; text-align: center; opacity: 0; }
+  #endSub { margin-top: 24px; font-size: 40px; font-weight: 800; letter-spacing: .3em; text-indent: .3em; color: var(--muted); }
+  #subTag { position: relative; display: inline-block; margin-top: 52px; border: 3px solid var(--red); }
+
+  /* ===== V3 environments ===== */
+  .envLayer { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+  /* Ch4: boardroom strip behind the Dallas card */
+  #board4 { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; opacity: 0; }
+  #board4 .bTable { position: absolute; left: 210px; top: 700px; width: 1500px; height: 28px; border-radius: 10px;
+    background: #22355E; box-shadow: 0 18px 40px rgba(0,0,0,.5); }
+  .bHead { position: absolute; width: 44px; height: 44px; border-radius: 50%; background: #2A4066; }
+  .bShould { position: absolute; width: 92px; height: 50px; border-radius: 42px 42px 0 0;
+    background: linear-gradient(180deg, #2A4066, #1A2947); }
+  /* Ch4: staff figures that leave as the bar shrinks */
+  #staffIcons { position: absolute; left: 1060px; top: 552px; width: 560px; display: flex; gap: 14px; opacity: 0; }
+  .sfig { width: 40px; text-align: center; }
+  .sfig .sHead { width: 19px; height: 19px; border-radius: 50%; background: var(--amber); margin: 0 auto; }
+  .sfig .sBody { width: 40px; height: 36px; border-radius: 16px 16px 6px 6px; margin-top: 3px;
+    background: linear-gradient(180deg, #FFC46B, #C98F2E); }
+  /* Ch5: pins become storefronts */
+  #ch5 .pin { background: linear-gradient(180deg, var(--amber) 0 15px, #22314F 15px 100%);
+    border: 2px solid #31456E; box-sizing: border-box; }
+  /* Ch6: streaming living room */
+  #home6 { opacity: 0; }
+  #cone6 { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+  #sofa6 { position: absolute; left: 545px; top: 806px; width: 830px; }
+  #sofa6 .sofaBack { height: 96px; border-radius: 34px 34px 0 0; background: linear-gradient(180deg, #24365C, #182740); }
+  #sofa6 .sofaSeat { height: 52px; border-radius: 0 0 22px 22px; background: #141F38; margin-top: 6px; }
+  .viewFig { position: absolute; width: 76px; }
+  .viewFig .vHead { width: 38px; height: 38px; border-radius: 50%; background: #2A4066; margin: 0 auto; }
+  .viewFig .vBody { width: 76px; height: 62px; border-radius: 34px 34px 0 0; margin-top: 4px;
+    background: linear-gradient(180deg, #2A4066, #1A2947); }
+  #lap6 { position: absolute; left: 1505px; top: 772px; width: 250px; opacity: 0; }
+  #lap6 .lapScr { width: 250px; height: 156px; border-radius: 10px; background: #0E1626; border: 3px solid #31456E;
+    display: grid; place-items: center; }
+  #lap6 .lapGlow { width: 196px; height: 108px; border-radius: 6px;
+    background: linear-gradient(135deg, rgba(229,9,20,.75), rgba(255,196,107,.35)); opacity: .8; }
+  #lap6 .lapBase { width: 286px; height: 16px; margin-left: -18px; margin-top: 6px; border-radius: 6px; background: #22355E; }
+</style>
+
+<!-- ===== CHAPTER HTML ===== -->
+<div class="chapter" id="ch6" data-start="67" data-duration="33.76">
+    <div class="chWrap">
+      <div class="kicker" id="k6" data-split="chars">JANUARY · 2007</div>
+      <div id="morphBox">
+        <svg id="discSmall" width="340" height="340" viewBox="0 0 430 430">
+          <circle cx="215" cy="215" r="205" fill="#9FB2CC"/><circle cx="215" cy="215" r="58" fill="#0B0F19"/>
+          <path d="M215,20 A195,195 0 0 1 380,120" fill="none" stroke="#FFC46B" stroke-width="12" opacity=".6" stroke-linecap="round"/>
+        </svg>
+        <div id="playBtn"><div id="playTri"></div><div class="pring" id="pring1"></div><div class="pring" id="pring2"></div></div>
+      </div>
+      <div id="streamWord" data-split="chars">STREAMING</div>
+      <div class="tag flawchip" id="flaw1" style="left:240px;top:600px;font-size:46px">JUST 1,000 TITLES</div>
+      <div class="tag flawchip" id="flaw2" style="left:730px;top:600px;font-size:46px">SLOW CONNECTIONS</div>
+      <div class="tag flawchip" id="flaw3" style="left:1250px;top:600px;font-size:46px">FUZZY PICTURES</div>
+      <div class="card" id="criticCard">
+        <div class="lab" style="color:var(--amber)">THE CRITICS ASKED</div>
+        <div id="criticTxt"><span class="w">“WHY</span> <span class="w">IS</span> <span class="w">A</span> <span class="w">DVD</span> <span class="w">COMPANY</span> <span class="w">WASTING</span> <span class="w">MONEY</span> <span class="w">ON</span> <span class="w">THIS?”</span></div>
+      </div>
+      <div class="kline" id="knewLine" style="top:400px;font-size:88px"><span class="w">HASTINGS</span> <span class="w">KNEW</span> <span class="w">THE</span> <span class="w amb">ANSWER.</span></div>
+      <div id="dieLine" style="top:430px">THE DVD WAS GOING TO <span class="org">DIE.</span></div>
+      <div class="kline" id="playLine" style="top:430px;font-size:72px"><span class="w">AND</span> <span class="w">QUIETLY,</span> <span class="w">MILLIONS</span> <span class="w">BEGAN</span> <span class="w">TO</span> <span class="w rd">PRESS</span> <span class="w rd">PLAY.</span></div>
+      <svg id="cone6" viewBox="0 0 1920 1080" style="opacity:0"><polygon points="880,420 1040,420 1420,1010 500,1010" fill="#FFC46B" fill-opacity="0.10"/></svg>
+      <div class="viewFig" id="vf1" style="left:740px;top:724px;opacity:0"><div class="vHead"></div><div class="vBody"></div></div>
+      <div class="viewFig" id="vf2" style="left:1050px;top:724px;opacity:0"><div class="vHead"></div><div class="vBody"></div></div>
+      <div id="sofa6" style="opacity:0"><div class="sofaBack"></div><div class="sofaSeat"></div></div>
+      <div id="lap6"><div class="lapScr"><div class="lapGlow"></div></div><div class="lapBase"></div></div>
+    </div>
+    <div class="chcard"><div class="plate"></div><div class="ghost">06</div><div class="kick">CHAPTER 06</div>
+      <div class="ttl"><span class="w">THE</span> <span class="w acc">STREAMING</span> <span class="w">GAMBLE</span></div>
+      <div class="rule"></div><div class="era">JANUARY 2007</div><div class="streak"></div></div>
+  </div>
+
+<!-- ===== SHARED JS HELPERS (chapterCard / chapterExit / counters) ===== -->
+<script>
+/* chapter card: variant wipe | zoom | slide. Local times; beats start ~1.5. */
+  function chapterCard(scope, variant) {
+    const tl = gm.timeline(scope);
+    const plate = scope + ' .chcard .plate', card = scope + ' .chcard';
+    if (variant === 'wipe') {
+      tl.fromTo(plate, { clipPath: 'inset(0 100% 0 0)' }, { clipPath: 'inset(0 0% 0 0)', duration: .5, ease: 'power3.inOut' }, 0)
+        .to(plate, { clipPath: 'inset(0 0 0 100%)', duration: .5, ease: 'power3.inOut' }, 1.55);
+    } else if (variant === 'zoom') {
+      tl.fromTo(card, { scale: 1.28, filter: 'blur(16px)', opacity: 0 }, { scale: 1, filter: 'blur(0px)', opacity: 1, duration: .5, ease: 'power3.out' }, 0)
+        .to(card, { scale: .9, filter: 'blur(10px)', opacity: 0, duration: .45, ease: 'power2.in' }, 1.6);
+    } else { /* slide */
+      tl.fromTo(card, { y: -1120 }, { y: 0, duration: .5, ease: 'power3.out' }, 0)
+        .to(card, { y: 1120, duration: .5, ease: 'power3.in' }, 1.55);
+    }
+    tl.fromTo(scope + ' .chcard .kick', { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: .4, ease: 'expo.out' }, .3)
+      .from(scope + ' .chcard .ttl .w', { y: 90, opacity: 0, filter: 'blur(10px)', duration: .5, ease: 'expo.out', stagger: .07 }, .42)
+      .fromTo(scope + ' .chcard .rule', { scaleX: 0 }, { scaleX: 1, duration: .55, ease: 'expo.out' }, .85)
+      .fromTo(scope + ' .chcard .era', { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: .4, ease: 'expo.out' }, 1.0)
+      .fromTo(scope + ' .chcard .ghost', { opacity: 0, x: 120 }, { opacity: 1, x: 0, duration: .8, ease: 'power2.out' }, .2)
+      .fromTo(scope + ' .chcard .streak', { x: -420 }, { x: 2100, duration: .9, ease: 'power2.inOut' }, .55)
+      .set(card, { visibility: 'hidden' }, 2.15);
+    return tl;
+  }
+  /* chapter exit: push | whip | zoomout, at local time `at` */
+  function chapterExit(scope, kind, at) {
+    const tl = gm.timeline(scope), w = scope + ' .chWrap';
+    if (kind === 'push') tl.to(w, { y: -140, opacity: 0, duration: .65, ease: 'power2.in' }, at);
+    else if (kind === 'whip') tl.to(w, { x: -420, opacity: 0, filter: 'blur(8px)', duration: .5, ease: 'power3.in' }, at);
+    else tl.to(w, { scale: .9, opacity: 0, filter: 'blur(6px)', duration: .6, ease: 'power2.in' }, at);
+  }
+
+  /* captions: whole-unit fades on the absolute (scene) clock */
+  const ct = gm.timeline('#stage');
+  (window.CAPS || []).forEach(([sel, a, b]) => {
+    ct.fromTo(sel, { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: .25, ease: 'sine.out' }, a)
+      .to(sel, { opacity: 0, y: -12, duration: .3, ease: 'power1.in' }, Math.max(b - .3, a + .3));
+  });
+
+  /* ================= charts ================= */
+  gm.chart.line('#chart4', { values: [40, 85, 100, 35, 15], labels: ['1998', '1999', '2000', '2001', '2002'],
+    delay: 1.8, duration: 3.8, axis: 'none', area: true });
+  gm.chart.line('#chart4b', { values: [150, 272, 501, 682, 997], labels: ['2002', '2003', '2004', '2005', '2006'],
+    delay: 24.0, duration: 5.2, axis: 'none', area: true, format: v => '$' + Math.round(v) + 'M' });
+  gm.chart.line('#chart6', { labels: ['2007', '2008', '2009', '2010', '2011', '2012', '2013'],
+    series: [{ name: 'DVD RENTALS', values: [100, 96, 88, 74, 55, 38, 24], color: '#FFC46B' },
+             { name: 'STREAMING HOURS', values: [4, 10, 22, 40, 62, 84, 100], color: '#E50914' }],
+    delay: 20.8, duration: 6.7, axis: 'none' });
+  const tsB = gm.timeline('#stage');
+  tsB.to('#chart4', { opacity: 0, duration: .4, ease: 'power2.in' }, 5.9)
+     .fromTo('#chart4b', { opacity: 0 }, { opacity: 1, duration: .4 }, 23.6)
+     .fromTo('#revLab', { opacity: 0 }, { opacity: 1, duration: .4 }, 23.6)
+     .to('#revLab', { opacity: 0, duration: .4, ease: 'power2.in' }, 31.3)
+     .to('#chart4b', { opacity: 0, duration: .4, ease: 'power2.in' }, 31.3)
+     .to('#chart6', { opacity: 0, duration: .4, ease: 'power2.in' }, 95.3);
+
+  
+</script>
+
+<!-- ===== CHAPTER JS TIMELINE (local seconds) ===== -->
+<script>
+/* ================= CH 6 (local 0-33.76) ================= */
+  chapterCard('#ch6', 'wipe');
+  const t6 = gm.timeline('#ch6');
+  t6.fromTo('#ch6 .chWrap', { scale: 1 }, { keyframes: [{ scale: 1.03, duration: 17, ease: 'sine.inOut' }, { scale: 1, duration: 16.76, ease: 'sine.inOut' }] }, 0);
+  t6.from('#k6 .gm-char', { y: 60, opacity: 0, filter: 'blur(10px)', duration: .55, ease: 'expo.out', stagger: .045 }, 1.6)
+    .fromTo('#morphBox', { opacity: 0, scale: .8 }, { opacity: 1, scale: 1, duration: .55, ease: 'expo.out' }, 1.7)
+    .to('#discSmall', { rotate: 300, duration: 8, ease: 'sine.out' }, 2.2)
+    .to('#discSmall', { scale: .5, opacity: 0, duration: .5, ease: 'power2.in' }, 3.0)
+    .fromTo('#playBtn', { opacity: 0, scale: .45 }, { opacity: 1, scale: 1, duration: .5, ease: 'back.out(1.8)' }, 3.05)
+    .fromTo('#pring1', { opacity: .85, scale: .75 }, { opacity: 0, scale: 1.55, duration: .9, ease: 'expo.out' }, 4.3)
+    .fromTo('#pring2', { opacity: .85, scale: .75 }, { opacity: 0, scale: 1.55, duration: .9, ease: 'expo.out' }, 5.5)
+    .fromTo('#streamWord', { opacity: 0 }, { opacity: 1, duration: .25 }, 3.9)
+    .from('#streamWord .gm-char', { y: 84, opacity: 0, filter: 'blur(10px)', duration: .5, ease: 'expo.out', stagger: .04 }, 3.9)
+    .to(['#streamWord', '#k6'], { opacity: 0, y: -30, duration: .4, ease: 'power2.in' }, 11.2)
+    .fromTo('#flaw1', { opacity: 0, scale: 2.1 }, { opacity: 1, scale: 1, duration: .24, ease: 'power4.in' }, 11.5)
+    .fromTo('#flaw2', { opacity: 0, scale: 2.1 }, { opacity: 1, scale: 1, duration: .24, ease: 'power4.in' }, 13.05)
+    .fromTo('#flaw3', { opacity: 0, scale: 2.1, filter: 'blur(5px)' }, { opacity: 1, scale: 1, filter: 'blur(5px)', duration: .24, ease: 'power4.in' }, 13.85)
+    .to('#flaw3', { filter: 'blur(0px)', duration: .5, ease: 'sine.out' }, 14.45)
+    .to(['#flaw1', '#flaw2', '#flaw3'], { opacity: 0, y: -26, duration: .35, ease: 'power2.in' }, 14.6)
+    .to('#morphBox', { opacity: .22, scale: .78, y: -130, duration: .6, ease: 'power2.inOut' }, 14.8)
+    .fromTo('#criticCard', { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: .55, ease: 'expo.out' }, 14.85)
+    .from('#criticTxt .w', { y: 40, opacity: 0, duration: .4, ease: 'expo.out', stagger: .055 }, 15.2)
+    .to('#criticCard', { opacity: 0, y: -40, duration: .4, ease: 'power2.in' }, 18.7)
+    .fromTo('#knewLine', { opacity: 0 }, { opacity: 1, duration: .2 }, 19.0)
+    .from('#knewLine .w', { y: 56, opacity: 0, filter: 'blur(8px)', duration: .45, ease: 'expo.out', stagger: .1 }, 19.0)
+    .to('#knewLine', { opacity: 0, y: -34, duration: .3, ease: 'power2.in' }, 20.35)
+    .fromTo('#dieLine', { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: .5, ease: 'expo.out' }, 26.9)
+    .to('#dieLine', { opacity: 0, duration: .35 }, 28.4)
+    .to('#morphBox', { opacity: 1, scale: 1.12, y: 0, duration: .7, ease: 'power3.out' }, 28.8)
+    .to('#playBtn', { keyframes: [{ scale: 1.09, duration: .22, ease: 'sine.out' }, { scale: 1, duration: .3, ease: 'sine.inOut' }] }, 29.3)
+    .to('#playBtn', { keyframes: [{ scale: 1.09, duration: .22, ease: 'sine.out' }, { scale: 1, duration: .3, ease: 'sine.inOut' }] }, 30.7)
+    .fromTo('#pring1', { opacity: .85, scale: .75 }, { opacity: 0, scale: 1.6, duration: .9, ease: 'expo.out' }, 29.35)
+    .fromTo('#playLine', { opacity: 0 }, { opacity: 1, duration: .2 }, 29.5)
+    .from('#playLine .w', { y: 52, opacity: 0, filter: 'blur(8px)', duration: .45, ease: 'expo.out', stagger: .08 }, 29.5);
+  /* ===== V3 Ch6: early-streaming living room for the press-play finale ===== */
+  t6.fromTo(['#cone6', '#sofa6', '#vf1', '#vf2'], { opacity: 0 }, { opacity: 1, duration: .7, ease: 'sine.out' }, 28.6)
+    .fromTo('#lap6', { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: .5, ease: 'expo.out' }, 29.2)
+    .to(['#cone6', '#sofa6', '#vf1', '#vf2', '#lap6'], { opacity: 0, duration: .45, ease: 'power2.in' }, 33.25);
+  shake(t6, '#ch6 .chWrap', 11.74, 5);
+  shake(t6, '#ch6 .chWrap', 13.29, 5);
+  shake(t6, '#ch6 .chWrap', 14.09, 5);
+
+
+</script>

@@ -1,0 +1,41 @@
+import type {Beat} from './beats';
+
+// CH10 — ONE DAY, THE WHOLE WORLD. Every animated story element, impact-keyed.
+// Counters: t at count START (file placed there), land time in the note;
+// atempo = 1.6 / countDuration per PORT_SPEC.
+export const BEATS_CH10: Beat[] = [
+  {t: 2.42, element: 'kicker "LAS VEGAS · JANUARY 6 · 2016" chars landed', file: 'synth/card_in.wav', gain: 0.45},
+  {t: 2.2, element: 'big red button rise-in', file: 'synth/whoosh_up.wav', gain: 0.4},
+  {t: 2.75, element: 'big red button back.out land', file: 'synth/pop.wav', gain: 0.5},
+  {t: 3.5, element: 'button breathe-press 1 dip', file: 'kenney/click_mouse.ogg', gain: 0.3},
+  {t: 4.5, element: 'button breathe-press 2 dip', file: 'kenney/click_mouse.ogg', gain: 0.3},
+  {t: 5.62, element: 'THE button press (click at the press frame)', file: 'kenney/click_mouse.ogg', gain: 0.85},
+  {t: 5.62, element: 'button press body layer', file: 'synth/impact_soft.wav', gain: 0.55},
+  {t: 5.58, element: 'press ring 1 expands', file: 'synth/whoosh.wav', gain: 0.4},
+  {t: 5.78, element: 'press ring 2 expands', file: 'synth/whoosh.wav', gain: 0.35},
+  {t: 6.9, element: 'world map fade/scale-in landed', file: 'synth/whoosh.wav', gain: 0.4},
+  {t: 6.5, element: 'map wave 1 dots light (Americas)', file: 'synth/sparkle.wav', gain: 0.4},
+  {t: 8.0, element: 'map wave 2 dots light (Europe/Africa/W.Asia)', file: 'synth/sparkle.wav', gain: 0.4},
+  {t: 9.5, element: 'map wave 3 dots light (E.Asia/Oceania)', file: 'synth/sparkle.wav', gain: 0.4},
+  {t: 6.85, element: 'button + kicker scale-out exit', file: 'synth/whoosh.wav', gain: 0.35},
+  {t: 7.1, element: 'counter box rise-in landed', file: 'synth/pop.wav', gain: 0.45},
+  {t: 6.8, element: 'counter 1: 0→130+ countries (6.8–11.6)', file: 'synth/count_up2.wav', gain: 0.6, atempo: 1.6 / 4.8, note: 'lands 11.6'},
+  {t: 11.6, element: 'counter 1 land (130+)', file: 'synth/pop.wav', gain: 0.5},
+  {t: 13.4, element: 'counter 2: 130→190+ countries (13.4–17.6)', file: 'synth/count_up2.wav', gain: 0.6, atempo: 1.6 / 4.2, note: 'lands 17.6'},
+  {t: 17.6, element: 'counter 2 land (190+)', file: 'synth/done_chime.wav', gain: 0.55},
+  {t: 18.9, element: 'counter box exit', file: 'synth/whoosh.wav', gain: 0.3},
+  {t: 19.2, element: 'map restores to full opacity', file: 'synth/whoosh.wav', gain: 0.25},
+  {t: 18.7, element: 'arc USA→SEOUL draws', file: 'synth/whoosh.wav', gain: 0.35},
+  {t: 19.6, element: 'city tag SEOUL land', file: 'synth/card_in.wav', gain: 0.55},
+  {t: 19.3, element: 'SEOUL landing pulse ring', file: null, gain: 0, silentReason: 'same impact as the SEOUL city tag landing 0.3s later in the same beat — the tag cue carries it'},
+  {t: 20.7, element: 'arc USA→SÃO PAULO draws', file: 'synth/whoosh.wav', gain: 0.35},
+  {t: 21.6, element: 'city tag SÃO PAULO land', file: 'synth/card_in.wav', gain: 0.55},
+  {t: 21.3, element: 'SÃO PAULO landing pulse ring', file: null, gain: 0, silentReason: 'same impact as the SÃO PAULO city tag landing — the tag cue carries it'},
+  {t: 22.7, element: 'arc USA→MUMBAI draws', file: 'synth/whoosh.wav', gain: 0.35},
+  {t: 23.6, element: 'city tag MUMBAI land', file: 'synth/card_in.wav', gain: 0.55},
+  {t: 23.3, element: 'MUMBAI landing pulse ring', file: null, gain: 0, silentReason: 'same impact as the MUMBAI city tag landing — the tag cue carries it'},
+  {t: 24.7, element: 'arc USA→BERLIN draws', file: 'synth/whoosh.wav', gain: 0.35},
+  {t: 25.6, element: 'city tag BERLIN land', file: 'synth/card_in.wav', gain: 0.55},
+  {t: 25.3, element: 'BERLIN landing pulse ring', file: null, gain: 0, silentReason: 'same impact as the BERLIN city tag landing — the tag cue carries it'},
+  {t: 27.72, element: 'closing line "LOCAL STORIES, EVERYWHERE." landed', file: 'synth/card_in.wav', gain: 0.5},
+];
