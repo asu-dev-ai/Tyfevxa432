@@ -1,0 +1,31 @@
+# Dependencies — rebuilt by npm ci on the runner
+node_modules/
+
+# Render outputs — never committed; MP4s travel as workflow artifacts
+out/
+dist/
+frames/
+*_frames/
+*.mp4
+*.mov
+*.log
+
+# Remotion / tooling caches
+.remotion/
+.tmp/
+.cache/
+
+# Vendor checkouts — render inputs already live in src/ and public/
+vendor/
+
+# Secrets — must never be pushed
+.env
+.env.*
+*.pem
+*.key
+credentials*
+*secret*
+
+# OS noise
+.DS_Store
+Thumbs.db
