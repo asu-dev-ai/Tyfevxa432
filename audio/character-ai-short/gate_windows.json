@@ -1,0 +1,44 @@
+[
+ {
+  "start": 1.91,
+  "end": 3.48,
+  "type": "count",
+  "label": "$2.7B counter (S1)"
+ },
+ {
+  "start": 8.57,
+  "end": 9.91,
+  "type": "count",
+  "label": "12M users counter (S1)"
+ },
+ {
+  "start": 10.21,
+  "end": 11.9,
+  "type": "count",
+  "label": "$45M crash counter (S1)"
+ },
+ {
+  "start": 27.07,
+  "end": 28.67,
+  "type": "count",
+  "label": "-$8.5M loss counter (S3)"
+ },
+ {
+  "start": 42.33,
+  "end": 43.83,
+  "type": "count",
+  "label": "$20M counter (S6)"
+ },
+ {
+  "start": 51.85,
+  "end": 53.45,
+  "type": "count",
+  "label": "$24.7M counter (S7)"
+ },
+ {
+  "start": 55.09,
+  "end": 56.49,
+  "type": "count",
+  "label": "39 states counter (S8)"
+ }
+]

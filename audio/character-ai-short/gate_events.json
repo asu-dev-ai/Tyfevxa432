@@ -1,0 +1,287 @@
+[
+ {
+  "time": 0.0,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 0.15,
+  "type": "google_card_slide",
+  "label": "Google HQ card slides in"
+ },
+ {
+  "time": 0.45,
+  "type": "app_card_slide",
+  "label": "app card slides in"
+ },
+ {
+  "time": 1.91,
+  "type": "counter_27b",
+  "label": "$0->$2.7B counter (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "time": 4.58,
+  "type": "founders_strip_slide",
+  "label": "founders strip slides"
+ },
+ {
+  "time": 5.29,
+  "type": "founders_chip_pop",
+  "label": "founders chip pops"
+ },
+ {
+  "time": 6.94,
+  "type": "court_chip_pop",
+  "label": "court chip pops"
+ },
+ {
+  "time": 8.57,
+  "type": "counter_12m",
+  "label": "0->12M users counter (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "time": 10.21,
+  "type": "counter_crash45",
+  "label": "$2700M->$45M crash counter (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "time": 10.76,
+  "type": "hook_line_stamp",
+  "label": "kinetic hook line lands"
+ },
+ {
+  "time": 12.3,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 12.5,
+  "type": "char_card_pop",
+  "label": "character cards pop"
+ },
+ {
+  "time": 13.65,
+  "type": "bubble1_pop",
+  "label": "chat bubble 1 pops"
+ },
+ {
+  "time": 14.39,
+  "type": "bubble2_pop",
+  "label": "chat bubble 2 pops"
+ },
+ {
+  "time": 15.21,
+  "type": "chip_famous_pop",
+  "label": "famous faces chip"
+ },
+ {
+  "time": 16.31,
+  "type": "chip_heroes_pop",
+  "label": "fictional heroes chip"
+ },
+ {
+  "time": 18.08,
+  "type": "chip_therapist_pop",
+  "label": "therapist chip"
+ },
+ {
+  "time": 19.03,
+  "type": "crowd_card_pop",
+  "label": "users crowd card"
+ },
+ {
+  "time": 19.03,
+  "type": "clock_panel_click",
+  "label": "clock panel appears"
+ },
+ {
+  "time": 20.12,
+  "type": "hours_chip_pop",
+  "label": "hours a day chip"
+ },
+ {
+  "time": 22.36,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 22.66,
+  "type": "kinetic_attention",
+  "label": "ATTENTION != MONEY kinetic"
+ },
+ {
+  "time": 23.76,
+  "type": "users_chip_pop",
+  "label": "attention side chip"
+ },
+ {
+  "time": 26.4,
+  "type": "chart_down",
+  "label": "red money line draws down, chart_down v1 ONCE"
+ },
+ {
+  "time": 26.4,
+  "type": "chart_up",
+  "label": "cyan attention line draws up, chart_up v1 ONCE"
+ },
+ {
+  "time": 27.07,
+  "type": "counter_loss85",
+  "label": "-$0->-$8.5M monthly loss counter (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "time": 29.67,
+  "type": "month_chip_pop",
+  "label": "every month chip"
+ },
+ {
+  "time": 36.92,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 37.07,
+  "type": "calendar_card_drop",
+  "label": "courthouse card drops in"
+ },
+ {
+  "time": 37.08,
+  "type": "oct_chip_pop",
+  "label": "October chip"
+ },
+ {
+  "time": 39.02,
+  "type": "filed_label_rise",
+  "label": "filed label rises"
+ },
+ {
+  "time": 39.74,
+  "type": "chapter11_stamp",
+  "label": "CHAPTER 11 stamp lands on bankruptcy"
+ },
+ {
+  "time": 40.93,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 41.08,
+  "type": "castle_card_slide",
+  "label": "castle card slides in"
+ },
+ {
+  "time": 42.33,
+  "type": "counter_20m",
+  "label": "$0->$20M Disney bid counter (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "time": 43.88,
+  "type": "not_app_slam",
+  "label": "LICENCE ONLY NOT THE APP slam"
+ },
+ {
+  "time": 45.61,
+  "type": "licence_chip_pop",
+  "label": "licence chip"
+ },
+ {
+  "time": 47.51,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 47.66,
+  "type": "gavel_card_slide",
+  "label": "gavel card slides in"
+ },
+ {
+  "time": 47.96,
+  "type": "phone_card_flip",
+  "label": "app phone card flips in"
+ },
+ {
+  "time": 48.81,
+  "type": "models_chip_pop",
+  "label": "models chip"
+ },
+ {
+  "time": 49.78,
+  "type": "users_chip_pop",
+  "label": "users chip"
+ },
+ {
+  "time": 50.87,
+  "type": "winning_chip_hit",
+  "label": "winning bid chip / gavel hit"
+ },
+ {
+  "time": 51.85,
+  "type": "counter_247m",
+  "label": "$0->$24.7M platform bid counter (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "time": 54.28,
+  "type": "noncash_chip_pop",
+  "label": "+ NON-CASH chip"
+ },
+ {
+  "time": 54.89,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 55.09,
+  "type": "lock_card_pop",
+  "label": "privacy lock card pops"
+ },
+ {
+  "time": 55.09,
+  "type": "counter_39",
+  "label": "0->39 states counter (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "time": 56.66,
+  "type": "object_chip_pop",
+  "label": "objecting chip"
+ },
+ {
+  "time": 56.66,
+  "type": "state_tiles",
+  "label": "state tiles light up"
+ },
+ {
+  "time": 59.25,
+  "type": "private_lock_in",
+  "label": "private chats lock-in"
+ },
+ {
+  "time": 60.34,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 60.49,
+  "type": "calendar_card_slide",
+  "label": "calendar courthouse card slides"
+ },
+ {
+  "time": 60.96,
+  "type": "dec_stamp",
+  "label": "DEC 14-15 stamp"
+ },
+ {
+  "time": 63.2,
+  "type": "court_decides_slam",
+  "label": "COURT DECIDES slam"
+ },
+ {
+  "time": 65.31,
+  "type": "question_pop",
+  "label": "closing question panel"
+ },
+ {
+  "time": 70.1,
+  "type": "subscribe_bell",
+  "label": "subscribe plate + bell"
+ }
+]

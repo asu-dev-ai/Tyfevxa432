@@ -385,3 +385,11 @@ render one video at a time, sliced, concurrency 1.
   push at ~/workspace/github_render/sliced_overlay/, first real test is
   the next long video. This section's repo copy rides the next
   incremental commit.
+- DELETE RUN HISTORY (user order 2026-12-11): after every GitHub render
+  completes and the artifact is downloaded + verified + deleted, DELETE
+  the workflow run itself (`gh.py delete-run <run_id>`), so no render
+  history is visible to repo visitors. Workflow files stay (needed to
+  render); run history does not. Timings/QC records stay local
+  (TIMINGS.md). Never delete an in-progress run. First applied
+  2026-12-11: Kodak + both Versus runs deleted, runs list verified
+  empty. This section's repo copy rides the next incremental commit.
