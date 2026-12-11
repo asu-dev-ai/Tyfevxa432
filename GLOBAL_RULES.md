@@ -353,3 +353,35 @@ render one video at a time, sliced, concurrency 1.
   English; summaries/reports given to the user are in Roman Hinglish (Latin
   script), not English or Devanagari. The user explicitly corrected the
   summary language by spelling H-I-N-G-L-I-S-H and saying Roman Hinglish.
+
+## 25. GitHub render pipeline + auto-retry (user decisions 2026-12-11)
+- Heavy work (render + mix + QC) runs on GitHub Actions in the user's public
+  repo; all prep (script, visual, VO, images, code, captions, SFX) is ready
+  locally beforehand. After each run the video is downloaded to our server,
+  saved, then DELETED from GitHub. VO/SFX inputs, motion graphics and
+  reusable reference assets stay in the repo permanently. Social Watcher code
+  must NEVER be pushed to GitHub or leave our server.
+- Timings are recorded every run (video length/frames, render, mix, QC,
+  total; Shorts and longs separately) in ~/workspace/github_render/TIMINGS.md.
+- AUTO-RETRY (user order 2026-12-11): if a GitHub job fails, it restarts
+  automatically, max 3 attempts total, identical inputs. After 3 failures
+  the reason is reported to the user AND the issue is fixed and the job
+  re-entered — never report-and-stop. QC-gate/SFX/graphics failures are
+  NOT blind-retried (identical inputs would fail again) — fix them, then
+  re-run. Rate-limit/403 stops everything. Implemented as
+  `dispatch-watch` in ~/workspace/custom-connectors/custom.github/bin/gh.py.
+- SLICED LONG VIDEOS (user order 2026-12-11): long videos render in
+  slices on GitHub (render-sliced.yml: plan -> parallel slice matrix ->
+  concat -> mix -> QC + seam check) so a failure re-renders only the
+  failed slice. Sizing: roughly one slice per 2 minutes, min 4, max 12
+  (slice_count=0 auto from total_frames/fps), cuts snapped to scene
+  boundaries nearest equal length. GitHub Free: 20 concurrent jobs,
+  matrix cap 256, public minutes unlimited, 4 vCPU/16 GB per runner;
+  workflow max-parallel 12. Slice artifacts keep 7 days; after final
+  download + verification ALL artifacts (slices + final) are deleted
+  from GitHub. Frames must stay deterministic (no unseeded Math.random /
+  Date.now in render paths). Per-slice + combine/mix/QC/total timings go
+  in TIMINGS.md. Built + locally validated 2026-12-11; overlay ready to
+  push at ~/workspace/github_render/sliced_overlay/, first real test is
+  the next long video. This section's repo copy rides the next
+  incremental commit.
