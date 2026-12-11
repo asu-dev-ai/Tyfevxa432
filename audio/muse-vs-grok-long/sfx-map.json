@@ -1,0 +1,1337 @@
+{
+ "events": [
+  {
+   "scene": "hook",
+   "t": 0.0,
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "scene_in",
+   "note": "hook scene slides in"
+  },
+  {
+   "scene": "hook",
+   "t": 0.6,
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "price_slide_l",
+   "note": "$0 tag slides in"
+  },
+  {
+   "scene": "hook",
+   "t": 1.6,
+   "file": "../../public/sfx_raw/sweep_down.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "price_slide_r",
+   "note": "$30 tag slides in"
+  },
+  {
+   "scene": "hook",
+   "t": 1.78,
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "hook chip/card beat sent 2"
+  },
+  {
+   "scene": "hook",
+   "t": 7.05,
+   "file": "../../public/sfx/earshot/click__soft.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "hook chip/card beat sent 3"
+  },
+  {
+   "scene": "hook",
+   "t": 7.05,
+   "file": "../../public/sfx_raw/impact_slam.wav",
+   "gain": 0.4,
+   "duck": true,
+   "event": "vs_slam",
+   "note": "VS badge slams on Ten rounds"
+  },
+  {
+   "scene": "hook",
+   "t": 10.1,
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "hook chip/card beat sent 4"
+  },
+  {
+   "scene": "hook",
+   "t": 10.1,
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "chip_winner",
+   "note": "ONE WINNER chip"
+  },
+  {
+   "scene": "hook",
+   "t": 10.99,
+   "file": "../../public/sfx_raw/flip.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "hook chip/card beat sent 5"
+  },
+  {
+   "scene": "hook",
+   "t": 10.99,
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "chip_fanboy",
+   "note": "NO FANBOY chip"
+  },
+  {
+   "scene": "hook",
+   "t": 11.8,
+   "file": "../../public/sfx/earshot/click__snap.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "hook chip/card beat sent 6"
+  },
+  {
+   "scene": "meet",
+   "t": 17.86,
+   "file": "../../public/sfx_raw/whoosh.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "scene_in",
+   "note": "meet scene slides in"
+  },
+  {
+   "scene": "meet",
+   "t": 21.82,
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "meet chip/card beat sent 8"
+  },
+  {
+   "scene": "meet",
+   "t": 21.82,
+   "file": "../../public/sfx_raw/flip.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "zuck_flip",
+   "note": "Zuckerberg card flips in"
+  },
+  {
+   "scene": "meet",
+   "t": 25.2,
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "meet chip/card beat sent 9"
+  },
+  {
+   "scene": "meet",
+   "t": 39.18,
+   "file": "../../public/sfx/earshot/click__soft.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "meet chip/card beat sent 10"
+  },
+  {
+   "scene": "meet",
+   "t": 39.18,
+   "file": "../../public/sfx_raw/flip.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "musk_flip",
+   "note": "Musk card flips in"
+  },
+  {
+   "scene": "meet",
+   "t": 42.12,
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "meet chip/card beat sent 11"
+  },
+  {
+   "scene": "meet",
+   "t": 55.56,
+   "file": "../../public/sfx_raw/flip.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "meet chip/card beat sent 12"
+  },
+  {
+   "scene": "meet",
+   "t": 57.99,
+   "file": "../../public/sfx/earshot/click__snap.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "meet chip/card beat sent 13"
+  },
+  {
+   "scene": "meet",
+   "t": 59.36,
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "staff_blip",
+   "note": "whole staff line lands"
+  },
+  {
+   "scene": "r1",
+   "t": 63.0,
+   "file": "../../public/sfx_raw/sweep_down.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "scene_in",
+   "note": "r1 scene slides in"
+  },
+  {
+   "scene": "r1",
+   "t": 64.95,
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r1 chip/card beat sent 15"
+  },
+  {
+   "scene": "r1",
+   "t": 64.95,
+   "file": "../../public/sfx_raw/chart_up.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "chart_up",
+   "note": "live ticker draws (chart v1 ONCE)"
+  },
+  {
+   "scene": "r1",
+   "t": 66.44,
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r1 chip/card beat sent 16"
+  },
+  {
+   "scene": "r1",
+   "t": 74.45,
+   "file": "../../public/sfx/earshot/click__soft.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r1 chip/card beat sent 17"
+  },
+  {
+   "scene": "r1",
+   "t": 80.56,
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r1 chip/card beat sent 18"
+  },
+  {
+   "scene": "r1",
+   "t": 85.8,
+   "file": "../../public/sfx_raw/flip.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r1 chip/card beat sent 19"
+  },
+  {
+   "scene": "r1",
+   "t": 86.02,
+   "file": "../../public/sfx_raw/notification.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "warn_ping",
+   "note": "rumour warning ping"
+  },
+  {
+   "scene": "r1",
+   "t": 89.61,
+   "file": "../../public/sfx/earshot/click__snap.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r1 chip/card beat sent 20"
+  },
+  {
+   "scene": "r1",
+   "t": 91.95,
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r1 chip/card beat sent 21"
+  },
+  {
+   "scene": "r1",
+   "t": 91.95,
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.4,
+   "duck": true,
+   "event": "winner_stamp",
+   "note": "round 1 winner stamp"
+  },
+  {
+   "scene": "r2",
+   "t": 96.32,
+   "file": "../../public/sfx_raw/whoosh_up.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "scene_in",
+   "note": "r2 scene slides in"
+  },
+  {
+   "scene": "r2",
+   "t": 97.84,
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r2 chip/card beat sent 23"
+  },
+  {
+   "scene": "r2",
+   "t": 98.67,
+   "file": "../../public/sfx_raw/shutter.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "shutter_l",
+   "note": "Muse image generates"
+  },
+  {
+   "scene": "r2",
+   "t": 99.44,
+   "file": "../../public/sfx_raw/shutter.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "shutter_r",
+   "note": "Grok image edits"
+  },
+  {
+   "scene": "r2",
+   "t": 103.77,
+   "file": "../../public/sfx/earshot/click__soft.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r2 chip/card beat sent 24"
+  },
+  {
+   "scene": "r2",
+   "t": 109.82,
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r2 chip/card beat sent 25"
+  },
+  {
+   "scene": "r2",
+   "t": 109.82,
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.4,
+   "duck": true,
+   "event": "winner_stamp",
+   "note": "round 2 winner stamp"
+  },
+  {
+   "scene": "r3",
+   "t": 113.06,
+   "file": "../../public/sfx_raw/whoosh_big.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "scene_in",
+   "note": "r3 scene slides in"
+  },
+  {
+   "scene": "r3",
+   "t": 114.63,
+   "file": "../../public/sfx_raw/flip.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r3 chip/card beat sent 27"
+  },
+  {
+   "scene": "r3",
+   "t": 116.06,
+   "file": "../../public/sfx_raw/count_up.wav",
+   "gain": 0.98,
+   "duck": true,
+   "event": "counter_15s",
+   "note": "15s counter rolls 1.1s (one stretch)",
+   "atempo": 1.273
+  },
+  {
+   "scene": "r3",
+   "t": 116.75,
+   "file": "../../public/sfx/earshot/click__snap.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r3 chip/card beat sent 28"
+  },
+  {
+   "scene": "r3",
+   "t": 127.25,
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r3 chip/card beat sent 29"
+  },
+  {
+   "scene": "r3",
+   "t": 127.88,
+   "file": "../../public/sfx_raw/error.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "preview_buzz",
+   "note": "PREVIEW ONLY card"
+  },
+  {
+   "scene": "r3",
+   "t": 137.45,
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r3 chip/card beat sent 30"
+  },
+  {
+   "scene": "r3",
+   "t": 141.01,
+   "file": "../../public/sfx/earshot/click__soft.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r3 chip/card beat sent 31"
+  },
+  {
+   "scene": "r3",
+   "t": 141.01,
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.4,
+   "duck": true,
+   "event": "winner_stamp",
+   "note": "round 3 winner stamp"
+  },
+  {
+   "scene": "r4",
+   "t": 142.73,
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "scene_in",
+   "note": "r4 scene slides in"
+  },
+  {
+   "scene": "r4",
+   "t": 144.38,
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r4 chip/card beat sent 33"
+  },
+  {
+   "scene": "r4",
+   "t": 144.38,
+   "file": "../../public/sfx_raw/notification.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "whatsapp_ping",
+   "note": "WhatsApp card pops"
+  },
+  {
+   "scene": "r4",
+   "t": 148.21,
+   "file": "../../public/sfx_raw/flip.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r4 chip/card beat sent 34"
+  },
+  {
+   "scene": "r4",
+   "t": 157.58,
+   "file": "../../public/sfx/earshot/click__snap.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r4 chip/card beat sent 35"
+  },
+  {
+   "scene": "r4",
+   "t": 162.19,
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r4 chip/card beat sent 36"
+  },
+  {
+   "scene": "r4",
+   "t": 163.51,
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r4 chip/card beat sent 37"
+  },
+  {
+   "scene": "r4",
+   "t": 163.51,
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.4,
+   "duck": true,
+   "event": "winner_stamp",
+   "note": "round 4 winner stamp"
+  },
+  {
+   "scene": "r5",
+   "t": 165.28,
+   "file": "../../public/sfx_raw/whoosh.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "scene_in",
+   "note": "r5 scene slides in"
+  },
+  {
+   "scene": "r5",
+   "t": 166.75,
+   "file": "../../public/sfx/earshot/click__soft.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r5 chip/card beat sent 39"
+  },
+  {
+   "scene": "r5",
+   "t": 168.28,
+   "file": "../../public/sfx_raw/count_up.wav",
+   "gain": 0.98,
+   "duck": true,
+   "event": "counter_500k",
+   "note": "500K counter rolls 1.2s (one stretch)",
+   "atempo": 1.167
+  },
+  {
+   "scene": "r5",
+   "t": 172.8,
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r5 chip/card beat sent 40"
+  },
+  {
+   "scene": "r5",
+   "t": 173.87,
+   "file": "../../public/sfx_raw/typing.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "typing",
+   "note": "terminal types (1.8s)",
+   "atempo": 0.75
+  },
+  {
+   "scene": "r5",
+   "t": 186.08,
+   "file": "../../public/sfx_raw/flip.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r5 chip/card beat sent 41"
+  },
+  {
+   "scene": "r5",
+   "t": 187.97,
+   "file": "../../public/sfx/earshot/click__snap.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r5 chip/card beat sent 42"
+  },
+  {
+   "scene": "r5",
+   "t": 187.97,
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.4,
+   "duck": true,
+   "event": "winner_stamp",
+   "note": "round 5 winner stamp"
+  },
+  {
+   "scene": "r6",
+   "t": 189.5,
+   "file": "../../public/sfx_raw/sweep_down.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "scene_in",
+   "note": "r6 scene slides in"
+  },
+  {
+   "scene": "r6",
+   "t": 193.85,
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r6 chip/card beat sent 44"
+  },
+  {
+   "scene": "r6",
+   "t": 200.67,
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r6 chip/card beat sent 45"
+  },
+  {
+   "scene": "r6",
+   "t": 201.22,
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "handoff1",
+   "note": "bot handoff 1 on several"
+  },
+  {
+   "scene": "r6",
+   "t": 202.54,
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "handoff2",
+   "note": "bot handoff 2 on handing"
+  },
+  {
+   "scene": "r6",
+   "t": 204.35,
+   "file": "../../public/sfx/earshot/click__soft.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "handoff3",
+   "note": "bot handoff 3 on routines"
+  },
+  {
+   "scene": "r6",
+   "t": 207.82,
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "handoff4",
+   "note": "bot handoff 4 on learning"
+  },
+  {
+   "scene": "r6",
+   "t": 214.78,
+   "file": "../../public/sfx/earshot/click__soft.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r6 chip/card beat sent 46"
+  },
+  {
+   "scene": "r6",
+   "t": 217.69,
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r6 chip/card beat sent 47"
+  },
+  {
+   "scene": "r6",
+   "t": 221.61,
+   "file": "../../public/sfx_raw/flip.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r6 chip/card beat sent 48"
+  },
+  {
+   "scene": "r6",
+   "t": 221.61,
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.4,
+   "duck": true,
+   "event": "winner_stamp",
+   "note": "round 6 winner stamp"
+  },
+  {
+   "scene": "r7",
+   "t": 225.4,
+   "file": "../../public/sfx_raw/whoosh_up.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "scene_in",
+   "note": "r7 scene slides in"
+  },
+  {
+   "scene": "r7",
+   "t": 226.32,
+   "file": "../../public/sfx/earshot/click__snap.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r7 chip/card beat sent 50"
+  },
+  {
+   "scene": "r7",
+   "t": 227.0,
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "work_chips",
+   "note": "workplace chips pop"
+  },
+  {
+   "scene": "r7",
+   "t": 232.09,
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r7 chip/card beat sent 51"
+  },
+  {
+   "scene": "r7",
+   "t": 233.51,
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "life_chips",
+   "note": "life chips pop"
+  },
+  {
+   "scene": "r7",
+   "t": 244.0,
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r7 chip/card beat sent 52"
+  },
+  {
+   "scene": "r7",
+   "t": 245.0,
+   "file": "../../public/sfx/earshot/click__soft.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r7 chip/card beat sent 53"
+  },
+  {
+   "scene": "r7",
+   "t": 252.92,
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r7 chip/card beat sent 54"
+  },
+  {
+   "scene": "r7",
+   "t": 252.92,
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.4,
+   "duck": true,
+   "event": "winner_stamp",
+   "note": "round 7 winner stamp"
+  },
+  {
+   "scene": "r8",
+   "t": 254.86,
+   "file": "../../public/sfx_raw/whoosh_big.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "scene_in",
+   "note": "r8 scene slides in"
+  },
+  {
+   "scene": "r8",
+   "t": 255.76,
+   "file": "../../public/sfx_raw/count_down.wav",
+   "gain": 0.98,
+   "duck": true,
+   "event": "price_counter1",
+   "note": "price $0 counter 0.9s (one stretch)",
+   "atempo": 1.556
+  },
+  {
+   "scene": "r8",
+   "t": 256.28,
+   "file": "../../public/sfx_raw/flip.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r8 chip/card beat sent 56"
+  },
+  {
+   "scene": "r8",
+   "t": 257.19,
+   "file": "../../public/sfx_raw/impact_slam.wav",
+   "gain": 0.4,
+   "duck": true,
+   "event": "knockout_slam",
+   "note": "knockout punch line"
+  },
+  {
+   "scene": "r8",
+   "t": 257.36,
+   "file": "../../public/sfx_raw/count_up.wav",
+   "gain": 0.98,
+   "duck": true,
+   "event": "price_counter2",
+   "note": "price $20 counter 0.9s (one stretch)",
+   "atempo": 1.556
+  },
+  {
+   "scene": "r8",
+   "t": 258.23,
+   "file": "../../public/sfx/earshot/click__snap.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r8 chip/card beat sent 57"
+  },
+  {
+   "scene": "r8",
+   "t": 258.96,
+   "file": "../../public/sfx_raw/count_up.wav",
+   "gain": 0.98,
+   "duck": true,
+   "event": "price_counter3",
+   "note": "price $100 counter 0.9s (one stretch)",
+   "atempo": 1.556
+  },
+  {
+   "scene": "r8",
+   "t": 259.86,
+   "file": "../../public/sfx_raw/count_down.wav",
+   "gain": 0.98,
+   "duck": true,
+   "event": "price_counter4",
+   "note": "price $0 counter 0.9s (one stretch)",
+   "atempo": 1.556
+  },
+  {
+   "scene": "r8",
+   "t": 261.46,
+   "file": "../../public/sfx_raw/count_up.wav",
+   "gain": 0.98,
+   "duck": true,
+   "event": "price_counter5",
+   "note": "price $8 counter 0.9s (one stretch)",
+   "atempo": 1.556
+  },
+  {
+   "scene": "r8",
+   "t": 263.06,
+   "file": "../../public/sfx_raw/count_up.wav",
+   "gain": 0.98,
+   "duck": true,
+   "event": "price_counter6",
+   "note": "price $30 counter 0.9s (one stretch)",
+   "atempo": 1.556
+  },
+  {
+   "scene": "r8",
+   "t": 264.49,
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r8 chip/card beat sent 58"
+  },
+  {
+   "scene": "r8",
+   "t": 268.14,
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r8 chip/card beat sent 59"
+  },
+  {
+   "scene": "r8",
+   "t": 275.69,
+   "file": "../../public/sfx_raw/chart_down.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "chart_down",
+   "note": "shared pool gauge drains (chart v1 ONCE)"
+  },
+  {
+   "scene": "r8",
+   "t": 280.84,
+   "file": "../../public/sfx/earshot/click__soft.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r8 chip/card beat sent 60"
+  },
+  {
+   "scene": "r8",
+   "t": 282.73,
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r8 chip/card beat sent 61"
+  },
+  {
+   "scene": "r8",
+   "t": 282.73,
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.4,
+   "duck": true,
+   "event": "winner_stamp",
+   "note": "round 8 winner stamp"
+  },
+  {
+   "scene": "r9",
+   "t": 284.62,
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "scene_in",
+   "note": "r9 scene slides in"
+  },
+  {
+   "scene": "r9",
+   "t": 285.51,
+   "file": "../../public/sfx_raw/flip.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r9 chip/card beat sent 63"
+  },
+  {
+   "scene": "r9",
+   "t": 286.53,
+   "file": "../../public/sfx/earshot/click__soft.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "map1",
+   "note": "map region united"
+  },
+  {
+   "scene": "r9",
+   "t": 287.64,
+   "file": "../../public/sfx/earshot/click__snap.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "map2",
+   "note": "map region europe"
+  },
+  {
+   "scene": "r9",
+   "t": 291.75,
+   "file": "../../public/sfx_raw/error.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "map3",
+   "note": "map region india"
+  },
+  {
+   "scene": "r9",
+   "t": 298.78,
+   "file": "../../public/sfx/earshot/click__snap.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r9 chip/card beat sent 64"
+  },
+  {
+   "scene": "r9",
+   "t": 303.35,
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r9 chip/card beat sent 65"
+  },
+  {
+   "scene": "r9",
+   "t": 307.58,
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r9 chip/card beat sent 66"
+  },
+  {
+   "scene": "r9",
+   "t": 307.58,
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.4,
+   "duck": true,
+   "event": "winner_stamp",
+   "note": "round 9 winner stamp"
+  },
+  {
+   "scene": "r10",
+   "t": 309.18,
+   "file": "../../public/sfx_raw/whoosh.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "scene_in",
+   "note": "r10 scene slides in"
+  },
+  {
+   "scene": "r10",
+   "t": 313.72,
+   "file": "../../public/sfx/earshot/click__soft.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r10 chip/card beat sent 68"
+  },
+  {
+   "scene": "r10",
+   "t": 313.72,
+   "file": "../../public/sfx_raw/impact_soft.wav",
+   "gain": 0.3,
+   "duck": true,
+   "event": "shield_l",
+   "note": "Muse shield crack"
+  },
+  {
+   "scene": "r10",
+   "t": 315.4,
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r10 chip/card beat sent 69"
+  },
+  {
+   "scene": "r10",
+   "t": 329.43,
+   "file": "../../public/sfx_raw/flip.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r10 chip/card beat sent 70"
+  },
+  {
+   "scene": "r10",
+   "t": 329.67,
+   "file": "../../public/sfx_raw/impact_slam.wav",
+   "gain": 0.4,
+   "duck": true,
+   "event": "shield_r",
+   "note": "Grok shield heavier crack"
+  },
+  {
+   "scene": "r10",
+   "t": 343.07,
+   "file": "../../public/sfx/earshot/click__snap.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r10 chip/card beat sent 71"
+  },
+  {
+   "scene": "r10",
+   "t": 344.62,
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r10 chip/card beat sent 72"
+  },
+  {
+   "scene": "r10",
+   "t": 346.63,
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "r10 chip/card beat sent 73"
+  },
+  {
+   "scene": "r10",
+   "t": 346.63,
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.4,
+   "duck": true,
+   "event": "winner_stamp",
+   "note": "round 10 winner stamp"
+  },
+  {
+   "scene": "verdict",
+   "t": 348.42,
+   "file": "../../public/sfx_raw/sweep_down.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "scene_in",
+   "note": "verdict scene slides in"
+  },
+  {
+   "scene": "verdict",
+   "t": 348.82,
+   "file": "../../public/sfx_raw/count_up.wav",
+   "gain": 0.98,
+   "duck": true,
+   "event": "score_counter",
+   "note": "score 3-5 counters roll 1.2s (one stretch)",
+   "atempo": 1.167
+  },
+  {
+   "scene": "verdict",
+   "t": 349.02,
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "row1",
+   "note": "scorecard row 1 pops"
+  },
+  {
+   "scene": "verdict",
+   "t": 349.57,
+   "file": "../../public/sfx/earshot/click__soft.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "row2",
+   "note": "scorecard row 2 pops"
+  },
+  {
+   "scene": "verdict",
+   "t": 350.12,
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "row3",
+   "note": "scorecard row 3 pops"
+  },
+  {
+   "scene": "verdict",
+   "t": 350.67,
+   "file": "../../public/sfx_raw/flip.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "row4",
+   "note": "scorecard row 4 pops"
+  },
+  {
+   "scene": "verdict",
+   "t": 351.22,
+   "file": "../../public/sfx/earshot/click__snap.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "row5",
+   "note": "scorecard row 5 pops"
+  },
+  {
+   "scene": "verdict",
+   "t": 351.77,
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "row6",
+   "note": "scorecard row 6 pops"
+  },
+  {
+   "scene": "verdict",
+   "t": 352.32,
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "row7",
+   "note": "scorecard row 7 pops"
+  },
+  {
+   "scene": "verdict",
+   "t": 352.37,
+   "file": "../../public/sfx/earshot/click__soft.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "verdict chip/card beat sent 75"
+  },
+  {
+   "scene": "verdict",
+   "t": 352.87,
+   "file": "../../public/sfx/earshot/click__soft.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "row8",
+   "note": "scorecard row 8 pops"
+  },
+  {
+   "scene": "verdict",
+   "t": 353.42,
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "row9",
+   "note": "scorecard row 9 pops"
+  },
+  {
+   "scene": "verdict",
+   "t": 353.97,
+   "file": "../../public/sfx_raw/flip.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "row10",
+   "note": "scorecard row 10 pops"
+  },
+  {
+   "scene": "verdict",
+   "t": 357.02,
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "verdict chip/card beat sent 76"
+  },
+  {
+   "scene": "verdict",
+   "t": 361.0,
+   "file": "../../public/sfx_raw/flip.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "verdict chip/card beat sent 77"
+  },
+  {
+   "scene": "verdict",
+   "t": 361.0,
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "power_card",
+   "note": "POWER GROK card"
+  },
+  {
+   "scene": "verdict",
+   "t": 362.36,
+   "file": "../../public/sfx/earshot/click__snap.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "verdict chip/card beat sent 78"
+  },
+  {
+   "scene": "verdict",
+   "t": 362.36,
+   "file": "../../public/sfx_raw/done_chime.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "value_card",
+   "note": "VALUE MUSE card"
+  },
+  {
+   "scene": "verdict",
+   "t": 363.95,
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "verdict chip/card beat sent 79"
+  },
+  {
+   "scene": "verdict",
+   "t": 375.25,
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "verdict chip/card beat sent 80"
+  },
+  {
+   "scene": "verdict",
+   "t": 386.41,
+   "file": "../../public/sfx/earshot/click__soft.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "verdict chip/card beat sent 81"
+  },
+  {
+   "scene": "verdict",
+   "t": 387.66,
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "verdict chip/card beat sent 82"
+  },
+  {
+   "scene": "verdict",
+   "t": 389.05,
+   "file": "../../public/sfx_raw/flip.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "verdict chip/card beat sent 83"
+  },
+  {
+   "scene": "closing",
+   "t": 394.47,
+   "file": "../../public/sfx_raw/whoosh_up.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "scene_in",
+   "note": "closing scene slides in"
+  },
+  {
+   "scene": "closing",
+   "t": 402.77,
+   "file": "../../public/sfx/earshot/click__snap.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "beat_pop",
+   "note": "closing chip/card beat sent 85"
+  },
+  {
+   "scene": "closing",
+   "t": 402.77,
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.2,
+   "duck": true,
+   "event": "sub_pop",
+   "note": "subscribe button pops"
+  },
+  {
+   "scene": "closing",
+   "t": 404.52,
+   "file": "../../public/sfx/earshot/click__soft.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "sub_click",
+   "note": "cursor clicks subscribe exactly"
+  },
+  {
+   "scene": "closing",
+   "t": 404.72,
+   "file": "../../public/sfx/earshot/fit__bell__small_bell.wav",
+   "gain": 0.28,
+   "duck": true,
+   "event": "sub_bell",
+   "note": "bell chime after subscribe"
+  }
+ ]
+}
