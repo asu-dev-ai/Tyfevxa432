@@ -29,8 +29,21 @@ jobs:
           pip install --quiet "huggingface_hub==0.26.2" "transformers==4.39.2" "diffusers==0.30.2" "accelerate==0.34.2"
           python -c "import huggingface_hub; print('hub', huggingface_hub.__version__)"
           pip install --quiet "gdown==4.7.3"
-          sed -i '/pip install/d' download_weights.sh
-          bash download_weights.sh || true
+          mkdir -p models/musetalkV15 models/musetalk models/sd-vae models/whisper models/dwpose models/syncnet models/face-parse-bisent
+          B=https://huggingface.co
+          curl -L --fail -o models/musetalkV15/unet.pth $B/TMElyralab/MuseTalk/resolve/main/musetalkV15/unet.pth
+          curl -L --fail -o models/musetalkV15/musetalk.json $B/TMElyralab/MuseTalk/resolve/main/musetalkV15/musetalk.json
+          curl -L --fail -o models/musetalk/pytorch_model.bin $B/TMElyralab/MuseTalk/resolve/main/musetalk/pytorch_model.bin
+          curl -L --fail -o models/musetalk/musetalk.json $B/TMElyralab/MuseTalk/resolve/main/musetalk/musetalk.json
+          curl -L --fail -o models/sd-vae/config.json $B/stabilityai/sd-vae-ft-mse/resolve/main/config.json
+          curl -L --fail -o models/sd-vae/diffusion_pytorch_model.bin $B/stabilityai/sd-vae-ft-mse/resolve/main/diffusion_pytorch_model.bin
+          curl -L --fail -o models/whisper/config.json $B/openai/whisper-tiny/resolve/main/config.json
+          curl -L --fail -o models/whisper/preprocessor_config.json $B/openai/whisper-tiny/resolve/main/preprocessor_config.json
+          curl -L --fail -o models/whisper/pytorch_model.bin $B/openai/whisper-tiny/resolve/main/pytorch_model.bin
+          curl -L --fail -o models/dwpose/dw-ll_ucoco_384.pth $B/yzd-v/DWPose/resolve/main/dw-ll_ucoco_384.pth
+          curl -L --fail -o models/syncnet/latentsync_syncnet.pt $B/ByteDance/LatentSync/resolve/main/latentsync_syncnet.pt || true
+          gdown --id 154JgKpzCPW82qINcVieuPH3fZ2e0P812 -O models/face-parse-bisent/79999_iter.pth || true
+          curl -L --fail -o models/face-parse-bisent/resnet18-5c106cde.pth https://download.pytorch.org/models/resnet18-5c106cde.pth
           pip install --quiet "huggingface_hub==0.26.2" "transformers==4.39.2"
           python -c "import huggingface_hub; print('hub after', huggingface_hub.__version__)"
           find models -type f | head -30; du -sh models 2>/dev/null || true
