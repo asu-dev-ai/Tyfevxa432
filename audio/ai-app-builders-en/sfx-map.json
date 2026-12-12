@@ -132,7 +132,7 @@
    "t": 16.27,
    "event": "chip3",
    "file": "../../public/sfx/earshot/pro_pop__double.wav",
-   "gain": 0.14,
+   "gain": 0.28,
    "scene": "S2",
    "note": "builders chip",
    "duck": true
@@ -362,7 +362,7 @@
    "t": 43.33,
    "event": "counter_50m",
    "file": "../../public/sfx_raw/count_up.wav",
-   "gain": 0.39,
+   "gain": 0.58,
    "scene": "S6",
    "note": "$0->$50M round (ONE continuous stretch, no tiling, no riser)",
    "duck": true,
@@ -399,7 +399,7 @@
    "t": 46.54,
    "event": "chart_down",
    "file": "../../public/sfx_raw/chart_down.wav",
-   "gain": 0.25,
+   "gain": 0.32,
    "scene": "S7",
    "note": "revenue line down chart_down v1 ONCE",
    "duck": true
