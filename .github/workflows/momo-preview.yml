@@ -45,7 +45,7 @@ jobs:
           for shot in front walk hero face sit back neutral expr_happy expr_surprised expr_sad expr_laughing expr_sleepy expr_determined; do
             echo "=== still $shot ==="
             npx remotion still src/characters3d/index.tsx MomoStill \
-              "out/momo_cartoon_${shot}.png" --props="{\"shot\":\"$shot\"}" \
+              "out/momo_cartoon_v2_${shot}.png" --props="{\"shot\":\"$shot\"}" \
               --log=error
           done
           ls -lh out/
@@ -53,12 +53,12 @@ jobs:
       - name: Render movement test clip
         run: |
           npx remotion render src/characters3d/index.tsx MomoTest \
-            out/momo_cartoon_test.mp4 --codec=h264 --crf=16 \
+            out/momo_cartoon_v2_test.mp4 --codec=h264 --crf=16 \
             --concurrency=4 --log=verbose
           ls -lh out/
           ffprobe -v error -show_entries format=duration,size \
             -show_entries stream=width,height,r_frame_rate,nb_frames \
-            out/momo_cartoon_test.mp4
+            out/momo_cartoon_v2_test.mp4
 
       - name: Upload preview artifact
         if: always()

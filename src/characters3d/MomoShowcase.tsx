@@ -21,7 +21,7 @@ export const MOMO_SHOTS: Record<string, Shot> = {
   walk: {pose: {walkPhase: 0.9, walkAmp: 1, expressions: {happy: 0.6}}, cam: [0.3, 1.35, 4.6], look: [0, 1.05, 0]},
   hero: {pose: {armRaise: 1, expressions: {happy: 1}, bounce: 0.04, headPitch: 0.08}, cam: [3.2, 1.8, 3.2], look: [0, 1.15, 0]},
   face: {pose: {headYaw: 0.15, expressions: {happy: 1}}, cam: FACE_CAM, look: FACE_LOOK, fov: 38},
-  sit: {pose: {sit: 1, expressions: {happy: 0.9}}, cam: [3.1, 1.5, 2.9], look: [0, 0.95, 0]},
+  sit: {pose: {sit: 1, expressions: {happy: 0.9}}, cam: [3.4, 1.15, 2.3], look: [0.1, 0.85, 0]},
   back: {pose: {headYaw: -0.5, tailCurl: 0.8}, cam: [-3.6, 1.9, 2.7], look: [0, 1.1, 0]},
   neutral: {pose: {}, cam: [4.2, 1.5, 0], look: [0, 1.15, 0]},
   expr_happy: {pose: {expressions: {happy: 1}}, cam: FACE_CAM, look: FACE_LOOK, fov: 38},
@@ -105,12 +105,14 @@ export const MomoTest: React.FC = () => {
   const pose: MomoPose = {
     walkPhase, walkAmp,
     wave, wavePhase: t * Math.PI * 5,
-    armRaise: laughing * (0.7 + 0.3 * Math.sin((t - 4.5) * Math.PI * 4.4)),
-    earWiggle: laughing * Math.sin(t * Math.PI * 4.4) * 0.7,
-    headYaw: Math.sin(t * 0.8) * 0.13 * (1 - laughing) + wave * 0.1,
-    headTilt: laughing * Math.sin(t * Math.PI * 2.2) * 0.09,
+    armRaise: laughing * (0.75 + 0.25 * Math.sin((t - 4.5) * Math.PI * 4.4)),
+    earWiggle: laughing * Math.sin(t * Math.PI * 4.4) * 0.8,
+    headYaw: Math.sin(t * 1.1) * 0.22 * walkAmp
+      + Math.sin(t * 0.8) * 0.1 * (1 - laughing) * (1 - walkAmp) + wave * 0.1,
+    headTilt: laughing * Math.sin(t * Math.PI * 2.2) * 0.11,
     blink,
-    bounce: laughing * Math.abs(Math.sin((t - 4.5) * Math.PI * 2.2)) * 0.1,
+    shake: laughing > 0.05 ? (t - 4.5) * Math.PI * 4.4 : 0,
+    bounce: laughing * Math.pow(Math.abs(Math.sin((t - 4.5) * Math.PI * 2.2)), 1.4) * 0.17,
     expressions: {
       happy: Math.max(walkAmp * 0.55, wave),
       surprised,
