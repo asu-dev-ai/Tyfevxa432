@@ -43,11 +43,11 @@ export const PresenterDemo: React.FC<{words: Word[]; talking: boolean}> = ({word
         })}
       </div>
       {sent===5 && <div style={{position:'absolute',top:520,left:0,right:0,textAlign:'center',color:'#fff',fontWeight:900,fontSize:120}}>{counter} FPS</div>}
-      <div style={{position:'absolute',bottom:230,left:0,right:0,display:'flex',justifyContent:'center',transform:`translateY(${(1-enter)*300+bob}px)`}}>
-        <Img src={staticFile('presenter/cutout.png')} style={{height:1050,filter:'drop-shadow(0 30px 50px rgba(0,0,0,.5))'}}/>
+      <div style={{position:'absolute',bottom:180,left:0,right:0,display:'flex',justifyContent:'center',transform:`translateY(${(1-enter)*300+bob}px)`}}>
+        <Img src={staticFile('presenter/cutout.png')} style={{height:1250,filter:'drop-shadow(0 30px 50px rgba(0,0,0,.5))'}}/>
       </div>
       {talking && (
-        <div style={{position:'absolute',bottom:1010,left:330,width:420,height:420,borderRadius:210,overflow:'hidden',border:'8px solid #facc15',boxShadow:'0 20px 50px rgba(0,0,0,.5)'}}>
+        <div style={{position:'absolute',bottom:927,left:129,width:380,height:380,borderRadius:190,overflow:'hidden',border:'8px solid #facc15',boxShadow:'0 20px 50px rgba(0,0,0,.5)'}}>
           <OffthreadVideo src={staticFile('presenter/talking.mp4')} muted style={{width:'100%',height:'100%',objectFit:'cover'}}/>
         </div>
       )}
