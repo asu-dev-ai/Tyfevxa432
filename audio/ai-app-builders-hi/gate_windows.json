@@ -1,0 +1,62 @@
+[
+ {
+  "start": 1.2,
+  "end": 2.6,
+  "type": "count",
+  "label": "$0->$100M (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "start": 4.47,
+  "end": 5.87,
+  "type": "count",
+  "label": "$0->$500M (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "start": 19.19,
+  "end": 20.59,
+  "type": "count",
+  "label": "$0->$11M (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "start": 22.79,
+  "end": 24.19,
+  "type": "count",
+  "label": "$0->$2M revenue (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "start": 29.05,
+  "end": 30.45,
+  "type": "count",
+  "label": "$0->$2M domain (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "start": 31.45,
+  "end": 32.85,
+  "type": "count",
+  "label": "0->1.5M builders (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "start": 44.88,
+  "end": 46.28,
+  "type": "count",
+  "label": "$0->$15M (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "start": 47.48,
+  "end": 48.88,
+  "type": "count",
+  "label": "$0->$50M round (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "start": 50.96,
+  "end": 52.96,
+  "type": "chart",
+  "label": "revenue line down chart_down v1 ONCE"
+ },
+ {
+  "start": 68.6,
+  "end": 70.3,
+  "type": "count",
+  "label": "$600M->$0 crash (ONE continuous stretch, no tiling, no riser)"
+ }
+]
