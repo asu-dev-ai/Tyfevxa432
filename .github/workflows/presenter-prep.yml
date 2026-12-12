@@ -44,6 +44,7 @@ jobs:
           ls -lh wav2lip/checkpoints wav2lip/face_detection/detection/sfd
           cd wav2lip
           python inference.py --checkpoint_path checkpoints/wav2lip_gan.pth --face ../out/face.jpg --audio ../audio/presenter-demo/vo_full.wav --outfile ../out/talking.mp4 --pads 0 20 0 0 --resize_factor 1 --nosmooth
+          python inference.py --checkpoint_path checkpoints/wav2lip_gan.pth --face ../out/face.jpg --audio ../audio/presenter-demo-hi/vo_full.wav --outfile ../out/talking_hi.mp4 --pads 0 20 0 0 --resize_factor 1 --nosmooth
           ls -lh ../out/
       - name: Upload prep artifact
         if: always()

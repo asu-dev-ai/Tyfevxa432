@@ -17,7 +17,7 @@ const CARDS: Record<number,string[]> = {
   4:['EVERY WORD','ON SCREEN'],5:['CARDS','COUNTERS','FRAME BY FRAME'],6:['PRESENTER','SYSTEM'],7:['ONLY','THE DEMO'],
 };
 
-export const PresenterDemo: React.FC<{words: Word[]; talking: boolean}> = ({words, talking}) => {
+export const PresenterDemo: React.FC<{words: Word[]; talking: boolean; talkingSrc?: string}> = ({words, talking, talkingSrc}) => {
   const frame = useCurrentFrame(); const {fps} = useVideoConfig();
   const t = frame / fps;
   const cur = words.find(w => t >= w.start && t < w.end) || words[words.length-1];
@@ -48,13 +48,13 @@ export const PresenterDemo: React.FC<{words: Word[]; talking: boolean}> = ({word
       </div>
       {talking && (
         <div style={{position:'absolute',bottom:927,left:129,width:380,height:380,borderRadius:190,overflow:'hidden',border:'8px solid #facc15',boxShadow:'0 20px 50px rgba(0,0,0,.5)'}}>
-          <OffthreadVideo src={staticFile('presenter/talking.mp4')} muted style={{width:'100%',height:'100%',objectFit:'cover'}}/>
+          <OffthreadVideo src={staticFile(talkingSrc || 'presenter/talking_en.mp4')} muted style={{width:'100%',height:'100%',objectFit:'cover'}}/>
         </div>
       )}
       <div style={{position:'absolute',bottom:90,left:50,right:50,textAlign:'center'}}>
         {chunk.map(w=>(
           <span key={w.start} style={{display:'inline-block',margin:'0 8px',padding:'10px 18px',borderRadius:16,fontSize:64,fontWeight:900,
-            background:w===cur?'#ffffff':'rgba(0,0,0,.55)',color:KEY.has(w.w.toLowerCase())?'#b45309':(w===cur?'#111827':'#ffffff')}}>{w.w}</span>
+            background:w===cur?'#ffffff':'rgba(0,0,0,.55)',color:KEY.has(w.w.toLowerCase())?'#facc15':(w===cur?'#111827':'#ffffff')}}>{w.w}</span>
         ))}
       </div>
     </AbsoluteFill>
