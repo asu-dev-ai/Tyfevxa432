@@ -21,10 +21,10 @@ export const PresenterTest:React.FC<{talkingSrc:string;label:string;fullFrame?:b
   <div style={{position:'absolute',bottom:0,left:20,transform:`translateY(${(1-enter)*220}px)`}}>
    <Img src={staticFile('presenter/cutout.png')} style={{height:1280,filter:'drop-shadow(0 30px 50px rgba(0,0,0,.5))'}}/>
   </div>
-  <div style={{position:'absolute',left:150,top:700,width:360,height:420,overflow:'hidden',
+  <div style={{position:'absolute',left:105,top:620,width:450,height:520,overflow:'hidden',
     WebkitMaskImage:'radial-gradient(ellipse 60% 58% at 50% 46%, black 62%, transparent 84%)',
     maskImage:'radial-gradient(ellipse 60% 58% at 50% 46%, black 62%, transparent 84%)'}}>
-   <OffthreadVideo src={staticFile(talkingSrc)} muted style={fullFrame?{position:'absolute',width:980,left:-310,top:-250}:{width:'100%',height:'100%',objectFit:'cover'}}/>
+   <OffthreadVideo src={staticFile(talkingSrc)} muted style={fullFrame?{position:'absolute',width:1225,left:-385,top:-375}:{width:'100%',height:'100%',objectFit:'cover'}}/>
   </div>
   <div style={{position:'absolute',top:430,right:44,background:'#facc15',color:'#111827',fontWeight:900,fontSize:34,padding:'12px 22px',borderRadius:16,transform:'rotate(2deg)'}}>{label}</div>
   <div style={{position:'absolute',bottom:76,left:40,right:40,textAlign:'center'}}>
