@@ -18,12 +18,6 @@
   "label": "0->80.3% (ONE continuous stretch, no tiling, no riser)"
  },
  {
-  "start": 20.52,
-  "end": 21.92,
-  "type": "chart",
-  "label": "coding line up chart_up v1 ONCE"
- },
- {
   "start": 23.14,
   "end": 24.54,
   "type": "count",
@@ -34,12 +28,6 @@
   "end": 48.34,
   "type": "count",
   "label": "19->0 days (ONE continuous stretch, no tiling, no riser)"
- },
- {
-  "start": 47.54,
-  "end": 48.94,
-  "type": "chart",
-  "label": "access down chart_down v1 ONCE"
  },
  {
   "start": 56.64,
