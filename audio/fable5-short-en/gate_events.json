@@ -10,19 +10,9 @@
   "label": "fable card"
  },
  {
-  "time": 2.6,
-  "type": "counter_3days",
-  "label": "0->3 days (ONE continuous stretch, no tiling, no riser)"
- },
- {
   "time": 3.4,
   "type": "stamp_banned",
   "label": "banned stamp"
- },
- {
-  "time": 5.09,
-  "type": "counter_19later",
-  "label": "0->19 days later (ONE continuous stretch, no tiling, no riser)"
  },
  {
   "time": 5.99,
@@ -75,11 +65,6 @@
   "label": "scene in"
  },
  {
-  "time": 17.96,
-  "type": "counter_803",
-  "label": "0->80.3% (ONE continuous stretch, no tiling, no riser)"
- },
- {
   "time": 18.96,
   "type": "chip_bench",
   "label": "benchmark chip"
@@ -103,11 +88,6 @@
   "time": 22.29,
   "type": "chip_50",
   "label": "$50 chip"
- },
- {
-  "time": 22.49,
-  "type": "counter_50",
-  "label": "$0->$50 (ONE continuous stretch, no tiling, no riser)"
  },
  {
   "time": 23.69,
@@ -225,11 +205,6 @@
   "label": "scene in"
  },
  {
-  "time": 46.3,
-  "type": "counter_19gone",
-  "label": "19->0 days (ONE continuous stretch, no tiling, no riser)"
- },
- {
   "time": 46.9,
   "type": "panel_pop",
   "label": "chart panel"
@@ -270,11 +245,6 @@
   "label": "shield card"
  },
  {
-  "time": 55.84,
-  "type": "counter_99",
-  "label": "0->99% (ONE continuous stretch, no tiling, no riser)"
- },
- {
   "time": 56.84,
   "type": "chip_blocked",
   "label": "blocked chip"
@@ -303,11 +273,6 @@
   "time": 65.19,
   "type": "card_slide2",
   "label": "5.2 card"
- },
- {
-  "time": 69.2,
-  "type": "counter_20cheap",
-  "label": "0->20% cheaper (ONE continuous stretch, no tiling, no riser)"
  },
  {
   "time": 70.2,

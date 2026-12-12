@@ -196,7 +196,7 @@
    "t": 23.14,
    "event": "counter_50",
    "file": "../../public/sfx_raw/count_up.wav",
-   "gain": 0.95,
+   "gain": 0.65,
    "scene": "S3",
    "note": "$0->$50 (ONE continuous stretch, no tiling, no riser)",
    "duck": true,
