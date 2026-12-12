@@ -92,29 +92,29 @@
   },
   {
    "t": 9.55,
-   "event": "tok1",
-   "file": "../../public/sfx/earshot/click__thock.wav",
-   "gain": 0.45,
+   "event": "hus1",
+   "file": "../../public/sfx/earshot/whoosh_fast__sleeve.wav",
+   "gain": 0.5,
    "scene": "S4",
-   "note": "tok1",
+   "note": "hus1",
    "duck": true
   },
   {
    "t": 9.7,
-   "event": "tok2",
-   "file": "../../public/sfx/earshot/click__thock.wav",
-   "gain": 0.45,
+   "event": "hus2",
+   "file": "../../public/sfx/earshot/whoosh_fast__crisp.wav",
+   "gain": 0.5,
    "scene": "S4",
-   "note": "tok2",
+   "note": "hus2",
    "duck": true
   },
   {
    "t": 9.85,
-   "event": "tok3",
-   "file": "../../public/sfx/earshot/click__thock.wav",
+   "event": "hus3",
+   "file": "../../public/sfx/earshot/whoosh_fast__whip.wav",
    "gain": 0.5,
    "scene": "S4",
-   "note": "tok3",
+   "note": "hus3",
    "duck": true
   }
  ]

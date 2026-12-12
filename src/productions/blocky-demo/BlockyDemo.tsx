@@ -83,7 +83,7 @@ export const BlockyDemo: React.FC = () => {
       <Sequence from={181} durationInFrames={68}><SceneImg src="blocky-demo/scene2.webp" dur={1.14} zoomTo={1.3} shakeAt={0.08} /><PopText text="EXCEPT MINE!" at={0.12} size={128} color="#FF3B30" rotate={-5} /><Arrow at={0.45} /></Sequence>
       <Sequence from={249} durationInFrames={200}><SceneImg src="blocky-demo/scene3.webp" dur={3.34} zoomTo={1.22} panX={-36} /><PopText text="the old" at={1.5} size={92} color="#FFFFFF" /><PopText text="BLUE DOOR" at={2.15} size={126} top={345} color="#38B6FF" rotate={2} /></Sequence>
       <Sequence from={449} durationInFrames={151}><SceneImg src="blocky-demo/scene4.webp" dur={2.52} zoomTo={1.2} shakeAt={1.15} /><PopText text="it WAVED" at={1.2} size={132} color="#FFE600" rotate={-4} /><PopText text="at me..." at={1.75} size={96} top={380} color="#FFFFFF" rotate={2} />
-        {t >= 9.55 ? <div style={{position: 'absolute', bottom: 430, left: 0, right: 0, textAlign: 'center', zIndex: 36, fontFamily: FF, fontWeight: 900, fontSize: 64, letterSpacing: 14, color: '#FFFFFF', textShadow: '0 5px 0 rgba(0,0,0,0.9)'}}>TOK&nbsp;&nbsp;TOK&nbsp;&nbsp;TOK</div> : null}
+        {t >= 9.55 ? <div style={{position: 'absolute', bottom: 430, left: 0, right: 0, textAlign: 'center', zIndex: 36, fontFamily: FF, fontWeight: 900, fontSize: 64, letterSpacing: 14, color: '#FFFFFF', textShadow: '0 5px 0 rgba(0,0,0,0.9)'}}>HUS&nbsp;&nbsp;HUS&nbsp;&nbsp;HUS</div> : null}
       </Sequence>
       <Captions />
     </AbsoluteFill>

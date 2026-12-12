@@ -51,17 +51,17 @@
  },
  {
   "time": 9.55,
-  "type": "tok1",
-  "label": "tok1"
+  "type": "hus1",
+  "label": "hus1"
  },
  {
   "time": 9.7,
-  "type": "tok2",
-  "label": "tok2"
+  "type": "hus2",
+  "label": "hus2"
  },
  {
   "time": 9.85,
-  "type": "tok3",
-  "label": "tok3"
+  "type": "hus3",
+  "label": "hus3"
  }
 ]
