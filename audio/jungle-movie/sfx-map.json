@@ -910,6 +910,15 @@
    "duck": true
   },
   {
+   "t": 248.8,
+   "event": "fountain_stream",
+   "file": "sfx/stream.wav",
+   "gain": 0.62,
+   "scene": "S10",
+   "note": "continuous fountain spray bed (not gated)",
+   "duck": true
+  },
+  {
    "t": 249.0,
    "event": "fountain_spray",
    "file": "sfx/splash.wav",
