@@ -1,0 +1,242 @@
+[
+ {
+  "t": 0.25,
+  "type": "scene1_in",
+  "label": "scene1_in"
+ },
+ {
+  "t": 0.8,
+  "type": "pop",
+  "label": "pop"
+ },
+ {
+  "t": 2.1,
+  "type": "pop",
+  "label": "pop"
+ },
+ {
+  "t": 3.5,
+  "type": "pop",
+  "label": "pop"
+ },
+ {
+  "t": 4.15,
+  "type": "hus",
+  "label": "hus"
+ },
+ {
+  "t": 4.57,
+  "type": "hus",
+  "label": "hus"
+ },
+ {
+  "t": 4.99,
+  "type": "hus",
+  "label": "hus"
+ },
+ {
+  "t": 6.25,
+  "type": "scene2_in",
+  "label": "scene2_in"
+ },
+ {
+  "t": 8.46,
+  "type": "pop_door",
+  "label": "pop_door"
+ },
+ {
+  "t": 10.25,
+  "type": "pop_years",
+  "label": "pop_years"
+ },
+ {
+  "t": 12.48,
+  "type": "scene3_in",
+  "label": "scene3_in"
+ },
+ {
+  "t": 13.48,
+  "type": "steps",
+  "label": "steps"
+ },
+ {
+  "t": 15.48,
+  "type": "steps2",
+  "label": "steps2"
+ },
+ {
+  "t": 16.88,
+  "type": "hus",
+  "label": "hus"
+ },
+ {
+  "t": 17.3,
+  "type": "hus",
+  "label": "hus"
+ },
+ {
+  "t": 17.72,
+  "type": "hus",
+  "label": "hus"
+ },
+ {
+  "t": 19.1,
+  "type": "scene4_in",
+  "label": "scene4_in"
+ },
+ {
+  "t": 19.9,
+  "type": "car_stop",
+  "label": "car_stop"
+ },
+ {
+  "t": 21.1,
+  "type": "pop_car",
+  "label": "pop_car"
+ },
+ {
+  "t": 25.14,
+  "type": "scene5_in",
+  "label": "scene5_in"
+ },
+ {
+  "t": 26.74,
+  "type": "jump",
+  "label": "jump"
+ },
+ {
+  "t": 27.94,
+  "type": "land",
+  "label": "land"
+ },
+ {
+  "t": 30.43,
+  "type": "scene6_in",
+  "label": "scene6_in"
+ },
+ {
+  "t": 32.83,
+  "type": "knock0",
+  "label": "knock0"
+ },
+ {
+  "t": 33.38,
+  "type": "knock1",
+  "label": "knock1"
+ },
+ {
+  "t": 33.93,
+  "type": "knock2",
+  "label": "knock2"
+ },
+ {
+  "t": 35.03,
+  "type": "hus",
+  "label": "hus"
+ },
+ {
+  "t": 35.45,
+  "type": "hus",
+  "label": "hus"
+ },
+ {
+  "t": 35.87,
+  "type": "hus",
+  "label": "hus"
+ },
+ {
+  "t": 37.25,
+  "type": "scene7_in",
+  "label": "scene7_in"
+ },
+ {
+  "t": 37.85,
+  "type": "door_creak",
+  "label": "door_creak"
+ },
+ {
+  "t": 40.25,
+  "type": "pop_mini",
+  "label": "pop_mini"
+ },
+ {
+  "t": 43.73,
+  "type": "scene8_in",
+  "label": "scene8_in"
+ },
+ {
+  "t": 44.23,
+  "type": "whisper",
+  "label": "whisper"
+ },
+ {
+  "t": 46.13,
+  "type": "pop_tonight",
+  "label": "pop_tonight"
+ },
+ {
+  "t": 49.58,
+  "type": "scene9_in",
+  "label": "scene9_in"
+ },
+ {
+  "t": 50.58,
+  "type": "grab",
+  "label": "grab"
+ },
+ {
+  "t": 51.38,
+  "type": "flicker0",
+  "label": "flicker0"
+ },
+ {
+  "t": 51.78,
+  "type": "flicker1",
+  "label": "flicker1"
+ },
+ {
+  "t": 52.18,
+  "type": "flicker2",
+  "label": "flicker2"
+ },
+ {
+  "t": 52.58,
+  "type": "flicker3",
+  "label": "flicker3"
+ },
+ {
+  "t": 52.78,
+  "type": "pop_north",
+  "label": "pop_north"
+ },
+ {
+  "t": 55.52,
+  "type": "scene10_in",
+  "label": "scene10_in"
+ },
+ {
+  "t": 58.92,
+  "type": "pop_wave",
+  "label": "pop_wave"
+ },
+ {
+  "t": 60.12,
+  "type": "hus",
+  "label": "hus"
+ },
+ {
+  "t": 60.54,
+  "type": "hus",
+  "label": "hus"
+ },
+ {
+  "t": 60.96,
+  "type": "hus",
+  "label": "hus"
+ },
+ {
+  "t": 62.32,
+  "type": "subscribe",
+  "label": "subscribe"
+ }
+]
