@@ -170,3 +170,16 @@ Skill: `~/workspace/custom-skills/youtube-channel-ops/SKILL.md` (voice profile
   (3 Shorts cut from the anchor + schedule already fixed by rule 21).
 - Full kept/excluded list + verification: `custom-skills/youtube-channel-ops/README.md`.
 - Rule pointer: `GLOBAL_RULES.md` section 23.
+
+## Jungle 3D movie rigs (2026-12-11)
+- `src/productions/jungle-movie/engine.ts` — deterministic low-poly 3D polygon engine (painter's algorithm, flat shading, articulated pivots; no three.js/WebGL, renders identically on GitHub).
+- `src/productions/jungle-movie/characters.ts` — Milo elephant / Momo monkey / Kiki macaw / Tula turtle rigs (walk cycles, ears, trunk, tail, wings, blink, mouth). Reuse for future jungle stories; keep colors/markings.
+- `src/productions/jungle-movie/environment.ts` — jungle sets (river, forest, dam, gorge helpers, splash/spray particles).
+- Jungle SFX synth set: `audio/jungle-movie/sfx/` (birds, stream, leaves, splash, trumpet, chatter, squawk, thud, crack, rush, dig, snap).
+
+## Code-built 3D character models (2026-12-12, replaces low-poly jungle rigs)
+- User rule: characters are REAL 3D MODELS built from code, never from images; finalized one by one with user approval, then LOCKED forever — same model unchanged in every video. Backgrounds decided before each video.
+- Tech: three.js via `@remotion/three` 4.0.548 + `three` 0.187.0 (smooth-shaded, MeshStandardMaterial, soft shadows). Old flat-shaded engine (`src/productions/jungle-movie/`) REJECTED by user — do not reuse its look.
+- `src/characters3d/Milo.tsx` — Milo baby-elephant model + rig (walk/ears/trunk/head/blink/sit/tail pose API). AWAITING user approval; lock on approval.
+- `src/characters3d/MiloShowcase.tsx` + `index.tsx` — approval stills/test entry (preview only).
+- Full system doc: `~/workspace/jungle_movie/characters/CHARACTER_SYSTEM.md`.
