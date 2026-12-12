@@ -1,11 +1,10 @@
-// Approval showcase for REALISTIC Momo (capuchin GLB): stills + 6s test.
-// Limb articulation is the top check (user: cute Momo's legs/arms looked
-// broken) — walk/run clips must show natural elbow/knee bends.
+// Approval showcase for CARTOON Momo (code-built, no attribution):
+// stills + 6s test. Character fills the frame; limb bends are THE check.
 import React from 'react';
-import {AbsoluteFill, useCurrentFrame, useVideoConfig, delayRender, continueRender, cancelRender} from 'remotion';
+import {AbsoluteFill, useCurrentFrame, useVideoConfig} from 'remotion';
 import {ThreeCanvas} from '@remotion/three';
 import {useFrame, useThree} from '@react-three/fiber';
-import {Momo, MomoClip, loadMomo, LoadedMomo} from './Momo';
+import {Momo, MomoPose, momoWalkSpeed} from './Momo';
 
 const CameraRig: React.FC<{pos: [number, number, number]; look: [number, number, number]}> = ({pos, look}) => {
   const camera = useThree((s) => s.camera);
@@ -13,15 +12,24 @@ const CameraRig: React.FC<{pos: [number, number, number]; look: [number, number,
   return null;
 };
 
-interface Shot {clip: MomoClip; time: number; cam: [number, number, number]; look: [number, number, number]; fov?: number}
+type Shot = {pose: MomoPose; cam: [number, number, number]; look: [number, number, number]; fov?: number};
+const FACE_CAM: [number, number, number] = [2.6, 1.95, 1.15];
+const FACE_LOOK: [number, number, number] = [0.25, 1.68, 0];
 
 export const MOMO_SHOTS: Record<string, Shot> = {
-  front: {clip: 'Idle', time: 0.4, cam: [2.9, 0.95, 0], look: [0, 0.65, 0]},
-  walk: {clip: 'Walk', time: 0.35, cam: [0.2, 0.9, 3.2], look: [0, 0.6, 0]},
-  hero: {clip: 'Walk', time: 0.7, cam: [2.3, 1.25, 2.3], look: [0, 0.65, 0]},
-  face: {clip: 'Idle', time: 0.4, cam: [1.9, 0.95, 0.85], look: [0.55, 0.75, 0], fov: 36},
-  sit: {clip: 'Idle', time: 1.2, cam: [2.2, 1.1, 2.0], look: [0, 0.6, 0]},
-  back: {clip: 'Walk', time: 0.2, cam: [-2.5, 1.35, 1.9], look: [0, 0.65, 0]},
+  front: {pose: {expressions: {happy: 0.9}, wave: 1, wavePhase: 0.6}, cam: [4.2, 1.5, 0], look: [0, 1.15, 0]},
+  walk: {pose: {walkPhase: 0.9, walkAmp: 1, expressions: {happy: 0.6}}, cam: [0.3, 1.35, 4.6], look: [0, 1.05, 0]},
+  hero: {pose: {armRaise: 1, expressions: {happy: 1}, bounce: 0.04, headPitch: 0.08}, cam: [3.2, 1.8, 3.2], look: [0, 1.15, 0]},
+  face: {pose: {headYaw: 0.15, expressions: {happy: 1}}, cam: FACE_CAM, look: FACE_LOOK, fov: 38},
+  sit: {pose: {sit: 1, expressions: {happy: 0.9}}, cam: [3.1, 1.5, 2.9], look: [0, 0.95, 0]},
+  back: {pose: {headYaw: -0.5, tailCurl: 0.8}, cam: [-3.6, 1.9, 2.7], look: [0, 1.1, 0]},
+  neutral: {pose: {}, cam: [4.2, 1.5, 0], look: [0, 1.15, 0]},
+  expr_happy: {pose: {expressions: {happy: 1}}, cam: FACE_CAM, look: FACE_LOOK, fov: 38},
+  expr_surprised: {pose: {expressions: {surprised: 1}, armRaise: 0.35}, cam: FACE_CAM, look: FACE_LOOK, fov: 38},
+  expr_sad: {pose: {expressions: {sad: 1}}, cam: FACE_CAM, look: FACE_LOOK, fov: 38},
+  expr_laughing: {pose: {expressions: {laughing: 1}, bounce: 0.05}, cam: FACE_CAM, look: FACE_LOOK, fov: 38},
+  expr_sleepy: {pose: {expressions: {sleepy: 1}, headTilt: 0.12}, cam: FACE_CAM, look: FACE_LOOK, fov: 38},
+  expr_determined: {pose: {expressions: {determined: 1}}, cam: FACE_CAM, look: FACE_LOOK, fov: 38},
 };
 
 const Stage: React.FC<{children: React.ReactNode; stripes?: boolean}> = ({children, stripes}) => (
@@ -50,23 +58,7 @@ const Stage: React.FC<{children: React.ReactNode; stripes?: boolean}> = ({childr
   </>
 );
 
-const useLoadedMomo = (): LoadedMomo | null => {
-  const [loaded, setLoaded] = React.useState<LoadedMomo | null>(null);
-  const [handle] = React.useState(() => delayRender('Loading Momo GLB (DOM)'));
-  React.useEffect(() => {
-    loadMomo().then((l) => { setLoaded(l); }).catch((e) => cancelRender(e));
-  }, []);
-  React.useEffect(() => {
-    if (!loaded) return;
-    const id = requestAnimationFrame(() =>
-      requestAnimationFrame(() => continueRender(handle)));
-    return () => cancelAnimationFrame(id);
-  }, [loaded, handle]);
-  return loaded;
-};
-
 export const MomoStill: React.FC<{shot?: string}> = ({shot = 'hero'}) => {
-  const loaded = useLoadedMomo();
   const {width, height} = useVideoConfig();
   const s = MOMO_SHOTS[shot] ?? MOMO_SHOTS.hero;
   return (
@@ -74,31 +66,67 @@ export const MomoStill: React.FC<{shot?: string}> = ({shot = 'hero'}) => {
       <ThreeCanvas width={width} height={height} shadows
         camera={{position: s.cam, fov: s.fov ?? 40, near: 0.1, far: 100}} gl={{antialias: true}}>
         <CameraRig pos={s.cam} look={s.look} />
-        <Stage><Momo clip={s.clip} time={s.time} loaded={loaded} /></Stage>
+        <Stage><Momo pose={s.pose} /></Stage>
       </ThreeCanvas>
     </AbsoluteFill>
   );
 };
 
-// 6s: Walk across stripes (limb bends + ground contact), Idle, then Run.
+// 6s: walk toward camera over stripes (no sliding), wave happy,
+// surprised, laughing bounce + cheer.
+const ramp = (t: number, a: number, b: number) => Math.max(0, Math.min(1, (t - a) / (b - a)));
+const smooth = (x: number) => x * x * (3 - 2 * x);
+
 export const MomoTest: React.FC = () => {
-  const loaded = useLoadedMomo();
   const frame = useCurrentFrame();
   const {width, height, fps} = useVideoConfig();
   const t = frame / fps;
-  let clip: MomoClip = 'Walk';
-  let clipTime = t;
-  let x = -2.2 + t * 0.85;
-  if (t >= 3 && t < 4.2) { clip = 'Idle'; clipTime = t - 3; x = 0.35; }
-  if (t >= 4.2) { clip = 'Run'; clipTime = t - 4.2; x = 0.35 + (t - 4.2) * 1.5; }
-  const cam: [number, number, number] = [x + 1.9, 1.15, 2.7];
+  const freq = 1.05;
+  const walkEnd = 2.4;
+  const ampAt = (s: number) =>
+    s < walkEnd ? smooth(ramp(s, 0, 0.5)) : 1 - smooth(ramp(s, walkEnd, walkEnd + 0.45));
+  const walkAmp = ampAt(t);
+  const integrate = (fn: (a: number) => number) => {
+    const steps = 240;
+    let v = 0;
+    for (let i = 0; i < steps; i++) v += (fn(ampAt((t * i) / steps)) * t) / steps;
+    return v;
+  };
+  const walkPhase = integrate((a) => a * freq * 2 * Math.PI);
+  const travel = integrate((a) => momoWalkSpeed(freq, a));
+  const momoX = -1.7 + travel;
+
+  const wave = smooth(ramp(t, 2.5, 2.9)) * (1 - smooth(ramp(t, 3.4, 3.7)));
+  const surprised = smooth(ramp(t, 3.55, 3.85)) * (1 - smooth(ramp(t, 4.35, 4.65)));
+  const laughing = smooth(ramp(t, 4.5, 4.9));
+  const blinkPulse = (c: number) => Math.max(0, 1 - Math.abs(t - c) / 0.09);
+  const blink = Math.max(blinkPulse(1.3), blinkPulse(2.35), blinkPulse(5.75));
+
+  const pose: MomoPose = {
+    walkPhase, walkAmp,
+    wave, wavePhase: t * Math.PI * 5,
+    armRaise: laughing * (0.7 + 0.3 * Math.sin((t - 4.5) * Math.PI * 4.4)),
+    earWiggle: laughing * Math.sin(t * Math.PI * 4.4) * 0.7,
+    headYaw: Math.sin(t * 0.8) * 0.13 * (1 - laughing) + wave * 0.1,
+    headTilt: laughing * Math.sin(t * Math.PI * 2.2) * 0.09,
+    blink,
+    bounce: laughing * Math.abs(Math.sin((t - 4.5) * Math.PI * 2.2)) * 0.1,
+    expressions: {
+      happy: Math.max(walkAmp * 0.55, wave),
+      surprised,
+      laughing,
+    },
+  };
+  const cam: [number, number, number] = [momoX + 3.9, 1.65, 2.35 - ramp(t, 2.4, 3.2) * 0.5];
   return (
     <AbsoluteFill>
       <ThreeCanvas width={width} height={height} shadows
         camera={{position: cam, fov: 40, near: 0.1, far: 100}} gl={{antialias: true}}>
-        <CameraRig pos={cam} look={[x, 0.6, 0]} />
+        <CameraRig pos={cam} look={[momoX + 0.05, 1.12, 0]} />
         <Stage stripes>
-          <Momo clip={clip} time={clipTime} position={[x, 0, 0]} loaded={loaded} />
+          <group position={[momoX, 0, 0]}>
+            <Momo pose={pose} />
+          </group>
         </Stage>
       </ThreeCanvas>
     </AbsoluteFill>
