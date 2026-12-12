@@ -1,0 +1,47 @@
+name: lipsync-musetalk
+on:
+  workflow_dispatch:
+jobs:
+  musetalk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+      - name: MuseTalk CPU test
+        run: |
+          set -x
+          mkdir -p out
+          exec > >(tee out/musetalk.log) 2>&1
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          git clone --depth 1 https://github.com/TMElyralab/MuseTalk.git musetalk
+          cd musetalk
+          pip install --quiet torch==2.1.0+cpu torchvision==0.16.0+cpu torchaudio==2.1.0+cpu --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet -r requirements.txt || true
+          pip install --quiet "mmengine" "mmpose>=1.1.0" "mmdet>=3.1.0" chumpy || true
+          bash download_weights.sh || true
+          find models -type f | head -30; du -sh models 2>/dev/null || true
+          mkdir -p ../out/muse
+          cat > configs/inference/test.yaml <<'YAML'
+          task_0:
+            video_path: "../public/presenter/photo.jpg"
+            audio_path: "../audio/presenter-test/vo12.wav"
+            bbox_shift: 0
+          YAML
+          timeout 3600 python -m scripts.inference --inference_config configs/inference/test.yaml --result_dir ../out/muse --unet_model_path models/musetalkV15/unet.pth --unet_config models/musetalkV15/musetalk.json --version v15 --ffmpeg_path $(dirname $(which ffmpeg)) || timeout 3600 python -m scripts.inference --inference_config configs/inference/test.yaml --result_dir ../out/muse --unet_model_path models/musetalk/pytorch_model.bin --unet_config models/musetalk/musetalk.json --version v1 --ffmpeg_path $(dirname $(which ffmpeg))
+          find ../out -type f -ls
+          MP4=$(find ../out/muse -name '*.mp4' | head -1)
+          test -n "$MP4"
+          cp "$MP4" ../out/test_musetalk.mp4
+          ffmpeg -y -v error -ss 3 -i ../out/test_musetalk.mp4 -frames:v 1 ../out/still_musetalk.png
+          ffprobe -v error -show_entries format=duration -of csv=p=0 ../out/test_musetalk.mp4
+      - name: Upload artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lipsync-musetalk
+          path: out/
+          retention-days: 7
+          if-no-files-found: error
