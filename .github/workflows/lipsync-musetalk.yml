@@ -20,6 +20,7 @@ jobs:
           cd musetalk
           pip install --quiet torch==2.1.0+cpu torchvision==0.16.0+cpu torchaudio==2.1.0+cpu --index-url https://download.pytorch.org/whl/cpu
           pip install --quiet -r requirements.txt || true
+          pip install --quiet "huggingface_hub[cli]==0.26.2" "transformers==4.39.2" "diffusers==0.30.2" accelerate
           pip install --quiet "mmengine" "mmpose>=1.1.0" "mmdet>=3.1.0" chumpy || true
           bash download_weights.sh || true
           find models -type f | head -30; du -sh models 2>/dev/null || true
