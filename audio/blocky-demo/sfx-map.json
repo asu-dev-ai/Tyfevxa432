@@ -1,0 +1,121 @@
+{
+ "events": [
+  {
+   "t": 0.0,
+   "event": "scene_in",
+   "file": "../../public/sfx_raw/whoosh_big.wav",
+   "gain": 0.22,
+   "scene": "S1",
+   "note": "scene_in",
+   "duck": true
+  },
+  {
+   "t": 0.7,
+   "event": "pop_every",
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.3,
+   "scene": "S1",
+   "note": "pop_every",
+   "duck": true
+  },
+  {
+   "t": 1.9,
+   "event": "pop_north",
+   "file": "../../public/sfx/earshot/pro_pop__boop.wav",
+   "gain": 0.3,
+   "scene": "S1",
+   "note": "pop_north",
+   "duck": true
+  },
+  {
+   "t": 2.95,
+   "event": "cut_except",
+   "file": "../../public/sfx_raw/impact_slam.wav",
+   "gain": 0.3,
+   "scene": "S2",
+   "note": "cut_except",
+   "duck": true
+  },
+  {
+   "t": 3.5,
+   "event": "arrow_swipe",
+   "file": "../../public/sfx_raw/sweep_down.wav",
+   "gain": 0.28,
+   "scene": "S2",
+   "note": "arrow_swipe",
+   "duck": true
+  },
+  {
+   "t": 4.15,
+   "event": "scene3_in",
+   "file": "../../public/sfx_raw/whoosh.wav",
+   "gain": 0.24,
+   "scene": "S3",
+   "note": "scene3_in",
+   "duck": true
+  },
+  {
+   "t": 5.65,
+   "event": "pop_old",
+   "file": "../../public/sfx/earshot/pro_pop__tink.wav",
+   "gain": 0.28,
+   "scene": "S3",
+   "note": "pop_old",
+   "duck": true
+  },
+  {
+   "t": 6.3,
+   "event": "stamp_door",
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.32,
+   "scene": "S3",
+   "note": "stamp_door",
+   "duck": true
+  },
+  {
+   "t": 7.48,
+   "event": "scene4_in",
+   "file": "../../public/sfx_raw/whoosh_up.wav",
+   "gain": 0.24,
+   "scene": "S4",
+   "note": "scene4_in",
+   "duck": true
+  },
+  {
+   "t": 8.68,
+   "event": "alert_wave",
+   "file": "../../public/sfx_raw/notification.wav",
+   "gain": 0.3,
+   "scene": "S4",
+   "note": "alert_wave",
+   "duck": true
+  },
+  {
+   "t": 9.55,
+   "event": "tok1",
+   "file": "../../public/sfx/earshot/click__thock.wav",
+   "gain": 0.45,
+   "scene": "S4",
+   "note": "tok1",
+   "duck": true
+  },
+  {
+   "t": 9.7,
+   "event": "tok2",
+   "file": "../../public/sfx/earshot/click__thock.wav",
+   "gain": 0.45,
+   "scene": "S4",
+   "note": "tok2",
+   "duck": true
+  },
+  {
+   "t": 9.85,
+   "event": "tok3",
+   "file": "../../public/sfx/earshot/click__thock.wav",
+   "gain": 0.5,
+   "scene": "S4",
+   "note": "tok3",
+   "duck": true
+  }
+ ]
+}
