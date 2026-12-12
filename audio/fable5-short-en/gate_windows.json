@@ -2,46 +2,55 @@
  {
   "start": 2.6,
   "end": 4.0,
-  "label": "counter_3days"
+  "type": "count",
+  "label": "0->3 days (ONE continuous stretch, no tiling, no riser)"
  },
  {
   "start": 5.09,
   "end": 6.49,
-  "label": "counter_19later"
+  "type": "count",
+  "label": "0->19 days later (ONE continuous stretch, no tiling, no riser)"
  },
  {
   "start": 17.96,
   "end": 19.36,
-  "label": "counter_803"
+  "type": "count",
+  "label": "0->80.3% (ONE continuous stretch, no tiling, no riser)"
  },
  {
   "start": 19.56,
   "end": 20.96,
-  "label": "chart_up"
+  "type": "chart",
+  "label": "coding line up chart_up v1 ONCE"
  },
  {
   "start": 22.49,
   "end": 23.89,
-  "label": "counter_50"
+  "type": "count",
+  "label": "$0->$50 (ONE continuous stretch, no tiling, no riser)"
  },
  {
   "start": 46.3,
   "end": 48.0,
-  "label": "counter_19gone"
+  "type": "count",
+  "label": "19->0 days (ONE continuous stretch, no tiling, no riser)"
  },
  {
   "start": 47.2,
   "end": 48.6,
-  "label": "chart_down"
+  "type": "chart",
+  "label": "access down chart_down v1 ONCE"
  },
  {
   "start": 55.84,
   "end": 57.24,
-  "label": "counter_99"
+  "type": "count",
+  "label": "0->99% (ONE continuous stretch, no tiling, no riser)"
  },
  {
   "start": 69.2,
   "end": 70.6,
-  "label": "counter_20cheap"
+  "type": "count",
+  "label": "0->20% cheaper (ONE continuous stretch, no tiling, no riser)"
  }
 ]

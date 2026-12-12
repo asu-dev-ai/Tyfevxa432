@@ -1,357 +1,357 @@
 [
  {
-  "t": 0.0,
-  "event": "scene_in",
-  "scene": "S1"
+  "time": 0.0,
+  "type": "scene_in",
+  "label": "scene in"
  },
  {
-  "t": 0.15,
-  "event": "card_slide",
-  "scene": "S1"
+  "time": 0.15,
+  "type": "card_slide",
+  "label": "fable card"
  },
  {
-  "t": 2.6,
-  "event": "counter_3days",
-  "scene": "S1"
+  "time": 2.6,
+  "type": "counter_3days",
+  "label": "0->3 days (ONE continuous stretch, no tiling, no riser)"
  },
  {
-  "t": 3.4,
-  "event": "stamp_banned",
-  "scene": "S1"
+  "time": 3.4,
+  "type": "stamp_banned",
+  "label": "banned stamp"
  },
  {
-  "t": 5.98,
-  "event": "counter_19later",
-  "scene": "S1"
+  "time": 5.98,
+  "type": "counter_19later",
+  "label": "0->19 days later (ONE continuous stretch, no tiling, no riser)"
  },
  {
-  "t": 6.88,
-  "event": "chip_back",
-  "scene": "S1"
+  "time": 6.88,
+  "type": "chip_back",
+  "label": "came back chip"
  },
  {
-  "t": 7.94,
-  "event": "scene_in",
-  "scene": "S2"
+  "time": 7.94,
+  "type": "scene_in",
+  "label": "scene in"
  },
  {
-  "t": 8.14,
-  "event": "card_slide",
-  "scene": "S2"
+  "time": 8.14,
+  "type": "card_slide",
+  "label": "fable card"
  },
  {
-  "t": 8.44,
-  "event": "card_slide2",
-  "scene": "S2"
+  "time": 8.44,
+  "type": "card_slide2",
+  "label": "mythos card"
  },
  {
-  "t": 10.14,
-  "event": "kinetic",
-  "scene": "S2"
+  "time": 10.14,
+  "type": "kinetic",
+  "label": "most powerful"
  },
  {
-  "t": 11.34,
-  "event": "chip_anthropic",
-  "scene": "S2"
+  "time": 11.34,
+  "type": "chip_anthropic",
+  "label": "anthropic chip"
  },
  {
-  "t": 13.66,
-  "event": "chip_doors",
-  "scene": "S2"
+  "time": 13.66,
+  "type": "chip_doors",
+  "label": "two doors chip"
  },
  {
-  "t": 14.56,
-  "event": "stamp_trusted",
-  "scene": "S2"
+  "time": 14.56,
+  "type": "stamp_trusted",
+  "label": "trusted stamp"
  },
  {
-  "t": 15.56,
-  "event": "chip_glasswing",
-  "scene": "S2"
+  "time": 15.56,
+  "type": "chip_glasswing",
+  "label": "glasswing chip"
  },
  {
-  "t": 17.52,
-  "event": "scene_in",
-  "scene": "S3"
+  "time": 17.52,
+  "type": "scene_in",
+  "label": "scene in"
  },
  {
-  "t": 18.92,
-  "event": "counter_803",
-  "scene": "S3"
+  "time": 18.92,
+  "type": "counter_803",
+  "label": "0->80.3% (ONE continuous stretch, no tiling, no riser)"
  },
  {
-  "t": 19.92,
-  "event": "chip_bench",
-  "scene": "S3"
+  "time": 19.92,
+  "type": "chip_bench",
+  "label": "benchmark chip"
  },
  {
-  "t": 20.32,
-  "event": "panel_pop",
-  "scene": "S3"
+  "time": 20.32,
+  "type": "panel_pop",
+  "label": "chart panel"
  },
  {
-  "t": 20.52,
-  "event": "chart_up",
-  "scene": "S3"
+  "time": 20.52,
+  "type": "chart_up",
+  "label": "coding line up chart_up v1 ONCE"
  },
  {
-  "t": 22.34,
-  "event": "chip_10",
-  "scene": "S3"
+  "time": 22.34,
+  "type": "chip_10",
+  "label": "$10 chip"
  },
  {
-  "t": 22.94,
-  "event": "chip_50",
-  "scene": "S3"
+  "time": 22.94,
+  "type": "chip_50",
+  "label": "$50 chip"
  },
  {
-  "t": 23.14,
-  "event": "counter_50",
-  "scene": "S3"
+  "time": 23.14,
+  "type": "counter_50",
+  "label": "$0->$50 (ONE continuous stretch, no tiling, no riser)"
  },
  {
-  "t": 24.34,
-  "event": "chip_tokens",
-  "scene": "S3"
+  "time": 24.34,
+  "type": "chip_tokens",
+  "label": "tokens chip"
  },
  {
-  "t": 25.29,
-  "event": "scene_in",
-  "scene": "S4"
+  "time": 25.29,
+  "type": "scene_in",
+  "label": "scene in"
  },
  {
-  "t": 25.49,
-  "event": "card_slide",
-  "scene": "S4"
+  "time": 25.49,
+  "type": "card_slide",
+  "label": "amazon card"
  },
  {
-  "t": 26.69,
-  "event": "stamp_bypass",
-  "scene": "S4"
+  "time": 26.69,
+  "type": "stamp_bypass",
+  "label": "bypassed stamp"
  },
  {
-  "t": 29.22,
-  "event": "chip_holes",
-  "scene": "S4"
+  "time": 29.22,
+  "type": "chip_holes",
+  "label": "holes chip"
  },
  {
-  "t": 30.42,
-  "event": "kinetic_exploit",
-  "scene": "S4"
+  "time": 30.42,
+  "type": "kinetic_exploit",
+  "label": "exploit code"
  },
  {
-  "t": 31.62,
-  "event": "alert",
-  "scene": "S4"
+  "time": 31.62,
+  "type": "alert",
+  "label": "security alert"
  },
  {
-  "t": 32.53,
-  "event": "scene_in",
-  "scene": "S5"
+  "time": 32.53,
+  "type": "scene_in",
+  "label": "scene in"
  },
  {
-  "t": 32.73,
-  "event": "card_pop",
-  "scene": "S5"
+  "time": 32.73,
+  "type": "card_pop",
+  "label": "gov card"
  },
  {
-  "t": 34.13,
-  "event": "stamp_export",
-  "scene": "S5"
+  "time": 34.13,
+  "type": "stamp_export",
+  "label": "export stamp"
  },
  {
-  "t": 35.84,
-  "event": "chip_barred",
-  "scene": "S5"
+  "time": 35.84,
+  "type": "chip_barred",
+  "label": "barred chip"
  },
  {
-  "t": 36.84,
-  "event": "chip_inside",
-  "scene": "S5"
+  "time": 36.84,
+  "type": "chip_inside",
+  "label": "inside chip"
  },
  {
-  "t": 37.44,
-  "event": "chip_outside",
-  "scene": "S5"
+  "time": 37.44,
+  "type": "chip_outside",
+  "label": "outside chip"
  },
  {
-  "t": 38.04,
-  "event": "stamp_immediate",
-  "scene": "S5"
+  "time": 38.04,
+  "type": "stamp_immediate",
+  "label": "immediate stamp"
  },
  {
-  "t": 39.67,
-  "event": "scene_in",
-  "scene": "S6"
+  "time": 39.67,
+  "type": "scene_in",
+  "label": "scene in"
  },
  {
-  "t": 39.87,
-  "event": "card_drop",
-  "scene": "S6"
+  "time": 39.87,
+  "type": "card_drop",
+  "label": "card drop"
  },
  {
-  "t": 40.87,
-  "event": "chip_realtime",
-  "scene": "S6"
+  "time": 40.87,
+  "type": "chip_realtime",
+  "label": "real time chip"
  },
  {
-  "t": 41.67,
-  "event": "stamp_impossible",
-  "scene": "S6"
+  "time": 41.67,
+  "type": "stamp_impossible",
+  "label": "impossible"
  },
  {
-  "t": 44.41,
-  "event": "stamp_suspended",
-  "scene": "S6"
+  "time": 44.41,
+  "type": "stamp_suspended",
+  "label": "suspended stamp"
  },
  {
-  "t": 45.21,
-  "event": "chip_everyone",
-  "scene": "S6"
+  "time": 45.21,
+  "type": "chip_everyone",
+  "label": "everyone chip"
  },
  {
-  "t": 45.81,
-  "event": "chip_world",
-  "scene": "S6"
+  "time": 45.81,
+  "type": "chip_world",
+  "label": "worldwide chip"
  },
  {
-  "t": 46.04,
-  "event": "scene_in",
-  "scene": "S7"
+  "time": 46.04,
+  "type": "scene_in",
+  "label": "scene in"
  },
  {
-  "t": 46.41,
-  "event": "chip_suspension",
-  "scene": "S6"
+  "time": 46.41,
+  "type": "chip_suspension",
+  "label": "suspension chip"
  },
  {
-  "t": 46.64,
-  "event": "counter_19gone",
-  "scene": "S7"
+  "time": 46.64,
+  "type": "counter_19gone",
+  "label": "19->0 days (ONE continuous stretch, no tiling, no riser)"
  },
  {
-  "t": 47.24,
-  "event": "panel_pop",
-  "scene": "S7"
+  "time": 47.24,
+  "type": "panel_pop",
+  "label": "chart panel"
  },
  {
-  "t": 47.54,
-  "event": "chart_down",
-  "scene": "S7"
+  "time": 47.54,
+  "type": "chart_down",
+  "label": "access down chart_down v1 ONCE"
  },
  {
-  "t": 48.44,
-  "event": "stamp_gone",
-  "scene": "S7"
+  "time": 48.44,
+  "type": "stamp_gone",
+  "label": "gone stamp"
  },
  {
-  "t": 49.71,
-  "event": "chip_fallback",
-  "scene": "S7"
+  "time": 49.71,
+  "type": "chip_fallback",
+  "label": "fallback chip"
  },
  {
-  "t": 50.51,
-  "event": "chip_older",
-  "scene": "S7"
+  "time": 50.51,
+  "type": "chip_older",
+  "label": "older chip"
  },
  {
-  "t": 51.21,
-  "event": "chip_weaker",
-  "scene": "S7"
+  "time": 51.21,
+  "type": "chip_weaker",
+  "label": "weaker chip"
  },
  {
-  "t": 52.46,
-  "event": "scene_in",
-  "scene": "S8"
+  "time": 52.46,
+  "type": "scene_in",
+  "label": "scene in"
  },
  {
-  "t": 52.66,
-  "event": "card_slide",
-  "scene": "S8"
+  "time": 52.66,
+  "type": "card_slide",
+  "label": "shield card"
  },
  {
-  "t": 56.64,
-  "event": "counter_99",
-  "scene": "S8"
+  "time": 56.64,
+  "type": "counter_99",
+  "label": "0->99% (ONE continuous stretch, no tiling, no riser)"
  },
  {
-  "t": 57.64,
-  "event": "chip_blocked",
-  "scene": "S8"
+  "time": 57.64,
+  "type": "chip_blocked",
+  "label": "blocked chip"
  },
  {
-  "t": 59.81,
-  "event": "chip_lifted",
-  "scene": "S8"
+  "time": 59.81,
+  "type": "chip_lifted",
+  "label": "lifted chip"
  },
  {
-  "t": 62.36,
-  "event": "stamp_return",
-  "scene": "S8"
+  "time": 62.36,
+  "type": "stamp_return",
+  "label": "return stamp"
  },
  {
-  "t": 64.98,
-  "event": "scene_in",
-  "scene": "S9"
+  "time": 64.98,
+  "type": "scene_in",
+  "label": "scene in"
  },
  {
-  "t": 65.18,
-  "event": "card_slide",
-  "scene": "S9"
+  "time": 65.18,
+  "type": "card_slide",
+  "label": "5.1 card"
  },
  {
-  "t": 65.88,
-  "event": "card_slide2",
-  "scene": "S9"
+  "time": 65.88,
+  "type": "card_slide2",
+  "label": "5.2 card"
  },
  {
-  "t": 69.59,
-  "event": "counter_20cheap",
-  "scene": "S9"
+  "time": 69.59,
+  "type": "counter_20cheap",
+  "label": "0->20% cheaper (ONE continuous stretch, no tiling, no riser)"
  },
  {
-  "t": 70.59,
-  "event": "chip_8",
-  "scene": "S9"
+  "time": 70.59,
+  "type": "chip_8",
+  "label": "$8 chip"
  },
  {
-  "t": 71.19,
-  "event": "chip_40",
-  "scene": "S9"
+  "time": 71.19,
+  "type": "chip_40",
+  "label": "$40 chip"
  },
  {
-  "t": 71.79,
-  "event": "stamp_cheaper",
-  "scene": "S9"
+  "time": 71.79,
+  "type": "stamp_cheaper",
+  "label": "cheaper stamp"
  },
  {
-  "t": 72.27,
-  "event": "scene_in",
-  "scene": "S10"
+  "time": 72.27,
+  "type": "scene_in",
+  "label": "scene in"
  },
  {
-  "t": 72.47,
-  "event": "card_pop",
-  "scene": "S10"
+  "time": 72.47,
+  "type": "card_pop",
+  "label": "switch card"
  },
  {
-  "t": 73.07,
-  "event": "question_rise",
-  "scene": "S10"
+  "time": 73.07,
+  "type": "question_rise",
+  "label": "question rise"
  },
  {
-  "t": 74.87,
-  "event": "chip_comment",
-  "scene": "S10"
+  "time": 74.87,
+  "type": "chip_comment",
+  "label": "comment chip"
  },
  {
-  "t": 76.43,
-  "event": "subscribe_bell",
-  "scene": "S10"
+  "time": 76.43,
+  "type": "subscribe_bell",
+  "label": "subscribe + bell"
  },
  {
-  "t": 76.73,
-  "event": "click_sub",
-  "scene": "S10"
+  "time": 76.73,
+  "type": "click_sub",
+  "label": "subscribe click"
  }
 ]
