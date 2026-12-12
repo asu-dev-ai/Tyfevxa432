@@ -23,9 +23,13 @@ jobs:
           pip install --quiet "huggingface_hub>=0.19.3,<1.0" "transformers==4.39.2" "diffusers==0.30.2" gdown
           pip install --quiet "mmengine" "mmpose>=1.1.0" "mmdet>=3.1.0" chumpy || true
           pip install --quiet --no-build-isolation "mmcv==2.1.0" || pip install --quiet mmcv-lite || true
-          pip install --quiet "huggingface_hub==0.26.2" "transformers==4.39.2" "diffusers==0.30.2" accelerate
+          pip install --quiet "huggingface_hub==0.26.2" "transformers==4.39.2" "diffusers==0.30.2" "accelerate==0.34.2"
           python -c "import huggingface_hub; print('hub', huggingface_hub.__version__)"
+          pip install --quiet "gdown==4.7.3"
+          sed -i '/pip install/d' download_weights.sh
           bash download_weights.sh || true
+          pip install --quiet "huggingface_hub==0.26.2" "transformers==4.39.2"
+          python -c "import huggingface_hub; print('hub after', huggingface_hub.__version__)"
           find models -type f | head -30; du -sh models 2>/dev/null || true
           mkdir -p ../out/muse
           cat > configs/inference/test.yaml <<'YAML'
