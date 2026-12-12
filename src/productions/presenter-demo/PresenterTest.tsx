@@ -24,7 +24,7 @@ export const PresenterTest:React.FC<{talkingSrc:string;label:string;fullFrame?:b
   <div style={{position:'absolute',left:105,top:620,width:450,height:520,overflow:'hidden',
     WebkitMaskImage:'radial-gradient(ellipse 47% 45% at 50% 50%, black 40%, transparent 60%)',
     maskImage:'radial-gradient(ellipse 47% 45% at 50% 50%, black 40%, transparent 60%)'}}>
-   <OffthreadVideo src={staticFile(talkingSrc)} muted style={fullFrame?{position:'absolute',width:1225,left:-385,top:-375}:{width:'100%',height:'100%',objectFit:'cover'}}/>
+   <OffthreadVideo src={staticFile(talkingSrc)} muted style={fullFrame?{position:'absolute',width:1225,left:-430,top:-470}:{width:'100%',height:'100%',objectFit:'cover'}}/>
   </div>
   <div style={{position:'absolute',top:430,right:44,background:'#facc15',color:'#111827',fontWeight:900,fontSize:34,padding:'12px 22px',borderRadius:16,transform:'rotate(2deg)'}}>{label}</div>
   <div style={{position:'absolute',bottom:76,left:40,right:40,textAlign:'center'}}>
