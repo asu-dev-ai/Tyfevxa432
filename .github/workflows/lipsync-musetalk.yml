@@ -21,8 +21,8 @@ jobs:
           pip install --quiet torch==2.1.0+cpu torchvision==0.16.0+cpu torchaudio==2.1.0+cpu --index-url https://download.pytorch.org/whl/cpu
           pip install --quiet -r requirements.txt || true
           pip install --quiet "huggingface_hub>=0.19.3,<1.0" "transformers==4.39.2" "diffusers==0.30.2" gdown
-          pip install --quiet "mmengine" "mmpose>=1.1.0" "mmdet>=3.1.0" chumpy || true
-          pip install --quiet --no-build-isolation "mmcv==2.1.0" || pip install --quiet mmcv-lite || true
+          pip install --quiet "mmengine==0.10.4" "mmcv-lite==2.1.0" json_tricks munkres xtcocotools pycocotools
+          pip install --quiet --no-deps "mmpose==1.3.2" "mmdet==3.3.0"
           pip install --quiet "huggingface_hub==0.26.2" "transformers==4.39.2" "diffusers==0.30.2" "accelerate==0.34.2"
           python -c "import huggingface_hub; print('hub', huggingface_hub.__version__)"
           pip install --quiet "gdown==4.7.3"
