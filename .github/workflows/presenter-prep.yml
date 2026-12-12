@@ -34,12 +34,13 @@ jobs:
         continue-on-error: true
         run: |
           set -x
+          exec > >(tee out/lip.log) 2>&1
           git clone --depth 1 https://github.com/Rudrabha/Wav2Lip.git wav2lip
           pip install --quiet torch==2.1.0+cpu torchvision==0.16.0+cpu --index-url https://download.pytorch.org/whl/cpu
           pip install --quiet librosa==0.10.1 opencv-python-headless==4.8.1.78 numba==0.59.1 numpy==1.26.4 scipy
           mkdir -p wav2lip/checkpoints wav2lip/face_detection/detection/sfd
-          curl -L -o wav2lip/checkpoints/wav2lip_gan.pth "https://huggingface.co/camenduru/Wav2Lip/resolve/main/checkpoints/wav2lip_gan.pth"
-          curl -L -o wav2lip/face_detection/detection/sfd/s3fd.pth "https://www.adrianbulat.com/downloads/python-fan/s3fd-619a316812.pth"
+          curl -L -o wav2lip/checkpoints/wav2lip_gan.pth "https://huggingface.co/Nekochu/Wav2Lip/resolve/main/wav2lip_gan.pth"
+          curl -L -o wav2lip/face_detection/detection/sfd/s3fd.pth "https://huggingface.co/EraSpire/wav2lip/resolve/main/s3fd-619a316812.pth"
           ls -lh wav2lip/checkpoints wav2lip/face_detection/detection/sfd
           cd wav2lip
           python inference.py --checkpoint_path checkpoints/wav2lip_gan.pth --face ../out/face.jpg --audio ../audio/presenter-demo/vo_full.wav --outfile ../out/talking.mp4 --pads 0 20 0 0 --resize_factor 1 --nosmooth
