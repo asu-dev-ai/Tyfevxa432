@@ -377,7 +377,7 @@
    "t": 45.21,
    "event": "chip_everyone",
    "file": "../../public/sfx/earshot/pro_pop__double.wav",
-   "gain": 0.14,
+   "gain": 0.38,
    "scene": "S6",
    "note": "everyone chip",
    "duck": true
@@ -386,7 +386,7 @@
    "t": 45.81,
    "event": "chip_world",
    "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
-   "gain": 0.14,
+   "gain": 0.38,
    "scene": "S6",
    "note": "worldwide chip",
    "duck": true
@@ -404,7 +404,7 @@
    "t": 46.41,
    "event": "chip_suspension",
    "file": "../../public/sfx/earshot/pro_pop__double.wav",
-   "gain": 0.14,
+   "gain": 0.38,
    "scene": "S6",
    "note": "suspension chip",
    "duck": true
