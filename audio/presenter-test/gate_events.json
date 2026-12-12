@@ -1,0 +1,72 @@
+[
+ {
+  "time": 0.0,
+  "type": "scene1_in",
+  "label": "scene 1 cards in"
+ },
+ {
+  "time": 0.35,
+  "type": "card1_pop",
+  "label": "card pop 1"
+ },
+ {
+  "time": 3.122,
+  "type": "scene2_in",
+  "label": "scene 2 cards in"
+ },
+ {
+  "time": 3.472,
+  "type": "card2_pop",
+  "label": "card pop 2"
+ },
+ {
+  "time": 5.666,
+  "type": "scene3_in",
+  "label": "scene 3 cards in"
+ },
+ {
+  "time": 6.016,
+  "type": "card3_pop",
+  "label": "card pop 3"
+ },
+ {
+  "time": 9.969,
+  "type": "scene4_in",
+  "label": "scene 4 cards in"
+ },
+ {
+  "time": 10.319,
+  "type": "card4_pop",
+  "label": "card pop 4"
+ },
+ {
+  "time": 13.034,
+  "type": "scene5_in",
+  "label": "scene 5 cards in"
+ },
+ {
+  "time": 13.384,
+  "type": "card5_pop",
+  "label": "card pop 5"
+ },
+ {
+  "time": 17.394,
+  "type": "scene6_in",
+  "label": "scene 6 cards in"
+ },
+ {
+  "time": 17.744,
+  "type": "card6_pop",
+  "label": "card pop 6"
+ },
+ {
+  "time": 20.069,
+  "type": "scene7_in",
+  "label": "scene 7 cards in"
+ },
+ {
+  "time": 20.419,
+  "type": "card7_pop",
+  "label": "card pop 7"
+ }
+]
