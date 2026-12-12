@@ -132,10 +132,10 @@
    "t": 16.27,
    "event": "chip3",
    "file": "../../public/sfx/earshot/pro_pop__double.wav",
-   "gain": 0.65,
+   "gain": 0.8,
    "scene": "S2",
    "note": "builders chip",
-   "duck": true
+   "duck": false
   },
   {
    "t": 16.84,
@@ -362,10 +362,10 @@
    "t": 43.33,
    "event": "counter_50m",
    "file": "../../public/sfx_raw/count_up.wav",
-   "gain": 0.95,
+   "gain": 1.2,
    "scene": "S6",
    "note": "$0->$50M round (ONE continuous stretch, no tiling, no riser)",
-   "duck": true,
+   "duck": false,
    "atempo": 1.0
   },
   {
