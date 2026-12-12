@@ -436,7 +436,7 @@ export const Momo: React.FC<{pose?: MomoPose}> = ({pose = {}}) => {
         <Ball p={[-0.14, 0.02, 0]} s={[0.4, 0.5, 0.42]} color={FUR_DARK} />
         <Ball p={[-0.06, -0.3, 0]} s={[0.44, 0.38, 0.42]} color={FUR} />
         <Ball p={[0.04, 0.34, 0]} s={[0.38, 0.34, 0.38]} color={FUR} />
-        <Ball p={[0.265, -0.13, 0]} s={[0.185, 0.325, 0.255]} color={BELLY} rough={0.75} />
+        <Ball p={[0.3, -0.04, 0]} s={[0.18, 0.35, 0.26]} color={BELLY} rough={0.75} />
 
         <Arm side={1} shoulder={[0.06, 0.3, 0.4]}
           swing={armSwing(1) * (1 - wave) * (1 - cheer) + cheer * 0.15}
@@ -476,10 +476,6 @@ export const Momo: React.FC<{pose?: MomoPose}> = ({pose = {}}) => {
               <Ball p={[0.04, 0, side * 0.05]} s={[0.15, 0.175, 0.04]} color={PINK} rough={0.7} />
               <Ball p={[0.055, -0.02, side * 0.065]} s={[0.09, 0.11, 0.025]} color="#f9cdd9" rough={0.75} />
             </group>
-          ))}
-          {[1, -1].map((side) => (
-            <Ball key={`tuft${side}`} p={[-0.04, -0.22, side * 0.42]}
-              s={[0.2, 0.16, 0.1]} color={FUR_DARK} rot={[side * 0.35, 0, 0.35]} />
           ))}
           <Eye side={1} lidOpen={face.lidOpen} eyeScale={face.eyeScale} blink={pose.blink ?? 0} />
           <Eye side={-1} lidOpen={face.lidOpen} eyeScale={face.eyeScale} blink={pose.blink ?? 0} />
