@@ -1,0 +1,1138 @@
+{
+ "events": [
+  {
+   "t": 0.4,
+   "event": "title_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.2,
+   "scene": "S1",
+   "note": "title whoosh in",
+   "duck": true
+  },
+  {
+   "t": 2.6,
+   "event": "amb_birds",
+   "file": "sfx/birds.wav",
+   "gain": 0.3,
+   "scene": "S1",
+   "note": "birds ambience bed",
+   "duck": true
+  },
+  {
+   "t": 2.6,
+   "event": "amb_stream",
+   "file": "sfx/stream.wav",
+   "gain": 0.22,
+   "scene": "S1",
+   "note": "stream ambience bed",
+   "duck": true
+  },
+  {
+   "t": 2.6,
+   "event": "milo_trumpet",
+   "file": "sfx/trumpet.wav",
+   "gain": 0.34,
+   "scene": "S1",
+   "note": "Milo happy trumpet",
+   "duck": true
+  },
+  {
+   "t": 6.0,
+   "event": "momo_chatter",
+   "file": "sfx/chatter.wav",
+   "gain": 0.36,
+   "scene": "S1",
+   "note": "Momo laughing chatter",
+   "duck": true
+  },
+  {
+   "t": 10.5,
+   "event": "run_thuds",
+   "file": "sfx/thud.wav",
+   "gain": 0.4,
+   "scene": "S1",
+   "note": "Milo running footsteps",
+   "duck": true
+  },
+  {
+   "t": 12.6,
+   "event": "amb_birds",
+   "file": "sfx/birds.wav",
+   "gain": 0.3,
+   "scene": "S1",
+   "note": "birds ambience bed",
+   "duck": true
+  },
+  {
+   "t": 12.6,
+   "event": "amb_stream",
+   "file": "sfx/stream.wav",
+   "gain": 0.22,
+   "scene": "S1",
+   "note": "stream ambience bed",
+   "duck": true
+  },
+  {
+   "t": 15.0,
+   "event": "branch_swing",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.22,
+   "scene": "S1",
+   "note": "Momo swings branch to branch",
+   "duck": true
+  },
+  {
+   "t": 20.0,
+   "event": "river_splash",
+   "file": "sfx/splash.wav",
+   "gain": 0.38,
+   "scene": "S1",
+   "note": "Milo reaches river splash",
+   "duck": true
+  },
+  {
+   "t": 22.6,
+   "event": "amb_birds",
+   "file": "sfx/birds.wav",
+   "gain": 0.3,
+   "scene": "S1",
+   "note": "birds ambience bed",
+   "duck": true
+  },
+  {
+   "t": 22.6,
+   "event": "amb_stream",
+   "file": "sfx/stream.wav",
+   "gain": 0.22,
+   "scene": "S1",
+   "note": "stream ambience bed",
+   "duck": true
+  },
+  {
+   "t": 24.5,
+   "event": "momo_chatter2",
+   "file": "sfx/chatter.wav",
+   "gain": 0.34,
+   "scene": "S1",
+   "note": "Momo giggles",
+   "duck": true
+  },
+  {
+   "t": 29.94,
+   "event": "amb_birds",
+   "file": "sfx/birds.wav",
+   "gain": 0.28,
+   "scene": "S2",
+   "note": "birds ambience bed",
+   "duck": true
+  },
+  {
+   "t": 29.94,
+   "event": "amb_stream",
+   "file": "sfx/stream.wav",
+   "gain": 0.26,
+   "scene": "S2",
+   "note": "stream ambience bed",
+   "duck": true
+  },
+  {
+   "t": 31.0,
+   "event": "kiki_squawk",
+   "file": "sfx/squawk.wav",
+   "gain": 0.36,
+   "scene": "S2",
+   "note": "Kiki flies in squawk",
+   "duck": true
+  },
+  {
+   "t": 35.5,
+   "event": "splash_play",
+   "file": "sfx/splash.wav",
+   "gain": 0.36,
+   "scene": "S2",
+   "note": "friends splashing",
+   "duck": true
+  },
+  {
+   "t": 39.94,
+   "event": "amb_birds",
+   "file": "sfx/birds.wav",
+   "gain": 0.28,
+   "scene": "S2",
+   "note": "birds ambience bed",
+   "duck": true
+  },
+  {
+   "t": 39.94,
+   "event": "amb_stream",
+   "file": "sfx/stream.wav",
+   "gain": 0.26,
+   "scene": "S2",
+   "note": "stream ambience bed",
+   "duck": true
+  },
+  {
+   "t": 40.0,
+   "event": "trunk_spray",
+   "file": "sfx/splash.wav",
+   "gain": 0.4,
+   "scene": "S2",
+   "note": "Milo trunk spray fountain",
+   "duck": true
+  },
+  {
+   "t": 44.5,
+   "event": "momo_jump",
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.24,
+   "scene": "S2",
+   "note": "Momo jumps",
+   "duck": true
+  },
+  {
+   "t": 48.5,
+   "event": "tula_chime",
+   "file": "../../public/sfx/earshot/fit__bell__small_bell.wav",
+   "gain": 0.22,
+   "scene": "S2",
+   "note": "Tula wise smile chime",
+   "duck": true
+  },
+  {
+   "t": 49.94,
+   "event": "amb_birds",
+   "file": "sfx/birds.wav",
+   "gain": 0.28,
+   "scene": "S2",
+   "note": "birds ambience bed",
+   "duck": true
+  },
+  {
+   "t": 49.94,
+   "event": "amb_stream",
+   "file": "sfx/stream.wav",
+   "gain": 0.26,
+   "scene": "S2",
+   "note": "stream ambience bed",
+   "duck": true
+  },
+  {
+   "t": 53.06,
+   "event": "amb_leaves",
+   "file": "sfx/leaves.wav",
+   "gain": 0.2,
+   "scene": "S3",
+   "note": "leaves ambience bed",
+   "duck": true
+  },
+  {
+   "t": 54.5,
+   "event": "dry_wind",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__windy.wav",
+   "gain": 0.22,
+   "scene": "S3",
+   "note": "dry wind, river gone quiet",
+   "duck": true
+  },
+  {
+   "t": 59.0,
+   "event": "mud_squelch",
+   "file": "sfx/dig.wav",
+   "gain": 0.34,
+   "scene": "S3",
+   "note": "Milo trunk in warm mud",
+   "duck": true
+  },
+  {
+   "t": 61.06,
+   "event": "amb_leaves",
+   "file": "sfx/leaves.wav",
+   "gain": 0.2,
+   "scene": "S3",
+   "note": "leaves ambience bed",
+   "duck": true
+  },
+  {
+   "t": 64.0,
+   "event": "fish_flop",
+   "file": "sfx/splash.wav",
+   "gain": 0.3,
+   "scene": "S3",
+   "note": "fish gasping in puddle",
+   "duck": true
+  },
+  {
+   "t": 69.0,
+   "event": "worry_chime",
+   "file": "../../public/sfx_raw/notification.wav",
+   "gain": 0.22,
+   "scene": "S3",
+   "note": "worry alert",
+   "duck": true
+  },
+  {
+   "t": 69.06,
+   "event": "amb_leaves",
+   "file": "sfx/leaves.wav",
+   "gain": 0.2,
+   "scene": "S3",
+   "note": "leaves ambience bed",
+   "duck": true
+  },
+  {
+   "t": 74.0,
+   "event": "tula_speaks",
+   "file": "../../public/sfx/earshot/fit__bell__small_bell.wav",
+   "gain": 0.2,
+   "scene": "S3",
+   "note": "Tula warns the jungle",
+   "duck": true
+  },
+  {
+   "t": 77.06,
+   "event": "amb_leaves",
+   "file": "sfx/leaves.wav",
+   "gain": 0.2,
+   "scene": "S3",
+   "note": "leaves ambience bed",
+   "duck": true
+  },
+  {
+   "t": 80.86,
+   "event": "amb_birds",
+   "file": "sfx/birds.wav",
+   "gain": 0.26,
+   "scene": "S4",
+   "note": "birds ambience bed",
+   "duck": true
+  },
+  {
+   "t": 82.0,
+   "event": "kiki_takeoff",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__windy.wav",
+   "gain": 0.26,
+   "scene": "S4",
+   "note": "Kiki spreads wings, takes off",
+   "duck": true
+  },
+  {
+   "t": 87.0,
+   "event": "kiki_squawk2",
+   "file": "sfx/squawk.wav",
+   "gain": 0.34,
+   "scene": "S4",
+   "note": "Kiki sees the dam",
+   "duck": true
+  },
+  {
+   "t": 90.86,
+   "event": "amb_birds",
+   "file": "sfx/birds.wav",
+   "gain": 0.26,
+   "scene": "S4",
+   "note": "birds ambience bed",
+   "duck": true
+  },
+  {
+   "t": 92.0,
+   "event": "dam_reveal",
+   "file": "../../public/sfx_raw/impact_soft.wav",
+   "gain": 0.3,
+   "scene": "S4",
+   "note": "fallen tree dam reveal",
+   "duck": true
+  },
+  {
+   "t": 97.0,
+   "event": "lake_sparkle",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.24,
+   "scene": "S4",
+   "note": "trapped water sparkling",
+   "duck": true
+  },
+  {
+   "t": 100.86,
+   "event": "amb_birds",
+   "file": "sfx/birds.wav",
+   "gain": 0.26,
+   "scene": "S4",
+   "note": "birds ambience bed",
+   "duck": true
+  },
+  {
+   "t": 101.0,
+   "event": "kiki_return",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.22,
+   "scene": "S4",
+   "note": "Kiki races back",
+   "duck": true
+  },
+  {
+   "t": 105.22,
+   "event": "amb_birds",
+   "file": "sfx/birds.wav",
+   "gain": 0.26,
+   "scene": "S5",
+   "note": "birds ambience bed",
+   "duck": true
+  },
+  {
+   "t": 105.22,
+   "event": "amb_leaves",
+   "file": "sfx/leaves.wav",
+   "gain": 0.18,
+   "scene": "S5",
+   "note": "leaves ambience bed",
+   "duck": true
+  },
+  {
+   "t": 107.0,
+   "event": "milo_stomp",
+   "file": "sfx/thud.wav",
+   "gain": 0.46,
+   "scene": "S5",
+   "note": "Milo stomps bravely",
+   "duck": true
+  },
+  {
+   "t": 111.5,
+   "event": "milo_trumpet2",
+   "file": "sfx/trumpet.wav",
+   "gain": 0.32,
+   "scene": "S5",
+   "note": "Milo declares the plan",
+   "duck": true
+  },
+  {
+   "t": 113.22,
+   "event": "amb_leaves",
+   "file": "sfx/leaves.wav",
+   "gain": 0.18,
+   "scene": "S5",
+   "note": "leaves ambience bed",
+   "duck": true
+  },
+  {
+   "t": 115.22,
+   "event": "amb_birds",
+   "file": "sfx/birds.wav",
+   "gain": 0.26,
+   "scene": "S5",
+   "note": "birds ambience bed",
+   "duck": true
+  },
+  {
+   "t": 116.0,
+   "event": "momo_think",
+   "file": "sfx/chatter.wav",
+   "gain": 0.32,
+   "scene": "S5",
+   "note": "Momo scratches head",
+   "duck": true
+  },
+  {
+   "t": 121.0,
+   "event": "tula_wisdom",
+   "file": "../../public/sfx/earshot/fit__bell__small_bell.wav",
+   "gain": 0.22,
+   "scene": "S5",
+   "note": "Tula wise plan",
+   "duck": true
+  },
+  {
+   "t": 121.22,
+   "event": "amb_leaves",
+   "file": "sfx/leaves.wav",
+   "gain": 0.18,
+   "scene": "S5",
+   "note": "leaves ambience bed",
+   "duck": true
+  },
+  {
+   "t": 125.22,
+   "event": "amb_birds",
+   "file": "sfx/birds.wav",
+   "gain": 0.26,
+   "scene": "S5",
+   "note": "birds ambience bed",
+   "duck": true
+  },
+  {
+   "t": 125.5,
+   "event": "set_off",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.22,
+   "scene": "S5",
+   "note": "friends set off",
+   "duck": true
+  },
+  {
+   "t": 127.81,
+   "event": "amb_birds",
+   "file": "sfx/birds.wav",
+   "gain": 0.28,
+   "scene": "S6",
+   "note": "birds ambience bed",
+   "duck": true
+  },
+  {
+   "t": 127.81,
+   "event": "amb_leaves",
+   "file": "sfx/leaves.wav",
+   "gain": 0.2,
+   "scene": "S6",
+   "note": "leaves ambience bed",
+   "duck": true
+  },
+  {
+   "t": 130.0,
+   "event": "journey_steps",
+   "file": "sfx/thud.wav",
+   "gain": 0.36,
+   "scene": "S6",
+   "note": "journey footsteps",
+   "duck": true
+  },
+  {
+   "t": 135.0,
+   "event": "butterfly_chirp",
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.22,
+   "scene": "S6",
+   "note": "butterflies around Milo ears",
+   "duck": true
+  },
+  {
+   "t": 135.81,
+   "event": "amb_leaves",
+   "file": "sfx/leaves.wav",
+   "gain": 0.2,
+   "scene": "S6",
+   "note": "leaves ambience bed",
+   "duck": true
+  },
+  {
+   "t": 137.81,
+   "event": "amb_birds",
+   "file": "sfx/birds.wav",
+   "gain": 0.28,
+   "scene": "S6",
+   "note": "birds ambience bed",
+   "duck": true
+  },
+  {
+   "t": 139.5,
+   "event": "momo_captain",
+   "file": "sfx/chatter.wav",
+   "gain": 0.34,
+   "scene": "S6",
+   "note": "Momo rides like a captain",
+   "duck": true
+  },
+  {
+   "t": 143.81,
+   "event": "amb_leaves",
+   "file": "sfx/leaves.wav",
+   "gain": 0.2,
+   "scene": "S6",
+   "note": "leaves ambience bed",
+   "duck": true
+  },
+  {
+   "t": 144.0,
+   "event": "kiki_guide",
+   "file": "sfx/squawk.wav",
+   "gain": 0.32,
+   "scene": "S6",
+   "note": "Kiki calls directions",
+   "duck": true
+  },
+  {
+   "t": 147.5,
+   "event": "mango_shake",
+   "file": "sfx/snap.wav",
+   "gain": 0.36,
+   "scene": "S6",
+   "note": "Milo shakes mango tree",
+   "duck": true
+  },
+  {
+   "t": 147.81,
+   "event": "amb_birds",
+   "file": "sfx/birds.wav",
+   "gain": 0.28,
+   "scene": "S6",
+   "note": "birds ambience bed",
+   "duck": true
+  },
+  {
+   "t": 150.0,
+   "event": "mango_fall",
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.26,
+   "scene": "S6",
+   "note": "mangoes fall",
+   "duck": true
+  },
+  {
+   "t": 152.02,
+   "event": "amb_leaves",
+   "file": "sfx/leaves.wav",
+   "gain": 0.22,
+   "scene": "S7",
+   "note": "leaves ambience bed",
+   "duck": true
+  },
+  {
+   "t": 152.02,
+   "event": "amb_stream",
+   "file": "sfx/stream.wav",
+   "gain": 0.16,
+   "scene": "S7",
+   "note": "stream ambience bed",
+   "duck": true
+  },
+  {
+   "t": 154.0,
+   "event": "gorge_wind",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__windy.wav",
+   "gain": 0.24,
+   "scene": "S7",
+   "note": "gorge wind",
+   "duck": true
+  },
+  {
+   "t": 158.5,
+   "event": "momo_cross",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.24,
+   "scene": "S7",
+   "note": "Momo jumps across log",
+   "duck": true
+  },
+  {
+   "t": 160.02,
+   "event": "amb_leaves",
+   "file": "sfx/leaves.wav",
+   "gain": 0.22,
+   "scene": "S7",
+   "note": "leaves ambience bed",
+   "duck": true
+  },
+  {
+   "t": 162.02,
+   "event": "amb_stream",
+   "file": "sfx/stream.wav",
+   "gain": 0.16,
+   "scene": "S7",
+   "note": "stream ambience bed",
+   "duck": true
+  },
+  {
+   "t": 163.0,
+   "event": "kiki_cross",
+   "file": "sfx/squawk.wav",
+   "gain": 0.32,
+   "scene": "S7",
+   "note": "Kiki flies across",
+   "duck": true
+  },
+  {
+   "t": 167.5,
+   "event": "log_creak",
+   "file": "sfx/crack.wav",
+   "gain": 0.3,
+   "scene": "S7",
+   "note": "log creaks under Milo",
+   "duck": true
+  },
+  {
+   "t": 168.02,
+   "event": "amb_leaves",
+   "file": "sfx/leaves.wav",
+   "gain": 0.22,
+   "scene": "S7",
+   "note": "leaves ambience bed",
+   "duck": true
+  },
+  {
+   "t": 172.0,
+   "event": "milo_tiptoe",
+   "file": "sfx/thud.wav",
+   "gain": 0.34,
+   "scene": "S7",
+   "note": "Milo tiptoes, ears wide",
+   "duck": true
+  },
+  {
+   "t": 172.02,
+   "event": "amb_stream",
+   "file": "sfx/stream.wav",
+   "gain": 0.16,
+   "scene": "S7",
+   "note": "stream ambience bed",
+   "duck": true
+  },
+  {
+   "t": 176.02,
+   "event": "amb_leaves",
+   "file": "sfx/leaves.wav",
+   "gain": 0.22,
+   "scene": "S7",
+   "note": "leaves ambience bed",
+   "duck": true
+  },
+  {
+   "t": 176.5,
+   "event": "tula_brave",
+   "file": "../../public/sfx/earshot/fit__bell__small_bell.wav",
+   "gain": 0.22,
+   "scene": "S7",
+   "note": "Tula one slow step",
+   "duck": true
+  },
+  {
+   "t": 180.0,
+   "event": "crossed_chime",
+   "file": "../../public/sfx_raw/done_chime.wav",
+   "gain": 0.24,
+   "scene": "S7",
+   "note": "together they crossed",
+   "duck": true
+  },
+  {
+   "t": 181.89,
+   "event": "amb_birds",
+   "file": "sfx/birds.wav",
+   "gain": 0.22,
+   "scene": "S8",
+   "note": "birds ambience bed",
+   "duck": true
+  },
+  {
+   "t": 184.0,
+   "event": "dam_arrive",
+   "file": "../../public/sfx_raw/impact_soft.wav",
+   "gain": 0.3,
+   "scene": "S8",
+   "note": "the giant fallen tree",
+   "duck": true
+  },
+  {
+   "t": 188.5,
+   "event": "push_strain",
+   "file": "sfx/crack.wav",
+   "gain": 0.32,
+   "scene": "S8",
+   "note": "Milo pushes, tree groans",
+   "duck": true
+  },
+  {
+   "t": 191.89,
+   "event": "amb_birds",
+   "file": "sfx/birds.wav",
+   "gain": 0.22,
+   "scene": "S8",
+   "note": "birds ambience bed",
+   "duck": true
+  },
+  {
+   "t": 193.0,
+   "event": "push_again",
+   "file": "sfx/thud.wav",
+   "gain": 0.42,
+   "scene": "S8",
+   "note": "Milo pushes harder",
+   "duck": true
+  },
+  {
+   "t": 197.5,
+   "event": "slip_splash",
+   "file": "sfx/splash.wav",
+   "gain": 0.44,
+   "scene": "S8",
+   "note": "Milo slips in the mud",
+   "duck": true
+  },
+  {
+   "t": 201.89,
+   "event": "amb_birds",
+   "file": "sfx/birds.wav",
+   "gain": 0.22,
+   "scene": "S8",
+   "note": "birds ambience bed",
+   "duck": true
+  },
+  {
+   "t": 202.0,
+   "event": "milo_pant",
+   "file": "sfx/trumpet.wav",
+   "gain": 0.26,
+   "scene": "S8",
+   "note": "Milo cannot do it alone",
+   "duck": true
+  },
+  {
+   "t": 206.89,
+   "event": "amb_birds",
+   "file": "sfx/birds.wav",
+   "gain": 0.24,
+   "scene": "S9",
+   "note": "birds ambience bed",
+   "duck": true
+  },
+  {
+   "t": 208.5,
+   "event": "plan_begins",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.24,
+   "scene": "S9",
+   "note": "the plan begins",
+   "duck": true
+  },
+  {
+   "t": 212.5,
+   "event": "momo_climb",
+   "file": "sfx/chatter.wav",
+   "gain": 0.34,
+   "scene": "S9",
+   "note": "Momo climbs into branches",
+   "duck": true
+  },
+  {
+   "t": 216.89,
+   "event": "amb_birds",
+   "file": "sfx/birds.wav",
+   "gain": 0.24,
+   "scene": "S9",
+   "note": "birds ambience bed",
+   "duck": true
+  },
+  {
+   "t": 217.0,
+   "event": "vine_untie",
+   "file": "sfx/snap.wav",
+   "gain": 0.38,
+   "scene": "S9",
+   "note": "Momo unties thick vines",
+   "duck": true
+  },
+  {
+   "t": 221.5,
+   "event": "tula_dig",
+   "file": "sfx/dig.wav",
+   "gain": 0.4,
+   "scene": "S9",
+   "note": "Tula digs the channel",
+   "duck": true
+  },
+  {
+   "t": 226.0,
+   "event": "kiki_calls",
+   "file": "sfx/squawk.wav",
+   "gain": 0.36,
+   "scene": "S9",
+   "note": "Kiki: a little to the left",
+   "duck": true
+  },
+  {
+   "t": 226.89,
+   "event": "amb_birds",
+   "file": "sfx/birds.wav",
+   "gain": 0.24,
+   "scene": "S9",
+   "note": "birds ambience bed",
+   "duck": true
+  },
+  {
+   "t": 230.0,
+   "event": "milo_pushes",
+   "file": "sfx/crack.wav",
+   "gain": 0.34,
+   "scene": "S9",
+   "note": "Milo pushes where told",
+   "duck": true
+  },
+  {
+   "t": 231.78,
+   "event": "amb_stream",
+   "file": "sfx/stream.wav",
+   "gain": 0.3,
+   "scene": "S10",
+   "note": "stream ambience bed",
+   "duck": true
+  },
+  {
+   "t": 233.5,
+   "event": "vines_snap",
+   "file": "sfx/snap.wav",
+   "gain": 0.44,
+   "scene": "S10",
+   "note": "the vines snapped",
+   "duck": true
+  },
+  {
+   "t": 237.0,
+   "event": "tree_rolls",
+   "file": "sfx/crack.wav",
+   "gain": 0.48,
+   "scene": "S10",
+   "note": "great tree shivers and rolls",
+   "duck": true
+  },
+  {
+   "t": 240.5,
+   "event": "river_bursts",
+   "file": "sfx/rush.wav",
+   "gain": 0.46,
+   "scene": "S10",
+   "note": "river bursts free",
+   "duck": true
+  },
+  {
+   "t": 241.78,
+   "event": "amb_stream",
+   "file": "sfx/stream.wav",
+   "gain": 0.3,
+   "scene": "S10",
+   "note": "stream ambience bed",
+   "duck": true
+  },
+  {
+   "t": 245.0,
+   "event": "ride_foam",
+   "file": "sfx/splash.wav",
+   "gain": 0.42,
+   "scene": "S10",
+   "note": "riding the foam home",
+   "duck": true
+  },
+  {
+   "t": 249.0,
+   "event": "fountain_spray",
+   "file": "sfx/splash.wav",
+   "gain": 0.4,
+   "scene": "S10",
+   "note": "Milo fountain celebration",
+   "duck": true
+  },
+  {
+   "t": 251.78,
+   "event": "amb_stream",
+   "file": "sfx/stream.wav",
+   "gain": 0.3,
+   "scene": "S10",
+   "note": "stream ambience bed",
+   "duck": true
+  },
+  {
+   "t": 252.5,
+   "event": "trumpet_joy",
+   "file": "sfx/trumpet.wav",
+   "gain": 0.36,
+   "scene": "S10",
+   "note": "joy trumpet",
+   "duck": true
+  },
+  {
+   "t": 254.16,
+   "event": "amb_birds",
+   "file": "sfx/birds.wav",
+   "gain": 0.28,
+   "scene": "S11",
+   "note": "birds ambience bed",
+   "duck": true
+  },
+  {
+   "t": 254.16,
+   "event": "amb_stream",
+   "file": "sfx/stream.wav",
+   "gain": 0.26,
+   "scene": "S11",
+   "note": "stream ambience bed",
+   "duck": true
+  },
+  {
+   "t": 256.5,
+   "event": "sunset_chime",
+   "file": "../../public/sfx/earshot/fit__bell__small_bell.wav",
+   "gain": 0.22,
+   "scene": "S11",
+   "note": "sunset, river singing",
+   "duck": true
+  },
+  {
+   "t": 261.0,
+   "event": "fish_leap",
+   "file": "sfx/splash.wav",
+   "gain": 0.36,
+   "scene": "S11",
+   "note": "fish leaping",
+   "duck": true
+  },
+  {
+   "t": 264.16,
+   "event": "amb_birds",
+   "file": "sfx/birds.wav",
+   "gain": 0.28,
+   "scene": "S11",
+   "note": "birds ambience bed",
+   "duck": true
+  },
+  {
+   "t": 264.16,
+   "event": "amb_stream",
+   "file": "sfx/stream.wav",
+   "gain": 0.26,
+   "scene": "S11",
+   "note": "stream ambience bed",
+   "duck": true
+  },
+  {
+   "t": 266.0,
+   "event": "animals_drink",
+   "file": "sfx/splash.wav",
+   "gain": 0.32,
+   "scene": "S11",
+   "note": "animals come to drink",
+   "duck": true
+  },
+  {
+   "t": 270.5,
+   "event": "momo_we_did_it",
+   "file": "sfx/chatter.wav",
+   "gain": 0.34,
+   "scene": "S11",
+   "note": "Momo: we did it",
+   "duck": true
+  },
+  {
+   "t": 274.16,
+   "event": "amb_birds",
+   "file": "sfx/birds.wav",
+   "gain": 0.28,
+   "scene": "S11",
+   "note": "birds ambience bed",
+   "duck": true
+  },
+  {
+   "t": 274.16,
+   "event": "amb_stream",
+   "file": "sfx/stream.wav",
+   "gain": 0.26,
+   "scene": "S11",
+   "note": "stream ambience bed",
+   "duck": true
+  },
+  {
+   "t": 275.0,
+   "event": "tula_mighty",
+   "file": "../../public/sfx_raw/done_chime.wav",
+   "gain": 0.24,
+   "scene": "S11",
+   "note": "small parts became mighty",
+   "duck": true
+  },
+  {
+   "t": 278.35,
+   "event": "amb_birds",
+   "file": "sfx/birds.wav",
+   "gain": 0.28,
+   "scene": "S12",
+   "note": "birds ambience bed",
+   "duck": true
+  },
+  {
+   "t": 278.35,
+   "event": "amb_stream",
+   "file": "sfx/stream.wav",
+   "gain": 0.24,
+   "scene": "S12",
+   "note": "stream ambience bed",
+   "duck": true
+  },
+  {
+   "t": 280.0,
+   "event": "moral_bell",
+   "file": "../../public/sfx/earshot/fit__bell__small_bell.wav",
+   "gain": 0.22,
+   "scene": "S12",
+   "note": "remember the four friends",
+   "duck": true
+  },
+  {
+   "t": 285.0,
+   "event": "group_chatter",
+   "file": "sfx/chatter.wav",
+   "gain": 0.32,
+   "scene": "S12",
+   "note": "friends together",
+   "duck": true
+  },
+  {
+   "t": 288.35,
+   "event": "amb_birds",
+   "file": "sfx/birds.wav",
+   "gain": 0.28,
+   "scene": "S12",
+   "note": "birds ambience bed",
+   "duck": true
+  },
+  {
+   "t": 288.35,
+   "event": "amb_stream",
+   "file": "sfx/stream.wav",
+   "gain": 0.24,
+   "scene": "S12",
+   "note": "stream ambience bed",
+   "duck": true
+  },
+  {
+   "t": 290.0,
+   "event": "moral_chime",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.24,
+   "scene": "S12",
+   "note": "nobody too small to help",
+   "duck": true
+  },
+  {
+   "t": 295.0,
+   "event": "wave_trumpet",
+   "file": "sfx/trumpet.wav",
+   "gain": 0.34,
+   "scene": "S12",
+   "note": "Milo waves trunk",
+   "duck": true
+  },
+  {
+   "t": 298.35,
+   "event": "amb_birds",
+   "file": "sfx/birds.wav",
+   "gain": 0.28,
+   "scene": "S12",
+   "note": "birds ambience bed",
+   "duck": true
+  },
+  {
+   "t": 298.35,
+   "event": "amb_stream",
+   "file": "sfx/stream.wav",
+   "gain": 0.24,
+   "scene": "S12",
+   "note": "stream ambience bed",
+   "duck": true
+  },
+  {
+   "t": 299.5,
+   "event": "subscribe_bell",
+   "file": "../../public/sfx/earshot/fit__bell__small_bell.wav",
+   "gain": 0.26,
+   "scene": "S12",
+   "note": "subscribe plate + bell",
+   "duck": true
+  }
+ ]
+}
