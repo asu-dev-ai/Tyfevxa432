@@ -47,7 +47,7 @@ export const PresenterDemo: React.FC<{words: Word[]; talking: boolean; talkingSr
         <Img src={staticFile('presenter/cutout.png')} style={{height:1250,filter:'drop-shadow(0 30px 50px rgba(0,0,0,.5))'}}/>
       </div>
       {talking && (
-        <div style={{position:'absolute',bottom:927,left:129,width:380,height:380,borderRadius:190,overflow:'hidden',border:'8px solid #facc15',boxShadow:'0 20px 50px rgba(0,0,0,.5)'}}>
+        <div style={{position:'absolute',bottom:990,left:149,width:340,height:340,borderRadius:170,overflow:'hidden',border:'8px solid #facc15',boxShadow:'0 20px 50px rgba(0,0,0,.5)'}}>
           <OffthreadVideo src={staticFile(talkingSrc || 'presenter/talking_en.mp4')} muted style={{width:'100%',height:'100%',objectFit:'cover'}}/>
         </div>
       )}
