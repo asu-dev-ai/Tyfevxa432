@@ -131,7 +131,7 @@ const NEUTRAL: FaceParams = {
 };
 const EXPRESSIONS: Record<MiloExpressionName, Partial<FaceParams>> = {
   happy: {browRaise: 0.35, lidOpen: 0.88, mouthOpen: 0.75, mouthSmile: 1, earSpread: 0.35, trunkCurlAdd: 0.08, headPitchAdd: 0.06, blushAmt: 0.95},
-  surprised: {browRaise: 1, lidOpen: 1.25, eyeScale: 1.14, mouthOpen: 0.55, mouthSmile: 0, mouthO: 1, earSpread: 0.75, trunkRaiseAdd: 0.35, headPitchAdd: 0.12, blushAmt: 0.4},
+  surprised: {browRaise: 1, lidOpen: 1.25, eyeScale: 1.14, mouthOpen: 0.55, mouthSmile: 0, mouthO: 1, earSpread: 0.75, trunkRaiseAdd: 0.55, headPitchAdd: 0.12, blushAmt: 0.4},
   sad: {browRaise: 0.25, browInner: 1, lidOpen: 0.52, mouthOpen: 0.05, mouthSmile: -1, earSpread: -0.55, earDroop: 0.75, trunkCurlAdd: -0.2, headPitchAdd: -0.22, blushAmt: 0.25},
   laughing: {browRaise: 0.55, lidOpen: 0.06, mouthOpen: 1, mouthSmile: 1, earSpread: 0.6, trunkRaiseAdd: 0.45, headPitchAdd: 0.16, blushAmt: 1},
   sleepy: {browRaise: -0.35, lidOpen: 0.22, mouthOpen: 0.4, mouthSmile: 0.1, mouthO: 0.55, earSpread: -0.3, earDroop: 0.45, headPitchAdd: -0.14, blushAmt: 0.45},
@@ -427,7 +427,7 @@ const Mouth: React.FC<{face: FaceParams}> = ({face}) => {
     const q = 1 - Math.pow((y - 0.08) / 0.54, 2) - Math.pow(z / 0.52, 2);
     return 0.06 + 0.56 * Math.sqrt(Math.max(0.02, q));
   };
-  const w = lerp(0.24, 0.075, o) * (0.8 + Math.abs(smile) * 0.25);
+  const w = lerp(0.24, 0.085, o) * (0.8 + Math.abs(smile) * 0.25);
   const baseY = -0.3 + (smile < 0 ? 0.02 : 0);
   // Smile/frown arc following the face surface.
   const arcPts: [number, number, number][] = [];
@@ -438,7 +438,7 @@ const Mouth: React.FC<{face: FaceParams}> = ({face}) => {
     const y = baseY + smile * 0.075 * u * u - open * 0.03 * (1 - u * u);
     arcPts.push([surfX(y, z) + 0.004, y, z]);
   }
-  const cavityH = lerp(open * 0.075, 0.085, o);
+  const cavityH = lerp(open * 0.075, 0.095, o);
   const cavityY = baseY - cavityH * 0.55 - 0.005;
   return (
     <group>
