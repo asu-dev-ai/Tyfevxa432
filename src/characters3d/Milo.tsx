@@ -9,6 +9,11 @@
 // smile arc hugging the face + soft embedded rose cavity (no harsh red, no
 // lip ring), trunk shorter with tip curling forward/side AWAY from the
 // mouth, cheeks/blush rebalanced, chin plate removed, trunk root blended.
+// v4 (2026-12-12, user: "Uske muh ki niche kya hai" — the pink crescent/
+// tongue under the v3 smile read as a weird flap under the chin): mouth
+// simplified drastically. Neutral/happy = ONLY a clean curved smile line,
+// nothing below it. Open/laughing = small dark-pink oval flush INSIDE the
+// smile curve, tiny tongue inside that oval only, never below the chin.
 import React, {useMemo} from 'react';
 import * as THREE from 'three';
 
@@ -58,7 +63,7 @@ const DARK = '#2b3040';
 const BROW = '#3a4152';
 const CREAM = '#faf3e3';
 const MOUTH_LINE = '#5f4b5e'; // soft plum-grey smile line, never harsh red
-const MOUTH_DARK = '#96606f'; // muted rose mouth interior
+const MOUTH_DARK = '#7d4453'; // dark-pink open-mouth oval interior
 const TONGUE = '#e79cae';
 
 const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
@@ -130,7 +135,7 @@ const NEUTRAL: FaceParams = {
   trunkRaiseAdd: 0, headPitchAdd: 0, blushAmt: 0.55,
 };
 const EXPRESSIONS: Record<MiloExpressionName, Partial<FaceParams>> = {
-  happy: {browRaise: 0.35, lidOpen: 0.88, mouthOpen: 0.75, mouthSmile: 1, earSpread: 0.35, trunkCurlAdd: 0.08, headPitchAdd: 0.06, blushAmt: 0.95},
+  happy: {browRaise: 0.35, lidOpen: 0.88, mouthOpen: 0.2, mouthSmile: 1, earSpread: 0.35, trunkCurlAdd: 0.08, headPitchAdd: 0.06, blushAmt: 0.95},
   surprised: {browRaise: 1, lidOpen: 1.25, eyeScale: 1.14, mouthOpen: 0.55, mouthSmile: 0, mouthO: 1, earSpread: 0.75, trunkRaiseAdd: 0.55, headPitchAdd: 0.12, blushAmt: 0.4},
   sad: {browRaise: 0.25, browInner: 1, lidOpen: 0.52, mouthOpen: 0.05, mouthSmile: -1, earSpread: -0.55, earDroop: 0.75, trunkCurlAdd: -0.2, headPitchAdd: -0.22, blushAmt: 0.25},
   laughing: {browRaise: 0.55, lidOpen: 0.06, mouthOpen: 1, mouthSmile: 1, earSpread: 0.6, trunkRaiseAdd: 0.45, headPitchAdd: 0.16, blushAmt: 1},
@@ -412,12 +417,13 @@ const Brow: React.FC<{side: 1 | -1; raise: number; inner: number}> = ({side, rai
   return <Tube pts={pts} radiusAt={(t) => 0.02 * (1 - Math.abs(t - 0.5) * 0.7)} color={BROW} rough={0.6} skin={false} />;
 };
 
-// ---------- mouth: clean smile arc + soft embedded cavity ----------
-// v3 rebuild (user: "Muh dekho iska"): NO flat red disc, NO tongue slab,
-// NO lip ring. A soft plum-grey smile line hugs the head sphere below the
-// trunk; when the mouth opens, a muted-rose crescent is embedded INTO the
-// face so only a clean front cap shows, tongue small inside it. The arc is
-// wider than the trunk, so the smile reads from front and three-quarter.
+// ---------- mouth: smile line only; small oval only when truly open ----------
+// v4 simplification (user: "Uske muh ki niche kya hai"): neutral/happy/sad
+// show ONLY the curved line hugging the face — no crescent, no tongue,
+// nothing below the line. The open oval appears only for laughing
+// (mouthOpen > 0.8) or the surprised/sleepy O, sits flush INSIDE the smile
+// curve (center above the arc's low point), and its tiny tongue stays
+// inside the oval. Jaw/chin area below is clean smooth skin.
 const Mouth: React.FC<{face: FaceParams}> = ({face}) => {
   const open = clamp01(face.mouthOpen);
   const smile = face.mouthSmile;
@@ -429,34 +435,39 @@ const Mouth: React.FC<{face: FaceParams}> = ({face}) => {
   };
   const w = lerp(0.24, 0.085, o) * (0.8 + Math.abs(smile) * 0.25);
   const baseY = -0.3 + (smile < 0 ? 0.02 : 0);
-  // Smile/frown arc following the face surface.
+  // Smile/frown arc following the face surface (center dips only slightly).
   const arcPts: [number, number, number][] = [];
   const SEG = 9;
   for (let i = 0; i < SEG; i++) {
     const u = -1 + (2 * i) / (SEG - 1);
     const z = u * w;
-    const y = baseY + smile * 0.075 * u * u - open * 0.03 * (1 - u * u);
+    const y = baseY + smile * 0.075 * u * u - open * 0.012 * (1 - u * u);
     arcPts.push([surfX(y, z) + 0.004, y, z]);
   }
-  const cavityH = lerp(open * 0.075, 0.095, o);
-  const cavityY = baseY - cavityH * 0.55 - 0.005;
+  // Open oval: laughing only, or O mouth. Flush, inside the smile curve —
+  // its bottom stays at/above the arc's low point, never under the chin.
+  const laughOpen = clamp01((open - 0.8) / 0.2);
+  const ovalAmt = Math.max(laughOpen, o);
+  const ovalH = lerp(0.042, 0.055, o) * ovalAmt;
+  const ovalW = lerp(w * 0.5, 0.062, o) * Math.max(ovalAmt, 0.001);
+  const ovalY = baseY + ovalH * 0.8;
   return (
     <group>
-      {cavityH > 0.012 && (
+      {ovalAmt > 0.05 && (
         <>
-          {/* mouth interior — embedded, only a soft crescent cap shows */}
+          {/* dark-pink oval, embedded flush with the face */}
           <Ball
-            p={[surfX(cavityY, 0) - 0.035, cavityY, 0]}
-            s={[0.055, cavityH, w * 0.82]}
+            p={[surfX(ovalY, 0) - 0.042, ovalY, 0]}
+            s={[0.045, ovalH, ovalW]}
             color={MOUTH_DARK}
             rough={0.5}
             skin={false}
           />
-          {/* small tongue inside the lower mouth, never a slab outside */}
-          {open > 0.3 && o < 0.6 && (
+          {/* tiny tongue inside the oval's lower half, never protruding */}
+          {laughOpen > 0.3 && o < 0.5 && (
             <Ball
-              p={[surfX(cavityY - cavityH * 0.4, 0) - 0.02, cavityY - cavityH * 0.42, 0]}
-              s={[0.04, cavityH * 0.42, w * 0.52]}
+              p={[surfX(ovalY - ovalH * 0.35, 0) - 0.03, ovalY - ovalH * 0.38, 0]}
+              s={[0.035, ovalH * 0.34, ovalW * 0.55]}
               color={TONGUE}
               rough={0.4}
               skin={false}
@@ -464,11 +475,11 @@ const Mouth: React.FC<{face: FaceParams}> = ({face}) => {
           )}
         </>
       )}
-      {/* smile line — soft, tapers at the corners, fades as mouth opens */}
+      {/* smile line — always present, soft, tapers at the corners */}
       <Tube
         pts={arcPts}
         radiusAt={(t) =>
-          0.016 * (1 - open * 0.45) * (1 - o * 0.7) * (0.65 + 0.35 * Math.sin(t * Math.PI))
+          0.016 * (1 - ovalAmt * 0.35) * (1 - o * 0.75) * (0.65 + 0.35 * Math.sin(t * Math.PI))
         }
         color={MOUTH_LINE}
         rough={0.65}
