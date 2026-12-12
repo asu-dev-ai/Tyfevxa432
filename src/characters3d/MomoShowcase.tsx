@@ -21,7 +21,7 @@ export const MOMO_SHOTS: Record<string, Shot> = {
   walk: {pose: {walkPhase: 0.9, walkAmp: 1, expressions: {happy: 0.6}}, cam: [0.3, 1.35, 4.6], look: [0, 1.05, 0]},
   hero: {pose: {armRaise: 1, expressions: {happy: 1}, bounce: 0.04, headPitch: 0.08}, cam: [3.2, 1.8, 3.2], look: [0, 1.15, 0]},
   face: {pose: {headYaw: 0.15, expressions: {happy: 1}}, cam: FACE_CAM, look: FACE_LOOK, fov: 38},
-  sit: {pose: {sit: 1, expressions: {happy: 0.9}}, cam: [3.4, 1.15, 2.3], look: [0.1, 0.85, 0]},
+  sit: {pose: {sit: 1, expressions: {happy: 0.9}}, cam: [3.6, 1.05, 1.7], look: [0.15, 0.8, 0]},
   back: {pose: {headYaw: -0.5, tailCurl: 0.8}, cam: [-3.6, 1.9, 2.7], look: [0, 1.1, 0]},
   neutral: {pose: {}, cam: [4.2, 1.5, 0], look: [0, 1.15, 0]},
   expr_happy: {pose: {expressions: {happy: 1}}, cam: FACE_CAM, look: FACE_LOOK, fov: 38},

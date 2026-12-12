@@ -252,12 +252,12 @@ const Arm: React.FC<{
   const deltMid: [number, number, number] = [
     shoulder[0] + (elbowPt[0] - shoulder[0]) * 0.22,
     shoulder[1] + (elbowPt[1] - shoulder[1]) * 0.22,
-    shoulder[2] + (elbowPt[2] - shoulder[2]) * 0.22 - side * 0.045,
+    shoulder[2] + (elbowPt[2] - shoulder[2]) * 0.22 - side * 0.07,
   ];
   const deltPitch = Math.atan2(elbowPt[0] - shoulder[0], -(elbowPt[1] - shoulder[1]));
   return (
     <group>
-      <Ball p={deltMid} s={[0.155, 0.26, 0.145]} color={FUR_DARK}
+      <Ball p={deltMid} s={[0.14, 0.22, 0.13]} color={FUR_DARK}
         rot={[lift * side * 0.9, 0, deltPitch]} />
       <Tube pts={rpts} radiusAt={limbRadius(0.155, 0.112, 0.082)} color={FUR_DARK} />
       <Hand p={wrist} side={side} pitch={handPitch} spread={spread}
@@ -273,12 +273,12 @@ const Leg: React.FC<{
   const swing = Math.sin(phase) * MOMO_SWING_AMP * amp * (1 - sit);
   const swingForward = Math.max(0, Math.cos(phase));
   const knee = -Math.pow(swingForward, 1.3) * 0.95 * amp * (1 - sit) - 0.06;
-  const hipAngle = lerp(swing, 1.45, sit);
-  const kneeAngle = lerp(knee, -1.12, sit);
+  const hipAngle = lerp(swing, 1.55, sit);
+  const kneeAngle = lerp(knee, -0.95, sit);
   const pts = chain(hip, [0.34, 0.32], [hipAngle, kneeAngle],
-    [side * (0.02 + sit * 0.09), side * (0.015 + sit * 0.06)]);
+    [side * (0.02 + sit * 0.13), side * (0.015 + sit * 0.09)]);
   const ankle = pts[2];
-  const footPitch = swing * 0.5 + Math.pow(swingForward, 1.3) * 0.5 * amp * (1 - sit) - sit * 0.62;
+  const footPitch = swing * 0.5 + Math.pow(swingForward, 1.3) * 0.5 * amp * (1 - sit) - sit * 0.85;
   const thighMid: [number, number, number] = [
     hip[0] + (pts[1][0] - hip[0]) * 0.2,
     hip[1] + (pts[1][1] - hip[1]) * 0.2,
@@ -436,7 +436,7 @@ export const Momo: React.FC<{pose?: MomoPose}> = ({pose = {}}) => {
         <Ball p={[-0.14, 0.02, 0]} s={[0.4, 0.5, 0.42]} color={FUR_DARK} />
         <Ball p={[-0.06, -0.3, 0]} s={[0.44, 0.38, 0.42]} color={FUR} />
         <Ball p={[0.04, 0.34, 0]} s={[0.38, 0.34, 0.38]} color={FUR} />
-        <Ball p={[0.24, -0.16, 0]} s={[0.17, 0.31, 0.24]} color={BELLY} rough={0.75} />
+        <Ball p={[0.265, -0.13, 0]} s={[0.185, 0.325, 0.255]} color={BELLY} rough={0.75} />
 
         <Arm side={1} shoulder={[0.06, 0.3, 0.4]}
           swing={armSwing(1) * (1 - wave) * (1 - cheer) + cheer * 0.15}
@@ -478,12 +478,8 @@ export const Momo: React.FC<{pose?: MomoPose}> = ({pose = {}}) => {
             </group>
           ))}
           {[1, -1].map((side) => (
-            <group key={`tuft${side}`}>
-              <Capsule p={[-0.02, -0.18, side * 0.46]} r={0.045} len={0.14}
-                color={FUR_DARK} rot={[side * 0.85, 0, 0.55]} />
-              <Capsule p={[0.08, -0.26, side * 0.43]} r={0.038} len={0.11}
-                color={FUR_DARK} rot={[side * 0.7, 0, 0.85]} />
-            </group>
+            <Ball key={`tuft${side}`} p={[-0.04, -0.22, side * 0.42]}
+              s={[0.2, 0.16, 0.1]} color={FUR_DARK} rot={[side * 0.35, 0, 0.35]} />
           ))}
           <Eye side={1} lidOpen={face.lidOpen} eyeScale={face.eyeScale} blink={pose.blink ?? 0} />
           <Eye side={-1} lidOpen={face.lidOpen} eyeScale={face.eyeScale} blink={pose.blink ?? 0} />
