@@ -1,0 +1,47 @@
+[
+ {
+  "start": 2.6,
+  "end": 4.0,
+  "label": "counter_3days"
+ },
+ {
+  "start": 5.09,
+  "end": 6.49,
+  "label": "counter_19later"
+ },
+ {
+  "start": 17.96,
+  "end": 19.36,
+  "label": "counter_803"
+ },
+ {
+  "start": 19.56,
+  "end": 20.96,
+  "label": "chart_up"
+ },
+ {
+  "start": 22.49,
+  "end": 23.89,
+  "label": "counter_50"
+ },
+ {
+  "start": 46.3,
+  "end": 48.0,
+  "label": "counter_19gone"
+ },
+ {
+  "start": 47.2,
+  "end": 48.6,
+  "label": "chart_down"
+ },
+ {
+  "start": 55.84,
+  "end": 57.24,
+  "label": "counter_99"
+ },
+ {
+  "start": 69.2,
+  "end": 70.6,
+  "label": "counter_20cheap"
+ }
+]

@@ -1,0 +1,357 @@
+[
+ {
+  "t": 0.0,
+  "event": "scene_in",
+  "scene": "S1"
+ },
+ {
+  "t": 0.15,
+  "event": "card_slide",
+  "scene": "S1"
+ },
+ {
+  "t": 2.6,
+  "event": "counter_3days",
+  "scene": "S1"
+ },
+ {
+  "t": 3.4,
+  "event": "stamp_banned",
+  "scene": "S1"
+ },
+ {
+  "t": 5.09,
+  "event": "counter_19later",
+  "scene": "S1"
+ },
+ {
+  "t": 5.99,
+  "event": "chip_back",
+  "scene": "S1"
+ },
+ {
+  "t": 7.04,
+  "event": "scene_in",
+  "scene": "S2"
+ },
+ {
+  "t": 7.24,
+  "event": "card_slide",
+  "scene": "S2"
+ },
+ {
+  "t": 7.54,
+  "event": "card_slide2",
+  "scene": "S2"
+ },
+ {
+  "t": 9.24,
+  "event": "kinetic",
+  "scene": "S2"
+ },
+ {
+  "t": 10.44,
+  "event": "chip_anthropic",
+  "scene": "S2"
+ },
+ {
+  "t": 12.81,
+  "event": "chip_doors",
+  "scene": "S2"
+ },
+ {
+  "t": 13.71,
+  "event": "stamp_trusted",
+  "scene": "S2"
+ },
+ {
+  "t": 14.71,
+  "event": "chip_glasswing",
+  "scene": "S2"
+ },
+ {
+  "t": 16.56,
+  "event": "scene_in",
+  "scene": "S3"
+ },
+ {
+  "t": 17.96,
+  "event": "counter_803",
+  "scene": "S3"
+ },
+ {
+  "t": 18.96,
+  "event": "chip_bench",
+  "scene": "S3"
+ },
+ {
+  "t": 19.36,
+  "event": "panel_pop",
+  "scene": "S3"
+ },
+ {
+  "t": 19.56,
+  "event": "chart_up",
+  "scene": "S3"
+ },
+ {
+  "t": 21.69,
+  "event": "chip_10",
+  "scene": "S3"
+ },
+ {
+  "t": 22.29,
+  "event": "chip_50",
+  "scene": "S3"
+ },
+ {
+  "t": 22.49,
+  "event": "counter_50",
+  "scene": "S3"
+ },
+ {
+  "t": 23.69,
+  "event": "chip_tokens",
+  "scene": "S3"
+ },
+ {
+  "t": 24.86,
+  "event": "scene_in",
+  "scene": "S4"
+ },
+ {
+  "t": 25.06,
+  "event": "card_slide",
+  "scene": "S4"
+ },
+ {
+  "t": 26.26,
+  "event": "stamp_bypass",
+  "scene": "S4"
+ },
+ {
+  "t": 28.37,
+  "event": "chip_holes",
+  "scene": "S4"
+ },
+ {
+  "t": 29.57,
+  "event": "kinetic_exploit",
+  "scene": "S4"
+ },
+ {
+  "t": 30.77,
+  "event": "alert",
+  "scene": "S4"
+ },
+ {
+  "t": 31.91,
+  "event": "scene_in",
+  "scene": "S5"
+ },
+ {
+  "t": 32.11,
+  "event": "card_pop",
+  "scene": "S5"
+ },
+ {
+  "t": 33.51,
+  "event": "stamp_export",
+  "scene": "S5"
+ },
+ {
+  "t": 35.86,
+  "event": "chip_barred",
+  "scene": "S5"
+ },
+ {
+  "t": 36.86,
+  "event": "chip_inside",
+  "scene": "S5"
+ },
+ {
+  "t": 37.46,
+  "event": "chip_outside",
+  "scene": "S5"
+ },
+ {
+  "t": 38.06,
+  "event": "stamp_immediate",
+  "scene": "S5"
+ },
+ {
+  "t": 38.75,
+  "event": "scene_in",
+  "scene": "S6"
+ },
+ {
+  "t": 38.95,
+  "event": "card_drop",
+  "scene": "S6"
+ },
+ {
+  "t": 39.95,
+  "event": "chip_realtime",
+  "scene": "S6"
+ },
+ {
+  "t": 40.75,
+  "event": "stamp_impossible",
+  "scene": "S6"
+ },
+ {
+  "t": 43.0,
+  "event": "stamp_suspended",
+  "scene": "S6"
+ },
+ {
+  "t": 43.8,
+  "event": "chip_everyone",
+  "scene": "S6"
+ },
+ {
+  "t": 44.4,
+  "event": "chip_world",
+  "scene": "S6"
+ },
+ {
+  "t": 45.0,
+  "event": "chip_suspension",
+  "scene": "S6"
+ },
+ {
+  "t": 45.7,
+  "event": "scene_in",
+  "scene": "S7"
+ },
+ {
+  "t": 46.3,
+  "event": "counter_19gone",
+  "scene": "S7"
+ },
+ {
+  "t": 46.9,
+  "event": "panel_pop",
+  "scene": "S7"
+ },
+ {
+  "t": 47.2,
+  "event": "chart_down",
+  "scene": "S7"
+ },
+ {
+  "t": 48.1,
+  "event": "stamp_gone",
+  "scene": "S7"
+ },
+ {
+  "t": 49.37,
+  "event": "chip_fallback",
+  "scene": "S7"
+ },
+ {
+  "t": 50.17,
+  "event": "chip_older",
+  "scene": "S7"
+ },
+ {
+  "t": 50.87,
+  "event": "chip_weaker",
+  "scene": "S7"
+ },
+ {
+  "t": 51.71,
+  "event": "scene_in",
+  "scene": "S8"
+ },
+ {
+  "t": 51.91,
+  "event": "card_slide",
+  "scene": "S8"
+ },
+ {
+  "t": 55.84,
+  "event": "counter_99",
+  "scene": "S8"
+ },
+ {
+  "t": 56.84,
+  "event": "chip_blocked",
+  "scene": "S8"
+ },
+ {
+  "t": 58.55,
+  "event": "chip_lifted",
+  "scene": "S8"
+ },
+ {
+  "t": 61.86,
+  "event": "stamp_return",
+  "scene": "S8"
+ },
+ {
+  "t": 64.29,
+  "event": "scene_in",
+  "scene": "S9"
+ },
+ {
+  "t": 64.49,
+  "event": "card_slide",
+  "scene": "S9"
+ },
+ {
+  "t": 65.19,
+  "event": "card_slide2",
+  "scene": "S9"
+ },
+ {
+  "t": 69.2,
+  "event": "counter_20cheap",
+  "scene": "S9"
+ },
+ {
+  "t": 70.2,
+  "event": "chip_8",
+  "scene": "S9"
+ },
+ {
+  "t": 70.8,
+  "event": "chip_40",
+  "scene": "S9"
+ },
+ {
+  "t": 71.4,
+  "event": "stamp_cheaper",
+  "scene": "S9"
+ },
+ {
+  "t": 72.26,
+  "event": "scene_in",
+  "scene": "S10"
+ },
+ {
+  "t": 72.46,
+  "event": "card_pop",
+  "scene": "S10"
+ },
+ {
+  "t": 73.06,
+  "event": "question_rise",
+  "scene": "S10"
+ },
+ {
+  "t": 74.86,
+  "event": "chip_comment",
+  "scene": "S10"
+ },
+ {
+  "t": 76.52,
+  "event": "subscribe_bell",
+  "scene": "S10"
+ },
+ {
+  "t": 76.82,
+  "event": "click_sub",
+  "scene": "S10"
+ }
+]
