@@ -57,7 +57,7 @@ on:
 
 # One pipeline run at a time; extra dispatches queue instead of colliding.
 concurrency:
-  group: remotion-render
+  group: remotion-${{ inputs.composition }}
   cancel-in-progress: false
 
 jobs:
