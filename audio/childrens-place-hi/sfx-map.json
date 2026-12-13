@@ -129,10 +129,10 @@
    "duck": true
   },
   {
-   "t": 21.6,
+   "t": 22.3,
    "event": "stamp",
    "file": "../../public/sfx_raw/stamp_thud.wav",
-   "gain": 0.4,
+   "gain": 0.55,
    "scene": "S3",
    "note": "bankruptcy stamp",
    "duck": true
@@ -156,10 +156,10 @@
    "duck": true
   },
   {
-   "t": 23.52,
+   "t": 24.12,
    "event": "card",
-   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
-   "gain": 0.28,
+   "file": "../../public/sfx_raw/whoosh_big.wav",
+   "gain": 0.45,
    "scene": "S4",
    "note": "empty mall",
    "duck": true
@@ -176,8 +176,8 @@
   {
    "t": 26.64,
    "event": "chip1",
-   "file": "../../public/sfx/earshot/pro_pop__double.wav",
-   "gain": 0.3,
+   "file": "../../public/sfx_raw/done_chime.wav",
+   "gain": 0.5,
    "scene": "S4",
    "note": "retailer chip",
    "duck": true
@@ -388,8 +388,8 @@
   {
    "t": 57.28,
    "event": "chip1",
-   "file": "../../public/sfx/earshot/pro_pop__double.wav",
-   "gain": 0.35,
+   "file": "../../public/sfx_raw/done_chime.wav",
+   "gain": 0.5,
    "scene": "S7",
    "note": "bid chip",
    "duck": true
