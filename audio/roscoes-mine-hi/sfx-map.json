@@ -442,7 +442,7 @@
    "t": 50.98,
    "event": "stamp_selling",
    "file": "../../public/sfx_raw/stamp_thud.wav",
-   "gain": 0.42,
+   "gain": 0.85,
    "scene": "S7",
    "note": "selling buildings stamp",
    "duck": false
