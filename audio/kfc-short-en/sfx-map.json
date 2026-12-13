@@ -431,8 +431,8 @@
   {
    "t": 39.09,
    "event": "stamp_squeeze",
-   "file": "../../public/sfx_raw/stamp_thud.wav",
-   "gain": 0.4,
+   "file": "../../public/sfx_raw/notification.wav",
+   "gain": 0.45,
    "scene": "S6",
    "note": "squeeze stamp",
    "duck": false
@@ -522,8 +522,8 @@
   {
    "t": 49.41,
    "event": "chip_october",
-   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
-   "gain": 0.32,
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.45,
    "scene": "S8",
    "note": "october sale chip",
    "duck": false
