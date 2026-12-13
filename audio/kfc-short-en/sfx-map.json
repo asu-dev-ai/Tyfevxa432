@@ -432,7 +432,7 @@
    "t": 39.09,
    "event": "stamp_squeeze",
    "file": "../../public/sfx_raw/impact_soft.wav",
-   "gain": 0.2,
+   "gain": 0.38,
    "scene": "S6",
    "note": "squeeze stamp",
    "duck": true
@@ -487,7 +487,7 @@
    "t": 44.51,
    "event": "chip_70risk",
    "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
-   "gain": 0.14,
+   "gain": 0.3,
    "scene": "S7",
    "note": "70 at risk chip",
    "duck": true
@@ -523,7 +523,7 @@
    "t": 49.41,
    "event": "chip_october",
    "file": "../../public/sfx/earshot/pro_pop__double.wav",
-   "gain": 0.14,
+   "gain": 0.3,
    "scene": "S8",
    "note": "october sale chip",
    "duck": true
@@ -550,7 +550,7 @@
    "t": 51.11,
    "event": "chip_thencourt",
    "file": "../../public/sfx/earshot/pro_pop__double.wav",
-   "gain": 0.14,
+   "gain": 0.3,
    "scene": "S8",
    "note": "then court chip",
    "duck": true

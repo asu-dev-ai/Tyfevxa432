@@ -315,10 +315,10 @@
    "t": 35.69,
    "event": "chip_race",
    "file": "../../public/sfx/earshot/pro_pop__double.wav",
-   "gain": 0.14,
+   "gain": 0.3,
    "scene": "S6",
    "note": "race chip",
-   "duck": true
+   "duck": false
   },
   {
    "t": 37.53,
