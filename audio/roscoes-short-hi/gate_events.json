@@ -185,11 +185,6 @@
   "label": "unpaid rent chip"
  },
  {
-  "time": 45.5,
-  "type": "chip_courtrecords",
-  "label": "court records chip"
- },
- {
   "time": 46.31,
   "type": "scene_in",
   "label": "scene in"

@@ -441,8 +441,8 @@
   {
    "t": 50.98,
    "event": "stamp_selling",
-   "file": "../../public/sfx_raw/impact_soft.wav",
-   "gain": 0.4,
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.35,
    "scene": "S7",
    "note": "selling buildings stamp",
    "duck": false
