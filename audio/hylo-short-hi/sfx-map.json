@@ -477,10 +477,10 @@
    "duck": true
   },
   {
-   "t": 53.81,
+   "t": 54.2,
    "event": "stamp_paused",
-   "file": "../../public/sfx_raw/notification.wav",
-   "gain": 0.4,
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.45,
    "scene": "S8",
    "note": "paused stamp",
    "duck": false

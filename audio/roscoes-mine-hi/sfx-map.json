@@ -386,8 +386,8 @@
   {
    "t": 45.5,
    "event": "chip_courtrecords",
-   "file": "../../public/sfx/earshot/pro_pop__double.wav",
-   "gain": 0.252,
+   "file": "../../public/sfx_raw/notification.wav",
+   "gain": 0.32,
    "scene": "S6",
    "note": "court records chip",
    "duck": false
@@ -441,8 +441,8 @@
   {
    "t": 50.98,
    "event": "stamp_selling",
-   "file": "../../public/sfx_raw/impact_soft.wav",
-   "gain": 0.36,
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.42,
    "scene": "S7",
    "note": "selling buildings stamp",
    "duck": false
