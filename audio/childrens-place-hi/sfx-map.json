@@ -13,7 +13,7 @@
    "t": 0.15,
    "event": "card",
    "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
-   "gain": 0.14,
+   "gain": 0.28,
    "scene": "S1",
    "note": "gift card",
    "duck": true
@@ -40,7 +40,7 @@
    "t": 5.76,
    "event": "chip",
    "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
-   "gain": 0.14,
+   "gain": 0.3,
    "scene": "S1",
    "note": "not stores",
    "duck": true
@@ -58,7 +58,7 @@
    "t": 7.97,
    "event": "card",
    "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
-   "gain": 0.14,
+   "gain": 0.28,
    "scene": "S2",
    "note": "mall card",
    "duck": true
@@ -87,7 +87,7 @@
    "t": 16.78,
    "event": "chip",
    "file": "../../public/sfx/earshot/pro_pop__double.wav",
-   "gain": 0.14,
+   "gain": 0.3,
    "scene": "S2",
    "note": "peak chip",
    "duck": true
@@ -105,7 +105,7 @@
    "t": 18.4,
    "event": "card1",
    "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
-   "gain": 0.14,
+   "gain": 0.28,
    "scene": "S3",
    "note": "cp card",
    "duck": true
@@ -132,7 +132,7 @@
    "t": 21.6,
    "event": "stamp",
    "file": "../../public/sfx_raw/impact_soft.wav",
-   "gain": 0.2,
+   "gain": 0.38,
    "scene": "S3",
    "note": "bankruptcy stamp",
    "duck": true
@@ -141,7 +141,7 @@
    "t": 22.4,
    "event": "chip",
    "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
-   "gain": 0.14,
+   "gain": 0.3,
    "scene": "S3",
    "note": "giant chip",
    "duck": true
@@ -159,7 +159,7 @@
    "t": 23.52,
    "event": "card",
    "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
-   "gain": 0.14,
+   "gain": 0.28,
    "scene": "S4",
    "note": "empty mall",
    "duck": true
@@ -168,7 +168,7 @@
    "t": 26.04,
    "event": "chip0",
    "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
-   "gain": 0.14,
+   "gain": 0.3,
    "scene": "S4",
    "note": "retailer chip",
    "duck": true
@@ -177,7 +177,7 @@
    "t": 26.64,
    "event": "chip1",
    "file": "../../public/sfx/earshot/pro_pop__double.wav",
-   "gain": 0.14,
+   "gain": 0.3,
    "scene": "S4",
    "note": "retailer chip",
    "duck": true
@@ -186,7 +186,7 @@
    "t": 27.23,
    "event": "chip2",
    "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
-   "gain": 0.14,
+   "gain": 0.3,
    "scene": "S4",
    "note": "retailer chip",
    "duck": true
@@ -195,7 +195,7 @@
    "t": 28.39,
    "event": "panel",
    "file": "../../public/sfx/earshot/pro_pop__double.wav",
-   "gain": 0.14,
+   "gain": 0.3,
    "scene": "S4",
    "note": "chart panel",
    "duck": true
@@ -241,7 +241,7 @@
    "t": 34.26,
    "event": "chip",
    "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
-   "gain": 0.14,
+   "gain": 0.3,
    "scene": "S5",
    "note": "sold chip",
    "duck": true
@@ -250,7 +250,7 @@
    "t": 35.46,
    "event": "panel",
    "file": "../../public/sfx/earshot/pro_pop__double.wav",
-   "gain": 0.14,
+   "gain": 0.3,
    "scene": "S5",
    "note": "chart panel",
    "duck": true
@@ -296,7 +296,7 @@
    "t": 39.66,
    "event": "card",
    "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
-   "gain": 0.14,
+   "gain": 0.28,
    "scene": "S6",
    "note": "chapter card",
    "duck": true
@@ -324,7 +324,7 @@
    "t": 46.23,
    "event": "chip",
    "file": "../../public/sfx/earshot/pro_pop__double.wav",
-   "gain": 0.14,
+   "gain": 0.3,
    "scene": "S6",
    "note": "closing chip",
    "duck": true
@@ -371,7 +371,7 @@
    "t": 55.68,
    "event": "card",
    "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
-   "gain": 0.14,
+   "gain": 0.28,
    "scene": "S7",
    "note": "online card",
    "duck": true
@@ -380,7 +380,7 @@
    "t": 56.48,
    "event": "chip0",
    "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
-   "gain": 0.14,
+   "gain": 0.3,
    "scene": "S7",
    "note": "bid chip",
    "duck": true
@@ -389,7 +389,7 @@
    "t": 57.28,
    "event": "chip1",
    "file": "../../public/sfx/earshot/pro_pop__double.wav",
-   "gain": 0.14,
+   "gain": 0.3,
    "scene": "S7",
    "note": "bid chip",
    "duck": true
@@ -398,7 +398,7 @@
    "t": 58.08,
    "event": "chip2",
    "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
-   "gain": 0.14,
+   "gain": 0.3,
    "scene": "S7",
    "note": "bid chip",
    "duck": true
@@ -416,7 +416,7 @@
    "t": 61.46,
    "event": "card",
    "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
-   "gain": 0.14,
+   "gain": 0.28,
    "scene": "S8",
    "note": "stores card",
    "duck": true
@@ -425,7 +425,7 @@
    "t": 61.56,
    "event": "stamp_store",
    "file": "../../public/sfx_raw/error.wav",
-   "gain": 0.2,
+   "gain": 0.38,
    "scene": "S8",
    "note": "not store",
    "duck": true
@@ -443,7 +443,7 @@
    "t": 63.86,
    "event": "chip",
    "file": "../../public/sfx/earshot/pro_pop__double.wav",
-   "gain": 0.14,
+   "gain": 0.3,
    "scene": "S8",
    "note": "left behind",
    "duck": true
@@ -461,7 +461,7 @@
    "t": 64.83,
    "event": "card",
    "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
-   "gain": 0.14,
+   "gain": 0.28,
    "scene": "S9",
    "note": "online card",
    "duck": true
@@ -488,7 +488,7 @@
    "t": 68.63,
    "event": "chip2",
    "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
-   "gain": 0.14,
+   "gain": 0.3,
    "scene": "S9",
    "note": "grew up chip",
    "duck": true
@@ -506,7 +506,7 @@
    "t": 70.79,
    "event": "card",
    "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
-   "gain": 0.14,
+   "gain": 0.3,
    "scene": "S10",
    "note": "gift card",
    "duck": true
@@ -524,7 +524,7 @@
    "t": 72.99,
    "event": "chip",
    "file": "../../public/sfx/earshot/pro_pop__double.wav",
-   "gain": 0.14,
+   "gain": 0.3,
    "scene": "S10",
    "note": "comment",
    "duck": true
