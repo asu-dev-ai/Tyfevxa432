@@ -275,10 +275,10 @@
    "duck": true
   },
   {
-   "t": 27.21,
+   "t": 27.35,
    "event": "chip_653",
-   "file": "../../public/sfx/earshot/pro_pop__double.wav",
-   "gain": 0.3,
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.4,
    "scene": "S5",
    "note": "653 pop",
    "duck": false

@@ -480,7 +480,7 @@
    "t": 53.81,
    "event": "stamp_paused",
    "file": "../../public/sfx_raw/stamp_thud.wav",
-   "gain": 0.45,
+   "gain": 1.0,
    "scene": "S8",
    "note": "paused stamp",
    "duck": false
