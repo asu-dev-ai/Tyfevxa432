@@ -431,11 +431,11 @@
   {
    "t": 39.09,
    "event": "stamp_squeeze",
-   "file": "../../public/sfx_raw/impact_soft.wav",
-   "gain": 0.38,
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.4,
    "scene": "S6",
    "note": "squeeze stamp",
-   "duck": true
+   "duck": false
   },
   {
    "t": 39.43,
@@ -522,11 +522,11 @@
   {
    "t": 49.41,
    "event": "chip_october",
-   "file": "../../public/sfx/earshot/pro_pop__double.wav",
-   "gain": 0.3,
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.32,
    "scene": "S8",
    "note": "october sale chip",
-   "duck": true
+   "duck": false
   },
   {
    "t": 50.41,
@@ -549,11 +549,11 @@
   {
    "t": 51.11,
    "event": "chip_thencourt",
-   "file": "../../public/sfx/earshot/pro_pop__double.wav",
-   "gain": 0.3,
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.32,
    "scene": "S8",
    "note": "then court chip",
-   "duck": true
+   "duck": false
   },
   {
    "t": 52.01,
