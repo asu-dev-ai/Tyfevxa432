@@ -422,10 +422,10 @@
    "duck": true
   },
   {
-   "t": 60.97,
+   "t": 61.57,
    "event": "stamp_store",
    "file": "../../public/sfx_raw/stamp_thud.wav",
-   "gain": 0.4,
+   "gain": 0.55,
    "scene": "S8",
    "note": "not store",
    "duck": true
