@@ -278,10 +278,10 @@
    "t": 27.21,
    "event": "chip_653",
    "file": "../../public/sfx/earshot/pro_pop__double.wav",
-   "gain": 0.14,
+   "gain": 0.3,
    "scene": "S5",
    "note": "653 pop",
-   "duck": true
+   "duck": false
   },
   {
    "t": 29.01,
