@@ -387,7 +387,7 @@
    "t": 45.5,
    "event": "chip_courtrecords",
    "file": "../../public/sfx/earshot/pro_pop__double.wav",
-   "gain": 0.14,
+   "gain": 0.24,
    "scene": "S6",
    "note": "court records chip",
    "duck": true
@@ -442,7 +442,7 @@
    "t": 50.98,
    "event": "stamp_selling",
    "file": "../../public/sfx_raw/impact_soft.wav",
-   "gain": 0.2,
+   "gain": 0.32,
    "scene": "S7",
    "note": "selling buildings stamp",
    "duck": true
