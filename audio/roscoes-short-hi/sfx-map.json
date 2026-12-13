@@ -439,7 +439,7 @@
    "duck": true
   },
   {
-   "t": 50.98,
+   "t": 50.63,
    "event": "stamp_selling",
    "file": "../../public/sfx_raw/stamp_thud.wav",
    "gain": 0.35,

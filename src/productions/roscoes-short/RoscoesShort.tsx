@@ -212,7 +212,7 @@ const Sc07: React.FC<{ctx: Ctx}> = ({ctx}) => {
     <div style={{position: 'absolute', top: 775, width: '100%'}}><BigCounter to={3} at={loc(ctx.ss(13)) + 0.5} prefix="" suffix=" TRUSTEES" color={FX.cyan} size={145} /></div>
     <div style={{position: 'absolute', top: 960, width: '100%', display: 'flex', justifyContent: 'center', ...pop(f, fps, loc(ctx.ss(13)) + 2.0)}}><Chip>CONTROL THE REAL ESTATE</Chip></div>
     <div style={{position: 'absolute', top: 1085, width: '100%', display: 'flex', justifyContent: 'center', ...pop(f, fps, loc(ctx.ss(14)) + 0.3)}}><Chip red>NOT SAVING RESTAURANTS</Chip></div>
-    <div style={{position: 'absolute', top: 1210, width: '100%', display: 'flex', justifyContent: 'center', ...slamFlat(f, fps, loc(ctx.ss(14)) + 1.6)}}><StampTxt size={48}>SELLING BUILDINGS</StampTxt></div>
+    <div style={{position: 'absolute', top: 1210, width: '100%', display: 'flex', justifyContent: 'center', ...slamFlat(f, fps, loc(ctx.ss(14)) + 1.25)}}><StampTxt size={48}>SELLING BUILDINGS</StampTxt></div>
     <div style={{position: 'absolute', top: 1340, width: '100%', display: 'flex', justifyContent: 'center', ...pop(f, fps, loc(ctx.ss(14)) + 2.3)}}><Chip>BUILDINGS FOR SALE</Chip></div>
     <BottomBar left="3 TRUSTEES" right="SELL, NOT SAVE" color={FX.cyan} at={0.8} />
   </Push></AbsoluteFill>;
