@@ -219,7 +219,7 @@ const Sc07: React.FC<{ctx: Ctx}> = ({ctx}) => {
 };
 const Sc08: React.FC<{ctx: Ctx}> = ({ctx}) => {
   const {f, fps, loc} = useLoc(ctx, 15);
-  const landAt = loc(ctx.ss(15)) + 1.4;
+  const landAt = loc(ctx.ss(15)) + 1.79;
   return <AbsoluteFill style={{background: 'linear-gradient(180deg,#1A0608 0%,#2A0A0C 55%,#0A0505 100%)', overflow: 'hidden'}}><Push dur={ctx.se(16) - ctx.ss(15)}>
     <Dots />
     <Head text="13 MINUTES LATER — PAUSED" color={FX.red} />
