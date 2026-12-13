@@ -439,10 +439,10 @@
    "duck": true
   },
   {
-   "t": 50.98,
+   "t": 51.05,
    "event": "stamp_selling",
    "file": "../../public/sfx_raw/stamp_thud.wav",
-   "gain": 0.85,
+   "gain": 0.6,
    "scene": "S7",
    "note": "selling buildings stamp",
    "duck": false
