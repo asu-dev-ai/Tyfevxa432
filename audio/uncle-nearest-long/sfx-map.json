@@ -451,8 +451,8 @@
    "scene": "c3",
    "t": 196.96,
    "file": "../../public/sfx_raw/count_up.wav",
-   "gain": 0.98,
-   "duck": true,
+   "gain": 1.35,
+   "duck": false,
    "event": "counter",
    "note": "$4.55M counter",
    "atempo": 0.875
