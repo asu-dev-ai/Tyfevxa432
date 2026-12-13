@@ -205,9 +205,9 @@ const Sc07: React.FC<{ctx: Ctx}> = ({ctx}) => {
     <Dots /><Orb size={600} color="rgba(90,140,255,0.4)" drift={{x: -26, y: 20, durSec: 9}} style={{top: -180, left: -160}} opacity={0.2} />
     <Head text="WHERE DID IT ALL GO?" color="#7AA2FF" />
     <div style={{position: 'absolute', left: 60, top: 340, transform: `translateY(${(1 - spring(f, fps, 0.2, 0.5)) * 80}px) rotate(-2deg)`, opacity: spring(f, fps, 0.2, 0.5)}}>
-      <ImgCard src="hylo/hylo_vault.webp" w={460} h={440} label="hyloSOL HOLDERS" sub="GAINED" border="#7AA2FF" /></div>
+      <ImgCard src="hylo/hylo_vault.webp" w={460} h={440} label="HOLDERS" sub="GAINED" border="#7AA2FF" /></div>
     <div style={{position: 'absolute', left: 560, top: 340, transform: `translateY(${(1 - spring(f, fps, 0.9, 0.5)) * 80}px) rotate(2deg)`, opacity: spring(f, fps, 0.9, 0.5)}}>
-      <ImgCard src="hylo/hylo_crash.webp" w={460} h={440} label="TRADING COSTS" sub="IMPACT" border={FX.red} /></div>
+      <ImgCard src="hylo/hylo_crash.webp" w={460} h={440} label="COSTS" sub="IMPACT" border={FX.red} /></div>
     <div style={{position: 'absolute', top: 830, width: '100%'}}><BigCounter to={1.61} dec={2} at={loc(ctx.ss(13)) + 1.6} color={FX.money} size={165} /></div>
     <div style={{position: 'absolute', top: 1025, width: '100%', display: 'flex', justifyContent: 'center', gap: 24}}>
       <div style={{...pop(f, fps, loc(ctx.ss(13)) + 2.8)}}><Chip green>HOLDERS GAINED</Chip></div>
