@@ -479,8 +479,8 @@
   {
    "t": 53.81,
    "event": "stamp_paused",
-   "file": "../../public/sfx_raw/notification.wav",
-   "gain": 0.4,
+   "file": "../../public/sfx_raw/impact_soft.wav",
+   "gain": 0.6,
    "scene": "S8",
    "note": "paused stamp",
    "duck": false
