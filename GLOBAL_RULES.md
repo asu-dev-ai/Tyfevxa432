@@ -393,3 +393,6 @@ render one video at a time, sliced, concurrency 1.
   (TIMINGS.md). Never delete an in-progress run. First applied
   2026-12-11: Kodak + both Versus runs deleted, runs list verified
   empty. This section's repo copy rides the next incremental commit.
+
+## Thumbnail template (user, 2026-12-14)
+One clean thumbnail template like the Temu long thumbnail for ALL long videos: not crowded, one big subject, 2-3 words only, no title-word repeat. Change subject/color/words per video (branding, not duplicate). Apply to every long video after Temu and every future long.
