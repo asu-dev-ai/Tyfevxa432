@@ -43,7 +43,7 @@ const Card:React.FC<{tool:Tool;side:'paid'|'free';at:number;active:boolean;done:
  const popS=p<0.7?0.7+0.44*ease(p/0.7):1.14-0.14*((p-0.7)/0.3);
  const slide=(side==='paid'?-1:1)*(1-p)*90;
  const glow=active?`0 0 44px ${tool.color}66`:'0 18px 44px rgba(0,0,0,0.55)';
- return <div style={{width:452,height:176,background:active?'rgba(16,24,44,0.97)':'rgba(10,15,28,0.92)',border:`3px solid ${active?tool.color:side==='paid'?'rgba(255,92,92,0.55)':'rgba(62,217,126,0.55)'}`,borderRadius:24,boxShadow:glow,opacity:p,transform:`translateX(${slide}px) scale(${active?popS:1})`,padding:'20px 24px',boxSizing:'border-box',display:'flex',gap:18,alignItems:'center'}}>
+ return <div style={{width:452,height:176,background:active?'rgba(16,24,44,0.97)':'rgba(10,15,28,0.92)',border:`3px solid ${active?tool.color:side==='paid'?'rgba(255,92,92,0.55)':'rgba(62,217,126,0.55)'}`,borderRadius:24,boxShadow:glow,opacity:p,transform:`translateX(${slide}px) translateY(${Math.sin(t*2.2+at*3)*5}px) scale(${active?popS:1+Math.sin(t*2.2+at*3)*0.008})`,padding:'20px 24px',boxSizing:'border-box',display:'flex',gap:18,alignItems:'center'}}>
   <div style={{width:92,height:92,flex:'0 0 92px',borderRadius:22,background:`linear-gradient(145deg,${tool.color},rgba(0,0,0,0.55))`,display:'flex',alignItems:'center',justifyContent:'center',fontSize:tool.mark.length>1?44:52,fontWeight:900,color:'#FFF',fontFamily:FF,textShadow:'0 2px 10px rgba(0,0,0,0.6)'}}>{tool.mark}</div>
   <div style={{minWidth:0}}>
    <div style={{fontFamily:FF,fontWeight:900,fontSize:tool.name.length>11?36:42,color:'#FFF',whiteSpace:'nowrap',lineHeight:1.05}}>{tool.name}</div>
@@ -59,7 +59,7 @@ export const PaidFreeAI:React.FC=()=>{
  const hookP=ease(t/0.4); const lineP=ease((t-0.5)/0.8);
  const endP=ease((t-SENT_START[7])/0.4);
  return <AbsoluteFill style={{background:bgs[hue],overflow:'hidden',fontFamily:FF}}>
-  {Array.from({length:70}).map((_,i)=><div key={i} style={{position:'absolute',left:(i*137)%1080,top:(i*211)%1920,width:5,height:5,borderRadius:99,background:'rgba(255,255,255,0.16)'}}/>)}
+  <div style={{position:'absolute',width:640,height:640,borderRadius:999,background:'radial-gradient(circle,rgba(245,197,24,0.20),transparent 65%)',left:220+Math.sin(t*0.9)*160,top:520+Math.cos(t*0.7)*260}}/><div style={{position:'absolute',width:520,height:520,borderRadius:999,background:'radial-gradient(circle,rgba(62,217,126,0.16),transparent 65%)',right:-120+Math.cos(t*0.8)*90,top:1100+Math.sin(t*0.6)*220}}/> {Array.from({length:70}).map((_,i)=><div key={i} style={{position:'absolute',left:(i*137)%1080,top:((i*211)+t*(18+(i%5)*7))%1920,width:5,height:5,borderRadius:99,background:'rgba(255,255,255,0.16)'}}/>)}
   <div style={{position:'absolute',top:86,width:'100%',textAlign:'center',opacity:hookP,transform:`scale(${0.85+0.15*hookP})`}}>
    <div style={{fontFamily:FB,fontSize:118,lineHeight:0.95,color:'#FFF'}}><span style={{color:'#FF5C5C'}}>PAID</span> vs <span style={{color:'#3ED97E'}}>FREE</span></div>
    <div style={{fontFamily:FF,fontWeight:900,fontSize:40,letterSpacing:4,color:'#F5C518',marginTop:10}}>5 AI TOOLS — FREE ALTERNATIVES</div>

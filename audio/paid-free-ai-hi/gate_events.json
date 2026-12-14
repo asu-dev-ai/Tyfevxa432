@@ -1,96 +1,96 @@
 [
  {
-  "t": 0,
+  "time": 0,
   "type": "scene_in",
   "label": "hook in"
  },
  {
-  "t": 0.7,
+  "time": 0.7,
   "type": "paid_card_1",
   "label": "paid card 1 slide"
  },
  {
-  "t": 1.25,
+  "time": 1.25,
   "type": "paid_card_2",
   "label": "paid card 2 slide"
  },
  {
-  "t": 1.8,
+  "time": 1.8,
   "type": "paid_card_3",
   "label": "paid card 3 slide"
  },
  {
-  "t": 2.35,
+  "time": 2.35,
   "type": "paid_card_4",
   "label": "paid card 4 slide"
  },
  {
-  "t": 2.9,
+  "time": 2.9,
   "type": "paid_card_5",
   "label": "paid card 5 slide"
  },
  {
-  "t": 4.44,
+  "time": 4.44,
   "type": "free_card_1",
   "label": "free card 1 pop"
  },
  {
-  "t": 4.79,
+  "time": 4.79,
   "type": "arrow_1",
   "label": "arrow 1 click"
  },
  {
-  "t": 7.37,
+  "time": 7.37,
   "type": "free_card_2",
   "label": "free card 2 pop"
  },
  {
-  "t": 7.72,
+  "time": 7.72,
   "type": "arrow_2",
   "label": "arrow 2 click"
  },
  {
-  "t": 9.29,
+  "time": 9.29,
   "type": "free_card_3",
   "label": "free card 3 pop"
  },
  {
-  "t": 9.64,
+  "time": 9.64,
   "type": "arrow_3",
   "label": "arrow 3 click"
  },
  {
-  "t": 11.08,
+  "time": 11.08,
   "type": "free_card_4",
   "label": "free card 4 pop"
  },
  {
-  "t": 11.43,
+  "time": 11.43,
   "type": "arrow_4",
   "label": "arrow 4 click"
  },
  {
-  "t": 13.49,
+  "time": 13.49,
   "type": "free_card_5",
   "label": "free card 5 pop"
  },
  {
-  "t": 13.84,
+  "time": 13.84,
   "type": "arrow_5",
   "label": "arrow 5 click"
  },
  {
-  "t": 15.08,
+  "time": 15.08,
   "type": "layout",
   "label": "website chip"
  },
  {
-  "t": 17.83,
+  "time": 17.83,
   "type": "stamp",
   "label": "comment stamp"
  },
  {
-  "t": 20.43,
+  "time": 20.43,
   "type": "done",
   "label": "subscribe chime"
  }
