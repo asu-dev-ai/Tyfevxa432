@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Img, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {WORDS, type Word} from './words';
 import '../../fonts';
 
@@ -7,20 +7,20 @@ const FF='Inter, sans-serif'; const FB='"Bebas Neue", sans-serif';
 const clamp01=(v:number)=>Math.max(0,Math.min(1,v));
 const ease=(v:number)=>1-Math.pow(1-clamp01(v),3);
 const SENT_START=[0,4.29,7.22,9.14,10.93,13.34,15.08,17.83];
-type Tool={name:string;domain:string;color:string;mark:string;sub:string};
+type Tool={name:string;domain:string;color:string;logo:string;sub:string};
 const PAID:Tool[]=[
- {name:'ChatGPT Plus',domain:'chatgpt.com',color:'#10A37F',mark:'◎',sub:'PAID'},
- {name:'Claude Pro',domain:'claude.ai',color:'#D97757',mark:'✳',sub:'PAID'},
- {name:'SuperGrok',domain:'grok.com',color:'#E8E8E8',mark:'𝕏',sub:'PAID'},
- {name:'Midjourney',domain:'midjourney.com',color:'#7C8CFF',mark:'⛵',sub:'PAID'},
- {name:'Runway',domain:'runwayml.com',color:'#B8FF3C',mark:'R',sub:'PAID'},
+ {name:'ChatGPT Plus',domain:'chatgpt.com',color:'#10A37F',logo:'chatgpt.png',sub:'PAID'},
+ {name:'Claude Pro',domain:'claude.ai',color:'#D97757',logo:'claude.png',sub:'PAID'},
+ {name:'SuperGrok',domain:'grok.com',color:'#E8E8E8',logo:'grok.png',sub:'PAID'},
+ {name:'Midjourney',domain:'midjourney.com',color:'#7C8CFF',logo:'midjourney.png',sub:'PAID'},
+ {name:'Runway',domain:'runwayml.com',color:'#B8FF3C',logo:'runway.png',sub:'PAID'},
 ];
 const FREE:Tool[]=[
- {name:'DeepSeek',domain:'deepseek.com',color:'#4D6BFE',mark:'🐋',sub:'FREE'},
- {name:'Gemini',domain:'gemini.google.com',color:'#8AB4F8',mark:'✦',sub:'FREE'},
- {name:'Qwen',domain:'chat.qwen.ai',color:'#A855F7',mark:'Q',sub:'FREE'},
- {name:'Ideogram',domain:'ideogram.ai',color:'#FF5C8A',mark:'I',sub:'FREE'},
- {name:'Pika',domain:'pika.art',color:'#FFD23C',mark:'P',sub:'FREE'},
+ {name:'DeepSeek',domain:'deepseek.com',color:'#4D6BFE',logo:'deepseek.png',sub:'FREE'},
+ {name:'Gemini',domain:'gemini.google.com',color:'#8AB4F8',logo:'gemini.png',sub:'FREE'},
+ {name:'Qwen',domain:'chat.qwen.ai',color:'#A855F7',logo:'qwen.png',sub:'FREE'},
+ {name:'Ideogram',domain:'ideogram.ai',color:'#FF5C8A',logo:'ideogram.svg',sub:'FREE'},
+ {name:'Pika',domain:'pika.art',color:'#FFD23C',logo:'pika.png',sub:'FREE'},
 ];
 const KEY=new Set(['paid','free','alternatives','chatgpt','deepseek','claude','gemini','grok','qwen','midjourney','ideogram','runway','pika','website','comment','subscribe']);
 const CaptionBar:React.FC=()=>{
@@ -44,7 +44,7 @@ const Card:React.FC<{tool:Tool;side:'paid'|'free';at:number;active:boolean;done:
  const slide=(side==='paid'?-1:1)*(1-p)*90;
  const glow=active?`0 0 44px ${tool.color}66`:'0 18px 44px rgba(0,0,0,0.55)';
  return <div style={{width:452,height:176,background:active?'rgba(16,24,44,0.97)':'rgba(10,15,28,0.92)',border:`3px solid ${active?tool.color:side==='paid'?'rgba(255,92,92,0.55)':'rgba(62,217,126,0.55)'}`,borderRadius:24,boxShadow:glow,opacity:p,transform:`translateX(${slide}px) translateY(${Math.sin(t*2.2+at*3)*5}px) scale(${active?popS:1+Math.sin(t*2.2+at*3)*0.008})`,padding:'20px 24px',boxSizing:'border-box',display:'flex',gap:18,alignItems:'center'}}>
-  <div style={{width:92,height:92,flex:'0 0 92px',borderRadius:22,background:`linear-gradient(145deg,${tool.color},rgba(0,0,0,0.55))`,display:'flex',alignItems:'center',justifyContent:'center',fontSize:tool.mark.length>1?44:52,fontWeight:900,color:'#FFF',fontFamily:FF,textShadow:'0 2px 10px rgba(0,0,0,0.6)'}}>{tool.mark}</div>
+  <div style={{width:92,height:92,flex:'0 0 92px',borderRadius:22,background:'#FFF',overflow:'hidden',boxShadow:`inset 0 0 0 3px ${tool.color}55`}}><Img src={staticFile(`paid-free-ai/${tool.logo}`)} style={{width:'100%',height:'100%',objectFit:'contain'}}/></div>
   <div style={{minWidth:0}}>
    <div style={{fontFamily:FF,fontWeight:900,fontSize:tool.name.length>11?36:42,color:'#FFF',whiteSpace:'nowrap',lineHeight:1.05}}>{tool.name}</div>
    <div style={{fontFamily:FF,fontWeight:700,fontSize:27,color:side==='paid'?'#FF9A9A':'#3ED97E',marginTop:6,whiteSpace:'nowrap'}}>{tool.domain}</div>
