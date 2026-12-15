@@ -80,8 +80,8 @@ def bulb(d,cx,cy,s,t,t0):
 
 def exclaim(d,cx,cy,s,t,t0):
     q=ease_back((t-t0)/0.32)
-    if q<=0 or t>t0+0.85: return
-    fade=int(255*clamp((t0+0.85-t)/0.25)); r=58*s*q
+    if q<=0 or t>t0+0.55: return
+    fade=int(255*clamp((t0+0.55-t)/0.18)); r=58*s*q
     pts=[]
     for k in range(16):
         a=k*math.pi/8; rad=r if k%2==0 else r*.72
@@ -92,8 +92,8 @@ def exclaim(d,cx,cy,s,t,t0):
 
 def laugh_face(d,cx,cy,s,t,t0):
     q=ease_back((t-t0)/0.35)
-    if q<=0 or t>t0+0.62: return
-    fade=int(255*clamp((t0+0.62-t)/0.2)); r=54*s*q
+    if q<=0 or t>t0+0.45: return
+    fade=int(255*clamp((t0+0.45-t)/0.15)); r=54*s*q
     bob=math.sin((t-t0)*14)*5; cy+=bob
     d.ellipse([cx-r,cy-r,cx+r,cy+r],fill=(255,214,64,fade),outline=(214,140,0,fade),width=5)
     # happy closed eyes
@@ -250,6 +250,7 @@ def main():
         filled=np.zeros_like(m); cv2.drawContours(filled,cnts,-1,255,-1)
         alpha=np.minimum(np.maximum(alpha,filled*0),255)  # keep soft alpha inside contour
         alpha=np.where(filled>0,alpha,0).astype(np.uint8)
+        alpha[:305,:255]=0  # second child head zone behind left shoulder (input coords)
         alpha=cv2.morphologyEx(alpha,cv2.MORPH_CLOSE,np.ones((5,5),np.uint8))
         alpha=cv2.erode(alpha,np.ones((3,3),np.uint8),iterations=1)
         alpha=cv2.GaussianBlur(alpha,(0,0),1.0)
