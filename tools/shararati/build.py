@@ -23,7 +23,7 @@ def ease_out(x): x=clamp(x); return 1-(1-x)**3
 def background(t):
     top=np.array([168,224,255],float); bot=np.array([255,236,196],float)
     # gentle hue drift
-    top=top+np.array([18*math.sin(t*.7),0,10*math.cos(t*.5)])
+    top=np.clip(top+np.array([18*math.sin(t*.7),0,10*math.cos(t*.5)]),0,255)
     arr=np.zeros((H,W,3),np.uint8)
     for c in range(3): arr[:,:,c]=np.linspace(top[c],bot[c],H)[:,None]
     img=Image.fromarray(arr).convert("RGBA"); d=ImageDraw.Draw(img,"RGBA")
@@ -40,7 +40,7 @@ def background(t):
     # rolling hills / ground
     d.ellipse([-260,H-300,W*0.62,H+160],fill=(126,214,150,255))
     d.ellipse([W*0.38,H-260,W+280,H+180],fill=(96,196,128,255))
-    d.ellipse([W*0.16,H-150,W*0.84,H-58],fill=(0,0,0,42))  # contact shadow base
+    ov=Image.new('RGBA',(W,H),(0,0,0,0)); ImageDraw.Draw(ov).ellipse([W*0.18,H-148,W*0.82,H-66],fill=(20,80,40,70)); img.alpha_composite(ov.filter(ImageFilter.GaussianBlur(10)))
     return img
 
 def star(d,cx,cy,r,col,rot=0):
@@ -92,8 +92,8 @@ def exclaim(d,cx,cy,s,t,t0):
 
 def laugh_face(d,cx,cy,s,t,t0):
     q=ease_back((t-t0)/0.35)
-    if q<=0 or t>t0+0.95: return
-    fade=int(255*clamp((t0+0.95-t)/0.25)); r=54*s*q
+    if q<=0 or t>t0+0.62: return
+    fade=int(255*clamp((t0+0.62-t)/0.2)); r=54*s*q
     bob=math.sin((t-t0)*14)*5; cy+=bob
     d.ellipse([cx-r,cy-r,cx+r,cy+r],fill=(255,214,64,fade),outline=(214,140,0,fade),width=5)
     # happy closed eyes
@@ -156,15 +156,15 @@ def heart(d,cx,cy,s,col):
 def fx(t,head,hands):
     layer=Image.new("RGBA",(W,H),(0,0,0,0)); d=ImageDraw.Draw(layer,"RGBA")
     hx,hy=head; gx,gy=hands
-    sparkles(d,hx,hy-40,t,EV['pop'],n=10,rad=150)
+    sparkles(d,hx,hy-90,t,EV['pop'],n=10,rad=190)
     if EV['smile']<=t<EV['smile']+0.7:  # smile stars by cheeks
-        sparkles(d,hx-95,hy+35,t,EV['smile'],n=5,rad=55)
-        sparkles(d,hx+95,hy+35,t,EV['smile']+0.08,n=5,rad=55,col=(255,130,180))
+        sparkles(d,hx-120,hy+55,t,EV['smile'],n=5,rad=55)
+        sparkles(d,hx+120,hy+55,t,EV['smile']+0.08,n=5,rad=55,col=(255,130,180))
     exclaim(d,hx+150,hy-95,1.0,t,EV['shout'])
     confetti_burst(d,t,EV['arms'],[(120,640),(600,640)])
     sparkles(d,hx,hy-70,t,EV['arms'],n=9,rad=165,col=(105,240,174))
     laugh_face(d,hx-158,hy-80,1.0,t,EV['laugh'])
-    if EV['idea']<=t<EV['idea']+1.05: bulb(d,hx+118,hy-168,1.0,t,EV['idea'])
+    if EV['idea']<=t<EV['idea']+0.55: bulb(d,hx+118,hy-168,1.0,t,EV['idea'])
     if EV['load']<=t<EV['aim']+0.1:  # charging glow at hands
         q=clamp((t-EV['load'])/0.3); r=26+30*q+6*math.sin(t*30)
         d.ellipse([gx-r,gy-r,gx+r,gy+r],fill=(255,214,64,110),outline=(255,160,40,230),width=5)
@@ -238,11 +238,12 @@ def main():
         t=idx/FPS; rgb=cv2.cvtColor(frame,cv2.COLOR_BGR2RGB)
         cut=remove(Image.fromarray(rgb),session=session)
         alpha=np.array(cut)[:,:,3]
-        mask=(alpha>110).astype(np.uint8)
+        mask=cv2.erode((alpha>110).astype(np.uint8),np.ones((9,9),np.uint8),iterations=1)
         num,labels,stats,cents=cv2.connectedComponentsWithStats(mask,8)
         if num>1:  # main child = largest; drops second child fully
             big=1+int(np.argmax(stats[1:,cv2.CC_STAT_AREA]))
-            alpha=np.where(labels==big,alpha,0).astype(np.uint8)
+            keep=cv2.dilate((labels==big).astype(np.uint8),np.ones((11,11),np.uint8),iterations=1)
+            alpha=np.where(keep>0,alpha,0).astype(np.uint8)
         # fill holes, clean edge: close, slight erode to kill halo, feather
         m=(alpha>110).astype(np.uint8)*255
         cnts,_=cv2.findContours(m,cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_SIMPLE)
@@ -252,7 +253,7 @@ def main():
         alpha=cv2.morphologyEx(alpha,cv2.MORPH_CLOSE,np.ones((5,5),np.uint8))
         alpha=cv2.erode(alpha,np.ones((3,3),np.uint8),iterations=1)
         alpha=cv2.GaussianBlur(alpha,(0,0),1.0)
-        if prev is not None: alpha=(0.6*alpha+0.4*prev).astype(np.uint8)
+        if prev is not None: alpha=(0.75*alpha+0.25*prev).astype(np.uint8)
         prev=alpha; cov.append(float((alpha>128).mean()))
         child=Image.fromarray(np.dstack([rgb,alpha]),"RGBA")
         p=ease_back(t/0.45) if t<0.45 else 1.0
