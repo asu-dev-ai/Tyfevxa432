@@ -219,7 +219,7 @@ def build_sfx(path,dur=6.2):
 def main():
     os.makedirs(OUTDIR,exist_ok=True); t0=time.time()
     build_sfx(os.path.join(OUTDIR,"sfx.wav"))
-    try: session=new_session("isnet-general-use"); print("isnet ready",flush=True)
+    try: session=new_session("u2net_human_seg"); print("human_seg ready",flush=True)
     except Exception as e:
         print("isnet fail, human_seg",e,flush=True); session=new_session("u2net_human_seg")
     cap=cv2.VideoCapture(SRC); n=int(cap.get(cv2.CAP_PROP_FRAME_COUNT)); print("frames",n,flush=True)
