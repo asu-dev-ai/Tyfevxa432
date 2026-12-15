@@ -1,0 +1,12 @@
+{
+  "accounts": [
+    {
+      "platform": "tiktok",
+      "handle": "your_tiktok_handle"
+    },
+    {
+      "platform": "youtube",
+      "handle": "your_youtube_handle"
+    }
+  ]
+}
