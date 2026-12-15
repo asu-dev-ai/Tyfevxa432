@@ -190,24 +190,26 @@ def noise(dur,amp=.4,decay=9,lp=0.25):
     out=np.zeros(n); a=lp
     for i in range(n): out[i]=out[i-1]+a*(y[i]-out[i-1]) if i else y[i]
     return (amp*np.exp(-decay*tt)*np.minimum(1,tt*120)*out).astype(np.float32)
+def add(a,b):
+    n=max(len(a),len(b)); out=np.zeros(n,np.float32); out[:len(a)]+=a; out[:len(b)]+=b; return out
 def mix_into(buf,t0,sig):
     i=int(t0*SR); j=min(len(buf),i+len(sig)); buf[i:j]+=sig[:j-i]
 def build_sfx(path,dur=6.2):
     buf=np.zeros(int(dur*SR),np.float32)
     mix_into(buf,EV['pop'],tone(.22,420,880,.34,'tri',7))                      # pop-in
-    mix_into(buf,EV['smile'],tone(.30,880,1320,.26,'sine',6)+tone(.30,1320,1760,.14,'sine',6))
+    mix_into(buf,EV['smile'],add(tone(.30,880,1320,.26,'sine',6),tone(.30,1320,1760,.14,'sine',6)))
     mix_into(buf,EV['shout'],tone(.34,300,720,.36,'tri',5))                    # comic shout boing-up
-    mix_into(buf,EV['arms'],tone(.5,520,1560,.30,'tri',3.5)+noise(.4,.16,6,.5))# arms confetti rise
+    mix_into(buf,EV['arms'],add(tone(.5,520,1560,.30,'tri',3.5),noise(.4,.16,6,.5)))# arms confetti rise
     mix_into(buf,EV['laugh'],tone(.42,700,420,.30,'tri',4))                    # laugh boing down
-    ding=tone(.85,1568,1568,.42,'sine',4.5)+tone(.85,3136,3136,.16,'sine',6)+tone(.85,4704,4704,.06,'sine',8)
+    ding=add(add(tone(.85,1568,1568,.42,'sine',4.5),tone(.85,3136,3136,.16,'sine',6)),tone(.85,4704,4704,.06,'sine',8))
     mix_into(buf,EV['idea'],ding)                                              # idea ding
     mix_into(buf,EV['load'],noise(.09,.5,26,.9)); mix_into(buf,EV['load']+.13,noise(.09,.55,26,.9))  # cock click-click
     mix_into(buf,EV['aim'],tone(.14,1175,1175,.30,'sine',10)); mix_into(buf,EV['aim']+.17,tone(.18,1760,1760,.32,'sine',9))  # target lock beeps
     for i,s in enumerate(EV['shots']):                                          # pew + splash, pitch varies
         base=1500-i*110
-        mix_into(buf,s,tone(.30,base,320,.46,'tri',8)+noise(.22,.30,11,.65))
+        mix_into(buf,s,add(tone(.30,base,320,.46,'tri',8),noise(.22,.30,11,.65)))
         mix_into(buf,s+.05,noise(.34,.20,7,.16))                               # water splash tail
-    mix_into(buf,EV['finale'],tone(.6,1047,1047,.26,'sine',4)+tone(.6,1319,1319,.20,'sine',4)+tone(.6,1568,1568,.16,'sine',4))
+    mix_into(buf,EV['finale'],add(add(tone(.6,1047,1047,.26,'sine',4),tone(.6,1319,1319,.20,'sine',4)),tone(.6,1568,1568,.16,'sine',4)))
     buf=np.clip(buf,-.92,.92)
     with wave.open(path,'wb') as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
