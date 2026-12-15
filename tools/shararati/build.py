@@ -101,7 +101,7 @@ def background(t):
                    for a in (0, 1.57, 3.14, 4.71)]
             d.polygon(pts, fill=c["col"]+(220,))
     # ground ellipse
-    d.ellipse([W*0.08, H*0.90, W*0.92, H*1.02], fill=(0, 0, 0, 55))
+    d.ellipse([W*0.10, H*0.915, W*0.90, H*1.01], fill=(0, 0, 0, 38))
     d.ellipse([W*0.14, H*0.905, W*0.86, H*1.0], fill=(255, 255, 255, 60))
     return img
 
@@ -112,15 +112,15 @@ def text_layer(t):
     if p > 0:
         scale = 0.55 + 0.45 * p
         wob = math.sin(t * 5) * 2.2
-        box = Image.new("RGBA", (W, 330), (0, 0, 0, 0))
+        box = Image.new("RGBA", (W, 300), (0, 0, 0, 0))
         bd = ImageDraw.Draw(box)
-        f1 = ImageFont.truetype(FONT, 96)
-        f2 = ImageFont.truetype(FONT, 150)
-        bd.text((W/2, 88), "SHARARATI", font=f1, anchor="mm",
+        f1 = ImageFont.truetype(FONT, 86)
+        f2 = ImageFont.truetype(FONT, 130)
+        bd.text((W/2, 78), "SHARARATI", font=f1, anchor="mm",
                 fill=(255, 235, 59, 255), stroke_width=12, stroke_fill=(90, 20, 120, 255))
-        bd.text((W/2, 228), "ITEM!", font=f2, anchor="mm",
+        bd.text((W/2, 202), "ITEM!", font=f2, anchor="mm",
                 fill=(255, 255, 255, 255), stroke_width=16, stroke_fill=(200, 30, 90, 255))
-        nw, nh = int(W*scale), int(330*scale)
+        nw, nh = int(W*scale), int(300*scale)
         box = box.resize((nw, nh), Image.LANCZOS).rotate(wob, resample=Image.BICUBIC, expand=True)
         layer.alpha_composite(box, ((W - box.width)//2, 18))
     # bottom banner pop at 3.4s
@@ -199,7 +199,8 @@ def main():
         # clean + feather
         alpha = cv2.morphologyEx(alpha, cv2.MORPH_CLOSE,
                                  np.ones((5, 5), np.uint8))
-        alpha = cv2.GaussianBlur(alpha, (0, 0), 1.4)
+        alpha = cv2.erode(alpha, np.ones((3,3), np.uint8), iterations=1)
+        alpha = cv2.GaussianBlur(alpha, (0, 0), 1.2)
         if prev_alpha is not None:  # temporal smoothing vs flicker
             alpha = (0.65*alpha + 0.35*prev_alpha).astype(np.uint8)
         prev_alpha = alpha
@@ -208,7 +209,7 @@ def main():
         child_img = Image.fromarray(child, "RGBA")
         # pop scale-in around bottom center + tiny bob after
         p = ease_out_back(t / 0.45) if t < 0.45 else 1.0
-        scale = 0.82 + 0.18 * p
+        scale = 0.60 + 0.16 * p
         bob = int(4 * math.sin(t * 3.2)) if t > 0.5 else 0
         nw, nh = int(W*scale), int(H*scale)
         scaled = child_img.resize((nw, nh), Image.LANCZOS)
