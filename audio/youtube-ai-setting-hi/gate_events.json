@@ -10,11 +10,6 @@
   "label": "official image slide"
  },
  {
-  "time": 1.2,
-  "type": "chip_upload",
-  "label": "upload chip"
- },
- {
   "time": 2.2,
   "type": "wave",
   "label": "waveform bars"
