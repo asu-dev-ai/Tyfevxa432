@@ -75,8 +75,8 @@
   {
    "t": 8.792,
    "event": "bar",
-   "file": "../../public/sfx/earshot/swish__soft.wav",
-   "gain": 0.17,
+   "file": "../../public/sfx_raw/sweep_down.wav",
+   "gain": 0.3,
    "scene": "S",
    "note": "credit bar",
    "duck": true
