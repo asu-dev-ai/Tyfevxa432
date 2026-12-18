@@ -1,0 +1,87 @@
+[
+ {
+  "time": 0,
+  "type": "scene_in",
+  "label": "hook in"
+ },
+ {
+  "time": 0.3,
+  "type": "zero_in",
+  "label": "zero balance error"
+ },
+ {
+  "time": 0.9,
+  "type": "chip_free",
+  "label": "free chip"
+ },
+ {
+  "time": 1.9,
+  "type": "chip_zero",
+  "label": "zero chip"
+ },
+ {
+  "time": 2.3,
+  "type": "mini_1",
+  "label": "mini pika"
+ },
+ {
+  "time": 2.65,
+  "type": "mini_2",
+  "label": "mini kling"
+ },
+ {
+  "time": 3.0,
+  "type": "mini_3",
+  "label": "mini hailuo"
+ },
+ {
+  "time": 3.914,
+  "type": "card_1",
+  "label": "pika card slide"
+ },
+ {
+  "time": 4.814,
+  "type": "stamp_1",
+  "label": "zero stamp"
+ },
+ {
+  "time": 7.605,
+  "type": "card_2",
+  "label": "kling card"
+ },
+ {
+  "time": 8.505,
+  "type": "stamp_2",
+  "label": "paid stamp"
+ },
+ {
+  "time": 11.031,
+  "type": "card_3",
+  "label": "hailuo card"
+ },
+ {
+  "time": 11.931,
+  "type": "stamp_3",
+  "label": "expire stamp"
+ },
+ {
+  "time": 14.995,
+  "type": "warn",
+  "label": "warning chip"
+ },
+ {
+  "time": 16.295,
+  "type": "time_chip",
+  "label": "time chip click"
+ },
+ {
+  "time": 18.758,
+  "type": "comment",
+  "label": "comment stamp"
+ },
+ {
+  "time": 20.2,
+  "type": "done",
+  "label": "done chime"
+ }
+]
