@@ -77,6 +77,12 @@ export const ElevenLabs:React.FC=()=>{
     <div style={{fontFamily:FB,fontSize:96,lineHeight:1.0,color:'#FFF',textAlign:'center',width:W}}>TUM VOICE<br/><span style={{color:'#F5C518'}}>KAHAN SE LETE HO?</span></div>
     <div style={{display:'flex',gap:18}}>{chip('💬 COMMENT KARO 👇',SENT_START[4]+0.6,'#3ED97E')}</div></>:null}
   </div>
+  <div style={{position:'absolute',left:SAFE,top:1260,width:W,height:190,borderRadius:28,background:'rgba(10,15,28,0.9)',border:'2px solid rgba(255,255,255,0.22)',display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center',gap:16,boxSizing:'border-box',overflow:'hidden'}}>
+   <div style={{display:'flex',alignItems:'center',gap:9,height:92}}>
+    {Array.from({length:30}).map((_,i)=><div key={i} style={{width:18,height:22+Math.abs(Math.sin(t*4.5+i*0.85))*68,borderRadius:99,background:i%5===0?'#F5C518':'#3ED97E'}}/>)}
+   </div>
+   <div style={{fontWeight:900,fontSize:30,letterSpacing:2,color:'#FFF'}}>elevenlabs.io</div>
+  </div>
   <div style={{position:'absolute',left:SAFE,top:1584,width:W,height:132,display:'flex',gap:18}}>
    {['FREE PLAN','10,000 CREDITS','LICENSE?','CHECK','COMMENT'].map((x,i)=><div key={x} style={{flex:1,borderRadius:22,background:'rgba(10,15,28,0.95)',border:`2px solid ${sentIdx===i?'#F5C518':'rgba(255,255,255,0.25)'}`,opacity:sentIdx>=i?1:0.45,display:'flex',alignItems:'center',justifyContent:'center',overflow:'hidden',padding:'0 6px',boxSizing:'border-box'}}>
     <div style={{color:'#FFF',fontWeight:800,fontSize:20,textAlign:'center'}}>{x}</div></div>)}
