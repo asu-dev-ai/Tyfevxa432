@@ -1,0 +1,75 @@
+name: clip-video
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "Release tag holding the source video asset"
+        required: true
+        type: string
+      asset_name:
+        description: "Source video asset filename, e.g. 67P2rUTEs0s.mp4"
+        required: true
+        type: string
+      clip_count:
+        description: "Number of clips (10-15)"
+        required: false
+        type: string
+        default: "12"
+
+permissions:
+  contents: read
+
+jobs:
+  clip:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Download source video from release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release download "${{ inputs.release_tag }}" \
+            --repo "${{ github.repository }}" \
+            --pattern "${{ inputs.asset_name }}" \
+            --output source.mp4
+          ls -lh source.mp4
+
+      - name: Make clips
+        run: |
+          set -e
+          mkdir -p clips
+          DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 source.mp4)
+          echo "duration=$DUR"
+          python3 - "$DUR" "${{ inputs.clip_count }}" <<'PYEOF'
+          import subprocess, sys
+          dur = float(sys.argv[1]); n = int(sys.argv[2])
+          clip_len = 75
+          start_bound = 20
+          end_bound = dur - 20
+          usable = end_bound - start_bound
+          part = usable / n
+          lines = ["# Clips manifest", "", f"Source duration: {dur:.0f}s, clips: {n}, each {clip_len}s, vertical 1080x1920", ""]
+          for i in range(n):
+              center = start_bound + part * i + part / 2
+              start = max(start_bound, min(center - clip_len / 2, end_bound - clip_len))
+              out = f"clips/clip{i+1:02d}.mp4"
+              cmd = ["ffmpeg", "-y", "-ss", f"{start:.2f}", "-i", "source.mp4",
+                     "-t", str(clip_len),
+                     "-vf", "crop=ih*9/16:ih,scale=1080:1920",
+                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+                     "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out]
+              print(" ".join(cmd)); subprocess.run(cmd, check=True)
+              lines.append(f"- clip{i+1:02d}.mp4 — {start:.0f}s to {start+clip_len:.0f}s ({clip_len}s)")
+          open("clips/MANIFEST.md", "w").write("\n".join(lines) + "\n")
+          PYEOF
+          ls -lh clips/
+
+      - name: Upload clips artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: clips-${{ inputs.asset_name }}
+          path: clips/
+          retention-days: 7
