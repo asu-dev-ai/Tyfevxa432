@@ -83,7 +83,11 @@ export const YoutubeAiSetting:React.FC=()=>{
         <div style={{height:'100%',width:`${18+82*p}%`,background:i===0?'#3ED97E':'#F5C518',borderRadius:99}}/></div>
       </div>)}
     </div>
-    <div style={{display:'flex',gap:16}}>{chip('✅ YES KARO, BEFIKAR RAHO',SENT_START[3]+0.4,'#3ED97E')}</div></>:null}
+    <div style={{display:'flex',gap:16}}>{chip('✅ YES KARO, BEFIKAR RAHO',SENT_START[3]+0.4,'#3ED97E')}</div>
+    <div style={{display:'flex',alignItems:'flex-end',gap:10,height:150}}>
+     {Array.from({length:24}).map((_,i)=>{const p=ease((t-SENT_START[3]-0.6-i*0.04)/0.3);const h=(34+Math.abs(Math.sin(t*4+i*0.9))*112)*p;
+      return <div key={i} style={{width:22,height:h,borderRadius:99,background:i%4===0?'#F5C518':'#3ED97E'}}/>;})}
+    </div></>:null}
    {sentIdx===4?<>{cover(SENT_START[4]+0.1,560)}
     <div style={{fontFamily:FB,fontSize:92,lineHeight:1.0,color:'#FFF',textAlign:'center',width:W}}>TUM YE SETTING<br/><span style={{color:'#F5C518'}}>ON KARTE HO?</span></div>
     <div style={{display:'flex',gap:16}}>{chip('💬 COMMENT KARO 👇',SENT_START[4]+0.6,'#3ED97E')}</div></>:null}

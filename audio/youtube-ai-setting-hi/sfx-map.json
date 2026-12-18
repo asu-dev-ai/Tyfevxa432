@@ -21,8 +21,8 @@
   {
    "t": 1.2,
    "event": "chip_upload",
-   "file": "../../public/sfx/earshot/pro_pop__thup.wav",
-   "gain": 0.18,
+   "file": "../../public/sfx/earshot/pro_pop_in__deep.wav",
+   "gain": 0.38,
    "scene": "S",
    "note": "upload chip",
    "duck": true
