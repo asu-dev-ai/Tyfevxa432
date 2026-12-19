@@ -111,7 +111,7 @@ export const ShortsViewsV2:React.FC=()=>{
    <div style={{position:'absolute',left:SAFE+30,top:1380}}>
     <Wallet t={t} at={2.7} amount="₹0" label="PAISA" color={AMBER}/>
    </div>
-   <div style={{position:'absolute',right:SAFE+10,top:1635}}>
+   <div style={{position:'absolute',right:SAFE+10,top:1490}}>
     <Tag t={t} at={3.25} text="KYUN NAHI BADHA?" color={INK} size={40}/>
    </div>
   </>:null}

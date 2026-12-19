@@ -40,7 +40,7 @@
    "t": 2.9,
    "event": "wallet_empty",
    "file": "../../public/sfx/earshot/pro_pop__thup.wav",
-   "gain": 0.32,
+   "gain": 0.3,
    "scene": "S",
    "note": "empty wallet land",
    "duck": true
