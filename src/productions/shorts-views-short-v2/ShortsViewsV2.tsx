@@ -106,11 +106,13 @@ export const ShortsViewsV2:React.FC=()=>{
     <Chart pts={pts1} p={chart1} color={RED} fill="rgba(255,0,51,0.10)"/>
    </div>
    {/* rupee coin rain that misses the empty wallet */}
-   {Array.from({length:9}).map((_,i)=>{const cyc=((t*0.55+i/9)%1);const x=120+((i*113)%760);
-    return <Coin key={i} x={x} y={980+cyc*430} s={74} spin={t*5+i} op={t>2.45?Math.sin(Math.PI*cyc)*0.95:0}/>;})}
-   <div style={{position:'absolute',left:SAFE+30,top:1410,width:W-60,display:'flex',justifyContent:'space-between',alignItems:'center'}}>
+   {Array.from({length:12}).map((_,i)=>{const cyc=((t*0.55+i/12)%1);const x=110+((i*97)%800);
+    return <Coin key={i} x={x} y={960+cyc*400} s={88} spin={t*5+i} op={t>2.45?Math.sin(Math.PI*cyc)*0.95:0}/>;})}
+   <div style={{position:'absolute',left:SAFE+30,top:1380}}>
     <Wallet t={t} at={2.7} amount="₹0" label="PAISA" color={AMBER}/>
-    <Tag t={t} at={3.25} text="KYUN NAHI BADHA?" color={INK} size={38}/>
+   </div>
+   <div style={{position:'absolute',right:SAFE+10,top:1635}}>
+    <Tag t={t} at={3.25} text="KYUN NAHI BADHA?" color={INK} size={40}/>
    </div>
   </>:null}
 
@@ -137,7 +139,7 @@ export const ShortsViewsV2:React.FC=()=>{
    {[0,1,2,3].map(i=>{const at=SENT_START[1]+0.7+i*0.55;const p=pop(t,at);if(p<=0)return null;
     return <div key={i} style={{position:'absolute',left:190+i*210,top:1180-i*95,opacity:p,fontFamily:FB,fontSize:92,color:GREEN,
      transform:`translateY(${(1-p)*40}px) scale(${0.7+0.3*p})`}}>+1</div>;})}
-   <div style={{position:'absolute',left:SAFE,top:1400,width:W,display:'flex',justifyContent:'space-between',alignItems:'center'}}>
+   <div style={{position:'absolute',left:SAFE+70,top:1400,width:W-70,display:'flex',justifyContent:'space-between',alignItems:'center'}}>
     <div style={{display:'flex',alignItems:'center',gap:20,opacity:pop(t,SENT_START[1]+2.75)}}>
      <svg width={120} height={120} viewBox="0 0 120 120"><circle cx={60} cy={60} r={50} fill="#FFF" stroke={INK} strokeWidth={9}/>
       <path d="M60 32 V60 L82 74" stroke={INK} strokeWidth={9} fill="none" strokeLinecap="round"/>
@@ -184,12 +186,12 @@ export const ShortsViewsV2:React.FC=()=>{
      transform:`scale(${0.85+0.15*pop(t,SENT_START[3]+0.9)})`}}>RETENTION <span style={{color:GREEN}}>DEKHO</span></div>
     <div style={{fontWeight:900,fontSize:40,color:GREY,letterSpacing:2}}>LOG RUKTE HAIN? WAHI ASAL SIGNAL HAI</div>
    </div>
-   <div style={{position:'absolute',left:SAFE,top:760,width:W}}>
+   <div style={{position:'absolute',left:SAFE,top:880,width:W}}>
     <Chart pts={pts4} p={chart4} color={GREEN} width={16} fill="rgba(14,159,110,0.12)"/>
    </div>
    {[0,1,2,3].map(i=>{const at=17.25+i*0.28;const p=pop(t,at);if(p<=0)return null;
     const [dx,dy]=tip(pts4,(i+1)/4.4);
-    return <div key={i} style={{position:'absolute',left:SAFE+dx-52,top:760+dy-118,opacity:p,fontWeight:900,fontSize:34,color:GREEN,
+    return <div key={i} style={{position:'absolute',left:SAFE+dx-52,top:880+dy-118,opacity:p,fontWeight:900,fontSize:34,color:GREEN,
      transform:`scale(${0.7+0.3*p})`}}>{['25%','50%','75%','100%'][i]}</div>;})}
   </>:null}
 
@@ -203,7 +205,7 @@ export const ShortsViewsV2:React.FC=()=>{
    <div style={{position:'absolute',left:SAFE,top:1010,width:W}}>
     <Chart pts={[[10,560],[260,500],[510,400],[760,320],[942,190]]} p={ease((t-SENT_START[4]-0.2)/1.1)} color="#7C3AED" fill="rgba(124,58,237,0.10)"/>
    </div>
-   <div style={{position:'absolute',left:430+Math.sin(t*2.6)*190,top:1130+Math.cos(t*2.6)*60,transform:'rotate(-18deg)',zIndex:8}}>
+   <div style={{position:'absolute',left:430+Math.sin(t*2.6)*190,top:1240+Math.cos(t*2.6)*50,transform:'rotate(-18deg)',zIndex:8}}>
     <svg width={240} height={240} viewBox="0 0 240 240"><circle cx={96} cy={96} r={76} fill="rgba(255,255,255,0.35)" stroke={INK} strokeWidth={16}/>
      <line x1={152} y1={152} x2={222} y2={222} stroke={INK} strokeWidth={30} strokeLinecap="round"/></svg>
    </div>
