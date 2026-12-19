@@ -50,7 +50,7 @@ export const ThumbnailTest:React.FC=()=>{
    <div style={{padding:'16px 0',textAlign:'center',fontWeight:900,fontSize:30,color:win?'#3ED97E':'#FFF'}}>{win?'WINNER ✓':'THUMBNAIL '+label}</div>
   </div>;};
  const bar=(label:string,pct:number,at:number,color:string)=>{const p=ease((t-at)/1.1);
-  return <div style={{width:W,marginTop:26}}>
+  return <div style={{width:'100%',marginTop:16}}>
    <div style={{display:'flex',justifyContent:'space-between',fontWeight:900,fontSize:36,color:'#FFF'}}><span>{label}</span><span style={{color}}>{Math.round(pct*p)}%</span></div>
    <div style={{height:32,borderRadius:99,background:'rgba(255,255,255,0.15)',overflow:'hidden',marginTop:10}}>
     <div style={{height:'100%',width:`${pct*p*1.7}%`,maxWidth:'100%',background:color,borderRadius:99}}/></div></div>;};
@@ -78,8 +78,8 @@ export const ThumbnailTest:React.FC=()=>{
     </div>
     <div style={{display:'flex',gap:16}}>{chip('🧪 3 OPTIONS TEST KARO',SENT_START[1]+2.9,'#4DA3FF')}</div>
     {wave(SENT_START[1]+3.3,'#4DA3FF')}</>:null}
-   {sentIdx===2?<>{cover(SENT_START[2]+0.1,350)}
-    <div style={{width:W,borderRadius:32,background:'rgba(8,24,16,0.97)',border:'4px solid #3ED97E',padding:'24px 40px 34px',boxSizing:'border-box'}}>
+   {sentIdx===2?<>{cover(SENT_START[2]+0.1,300)}
+    <div style={{width:W,borderRadius:32,background:'rgba(8,24,16,0.97)',border:'4px solid #3ED97E',padding:'20px 40px 24px',boxSizing:'border-box'}}>
      <div style={{fontFamily:FB,fontSize:78,lineHeight:1,color:'#FFF',textAlign:'center',whiteSpace:'nowrap'}}>WATCH TIME = <span style={{color:'#3ED97E'}}>WINNER</span></div>
      {bar('Thumbnail 1',40,SENT_START[2]+1.2,'#4DA3FF')}
      {bar('Thumbnail 2',10,SENT_START[2]+1.9,'#FFB020')}
