@@ -37,10 +37,10 @@
    "duck": true
   },
   {
-   "t": 2.9,
+   "t": 2.75,
    "event": "wallet_empty",
-   "file": "../../public/sfx/earshot/pro_pop__thup.wav",
-   "gain": 0.3,
+   "file": "../../public/sfx/earshot/pro_pop__bloop.wav",
+   "gain": 0.2,
    "scene": "S",
    "note": "empty wallet land",
    "duck": true
