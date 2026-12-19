@@ -1,7 +1,7 @@
 import math,os,subprocess,wave,struct
 import cv2,numpy as np
 from PIL import Image,ImageDraw,ImageFilter
-from rembg import new_session,remove
+from ai_edge_litert.interpreter import Interpreter
 W,H,FPS=720,1280,30
 os.makedirs("out",exist_ok=True)
 bg=Image.open("tools/market/bg.webp").convert("RGB")
@@ -10,7 +10,7 @@ scale=max(W/bg.width,H/bg.height)*1.12
 bg=bg.resize((int(bg.width*scale),int(bg.height*scale)),Image.LANCZOS)
 cap=cv2.VideoCapture("tools/market/input.mp4")
 n=int(cap.get(cv2.CAP_PROP_FRAME_COUNT)); dur=n/FPS
-sess=new_session("u2net_human_seg")
+it=Interpreter(model_path="/home/hatch/workspace/market_motion/selfie.tflite"); it.allocate_tensors(); inp=it.get_input_details()[0]["index"]; outp=it.get_output_details()[0]["index"]
 proc=subprocess.Popen(["ffmpeg","-y","-v","error","-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}","-r",str(FPS),"-i","-","-an","-c:v","libx264","-crf","19","-preset","medium","-pix_fmt","yuv420p","out/video_only.mp4"],stdin=subprocess.PIPE)
 def clamp(x,a=0,b=1): return min(max(x,a),b)
 def ease(x): x=clamp(x); return 1-(1-x)**3
@@ -27,7 +27,14 @@ for i in range(n):
     frame.alpha_composite(ov)
     # subject
     rgb=cv2.cvtColor(fr,cv2.COLOR_BGR2RGB)
-    small=Image.fromarray(rgb).resize((360,640)); cut=remove(small,session=sess).resize((720,1280),Image.LANCZOS)
+    small=cv2.resize(rgb,(256,256)).astype(np.float32)/255.0
+    it.set_tensor(inp,small[None]); it.invoke()
+    prob=it.get_tensor(outp)[0,:,:,0]
+    alpha=cv2.resize(prob,(W,H))
+    alpha=np.clip((alpha-0.35)/0.3,0,1)
+    alpha=(alpha*255).astype(np.uint8)
+    alpha=cv2.GaussianBlur(alpha,(7,7),0)
+    cut=Image.fromarray(np.dstack([rgb,alpha]),"RGBA")
     # scale subject slightly bigger, anchor bottom
     sw,sh=int(W*1.05),int(H*1.05)
     cut=cut.resize((sw,sh),Image.LANCZOS)

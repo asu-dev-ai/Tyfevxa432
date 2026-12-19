@@ -1,0 +1,112 @@
+[
+ {
+  "time": 0,
+  "type": "scene_in",
+  "label": "hook in"
+ },
+ {
+  "time": 0.3,
+  "type": "logo_in",
+  "label": "shorts logo slide"
+ },
+ {
+  "time": 2.5,
+  "type": "views_up",
+  "label": "views up alert"
+ },
+ {
+  "time": 3.3,
+  "type": "paisa_q",
+  "label": "paisa question chip"
+ },
+ {
+  "time": 4.422,
+  "type": "card_play",
+  "label": "play replay card"
+ },
+ {
+  "time": 4.922,
+  "type": "chip_play",
+  "label": "play chip click"
+ },
+ {
+  "time": 5.522,
+  "type": "chip_replay",
+  "label": "replay chip"
+ },
+ {
+  "time": 6.222,
+  "type": "stamp_count",
+  "label": "view count stamp"
+ },
+ {
+  "time": 7.222,
+  "type": "stamp_shart",
+  "label": "watch time shart nahi stamp"
+ },
+ {
+  "time": 7.822,
+  "type": "chip_date",
+  "label": "31 march 2025 chip"
+ },
+ {
+  "time": 8.72,
+  "type": "card_engaged",
+  "label": "partner earning card"
+ },
+ {
+  "time": 9.22,
+  "type": "chip_partner",
+  "label": "partner program"
+ },
+ {
+  "time": 10.32,
+  "type": "chip_earning",
+  "label": "earning"
+ },
+ {
+  "time": 11.32,
+  "type": "engaged_big",
+  "label": "engaged views lock-in"
+ },
+ {
+  "time": 13.32,
+  "type": "chip_ruk",
+  "label": "ruk kar dekhne wale chip"
+ },
+ {
+  "time": 15.596,
+  "type": "card_retention",
+  "label": "retention card flip"
+ },
+ {
+  "time": 16.096,
+  "type": "sirf_views",
+  "label": "sirf views cross swipe"
+ },
+ {
+  "time": 17.196,
+  "type": "chip_retention",
+  "label": "retention dekho chip"
+ },
+ {
+  "time": 18.679,
+  "type": "logo_final",
+  "label": "closing logo"
+ },
+ {
+  "time": 19.179,
+  "type": "question",
+  "label": "closing question"
+ },
+ {
+  "time": 19.879,
+  "type": "chip_comment",
+  "label": "comment chip"
+ },
+ {
+  "time": 20.9,
+  "type": "done",
+  "label": "done chime"
+ }
+]
