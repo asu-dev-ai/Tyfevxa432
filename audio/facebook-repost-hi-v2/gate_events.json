@@ -45,11 +45,6 @@
   "label": "watermark diagonal on"
  },
  {
-  "time": 7.59,
-  "type": "stamp_nahi",
-  "label": "original nahi stamp"
- },
- {
   "time": 9.45,
   "type": "dup_post1",
   "label": "duplicate post 1"
