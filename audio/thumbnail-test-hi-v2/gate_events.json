@@ -55,6 +55,11 @@
   "label": "podium A rises"
  },
  {
+  "time": 5.906,
+  "type": "podium_b",
+  "label": "podium B rises"
+ },
+ {
   "time": 6.356,
   "type": "vs_ab",
   "label": "VS A B"
@@ -93,6 +98,11 @@
   "time": 11.628,
   "type": "winner_rise",
   "label": "winner podium rises high"
+ },
+ {
+  "time": 11.728,
+  "type": "trophy_pop",
+  "label": "trophy pop"
  },
  {
   "time": 12.128,

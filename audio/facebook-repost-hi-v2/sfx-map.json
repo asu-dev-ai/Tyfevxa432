@@ -94,7 +94,7 @@
    "t": 7.59,
    "event": "stamp_nahi",
    "file": "../../public/sfx_raw/stamp_thud.wav",
-   "gain": 0.42,
+   "gain": 0.26,
    "scene": "S",
    "note": "original nahi stamp",
    "duck": true

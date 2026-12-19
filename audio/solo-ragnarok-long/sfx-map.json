@@ -337,7 +337,7 @@
    "t": 107.84,
    "event": "war_drum",
    "file": "../../public/sfx/earshot/impact__blast.wav",
-   "gain": 0.85,
+   "gain": 0.32,
    "scene": "S19",
    "note": "war_drum",
    "duck": true

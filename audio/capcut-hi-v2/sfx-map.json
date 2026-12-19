@@ -219,8 +219,8 @@
   {
    "t": 20.95,
    "event": "question_notify",
-   "file": "../../public/sfx_raw/notification.wav",
-   "gain": 0.22,
+   "file": "../../public/sfx/earshot/notify__m2.wav",
+   "gain": 0.18,
    "scene": "S",
    "note": "free ya pro question",
    "duck": true
