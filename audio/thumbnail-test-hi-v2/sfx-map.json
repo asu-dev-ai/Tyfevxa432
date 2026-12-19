@@ -102,8 +102,8 @@
   {
    "t": 5.906,
    "event": "podium_b",
-   "file": "../../public/sfx/earshot/knock__desk.wav",
-   "gain": 0.2,
+   "file": "../../public/sfx/earshot/pro_pop_in__round.wav",
+   "gain": 0.24,
    "scene": "S",
    "note": "podium B rises",
    "duck": true
@@ -183,8 +183,8 @@
   {
    "t": 11.728,
    "event": "trophy_pop",
-   "file": "../../public/sfx/earshot/mallet__flourish.wav",
-   "gain": 0.22,
+   "file": "../../public/sfx/earshot/pro_notify__ding_2296.wav",
+   "gain": 0.24,
    "scene": "S",
    "note": "trophy pop",
    "duck": true
