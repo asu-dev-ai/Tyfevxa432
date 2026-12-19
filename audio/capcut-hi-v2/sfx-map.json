@@ -1,0 +1,247 @@
+{
+ "events": [
+  {
+   "t": 0.35,
+   "event": "phone_land",
+   "file": "../../public/sfx/earshot/fit__land.light__finger_phone.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "giant phone lands",
+   "duck": true
+  },
+  {
+   "t": 0.85,
+   "event": "export_btn",
+   "file": "../../public/sfx/earshot/pro_click__glass.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "export free button",
+   "duck": true
+  },
+  {
+   "t": 1.45,
+   "event": "tool_pop",
+   "file": "../../public/sfx/earshot/ui_pop__blip.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "tool dock pops",
+   "duck": true
+  },
+  {
+   "t": 2.3,
+   "event": "finger_tap",
+   "file": "../../public/sfx/earshot/pro_tap__finger.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "finger taps PRO pill",
+   "duck": true
+  },
+  {
+   "t": 2.75,
+   "event": "pro_click",
+   "file": "../../public/sfx/earshot/click__soft.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "PRO pill click",
+   "duck": true
+  },
+  {
+   "t": 3.1,
+   "event": "paywall_sheet",
+   "file": "../../public/sfx/earshot/swipe__glide.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "paywall sheet slides up",
+   "duck": true
+  },
+  {
+   "t": 3.6,
+   "event": "pro_alert",
+   "file": "../../public/sfx_raw/error.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "pro alert",
+   "duck": true
+  },
+  {
+   "t": 4.35,
+   "event": "timeline_scrub",
+   "file": "../../public/sfx/earshot/swipe__flick.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "timeline scrub to editor clip",
+   "duck": true
+  },
+  {
+   "t": 4.7,
+   "event": "free_stamp",
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.24,
+   "scene": "S",
+   "note": "editor free stamp",
+   "duck": true
+  },
+  {
+   "t": 5.6,
+   "event": "export_progress",
+   "file": "../../public/sfx/earshot/hover_tick__detent.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "export progress ticks",
+   "duck": true
+  },
+  {
+   "t": 6.2,
+   "event": "watermark_fade",
+   "file": "../../public/sfx_raw/sweep_down.wav",
+   "gain": 0.28,
+   "scene": "S",
+   "note": "watermark fades out",
+   "duck": true
+  },
+  {
+   "t": 7.0,
+   "event": "export_done",
+   "file": "../../public/sfx_raw/done_chime.wav",
+   "gain": 0.16,
+   "scene": "S",
+   "note": "export done",
+   "duck": true
+  },
+  {
+   "t": 7.8,
+   "event": "credits_meter",
+   "file": "../../public/sfx/earshot/pro_pop__thup.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "ai credits meter in",
+   "duck": true
+  },
+  {
+   "t": 9.0,
+   "event": "credits_drain",
+   "file": "../../public/sfx/earshot/downlifter__tape.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "credits drain to zero",
+   "duck": true
+  },
+  {
+   "t": 10.1,
+   "event": "storage_meter",
+   "file": "../../public/sfx/earshot/ui_pop__step.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "cloud storage meter in",
+   "duck": true
+  },
+  {
+   "t": 11.0,
+   "event": "zero_hit",
+   "file": "../../public/sfx_raw/impact_soft.wav",
+   "gain": 0.22,
+   "scene": "S",
+   "note": "zero lock-in",
+   "duck": true
+  },
+  {
+   "t": 12.0,
+   "event": "gb_pop",
+   "file": "../../public/sfx/earshot/pro_pop__tink.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "0 GB pop",
+   "duck": true
+  },
+  {
+   "t": 13.6,
+   "event": "template_flip",
+   "file": "../../public/sfx/earshot/fit__snap__switch_flip.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "pro template clip flip",
+   "duck": true
+  },
+  {
+   "t": 14.5,
+   "event": "ai_swap",
+   "file": "../../public/sfx/earshot/glitch__chirp.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "preview swaps to AI feature",
+   "duck": true
+  },
+  {
+   "t": 15.4,
+   "event": "export_stuck",
+   "file": "../../public/sfx/earshot/pro_glitch__standard.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "export progress stuck",
+   "duck": true
+  },
+  {
+   "t": 16.0,
+   "event": "block_impact",
+   "file": "../../public/sfx/earshot/cut_hit__punch.wav",
+   "gain": 0.22,
+   "scene": "S",
+   "note": "export blocked impact",
+   "duck": true
+  },
+  {
+   "t": 17.3,
+   "event": "price_sheet",
+   "file": "../../public/sfx/earshot/pro_pop_in__airy.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "price paywall sheet",
+   "duck": true
+  },
+  {
+   "t": 18.0,
+   "event": "price_counter",
+   "file": "../../public/sfx_raw/count_up.wav",
+   "gain": 0.22,
+   "scene": "S",
+   "note": "19.99 counter",
+   "duck": true
+  },
+  {
+   "t": 19.6,
+   "event": "monthly_chip",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "monthly lock",
+   "duck": true
+  },
+  {
+   "t": 20.95,
+   "event": "question_notify",
+   "file": "../../public/sfx/earshot/notify__m2.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "free ya pro question",
+   "duck": true
+  },
+  {
+   "t": 21.75,
+   "event": "free_toggle",
+   "file": "../../public/sfx/earshot/toggle__on.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "free toggle on",
+   "duck": true
+  },
+  {
+   "t": 22.35,
+   "event": "pro_toggle",
+   "file": "../../public/sfx/earshot/toggle__latch.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "pro toggle latch",
+   "duck": true
+  }
+ ]
+}

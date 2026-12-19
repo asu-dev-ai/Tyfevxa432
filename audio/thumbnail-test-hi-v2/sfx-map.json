@@ -1,0 +1,328 @@
+{
+ "events": [
+  {
+   "t": 0.15,
+   "event": "arena_open",
+   "file": "../../public/sfx/earshot/whoosh_big__cape.wav",
+   "gain": 0.16,
+   "scene": "S",
+   "note": "arena ribbon in",
+   "duck": true
+  },
+  {
+   "t": 0.35,
+   "event": "guess_in",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "guess contestant slide",
+   "duck": true
+  },
+  {
+   "t": 0.75,
+   "event": "test_in",
+   "file": "../../public/sfx/earshot/swipe__glide.wav",
+   "gain": 0.19,
+   "scene": "S",
+   "note": "test contestant slide",
+   "duck": true
+  },
+  {
+   "t": 1.25,
+   "event": "vs_clash",
+   "file": "../../public/sfx/earshot/impact__punch.wav",
+   "gain": 0.24,
+   "scene": "S",
+   "note": "VS badge clash",
+   "duck": true
+  },
+  {
+   "t": 2.43,
+   "event": "youtube_badge",
+   "file": "../../public/sfx/earshot/logo_sting__spark.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "youtube play badge pop",
+   "duck": true
+  },
+  {
+   "t": 2.6,
+   "event": "guess_dim",
+   "file": "../../public/sfx_raw/sweep_down.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "guess dims and tilts",
+   "duck": true
+  },
+  {
+   "t": 3.19,
+   "event": "podium_rise_test",
+   "file": "../../public/sfx/earshot/mallet__up4.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "test podium rises",
+   "duck": true
+  },
+  {
+   "t": 3.45,
+   "event": "ribbon_test",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "guess nahi test ribbon",
+   "duck": true
+  },
+  {
+   "t": 4.206,
+   "event": "jumbotron_in",
+   "file": "../../public/sfx/earshot/whoosh_fast__whip.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "official studio jumbotron",
+   "duck": true
+  },
+  {
+   "t": 4.656,
+   "event": "ribbon_ab",
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "studio ab ribbon",
+   "duck": true
+  },
+  {
+   "t": 5.006,
+   "event": "podium_a",
+   "file": "../../public/sfx/earshot/pro_pop_in__deep.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "podium A rises",
+   "duck": true
+  },
+  {
+   "t": 5.906,
+   "event": "podium_b",
+   "file": "../../public/sfx/earshot/knock__desk.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "podium B rises",
+   "duck": true
+  },
+  {
+   "t": 6.356,
+   "event": "vs_ab",
+   "file": "../../public/sfx/earshot/pro_impact__short.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "VS A B",
+   "duck": true
+  },
+  {
+   "t": 6.806,
+   "event": "podium_c",
+   "file": "../../public/sfx/earshot/pro_pop__tink.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "podium C rises",
+   "duck": true
+  },
+  {
+   "t": 7.256,
+   "event": "vs_bc",
+   "file": "../../public/sfx/earshot/impact__metal.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "VS B C",
+   "duck": true
+  },
+  {
+   "t": 7.556,
+   "event": "ribbon_compare",
+   "file": "../../public/sfx/earshot/ui_pop__step.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "compare ribbon",
+   "duck": true
+  },
+  {
+   "t": 9.028,
+   "event": "ribbon_2weeks",
+   "file": "../../public/sfx/earshot/pro_notify__ding_1822.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "do hafton ribbon",
+   "duck": true
+  },
+  {
+   "t": 9.228,
+   "event": "contestants_back",
+   "file": "../../public/sfx/earshot/swipe__velvet.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "three contestants return",
+   "duck": true
+  },
+  {
+   "t": 10.528,
+   "event": "ribbon_watchtime",
+   "file": "../../public/sfx_raw/whoosh_up.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "watch time winner ribbon",
+   "duck": true
+  },
+  {
+   "t": 11.628,
+   "event": "winner_rise",
+   "file": "../../public/sfx/earshot/pro_riser__roll.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "winner podium rises high",
+   "duck": true
+  },
+  {
+   "t": 11.728,
+   "event": "trophy_pop",
+   "file": "../../public/sfx/earshot/mallet__flourish.wav",
+   "gain": 0.22,
+   "scene": "S",
+   "note": "trophy pop",
+   "duck": true
+  },
+  {
+   "t": 12.128,
+   "event": "confetti",
+   "file": "../../public/sfx/earshot/shimmer__m3.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "confetti shower",
+   "duck": true
+  },
+  {
+   "t": 13.433,
+   "event": "ribbon_gate",
+   "file": "../../public/sfx/earshot/toggle__on.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "arena gate ribbon",
+   "duck": true
+  },
+  {
+   "t": 13.633,
+   "event": "monitor_in",
+   "file": "../../public/sfx/earshot/fit__snap__switch_flip.wav",
+   "gain": 0.19,
+   "scene": "S",
+   "note": "computer monitor in",
+   "duck": true
+  },
+  {
+   "t": 14.233,
+   "event": "ribbon_desktop",
+   "file": "../../public/sfx/earshot/pro_pop__thup.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "sirf desktop ribbon",
+   "duck": true
+  },
+  {
+   "t": 14.833,
+   "event": "phone_in",
+   "file": "../../public/sfx_raw/flip.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "shorts phone in",
+   "duck": true
+  },
+  {
+   "t": 15.733,
+   "event": "stamp_nahi",
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.24,
+   "scene": "S",
+   "note": "shorts par nahi stamp",
+   "duck": true
+  },
+  {
+   "t": 17.319,
+   "event": "confetti_final",
+   "file": "../../public/sfx/earshot/shimmer__m5.wav",
+   "gain": 0.17,
+   "scene": "S",
+   "note": "final confetti",
+   "duck": true
+  },
+  {
+   "t": 17.469,
+   "event": "winner_back",
+   "file": "../../public/sfx/earshot/pro_pop__boop.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "winner contestant back",
+   "duck": true
+  },
+  {
+   "t": 17.669,
+   "event": "trophy_final",
+   "file": "../../public/sfx/earshot/pro_logo_sting__sweep_hit.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "final trophy",
+   "duck": true
+  },
+  {
+   "t": 18.019,
+   "event": "ribbon_question",
+   "file": "../../public/sfx/earshot/pro_notify__ding_2045.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "test ya guess ribbon",
+   "duck": true
+  },
+  {
+   "t": 18.469,
+   "event": "door_test",
+   "file": "../../public/sfx/earshot/toggle__latch.wav",
+   "gain": 0.19,
+   "scene": "S",
+   "note": "test door opens",
+   "duck": true
+  },
+  {
+   "t": 18.969,
+   "event": "door_guess",
+   "file": "../../public/sfx_raw/error.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "guess door dim",
+   "duck": true
+  },
+  {
+   "t": 19.419,
+   "event": "vs_final",
+   "file": "../../public/sfx/earshot/impact__classic.wav",
+   "gain": 0.22,
+   "scene": "S",
+   "note": "final VS clash",
+   "duck": true
+  },
+  {
+   "t": 19.769,
+   "event": "ribbon_comment",
+   "file": "../../public/sfx/earshot/pro_notify__ding_2167.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "comment ribbon",
+   "duck": true
+  },
+  {
+   "t": 20.35,
+   "event": "done",
+   "file": "../../public/sfx_raw/done_chime.wav",
+   "gain": 0.16,
+   "scene": "S",
+   "note": "done chime",
+   "duck": true
+  }
+ ]
+}
