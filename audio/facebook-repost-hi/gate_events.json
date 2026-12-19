@@ -80,11 +80,6 @@
   "label": "original banao stamp"
  },
  {
-  "time": 19.634,
-  "type": "logo_final",
-  "label": "closing logo flip"
- },
- {
   "time": 20.234,
   "type": "chip_comment",
   "label": "comment chip"

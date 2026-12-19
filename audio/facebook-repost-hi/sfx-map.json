@@ -147,8 +147,8 @@
   {
    "t": 19.634,
    "event": "logo_final",
-   "file": "../../public/sfx/earshot/fit__snap__switch_flip.wav",
-   "gain": 0.2,
+   "file": "../../public/sfx/earshot/pro_pop__boop.wav",
+   "gain": 0.3,
    "scene": "S",
    "note": "closing logo flip",
    "duck": true
