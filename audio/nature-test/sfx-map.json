@@ -7,7 +7,7 @@
    "gain": 0.1,
    "scene": "S1",
    "note": "scene transition",
-   "duck": false
+   "duck": true
   },
   {
    "t": 5,
@@ -16,7 +16,7 @@
    "gain": 0.1,
    "scene": "S2",
    "note": "scene transition",
-   "duck": false
+   "duck": true
   },
   {
    "t": 10,
@@ -25,7 +25,7 @@
    "gain": 0.1,
    "scene": "S3",
    "note": "scene transition",
-   "duck": false
+   "duck": true
   },
   {
    "t": 15,
@@ -34,7 +34,7 @@
    "gain": 0.1,
    "scene": "S4",
    "note": "scene transition",
-   "duck": false
+   "duck": true
   },
   {
    "t": 20,
@@ -43,7 +43,7 @@
    "gain": 0.1,
    "scene": "S5",
    "note": "scene transition",
-   "duck": false
+   "duck": true
   }
  ]
 }
