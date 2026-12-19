@@ -84,8 +84,8 @@
   {
    "t": 23.4,
    "event": "waqt_tick",
-   "file": "../../public/sfx_raw/tick.wav",
-   "gain": 0.3,
+   "file": "../../public/sfx/earshot/click__soft.wav",
+   "gain": 0.55,
    "scene": "S5",
    "note": "waqt_tick",
    "duck": true

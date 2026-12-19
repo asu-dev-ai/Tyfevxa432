@@ -27,7 +27,7 @@ for i in range(n):
     frame.alpha_composite(ov)
     # subject
     rgb=cv2.cvtColor(fr,cv2.COLOR_BGR2RGB)
-    cut=remove(Image.fromarray(rgb),session=sess)  # RGBA
+    small=Image.fromarray(rgb).resize((360,640)); cut=remove(small,session=sess).resize((720,1280),Image.LANCZOS)
     # scale subject slightly bigger, anchor bottom
     sw,sh=int(W*1.05),int(H*1.05)
     cut=cut.resize((sw,sh),Image.LANCZOS)
