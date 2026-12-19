@@ -1,0 +1,122 @@
+[
+ {
+  "time": 0.65,
+  "type": "post_land",
+  "label": "main post feed mein aaya"
+ },
+ {
+  "time": 1.55,
+  "type": "ghost_dup1",
+  "label": "duplicate ghost 1"
+ },
+ {
+  "time": 1.8,
+  "type": "repost_badge",
+  "label": "repost badge"
+ },
+ {
+  "time": 2.0,
+  "type": "ghost_dup2",
+  "label": "duplicate ghost 2 fade"
+ },
+ {
+  "time": 2.9,
+  "type": "reach_drop",
+  "label": "reach meter down once"
+ },
+ {
+  "time": 4.65,
+  "type": "scroll_swipe2",
+  "label": "feed scroll scene2"
+ },
+ {
+  "time": 4.9,
+  "type": "subtitle_on",
+  "label": "subtitle bar on"
+ },
+ {
+  "time": 5.63,
+  "type": "border_on",
+  "label": "border frame on"
+ },
+ {
+  "time": 6.36,
+  "type": "watermark_on",
+  "label": "watermark diagonal on"
+ },
+ {
+  "time": 7.59,
+  "type": "stamp_nahi",
+  "label": "original nahi stamp"
+ },
+ {
+  "time": 9.45,
+  "type": "dup_post1",
+  "label": "duplicate post 1"
+ },
+ {
+  "time": 10.2,
+  "type": "dup_post2",
+  "label": "duplicate post 2"
+ },
+ {
+  "time": 10.95,
+  "type": "dup_post3",
+  "label": "duplicate post 3"
+ },
+ {
+  "time": 11.04,
+  "type": "dist_drop",
+  "label": "distribution meter drop + fade"
+ },
+ {
+  "time": 12.57,
+  "type": "monet_lock",
+  "label": "monetization lock stamp"
+ },
+ {
+  "time": 13.5,
+  "type": "band_note",
+  "label": "band ho sakti hai note"
+ },
+ {
+  "time": 16.4,
+  "type": "scroll_swipe4",
+  "label": "feed scroll original post"
+ },
+ {
+  "time": 16.63,
+  "type": "voice_icon",
+  "label": "voice icon pop"
+ },
+ {
+  "time": 17.1,
+  "type": "commentary_icon",
+  "label": "commentary icon pop"
+ },
+ {
+  "time": 18.36,
+  "type": "angle_icon",
+  "label": "angle icon pop"
+ },
+ {
+  "time": 18.76,
+  "type": "original_stamp",
+  "label": "original badge stamp + reach up"
+ },
+ {
+  "time": 19.83,
+  "type": "repost_down_badge",
+  "label": "repost reach down badge"
+ },
+ {
+  "time": 20.6,
+  "type": "comment_badge",
+  "label": "comment karo badge"
+ },
+ {
+  "time": 21.23,
+  "type": "original_banao",
+  "label": "original banao badge"
+ }
+]
