@@ -1,0 +1,26 @@
+[
+ {
+  "start": 282.28,
+  "end": 284.18,
+  "type": "count",
+  "label": "LEVEL counter S47 1.90s"
+ },
+ {
+  "start": 319.64,
+  "end": 321.54,
+  "type": "count",
+  "label": "LEVEL counter S53 1.90s"
+ },
+ {
+  "start": 596.96,
+  "end": 598.86,
+  "type": "count",
+  "label": "LEVEL counter S97 1.90s"
+ },
+ {
+  "start": 781.94,
+  "end": 783.84,
+  "type": "count",
+  "label": "LEVEL counter S126 1.90s"
+ }
+]
