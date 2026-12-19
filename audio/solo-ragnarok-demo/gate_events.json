@@ -1,0 +1,62 @@
+[
+ {
+  "time": 0.05,
+  "type": "scene_in",
+  "label": "scene_in"
+ },
+ {
+  "time": 3.6,
+  "type": "monarch_glow",
+  "label": "monarch_glow"
+ },
+ {
+  "time": 7.27,
+  "type": "stats_in",
+  "label": "stats_in"
+ },
+ {
+  "time": 9.2,
+  "type": "power_sealed",
+  "label": "power_sealed"
+ },
+ {
+  "time": 11.55,
+  "type": "gates_open",
+  "label": "gates_open"
+ },
+ {
+  "time": 13.17,
+  "type": "system_chosen",
+  "label": "system_chosen"
+ },
+ {
+  "time": 16.41,
+  "type": "jung_start",
+  "label": "jung_start"
+ },
+ {
+  "time": 19.0,
+  "type": "level_up",
+  "label": "level_up"
+ },
+ {
+  "time": 21.33,
+  "type": "dushman_in",
+  "label": "dushman_in"
+ },
+ {
+  "time": 23.4,
+  "type": "waqt_tick",
+  "label": "waqt_tick"
+ },
+ {
+  "time": 25.14,
+  "type": "cliff_reveal",
+  "label": "cliff_reveal"
+ },
+ {
+  "time": 27.67,
+  "type": "cliff_stamp",
+  "label": "cliff_stamp"
+ }
+]
