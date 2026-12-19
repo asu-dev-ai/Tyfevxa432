@@ -1,0 +1,49 @@
+{
+ "events": [
+  {
+   "t": 0,
+   "event": "scene_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__windy.wav",
+   "gain": 0.1,
+   "scene": "S1",
+   "note": "scene transition",
+   "duck": false
+  },
+  {
+   "t": 5,
+   "event": "scene_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__windy.wav",
+   "gain": 0.1,
+   "scene": "S2",
+   "note": "scene transition",
+   "duck": false
+  },
+  {
+   "t": 10,
+   "event": "scene_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__windy.wav",
+   "gain": 0.1,
+   "scene": "S3",
+   "note": "scene transition",
+   "duck": false
+  },
+  {
+   "t": 15,
+   "event": "scene_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__windy.wav",
+   "gain": 0.1,
+   "scene": "S4",
+   "note": "scene transition",
+   "duck": false
+  },
+  {
+   "t": 20,
+   "event": "scene_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__windy.wav",
+   "gain": 0.1,
+   "scene": "S5",
+   "note": "scene transition",
+   "duck": false
+  }
+ ]
+}
