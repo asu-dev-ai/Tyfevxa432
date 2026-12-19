@@ -46,8 +46,8 @@
  },
  {
   "time": 23.4,
-  "type": "waqt_tick",
-  "label": "waqt_tick"
+  "type": "waqt_alert",
+  "label": "waqt_alert"
  },
  {
   "time": 25.14,
