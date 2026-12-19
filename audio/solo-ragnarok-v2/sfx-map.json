@@ -172,10 +172,10 @@
    "duck": true
   },
   {
-   "t": 28.2,
+   "t": 28.65,
    "event": "cliff_stamp",
    "file": "../../public/sfx_raw/stamp_thud.wav",
-   "gain": 0.32,
+   "gain": 0.55,
    "scene": "S10",
    "note": "cliff_stamp",
    "duck": true
