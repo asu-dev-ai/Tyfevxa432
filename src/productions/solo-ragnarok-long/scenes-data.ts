@@ -57,1490 +57,2645 @@ export interface SoloScene {
 export const SCENES: SoloScene[] = [
  {
   "startFrame": 0,
-  "endFrame": 270,
-  "line": "Jin-Woo ne duniya bacha li thi, phir bhi gates wapas aa gaye!",
-  "label": "HOOK",
+  "endFrame": 331,
+  "line": "Jin-Woo ne Monarchs ko hara kar duniya bacha li thi, phir bhi Seoul ke upar gates dobara khul gaye!",
+  "label": "HOOK — GATES RETURN",
   "color": "#7C3AED",
-  "image": "gates-city-01.jpg",
+  "image": "v2-001.jpg",
   "pos": "50% 40%",
-  "motion": "shake"
+  "motion": [
+   "shake",
+   "flash"
+  ],
+  "keywords": [
+   "Jin-Woo",
+   "Monarch",
+   "Cha",
+   "gate",
+   "gates"
+  ]
  },
  {
-  "startFrame": 270,
-  "endFrame": 595,
-  "line": "Aur is baar ladne wala Jin-Woo nahi, uska beta Sung Su-Ho hai.",
-  "label": "HOOK",
+  "startFrame": 331,
+  "endFrame": 681,
+  "line": "Is baar Earth ko bachane wala Jin-Woo nahi hai, uska college jaane wala beta Sung Su-Ho hai.",
+  "label": "HOOK — SU-HO",
   "color": "#8B5CF6",
-  "image": "hunters-01.jpg",
+  "image": "v2-002.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Jin-Woo",
+   "Cha"
+  ]
  },
  {
-  "startFrame": 595,
-  "endFrame": 844,
-  "line": "Lekin Su-Ho ko apni asli taakat yaad hi nahi thi.",
-  "label": "SEALED POWER",
+  "startFrame": 681,
+  "endFrame": 1037,
+  "line": "Lekin Su-Ho ko na apne papa ki pehchan yaad thi, na apni band padi Shadow Monarch wali taakat.",
+  "label": "HOOK — SEALED",
   "color": "#312E81",
-  "image": "power-sealed-01.jpg",
+  "image": "v2-003.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Shadow",
+   "Monarch",
+   "Cha"
+  ]
  },
  {
-  "startFrame": 844,
-  "endFrame": 1073,
-  "line": "Uske papa ek aur duniya mein gods se lad rahe the.",
-  "label": "JIN-WOO ABSENT",
+  "startFrame": 1037,
+  "endFrame": 1407,
+  "line": "Jin-Woo khud Earth par hai hi nahi, woh dimensional space mein Itarim gods se jung lad raha hai.",
+  "label": "HOOK — JIN-WOO ABSENT",
   "color": "#1E3A8A",
-  "image": "monarchs-war-01.jpg",
+  "image": "v2-004.jpg",
   "pos": "50% 40%",
-  "motion": "speedlines"
+  "motion": [
+   "speedlines",
+   "particles"
+  ],
+  "keywords": [
+   "Jin-Woo",
+   "Im"
+  ]
  },
  {
-  "startFrame": 1073,
-  "endFrame": 1396,
-  "line": "Aur Earth par Su-Ho akela reh gaya tha. Ye hai Ragnarok.",
+  "startFrame": 1407,
+  "endFrame": 1789,
+  "line": "Papa gayab, maa gayab, aur gates wapas — Su-Ho ki kahani ka naam hai Solo Leveling Ragnarok.",
   "label": "RAGNAROK",
   "color": "#111827",
-  "image": "gates-city-02.jpg",
+  "image": "v2-005.jpg",
   "pos": "50% 40%",
-  "motion": "stamp",
+  "motion": [
+   "stamp"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "gate",
+   "gates",
+   "level",
+   "Ragnarok"
+  ],
   "stampText": "RAGNAROK"
  },
  {
-  "startFrame": 1396,
-  "endFrame": 1798,
-  "line": "Pehle ek baat clear kar lo, ye Season 1 manhwa ki kahani hai, aur ye sirf shuruaat thi.",
-  "label": "SEASON 1",
+  "startFrame": 1789,
+  "endFrame": 2205,
+  "line": "Ye video Ragnarok manhwa ke Season 1 ki kahani hai, jo chapter 47 par ek bade cliffhanger par rukti hai.",
+  "label": "SEASON 1 — 47 CHAPTERS",
   "color": "#0F766E",
-  "image": "level-up-claw-01.jpg",
+  "image": "v2-006.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Cha",
+   "Ragnarok"
+  ]
  },
  {
-  "startFrame": 1798,
-  "endFrame": 2250,
-  "line": "2026 tak Ragnarok ka koi anime officially announce nahi hua, isiliye sab hairaan reh gaye.",
+  "startFrame": 2205,
+  "endFrame": 2636,
+  "line": "2026 tak Ragnarok ka koi anime officially announce nahi hua, isliye ye poori kahani sirf manhwa panels se hai.",
   "label": "NO ANIME YET",
   "color": "#334155",
-  "image": "system-window-01.jpg",
+  "image": "v2-007.jpg",
   "pos": "50% 40%",
-  "motion": "stamp",
+  "motion": [
+   "stamp"
+  ],
+  "keywords": [
+   "Im",
+   "Ragnarok"
+  ],
   "stampText": "NO ANIME YET"
  },
  {
-  "startFrame": 2250,
-  "endFrame": 2647,
-  "line": "Kahani samajhne ke liye Jin-Woo ka last decision yaad karo, aur sach dheere dheere khula.",
-  "label": "RECAP",
-  "color": "#6D28D9",
-  "image": "monarchs-war-02.jpg",
+  "startFrame": 2636,
+  "endFrame": 3065,
+  "line": "Aage Season 1 ke saare bade fights aur twists hain — Broki, Esil, Ammut aur Lee Minsung tak.",
+  "label": "SPOILER WARNING",
+  "color": "#991B1B",
+  "image": "v2-008.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Esil",
+   "Broki",
+   "Ammut",
+   "Minsung"
+  ]
  },
  {
-  "startFrame": 2647,
-  "endFrame": 2972,
-  "line": "Jin-Woo ne Monarchs ko hara kar time peeche kar diya tha, ye pal bahut bhaari tha.",
-  "label": "TIME RESET",
+  "startFrame": 3065,
+  "endFrame": 3415,
+  "line": "Pehli kahani ke end mein Jin-Woo ne Cup of Reincarnation se waqt peeche ghuma diya tha.",
+  "label": "RECAP — TIME RESET",
   "color": "#F59E0B",
-  "image": "monarchs-war-03.jpg",
+  "image": "v2-009.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Jin-Woo"
+  ]
  },
  {
-  "startFrame": 2972,
-  "endFrame": 3365,
-  "line": "Usne gates aur monsters ki yaadein duniya se mita di theen, aur peeche hatna mumkin nahi tha.",
-  "label": "ERASED",
+  "startFrame": 3415,
+  "endFrame": 3800,
+  "line": "Us reset mein aam logon ke dimaag se gates, hunters aur Monarchs ki jung ki yaadein mit gayi theen.",
+  "label": "RECAP — MEMORIES ERASED",
   "color": "#475569",
-  "image": "gates-city-03.jpg",
+  "image": "v2-010.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom",
+   "particles"
+  ],
+  "keywords": [
+   "Monarch",
+   "Im",
+   "gate",
+   "gates"
+  ]
  },
  {
-  "startFrame": 3365,
-  "endFrame": 3721,
-  "line": "Phir woh Cha Hae-In ke saath normal zindagi jeene laga, tabhi mahaul badal gaya tha.",
-  "label": "NORMAL LIFE",
+  "startFrame": 3800,
+  "endFrame": 4138,
+  "line": "Phir Jin-Woo ne Cha Hae-In se shaadi ki aur dono ek normal family life jeene lage.",
+  "label": "RECAP — FAMILY LIFE",
   "color": "#EC4899",
-  "image": "cha-haein-01.jpg",
+  "image": "v2-011.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Jin-Woo",
+   "Cha",
+   "Hae-In"
+  ]
  },
  {
-  "startFrame": 3721,
-  "endFrame": 4097,
-  "line": "Unka beta Su-Ho bachpan mein hi shadow power dikha chuka tha, aur ladai aur tez ho gayi.",
+  "startFrame": 4138,
+  "endFrame": 4527,
+  "line": "Unka chhota beta Su-Ho bachpan mein hi shadow power dikha raha tha, Beru uske aas-paas ghumta tha.",
   "label": "CHILD SU-HO",
   "color": "#8B5CF6",
-  "image": "beru-01.jpg",
+  "image": "v2-012.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Shadow",
+   "Beru"
+  ]
  },
  {
-  "startFrame": 4097,
-  "endFrame": 4523,
-  "line": "Jin-Woo ne uski power seal kar di, taaki bachpan normal rahe, yehi cheez use alag banati thi.",
-  "label": "SEAL",
+  "startFrame": 4527,
+  "endFrame": 4841,
+  "line": "Isliye Jin-Woo ne Su-Ho ki taakat aur uski purani yaadein dono seal kar di theen.",
+  "label": "THE SEAL",
   "color": "#312E81",
-  "image": "jinwoo-shadow-monarch-01.jpg",
+  "image": "v2-013.jpg",
   "pos": "50% 40%",
-  "motion": "system",
-  "overlayText": "SYSTEM ALERT!"
+  "motion": [
+   "system"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Jin-Woo"
+  ],
+  "overlayText": "POWER SEALED"
  },
  {
-  "startFrame": 4523,
-  "endFrame": 4843,
-  "line": "Su-Ho ki yaadein bhi band kar di gayi theen, aur ummeed ab bhi baaki thi.",
-  "label": "MEMORY SEAL",
-  "color": "#4C1D95",
-  "image": "fight-action-01.jpg",
-  "pos": "50% 40%",
-  "motion": "system",
-  "overlayText": "SYSTEM ALERT!"
- },
- {
-  "startFrame": 4843,
-  "endFrame": 5255,
-  "line": "Saalon tak Earth par aman raha, koi gate nahi khula, lekin mushkil abhi khatam nahi thi.",
-  "label": "PEACE",
+  "startFrame": 4841,
+  "endFrame": 5193,
+  "line": "Seal ke baad Earth par saalon tak koi gate nahi khula aur Su-Ho aam bachpan jeeta raha.",
+  "label": "PEACEFUL YEARS",
   "color": "#38BDF8",
-  "image": "gates-city-01.jpg",
+  "image": "v2-014.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "gate"
+  ]
  },
  {
-  "startFrame": 5255,
-  "endFrame": 5652,
-  "line": "Lekin universe ka malik mar chuka tha, kursi khaali thi, aur har second keemti tha.",
+  "startFrame": 5193,
+  "endFrame": 5539,
+  "line": "Lekin is universe ko banane wala Absolute Being mar chuka tha, uski kursi khaali padi thi.",
   "label": "EMPTY THRONE",
   "color": "#78350F",
-  "image": "fight-action-02.jpg",
+  "image": "v2-015.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom"
+  ],
+  "keywords": []
  },
  {
-  "startFrame": 5652,
-  "endFrame": 6020,
-  "line": "Doosre Absolute Beings ne is khaali duniya ko dekh liya, ye raaz gehra hota gaya.",
-  "label": "OUTER GODS",
+  "startFrame": 5539,
+  "endFrame": 5884,
+  "line": "Doosre universes ke Absolute Beings ne ye khaali kursi dekhi aur is duniya par nazar daal di.",
+  "label": "OUTER GODS NOTICE",
   "color": "#7F1D1D",
-  "image": "fight-action-03.jpg",
+  "image": "v2-016.jpg",
   "pos": "50% 40%",
-  "motion": "shake"
+  "motion": [
+   "shake"
+  ],
+  "keywords": []
  },
  {
-  "startFrame": 6020,
-  "endFrame": 6398,
-  "line": "Unhone Itarim naam ke Outer Gods ko Earth ki taraf bheja, aur duniya dekh rahi thi.",
-  "label": "ITARIM",
+  "startFrame": 5884,
+  "endFrame": 6284,
+  "line": "Unhone apne sipahi bheje — Itarim, woh Outer Gods jo doosri duniyaon ko jeet kar kha jaate hain.",
+  "label": "ITARIM SENT",
   "color": "#991B1B",
-  "image": "monarchs-war-04.jpg",
+  "image": "v2-017.jpg",
   "pos": "50% 40%",
-  "motion": "speedlines"
+  "motion": [
+   "speedlines"
+  ],
+  "keywords": [
+   "Im"
+  ]
  },
  {
-  "startFrame": 6398,
-  "endFrame": 6848,
-  "line": "Itarim ka maksad simple tha, is universe par kabza karna, is baar galti ki gunjaish nahi thi.",
-  "label": "INVASION",
-  "color": "#B91C1C",
-  "image": "monarchs-war-01.jpg",
-  "pos": "50% 40%",
-  "motion": "shake"
- },
- {
-  "startFrame": 6848,
-  "endFrame": 7176,
-  "line": "Jin-Woo ko Rulers ke saath milkar unhe rokna pada, aur taakat jaag rahi thi.",
-  "label": "JIN-WOO LEAVES",
+  "startFrame": 6284,
+  "endFrame": 6649,
+  "line": "Jin-Woo ko Rulers ke saath milkar Itarim ko Earth se door hi rokna pada, isliye woh chala gaya.",
+  "label": "JIN-WOO LEAVES EARTH",
   "color": "#1D4ED8",
-  "image": "monarchs-war-02.jpg",
+  "image": "v2-018.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Jin-Woo",
+   "Cha",
+   "Im"
+  ]
  },
  {
-  "startFrame": 7176,
-  "endFrame": 7600,
-  "line": "Isi liye Jin-Woo Earth se door, dimensional space mein gaya, aur yahi asli twist tha.",
-  "label": "DIMENSION",
-  "color": "#111827",
-  "image": "shadow-soldiers-arise-01.jpg",
-  "pos": "50% 40%",
-  "motion": "speedlines"
- },
- {
-  "startFrame": 7600,
-  "endFrame": 7961,
-  "line": "Cha Hae-In bhi gayab ho gayi, aur Su-Ho akela reh gaya, aur kahani yahin palat gayi.",
-  "label": "MISSING PARENTS",
+  "startFrame": 6649,
+  "endFrame": 6948,
+  "line": "Cha Hae-In bhi usi dauraan gayab ho gayi, aur Su-Ho ko maa-papa dono ka pata nahi chala.",
+  "label": "CHA HAE-IN MISSING",
   "color": "#334155",
-  "image": "cha-haein-02.jpg",
+  "image": "v2-019.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom",
+   "particles"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Cha",
+   "Hae-In"
+  ]
  },
  {
-  "startFrame": 7961,
-  "endFrame": 8303,
-  "line": "Su-Ho ke liye maa baap bas achanak gayab hue log the, ye baat sabse khaas thi.",
-  "label": "ALONE",
-  "color": "#64748B",
-  "image": "suho-family-01.jpg",
-  "pos": "50% 40%",
-  "motion": "zoom"
- },
- {
-  "startFrame": 8303,
-  "endFrame": 8650,
-  "line": "Woh ab ek ordinary college student ki zindagi jee raha tha, aur khatra badhta ja raha tha.",
-  "label": "COLLEGE LIFE",
-  "color": "#F59E0B",
-  "image": "suho-ordinary-school-01.jpg",
-  "pos": "50% 40%",
-  "motion": "zoom"
- },
- {
-  "startFrame": 8650,
-  "endFrame": 9018,
-  "line": "Na hunter rank, na shadow army, na koi special pehchan, lekin waqt bahut kam tha.",
-  "label": "ORDINARY",
-  "color": "#94A3B8",
-  "image": "suho-ordinary-school-02.jpg",
-  "pos": "50% 40%",
-  "motion": "zoom"
- },
- {
-  "startFrame": 9018,
-  "endFrame": 9350,
-  "line": "Lekin do saal pehle gates phir se khulne lage the, aur ye sirf shuruaat thi.",
-  "label": "GATES RETURN",
-  "color": "#2563EB",
-  "image": "gates-city-02.jpg",
-  "pos": "50% 40%",
-  "motion": "shake"
- },
- {
-  "startFrame": 9350,
-  "endFrame": 9728,
-  "line": "Naye hunters awaken hue, guilds phir se banna shuru ho gayi, isiliye sab hairaan reh gaye.",
-  "label": "NEW HUNTERS",
+  "startFrame": 6948,
+  "endFrame": 7315,
+  "line": "Su-Ho ko uske mama Yoo Jinho ne sambhala, jo ab Ahjin Soft game company ka CEO hai.",
+  "label": "UNCLE JINHO",
   "color": "#0F766E",
-  "image": "guild-01.jpg",
+  "image": "v2-020.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Su-Ho"
+  ]
  },
  {
-  "startFrame": 9728,
-  "endFrame": 10133,
-  "line": "Duniya ko laga ye pehli baar ho raha hai, sach koi nahi jaanta tha, aur sach dheere dheere khula.",
-  "label": "HIDDEN TRUTH",
-  "color": "#475569",
-  "image": "gates-city-03.jpg",
+  "startFrame": 7315,
+  "endFrame": 7679,
+  "line": "Su-Ho ke parents ke gayab hone ke aas-paas, teen saal pehle gates phir se khulne lage the.",
+  "label": "GATES RETURN — 3 YEARS",
+  "color": "#2563EB",
+  "image": "v2-021.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "shake",
+   "flash"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "gate",
+   "gates"
+  ]
  },
  {
-  "startFrame": 10133,
-  "endFrame": 10501,
-  "line": "Sapne mein woh level up karta tha, jaise koi game chal raha ho, ye pal bahut bhaari tha.",
-  "label": "LEVEL UP DREAM",
+  "startFrame": 7679,
+  "endFrame": 8044,
+  "line": "Naye hunters awaken hue, guilds dobara bani, lekin duniya ko laga ye sab pehli baar ho raha hai.",
+  "label": "NEW HUNTERS, NEW GUILDS",
+  "color": "#0F766E",
+  "image": "v2-022.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom",
+   "particles"
+  ],
+  "keywords": []
+ },
+ {
+  "startFrame": 8044,
+  "endFrame": 8427,
+  "line": "Purani timeline yaad rakhne wala Woo Jinchul Korea Hunters Association ka chairman bankar taiyaari kar raha tha.",
+  "label": "WOO JINCHUL",
+  "color": "#334155",
+  "image": "v2-023.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Cha",
+   "Im"
+  ]
+ },
+ {
+  "startFrame": 8427,
+  "endFrame": 8800,
+  "line": "Udhar Su-Ho Hankuk University mein art student tha, drawing uska sabse pasandeeda kaam tha.",
+  "label": "ART STUDENT SU-HO",
+  "color": "#F59E0B",
+  "image": "v2-024.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Su-Ho"
+  ]
+ },
+ {
+  "startFrame": 8800,
+  "endFrame": 9118,
+  "line": "Use ajeeb sapne aate the jisme woh monsters ko maar kar game ki tarah level up karta tha.",
+  "label": "LEVEL-UP DREAMS",
   "color": "#7C3AED",
-  "image": "system-window-02.jpg",
+  "image": "v2-025.jpg",
   "pos": "50% 40%",
-  "motion": "system",
-  "overlayText": "SYSTEM ALERT!"
+  "motion": [
+   "system"
+  ],
+  "keywords": [
+   "level"
+  ],
+  "overlayText": "LEVEL UP!"
  },
  {
-  "startFrame": 10501,
-  "endFrame": 10860,
-  "line": "Phir ek din uske college ke paas dungeon break ho gaya, aur peeche hatna mumkin nahi tha.",
-  "label": "DUNGEON BREAK",
+  "startFrame": 9118,
+  "endFrame": 9528,
+  "line": "Phir ek din uske university campus ke paas dungeon break hua aur Mist Burn monsters andar ghus aaye.",
+  "label": "CAMPUS DUNGEON BREAK",
   "color": "#DC2626",
-  "image": "suho-ordinary-school-03.jpg",
+  "image": "v2-026.jpg",
   "pos": "50% 40%",
-  "motion": "shake"
+  "motion": [
+   "shake"
+  ],
+  "keywords": [
+   "dungeon"
+  ]
  },
  {
-  "startFrame": 10860,
-  "endFrame": 11274,
-  "line": "Mist Burn type monsters campus mein ghus aaye, sab bhaagne lage, tabhi mahaul badal gaya tha.",
-  "label": "MIST BURN",
+  "startFrame": 9528,
+  "endFrame": 9889,
+  "line": "Mist Burn khatarnaak isliye the kyunki woh insaanon ko infect karke unhe bhi monster bana dete the.",
+  "label": "MIST BURN INFECTION",
   "color": "#7F1D1D",
-  "image": "suho-ordinary-school-04.jpg",
+  "image": "v2-027.jpg",
   "pos": "50% 40%",
-  "motion": "speedlines"
+  "motion": [
+   "speedlines"
+  ],
+  "keywords": []
  },
  {
-  "startFrame": 11274,
-  "endFrame": 11645,
-  "line": "Su-Ho ne ek classmate ko bachane ke liye khud ko aage kar diya, aur ladai aur tez ho gayi.",
-  "label": "COURAGE",
+  "startFrame": 9889,
+  "endFrame": 10270,
+  "line": "Su-Ho ne bhaagne ke bajaye classmates ko bachane ke liye do E-rank Mist Burns se ladai ki.",
+  "label": "SU-HO FIGHTS BACK",
   "color": "#F97316",
-  "image": "suho-friends-01.jpg",
+  "image": "v2-028.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "speedlines",
+   "particles"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Cha"
+  ]
  },
  {
-  "startFrame": 11645,
-  "endFrame": 11968,
-  "line": "Ussi pal uske andar band System jaag utha, yehi cheez use alag banati thi.",
+  "startFrame": 10270,
+  "endFrame": 10592,
+  "line": "Ussi ladai mein uske andar band System jaag utha aur screen par pehla quest chamka.",
   "label": "SYSTEM AWAKENS",
   "color": "#2563EB",
-  "image": "system-window-03.jpg",
+  "image": "v2-029.jpg",
   "pos": "50% 40%",
-  "motion": "system",
+  "motion": [
+   "system"
+  ],
+  "keywords": [
+   "Cha",
+   "System",
+   "quest"
+  ],
   "overlayText": "SYSTEM ALERT!"
  },
  {
-  "startFrame": 11968,
-  "endFrame": 12336,
-  "line": "Screen par wahi purana quest aaya, Courage of the Weak, aur ummeed ab bhi baaki thi.",
-  "label": "SECRET QUEST",
+  "startFrame": 10592,
+  "endFrame": 10986,
+  "line": "Quest ka naam tha Secret Quest: Courage of the Weak — wahi quest jisne kabhi Jin-Woo ko Player banaya tha.",
+  "label": "COURAGE OF THE WEAK",
   "color": "#1E40AF",
-  "image": "system-window-04.jpg",
+  "image": "v2-030.jpg",
   "pos": "50% 40%",
-  "motion": "system",
-  "overlayText": "SYSTEM ALERT!"
+  "motion": [
+   "system"
+  ],
+  "keywords": [
+   "Jin-Woo",
+   "quest"
+  ],
+  "overlayText": "SECRET QUEST"
  },
  {
-  "startFrame": 12336,
-  "endFrame": 12750,
-  "line": "Ye wahi quest tha jisne kabhi Jin-Woo ki kahani shuru ki thi, lekin mushkil abhi khatam nahi thi.",
-  "label": "FATHER'S QUEST",
-  "color": "#6D28D9",
-  "image": "suho-family-02.jpg",
+  "startFrame": 10986,
+  "endFrame": 11338,
+  "line": "Do chhote Mist Burn gir gaye, lekin unka C-rank leader Su-Ho ko maarne hi wala tha.",
+  "label": "C-RANK MIST BURN",
+  "color": "#991B1B",
+  "image": "v2-031.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "shake",
+   "flash"
+  ],
+  "keywords": [
+   "Su-Ho"
+  ]
  },
  {
-  "startFrame": 12750,
-  "endFrame": 13140,
-  "line": "Su-Ho ko samajh nahi aaya, lekin body khud ladne lagi, aur har second keemti tha.",
-  "label": "INSTINCT",
-  "color": "#8B5CF6",
-  "image": "boss-monster-02.jpg",
-  "pos": "50% 40%",
-  "motion": "speedlines"
- },
- {
-  "startFrame": 13140,
-  "endFrame": 13516,
-  "line": "Uski sealed taakat tootne lagi, aankhon mein purple roshni aayi, ye raaz gehra hota gaya.",
-  "label": "UNSEALING",
-  "color": "#7C3AED",
-  "image": "power-sealed-02.jpg",
-  "pos": "50% 40%",
-  "motion": "zoom"
- },
- {
-  "startFrame": 13516,
-  "endFrame": 13877,
-  "line": "Tabhi uski shadow se ek chhota sa Beru bahar aaya, aur duniya dekh rahi thi.",
-  "label": "BERU RETURNS",
+  "startFrame": 11338,
+  "endFrame": 11717,
+  "line": "Tabhi Su-Ho ki shadow se chhota sa Beru nikla aur usne C-rank Mist Burn ko ek jhatke mein khatam kiya.",
+  "label": "BERU ARRIVES",
   "color": "#111827",
-  "image": "beru-02.jpg",
+  "image": "v2-032.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "speedlines",
+   "particles"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Shadow",
+   "Beru"
+  ]
  },
  {
-  "startFrame": 13877,
-  "endFrame": 14274,
-  "line": "Beru Jin-Woo ka sabse loyal shadow soldier tha, is baar galti ki gunjaish nahi thi.",
-  "label": "LOYAL BERU",
+  "startFrame": 11717,
+  "endFrame": 12071,
+  "line": "Beru Jin-Woo ka sabse loyal shadow soldier tha, use khaas Su-Ho ki hifazat ke liye bheja gaya tha.",
+  "label": "BERU THE GUARDIAN",
   "color": "#312E81",
-  "image": "beru-03.jpg",
+  "image": "v2-033.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Jin-Woo",
+   "Shadow",
+   "Beru"
+  ]
  },
  {
-  "startFrame": 14274,
-  "endFrame": 14628,
-  "line": "Jin-Woo ne Beru ko Su-Ho ki hifazat ke liye bheja tha, aur taakat jaag rahi thi.",
-  "label": "GUARDIAN",
-  "color": "#1E3A8A",
-  "image": "beru-01.jpg",
-  "pos": "50% 40%",
-  "motion": "shake"
- },
- {
-  "startFrame": 14628,
-  "endFrame": 14996,
-  "line": "Beru ne Su-Ho ki yaadein aur power ka seal khol diya, aur yahi asli twist tha.",
-  "label": "SEAL OPEN",
-  "color": "#7C3AED",
-  "image": "beru-02.jpg",
-  "pos": "50% 40%",
-  "motion": "system",
-  "overlayText": "SYSTEM ALERT!"
- },
- {
-  "startFrame": 14996,
-  "endFrame": 15406,
-  "line": "Su-Ho ko papa ki asli pehchan, Shadow Monarch, yaad aayi, aur kahani yahin palat gayi.",
-  "label": "SHADOW MONARCH",
-  "color": "#111827",
-  "image": "monarchs-war-03.jpg",
-  "pos": "50% 40%",
-  "motion": "stamp",
-  "stampText": "SHADOW MONARCH"
- },
- {
-  "startFrame": 15406,
-  "endFrame": 15784,
-  "line": "Beru ne bataya, Jin-Woo Itarim se ladne gaya hai, ye baat sabse khaas thi.",
-  "label": "THE TRUTH",
-  "color": "#334155",
-  "image": "beru-03.jpg",
-  "pos": "50% 40%",
-  "motion": "zoom"
- },
- {
-  "startFrame": 15784,
-  "endFrame": 16217,
-  "line": "Earth ki hifazat ab Su-Ho ke zimme thi, chahe woh ready ho ya na ho, aur khatra badhta ja raha tha.",
-  "label": "EARTH'S DEFENDER",
-  "color": "#0F766E",
-  "image": "gates-city-01.jpg",
-  "pos": "50% 40%",
-  "motion": "zoom"
- },
- {
-  "startFrame": 16217,
-  "endFrame": 16580,
-  "line": "Lekin Su-Ho apne papa jaisa kamzor E-rank nahi tha, lekin waqt bahut kam tha.",
-  "label": "NOT WEAK",
-  "color": "#F59E0B",
-  "image": "jinwoo-shadow-monarch-02.jpg",
-  "pos": "50% 40%",
-  "motion": "zoom"
- },
- {
-  "startFrame": 16580,
-  "endFrame": 16913,
-  "line": "Woh paida hi Monarch ki taakat ke saath hua tha, aur ye sirf shuruaat thi.",
-  "label": "BORN STRONG",
-  "color": "#8B5CF6",
-  "image": "monarchs-war-04.jpg",
-  "pos": "50% 40%",
-  "motion": "zoom"
- },
- {
-  "startFrame": 16913,
-  "endFrame": 17248,
-  "line": "Phir bhi System ne use level one se shuru karwaya, isiliye sab hairaan reh gaye.",
-  "label": "LEVEL 1",
-  "color": "#2563EB",
-  "image": "system-window-01.jpg",
-  "pos": "50% 40%",
-  "motion": "counter",
-  "counterFrom": 1,
-  "counterTo": 25
- },
- {
-  "startFrame": 17248,
-  "endFrame": 17654,
-  "line": "Use daily quests, rewards aur shadow extraction sab mila, aur sach dheere dheere khula.",
-  "label": "SYSTEM",
-  "color": "#1D4ED8",
-  "image": "system-window-02.jpg",
-  "pos": "50% 40%",
-  "motion": "system",
-  "overlayText": "SYSTEM ALERT!"
- },
- {
-  "startFrame": 17654,
-  "endFrame": 18023,
-  "line": "Pehli ladai mein Su-Ho ne ek goblin ki shadow nikali, ye pal bahut bhaari tha.",
-  "label": "FIRST SHADOW",
-  "color": "#111827",
-  "image": "shadow-soldiers-arise-02.jpg",
-  "pos": "50% 40%",
-  "motion": "zoom"
- },
- {
-  "startFrame": 18023,
-  "endFrame": 18398,
-  "line": "Woh chhota goblin uska pehla shadow soldier ban gaya, aur peeche hatna mumkin nahi tha.",
-  "label": "GOBLIN SOLDIER",
-  "color": "#312E81",
-  "image": "fight-action-04.jpg",
-  "pos": "50% 40%",
-  "motion": "stamp",
-  "stampText": "GOBLIN SOLDIER"
- },
- {
-  "startFrame": 18398,
-  "endFrame": 18762,
-  "line": "Beru har pal uske saath tha, guide bhi aur guard bhi, tabhi mahaul badal gaya tha.",
-  "label": "BERU GUIDE",
+  "startFrame": 12071,
+  "endFrame": 12487,
+  "line": "Su-Ho hospital mein jaaga to Beru ne use bataya — tum Shadow Monarch Sung Jin-Woo ke bete ho.",
+  "label": "HOSPITAL TRUTH",
   "color": "#475569",
-  "image": "beru-01.jpg",
+  "image": "v2-034.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom",
+   "particles"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Jin-Woo",
+   "Shadow",
+   "Monarch",
+   "Beru"
+  ]
  },
  {
-  "startFrame": 18762,
-  "endFrame": 19154,
-  "line": "Su-Ho ne hunter test diya, lekin result ne sabko confuse kiya, aur ladai aur tez ho gayi.",
-  "label": "HUNTER TEST",
-  "color": "#0EA5E9",
-  "image": "hunters-02.jpg",
+  "startFrame": 12487,
+  "endFrame": 12816,
+  "line": "System ne Shadow's Trial quest diya: Shadow Dungeon mein jaakar apni qabiliyat saabit karo.",
+  "label": "SHADOW'S TRIAL QUEST",
+  "color": "#2563EB",
+  "image": "v2-035.jpg",
   "pos": "50% 40%",
-  "motion": "system",
-  "overlayText": "SYSTEM ALERT!"
+  "motion": [
+   "system"
+  ],
+  "keywords": [
+   "Shadow",
+   "dungeon",
+   "System",
+   "quest"
+  ],
+  "overlayText": "SHADOW'S TRIAL"
  },
  {
-  "startFrame": 19154,
-  "endFrame": 19612,
-  "line": "Isi liye log use halka samajhte rahe, aur woh chup chaap level badhata raha, yehi cheez use alag banati thi.",
-  "label": "SECRET LEVELING",
-  "color": "#7C3AED",
-  "image": "level-up-claw-02.jpg",
+  "startFrame": 12816,
+  "endFrame": 13176,
+  "line": "Su-Ho ne chaabi apni hi shadow mein ghusayi aur woh seedha Shadow Dungeon ke andar pahuncha.",
+  "label": "SHADOW DUNGEON KEY",
+  "color": "#111827",
+  "image": "v2-036.jpg",
   "pos": "50% 40%",
-  "motion": "counter",
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Shadow",
+   "Cha",
+   "dungeon"
+  ]
+ },
+ {
+  "startFrame": 13176,
+  "endFrame": 13545,
+  "line": "Wahan usne mare hue goblins par Shadow Extraction use kiya aur teen goblin shadow soldiers khade ho gaye.",
+  "label": "FIRST GOBLIN SHADOW",
+  "color": "#312E81",
+  "image": "v2-037.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom",
+   "particles"
+  ],
+  "keywords": [
+   "Shadow"
+  ]
+ },
+ {
+  "startFrame": 13545,
+  "endFrame": 13859,
+  "line": "Use Ruler's Authority skill bhi mili, jisse woh bina chhue cheezon ko hawa mein utha sakta tha.",
+  "label": "RULER'S AUTHORITY",
+  "color": "#6D28D9",
+  "image": "v2-038.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom"
+  ],
+  "keywords": []
+ },
+ {
+  "startFrame": 13859,
+  "endFrame": 14184,
+  "line": "Saath mein Tenacity passive skill mili jo uski physical defense ko bees percent badha deti thi.",
+  "label": "TENACITY PASSIVE",
+  "color": "#0F766E",
+  "image": "v2-039.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "system"
+  ],
+  "keywords": [],
+  "overlayText": "TENACITY +20%"
+ },
+ {
+  "startFrame": 14184,
+  "endFrame": 14500,
+  "line": "Campus wali ladai aur Shadow Dungeon ke baad Su-Ho seedha level 7 tak pahuncha tha.",
+  "label": "LEVEL 7",
+  "color": "#2563EB",
+  "image": "v2-040.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "counter"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Shadow",
+   "Cha",
+   "dungeon",
+   "level"
+  ],
   "counterFrom": 1,
-  "counterTo": 25
+  "counterTo": 7
  },
  {
-  "startFrame": 19612,
-  "endFrame": 19990,
-  "line": "Uska pehla proper dungeon D-rank tha, saath mein Lim tha, aur ummeed ab bhi baaki thi.",
+  "startFrame": 14500,
+  "endFrame": 14915,
+  "line": "Lekin Association ke test mein uski mana reading sirf 46 aayi, isliye use E-rank hunter ghoshit kiya gaya.",
+  "label": "E-RANK — MANA 46",
+  "color": "#0EA5E9",
+  "image": "v2-041.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "system"
+  ],
+  "keywords": [],
+  "overlayText": "E-RANK"
+ },
+ {
+  "startFrame": 14915,
+  "endFrame": 15317,
+  "line": "University ka teaching assistant Im Dogyoon khud E-rank hunter tha, usne Su-Ho ko dungeon ke kaam sikhaye.",
+  "label": "IM DOGYOON",
+  "color": "#F59E0B",
+  "image": "v2-042.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Im",
+   "Dogyoon",
+   "dungeon"
+  ]
+ },
+ {
+  "startFrame": 15317,
+  "endFrame": 15650,
+  "line": "E-rank hunters ko strike team mein nahi lete, isliye Im Dogyoon ne Su-Ho ko miner ki job dilwayi.",
+  "label": "MINER, NOT FIGHTER",
+  "color": "#94A3B8",
+  "image": "v2-043.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom",
+   "particles"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Im",
+   "Dogyoon"
+  ]
+ },
+ {
+  "startFrame": 15650,
+  "endFrame": 16016,
+  "line": "News mein Su-Ho Hankuk University ka hero bana, lekin hunter duniya mein woh sirf ek E-rank tha.",
+  "label": "HERO OF HANKUK",
+  "color": "#334155",
+  "image": "v2-044.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "stamp"
+  ],
+  "keywords": [
+   "Su-Ho"
+  ],
+  "stampText": "E-RANK HERO"
+ },
+ {
+  "startFrame": 16016,
+  "endFrame": 16450,
+  "line": "Im Dogyoon ke saath Su-Ho apne pehle asli D-rank dungeon mein gaya, jo Korea University ke art museum ke paas khula tha.",
   "label": "D-RANK DUNGEON",
   "color": "#0F766E",
-  "image": "gates-city-02.jpg",
+  "image": "v2-045.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Im",
+   "Dogyoon",
+   "dungeon"
+  ]
  },
  {
-  "startFrame": 19990,
-  "endFrame": 20372,
-  "line": "Dungeon mein wolf type beasts har taraf se hamla kar rahe the, lekin mushkil abhi khatam nahi thi.",
+  "startFrame": 16450,
+  "endFrame": 16764,
+  "line": "Dungeon ke andar wolf-type magic beasts jhund mein hamla kar rahe the, strike team phas gayi thi.",
   "label": "WOLF BEASTS",
   "color": "#78350F",
-  "image": "boss-monster-03.jpg",
+  "image": "v2-046.jpg",
   "pos": "50% 40%",
-  "motion": "speedlines"
+  "motion": [
+   "speedlines",
+   "particles"
+  ],
+  "keywords": [
+   "dungeon"
+  ]
  },
  {
-  "startFrame": 20372,
-  "endFrame": 20779,
-  "line": "Su-Ho ki speed aur taakat dekh kar team hairaan reh gayi, aur har second keemti tha.",
-  "label": "SHOCKED TEAM",
+  "startFrame": 16764,
+  "endFrame": 17105,
+  "line": "Miner bankar aaya Su-Ho jab ladne laga to uski speed dekh kar poori strike team dang reh gayi.",
+  "label": "SU-HO'S SPEED",
   "color": "#F97316",
-  "image": "hunters-03.jpg",
+  "image": "v2-047.jpg",
   "pos": "50% 40%",
-  "motion": "shake"
+  "motion": [
+   "speedlines"
+  ],
+  "keywords": [
+   "Su-Ho"
+  ]
  },
  {
-  "startFrame": 20779,
-  "endFrame": 21152,
-  "line": "Phir red name wala boss saamne aaya, matlab khatra zyada tha, ye raaz gehra hota gaya.",
-  "label": "RED BOSS",
+  "startFrame": 17105,
+  "endFrame": 17482,
+  "line": "Phir laal naam wala boss saamne aaya — System ka ishara ki ye monster Su-Ho se zyada taakatwar hai.",
+  "label": "RED-NAMED BOSS",
   "color": "#DC2626",
-  "image": "boss-monster-04.jpg",
+  "image": "v2-048.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "System"
+  ]
  },
  {
-  "startFrame": 21152,
-  "endFrame": 21504,
-  "line": "Su-Ho ne peeche hatne ke bajaye seedha boss par hamla kiya, aur duniya dekh rahi thi.",
-  "label": "BOSS FIGHT",
-  "color": "#991B1B",
-  "image": "boss-monster-05.jpg",
-  "pos": "50% 40%",
-  "motion": "speedlines"
- },
- {
-  "startFrame": 21504,
-  "endFrame": 21851,
-  "line": "Ladai mein use nayi skill mili, Storm Slash, is baar galti ki gunjaish nahi thi.",
+  "startFrame": 17482,
+  "endFrame": 17855,
+  "line": "Boss se ladte hue Su-Ho ko nayi skill mili, Storm Slash, hawa ke blades wali talwaar ki technique.",
   "label": "STORM SLASH",
   "color": "#38BDF8",
-  "image": "fight-action-05.jpg",
+  "image": "v2-049.jpg",
   "pos": "50% 40%",
-  "motion": "speedlines"
+  "motion": [
+   "speedlines"
+  ],
+  "keywords": [
+   "Su-Ho"
+  ]
  },
  {
-  "startFrame": 21851,
-  "endFrame": 22159,
-  "line": "Storm Slash ne boss ko kaat kar rakh diya, aur taakat jaag rahi thi.",
-  "label": "STORM SLASH",
+  "startFrame": 17855,
+  "endFrame": 18192,
+  "line": "Storm Slash ke hamle ne red-named wolf boss ko kaat diya aur D-rank dungeon clear ho gaya.",
+  "label": "BOSS KILLED",
   "color": "#0EA5E9",
-  "image": "boss-monster-02.jpg",
+  "image": "v2-050.jpg",
   "pos": "50% 40%",
-  "motion": "shake"
+  "motion": [
+   "shake"
+  ],
+  "keywords": [
+   "dungeon"
+  ]
  },
  {
-  "startFrame": 22159,
-  "endFrame": 22504,
-  "line": "Reward mein mili ek khaas talwaar, Rakan's Fang, aur yahi asli twist tha.",
+  "startFrame": 18192,
+  "endFrame": 18592,
+  "line": "Reward mein mili ek bolne wali talwaar — Rakan's Fang, jo Fang Monarch Rakan ke daant se bani thi.",
   "label": "RAKAN'S FANG",
   "color": "#F59E0B",
-  "image": "monarchs-war-01.jpg",
+  "image": "v2-051.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Monarch"
+  ]
  },
  {
-  "startFrame": 22504,
-  "endFrame": 22841,
-  "line": "Rakan purana Fang Monarch tha, beasts ka raja, aur kahani yahin palat gayi.",
-  "label": "RAKAN",
-  "color": "#78350F",
-  "image": "monarchs-war-02.jpg",
-  "pos": "50% 40%",
-  "motion": "stamp",
-  "stampText": "RAKAN"
- },
- {
-  "startFrame": 22841,
-  "endFrame": 23214,
-  "line": "Talwaar ne Su-Ho ko ek khoye hue sanctuary ki taraf ishara kiya, ye baat sabse khaas thi.",
-  "label": "SANCTUARY CLUE",
+  "startFrame": 18592,
+  "endFrame": 18967,
+  "line": "Talwaar ne pehle Su-Ho ko parakha, phir maana ki Shadow Monarch ke bete ke saath chalna theek rahega.",
+  "label": "THE SWORD TESTS HIM",
   "color": "#B45309",
-  "image": "boss-monster-03.jpg",
+  "image": "v2-052.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom",
+   "particles"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Shadow",
+   "Monarch",
+   "Cha"
+  ]
  },
  {
-  "startFrame": 23214,
-  "endFrame": 23566,
-  "line": "Guilds ne Su-Ho ko recruit karne ki koshish ki, aur khatra badhta ja raha tha.",
+  "startFrame": 18967,
+  "endFrame": 19404,
+  "line": "Rakan's Fang ne use ek khoye hue sanctuary ki taraf ishara kiya jahan Fang Monarch ka heir chhupa tha.",
+  "label": "SANCTUARY CLUE",
+  "color": "#166534",
+  "image": "v2-053.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Monarch"
+  ]
+ },
+ {
+  "startFrame": 19404,
+  "endFrame": 19735,
+  "line": "D-rank dungeon ki khabar sunkar badi guilds Su-Ho ko recruit karne uske peeche pad gayi.",
   "label": "GUILD OFFERS",
   "color": "#0F766E",
-  "image": "guild-02.jpg",
+  "image": "v2-054.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "dungeon"
+  ]
  },
  {
-  "startFrame": 23566,
-  "endFrame": 23972,
-  "line": "Su-Ho ne sab offers thukra diye, use apna raasta chahiye tha, lekin waqt bahut kam tha.",
-  "label": "REJECTED",
+  "startFrame": 19735,
+  "endFrame": 20068,
+  "line": "Su-Ho ne har guild ka offer thukra diya, kyunki use apni pehchan chhupakar level badhana tha.",
+  "label": "OFFERS REJECTED",
   "color": "#334155",
-  "image": "guild-03.jpg",
+  "image": "v2-055.jpg",
   "pos": "50% 40%",
-  "motion": "stamp",
+  "motion": [
+   "stamp"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Cha",
+   "level"
+  ],
   "stampText": "REJECTED"
  },
  {
-  "startFrame": 23972,
-  "endFrame": 24295,
-  "line": "Woh Gwanak Mountain ke field dungeon ki taraf gaya, aur ye sirf shuruaat thi.",
-  "label": "GWANAK MOUNT",
-  "color": "#166534",
-  "image": "gates-city-03.jpg",
+  "startFrame": 20068,
+  "endFrame": 20387,
+  "line": "Log use E-rank samajhte rahe aur woh chup-chaap Shadow Dungeon mein roz level badhata raha.",
+  "label": "SECRET LEVELING",
+  "color": "#7C3AED",
+  "image": "v2-056.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "counter"
+  ],
+  "keywords": [
+   "Shadow",
+   "Cha",
+   "dungeon",
+   "level"
+  ],
+  "counterFrom": 1,
+  "counterTo": 25
  },
  {
-  "startFrame": 24295,
-  "endFrame": 24707,
-  "line": "Wahan Hyena Guild ka kabza tha, aur woh illegal kaam kar rahe the, isiliye sab hairaan reh gaye.",
+  "startFrame": 20387,
+  "endFrame": 20755,
+  "line": "Sanctuary ka suraag pakadkar Su-Ho Gwanak Mountain ke field-type dungeon ke darwaze par pahuncha.",
+  "label": "GWANAK MOUNTAIN",
+  "color": "#166534",
+  "image": "v2-057.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Cha",
+   "dungeon"
+  ]
+ },
+ {
+  "startFrame": 20755,
+  "endFrame": 21141,
+  "line": "Us dungeon par Hyena Guild ka kabza tha — purane gali ke gunde jo awakened hokar guild ban gaye the.",
   "label": "HYENA GUILD",
   "color": "#854D0E",
-  "image": "guild-01.jpg",
+  "image": "v2-058.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom",
+   "particles"
+  ],
+  "keywords": [
+   "dungeon"
+  ]
  },
  {
-  "startFrame": 24707,
-  "endFrame": 25080,
-  "line": "Hyena Guild ka Broki Su-Ho ke saamne khada ho gaya, aur sach dheere dheere khula.",
-  "label": "BROKI",
+  "startFrame": 21141,
+  "endFrame": 21511,
+  "line": "Hyena Guild karzdaaron ko dungeon mein muft mining karwati thi aur mana crystals bechkar kamaati thi.",
+  "label": "ILLEGAL MINING",
+  "color": "#854D0E",
+  "image": "v2-059.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "dungeon"
+  ]
+ },
+ {
+  "startFrame": 21511,
+  "endFrame": 21851,
+  "line": "Wahan Su-Ho ko kidnap kiye gaye log mile jinhe Hyena Guild ne dungeon mein band rakha tha.",
+  "label": "KIDNAPPED PEOPLE",
+  "color": "#334155",
+  "image": "v2-060.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "dungeon"
+  ]
+ },
+ {
+  "startFrame": 21851,
+  "endFrame": 22230,
+  "line": "Tabhi ghar jitna bada hyena beast Broki saamne aaya, uske sar par bhi laal naam chamak raha tha.",
+  "label": "BROKI APPEARS",
   "color": "#A16207",
-  "image": "guild-02.jpg",
+  "image": "v2-061.jpg",
   "pos": "50% 40%",
-  "motion": "shake"
+  "motion": [
+   "shake",
+   "flash"
+  ],
+  "keywords": [
+   "Broki",
+   "Cha"
+  ]
  },
  {
-  "startFrame": 25080,
-  "endFrame": 25487,
-  "line": "Su-Ho ne Broki ko hara kar sanctuary ka raaz khola, ye pal bahut bhaari tha.",
+  "startFrame": 22230,
+  "endFrame": 22669,
+  "line": "Broki werewolves ko command karta tha, uski Ruthless Command skill se unki taakat pachas percent badh jaati thi.",
+  "label": "BROKI THE COMMANDER",
+  "color": "#78350F",
+  "image": "v2-062.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "speedlines",
+   "particles"
+  ],
+  "keywords": [
+   "Broki",
+   "Cha"
+  ]
+ },
+ {
+  "startFrame": 22669,
+  "endFrame": 23019,
+  "line": "Rakan's Fang Broki ko pehchanta tha, dono purane Fang Monarch ke wafadaar reh chuke the.",
+  "label": "FANG VS BROKI",
+  "color": "#DC2626",
+  "image": "v2-063.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "speedlines"
+  ],
+  "keywords": [
+   "Monarch",
+   "Broki",
+   "Cha"
+  ]
+ },
+ {
+  "startFrame": 23019,
+  "endFrame": 23413,
+  "line": "Broki ke hamle mein Rakan's Fang toot gaya aur Su-Ho akela us dev jaise hyena ke saamne reh gaya.",
+  "label": "SWORD BROKEN",
+  "color": "#991B1B",
+  "image": "v2-064.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "shake"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Broki"
+  ]
+ },
+ {
+  "startFrame": 23413,
+  "endFrame": 23833,
+  "line": "Tabhi sanctuary mein chhupa chhota wolf pup bahar aaya — woh Rakan, Fang Monarch ka descendant tha.",
+  "label": "GRAY, THE HEIR",
+  "color": "#475569",
+  "image": "v2-065.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Monarch"
+  ]
+ },
+ {
+  "startFrame": 23833,
+  "endFrame": 24166,
+  "line": "Tooti talwaar ki saari taakat us pup mein chali gayi aur woh ekdum se taakatwar wolf ban gaya.",
+  "label": "FANG'S POWER TRANSFER",
+  "color": "#F59E0B",
+  "image": "v2-066.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Cha"
+  ]
+ },
+ {
+  "startFrame": 24166,
+  "endFrame": 24474,
+  "line": "Pup ne Su-Ho ke saath bond banaya aur pehli baar Beast Possession skill jaagi.",
+  "label": "BEAST POSSESSION",
+  "color": "#F8FAFC",
+  "image": "v2-067.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "speedlines"
+  ],
+  "keywords": [
+   "Su-Ho"
+  ]
+ },
+ {
+  "startFrame": 24474,
+  "endFrame": 24922,
+  "line": "Beast Possession wale Su-Ho ne Broki ko hara diya, lekin marne se pehle Broki ke hosh wapas aa gaye.",
   "label": "BROKI DEFEATED",
   "color": "#DC2626",
-  "image": "dungeon-01.jpg",
+  "image": "v2-068.jpg",
   "pos": "50% 40%",
-  "motion": "speedlines"
+  "motion": [
+   "shake"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Broki"
+  ]
  },
  {
-  "startFrame": 25487,
-  "endFrame": 25898,
-  "line": "Sanctuary mein mila Rakan ka chhota sa heir, ek shadow wolf, aur peeche hatna mumkin nahi tha.",
-  "label": "GRAY APPEARS",
-  "color": "#475569",
-  "image": "boss-monster-04.jpg",
-  "pos": "50% 40%",
-  "motion": "zoom"
- },
- {
-  "startFrame": 25898,
-  "endFrame": 26257,
-  "line": "Su-Ho ne use naam diya, Gray, aur woh uska saathi ban gaya, tabhi mahaul badal gaya tha.",
-  "label": "GRAY",
+  "startFrame": 24922,
+  "endFrame": 25341,
+  "line": "Broki asal mein heir ka wafadaar rakshak tha, Itarim ke apostle ne use brainwash karke ye sab karwaya tha.",
+  "label": "BROKI WAS BRAINWASHED",
   "color": "#64748B",
-  "image": "boss-monster-05.jpg",
+  "image": "v2-069.jpg",
   "pos": "50% 40%",
-  "motion": "stamp",
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Broki",
+   "Im"
+  ]
+ },
+ {
+  "startFrame": 25341,
+  "endFrame": 25630,
+  "line": "Su-Ho ne us wolf ko naam diya Gray aur use apni family ka hissa bana liya.",
+  "label": "NAMED GRAY",
+  "color": "#64748B",
+  "image": "v2-070.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "stamp"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Gray"
+  ],
   "stampText": "GRAY"
  },
  {
-  "startFrame": 26257,
-  "endFrame": 26645,
-  "line": "Gray sirf pet nahi tha, woh Fang Monarch ka successor tha, aur ladai aur tez ho gayi.",
-  "label": "FANG HEIR",
-  "color": "#78350F",
-  "image": "monarchs-war-03.jpg",
-  "pos": "50% 40%",
-  "motion": "zoom"
- },
- {
-  "startFrame": 26645,
-  "endFrame": 27076,
-  "line": "Su-Ho ko samajh aaya, purane Monarchs ke heirs ab bhi zinda hain, yehi cheez use alag banati thi.",
-  "label": "MONARCH HEIRS",
-  "color": "#312E81",
-  "image": "monarchs-war-04.jpg",
-  "pos": "50% 40%",
-  "motion": "zoom"
- },
- {
-  "startFrame": 27076,
-  "endFrame": 27468,
-  "line": "Har heir ek purani taakat ka naya malik ban sakta tha, aur ummeed ab bhi baaki thi.",
-  "label": "SUCCESSORS",
-  "color": "#6D28D9",
-  "image": "monarchs-war-01.jpg",
-  "pos": "50% 40%",
-  "motion": "system",
-  "overlayText": "SYSTEM ALERT!"
- },
- {
-  "startFrame": 27468,
-  "endFrame": 27872,
-  "line": "Broki ki yaadon se Itarim ke plan ka pehla clue mila, lekin mushkil abhi khatam nahi thi.",
-  "label": "FIRST CLUE",
+  "startFrame": 25630,
+  "endFrame": 25990,
+  "line": "Beru ne Broki ki laash khaakar uski yaadein padhi, jinse pata chala peeche ek badi guild hai.",
+  "label": "BROKI'S MEMORIES",
   "color": "#991B1B",
-  "image": "monarchs-war-02.jpg",
+  "image": "v2-071.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Beru",
+   "Broki",
+   "Cha"
+  ]
  },
  {
-  "startFrame": 27872,
-  "endFrame": 28262,
-  "line": "Koi Earth ke andar reh kar Itarim ke liye kaam kar raha tha, aur har second keemti tha.",
-  "label": "TRAITOR",
+  "startFrame": 25990,
+  "endFrame": 26363,
+  "line": "Yaadon mein Grim Reaper Guild ka naam aaya — matlab Itarim ka agent Korea ke andar hi kaam kar raha tha.",
+  "label": "REAPER GUILD CLUE",
   "color": "#111827",
-  "image": "monarchs-war-03.jpg",
+  "image": "v2-072.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Im"
+  ]
  },
  {
-  "startFrame": 28262,
-  "endFrame": 28607,
-  "line": "Agla bada dungeon Seoul Station par khula, ye raaz gehra hota gaya.",
-  "label": "SEOUL STATION",
+  "startFrame": 26363,
+  "endFrame": 26805,
+  "line": "Udhar mashhoor hunter Lee Minsung TV par press conference karke Hyena Guild case mein khud ko bekasoor dikha raha tha.",
+  "label": "LEE MINSUNG ON TV",
+  "color": "#334155",
+  "image": "v2-073.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom",
+   "particles"
+  ],
+  "keywords": [
+   "Minsung"
+  ]
+ },
+ {
+  "startFrame": 26805,
+  "endFrame": 27198,
+  "line": "Uski acting itni achhi thi ki public ko uspar taras aane laga, jabki asal khel wohi chala raha tha.",
+  "label": "MINSUNG'S ACTING",
+  "color": "#7F1D1D",
+  "image": "v2-074.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Cha"
+  ]
+ },
+ {
+  "startFrame": 27198,
+  "endFrame": 27559,
+  "line": "Agla bada field-type dungeon Seoul Station par khula, jahan Su-Ho Im Dogyoon ke saath recovery crew mein gaya.",
+  "label": "SEOUL STATION FIELD",
   "color": "#2563EB",
-  "image": "gates-city-01.jpg",
+  "image": "v2-075.jpg",
   "pos": "50% 40%",
-  "motion": "shake"
+  "motion": [
+   "shake",
+   "flash"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Im",
+   "Dogyoon",
+   "dungeon"
+  ]
  },
  {
-  "startFrame": 28607,
-  "endFrame": 28910,
-  "line": "Station ke andar log kidnap karke rakhe gaye the, aur duniya dekh rahi thi.",
-  "label": "KIDNAPPED",
-  "color": "#334155",
-  "image": "gates-city-02.jpg",
-  "pos": "50% 40%",
-  "motion": "zoom"
- },
- {
-  "startFrame": 28910,
-  "endFrame": 29308,
-  "line": "Wahan stardust naam ki khatarnaak cheez banayi ja rahi thi, is baar galti ki gunjaish nahi thi.",
-  "label": "STARDUST",
+  "startFrame": 27559,
+  "endFrame": 27935,
+  "line": "Station ke andar ek Crow Mask pehne demon ne stardust peekar strike team ko peetna shuru kar diya.",
+  "label": "CROW MASK DEMON",
   "color": "#7C2D12",
-  "image": "dungeon-02.jpg",
+  "image": "v2-076.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "speedlines",
+   "particles"
+  ],
+  "keywords": [
+   "stardust"
+  ]
  },
  {
-  "startFrame": 29308,
-  "endFrame": 29746,
-  "line": "Stardust hunters ko taakat deta tha, lekin unhe barbaad bhi karta tha, aur taakat jaag rahi thi.",
-  "label": "STARDUST DANGER",
-  "color": "#DC2626",
-  "image": "hunters-01.jpg",
-  "pos": "50% 40%",
-  "motion": "shake"
- },
- {
-  "startFrame": 29746,
-  "endFrame": 30124,
-  "line": "Su-Ho ne survivors ko bachaya aur demons se lad gaya, aur yahi asli twist tha.",
-  "label": "RESCUE",
+  "startFrame": 27935,
+  "endFrame": 28285,
+  "line": "Su-Ho ne apne goblin shadow soldiers aur do talwaaron se Crow Mask demon ko gira diya.",
+  "label": "SU-HO VS CROW MASK",
   "color": "#F97316",
-  "image": "fight-action-01.jpg",
+  "image": "v2-077.jpg",
   "pos": "50% 40%",
-  "motion": "speedlines"
+  "motion": [
+   "speedlines"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Shadow"
+  ]
  },
  {
-  "startFrame": 30124,
-  "endFrame": 30518,
-  "line": "Wahin use mili Esil Radiru, demon noble ki aakhri princess, aur kahani yahin palat gayi.",
-  "label": "ESIL",
-  "color": "#EC4899",
-  "image": "fight-action-02.jpg",
+  "startFrame": 28285,
+  "endFrame": 28727,
+  "line": "Im Dogyoon ne Association ko jhooth bola ki E-rank Su-Ho ko woh safe jagah bhej chuka tha.",
+  "label": "IM DOGYOON COVERS FOR HIM",
+  "color": "#475569",
+  "image": "v2-078.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Im",
+   "Dogyoon"
+  ]
  },
  {
-  "startFrame": 30518,
-  "endFrame": 30887,
-  "line": "Esil pehle Jin-Woo ki saathi reh chuki thi Demon Castle mein, ye baat sabse khaas thi.",
-  "label": "ESIL PAST",
-  "color": "#9D174D",
-  "image": "jinwoo-shadow-monarch-03.jpg",
-  "pos": "50% 40%",
-  "motion": "zoom"
- },
- {
-  "startFrame": 30887,
-  "endFrame": 31284,
-  "line": "Ab Esil Baran ki successor thi, White Flame Monarch ki heir, aur khatra badhta ja raha tha.",
-  "label": "ESIL HEIR",
-  "color": "#F59E0B",
-  "image": "monarchs-war-04.jpg",
-  "pos": "50% 40%",
-  "motion": "stamp",
-  "stampText": "ESIL HEIR"
- },
- {
-  "startFrame": 31284,
-  "endFrame": 31573,
-  "line": "Esil Su-Ho ki team mein shamil ho gayi, lekin waqt bahut kam tha.",
-  "label": "NEW ALLY",
-  "color": "#0F766E",
-  "image": "beru-02.jpg",
-  "pos": "50% 40%",
-  "motion": "zoom"
- },
- {
-  "startFrame": 31573,
-  "endFrame": 31939,
-  "line": "Gray ke baad Esil doosri heir thi jo Su-Ho ke saath khadi hui, aur ye sirf shuruaat thi.",
-  "label": "TWO HEIRS",
-  "color": "#6D28D9",
-  "image": "boss-monster-02.jpg",
-  "pos": "50% 40%",
-  "motion": "zoom"
- },
- {
-  "startFrame": 31939,
-  "endFrame": 32348,
-  "line": "Su-Ho ki taakat sirf apni nahi thi, woh saathiyon ko jod raha tha, isiliye sab hairaan reh gaye.",
-  "label": "TEAM POWER",
-  "color": "#7C3AED",
-  "image": "beru-03.jpg",
-  "pos": "50% 40%",
-  "motion": "zoom"
- },
- {
-  "startFrame": 32348,
-  "endFrame": 32714,
-  "line": "Yahi cheez use Jin-Woo se alag banati thi, aur sach dheere dheere khula.",
-  "label": "DIFFERENT PATH",
-  "color": "#312E81",
-  "image": "jinwoo-shadow-monarch-04.jpg",
-  "pos": "50% 40%",
-  "motion": "zoom"
- },
- {
-  "startFrame": 32714,
-  "endFrame": 33109,
-  "line": "Jin-Woo akela ladta tha, Su-Ho sabko saath lekar chalta tha, ye pal bahut bhaari tha.",
-  "label": "SU-HO'S WAY",
-  "color": "#0EA5E9",
-  "image": "gates-city-03.jpg",
-  "pos": "50% 40%",
-  "motion": "speedlines"
- },
- {
-  "startFrame": 33109,
-  "endFrame": 33499,
-  "line": "Phir kahani Korea se bahar gayi, ek pyramid field dungeon mein, aur peeche hatna mumkin nahi tha.",
-  "label": "PYRAMID",
+  "startFrame": 28727,
+  "endFrame": 29154,
+  "line": "Beru ne bataya stardust demons ki banayi drug hai jo kamzor hunters ko ek rank upar ki taakat deti hai.",
+  "label": "WHAT IS STARDUST",
   "color": "#D97706",
-  "image": "gates-city-01.jpg",
+  "image": "v2-079.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom",
+   "particles"
+  ],
+  "keywords": [
+   "Beru",
+   "stardust"
+  ]
  },
  {
-  "startFrame": 33499,
-  "endFrame": 33858,
-  "line": "Pyramid ke andar ek zanjeeron mein band monster tha, Ammut, tabhi mahaul badal gaya tha.",
-  "label": "AMMUT",
-  "color": "#166534",
-  "image": "boss-monster-03.jpg",
+  "startFrame": 29154,
+  "endFrame": 29554,
+  "line": "Uska recipe darawna tha — pehle aam logon ko Mist Burn banao, phir unhe aag mein jala kar powder banao.",
+  "label": "STARDUST RECIPE",
+  "color": "#7F1D1D",
+  "image": "v2-080.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "shake"
+  ],
+  "keywords": []
  },
  {
-  "startFrame": 33858,
-  "endFrame": 34226,
-  "line": "Ammut death devouring crocodile tha, dekhne mein hi darawna, aur ladai aur tez ho gayi.",
-  "label": "DEATH CROCODILE",
-  "color": "#14532D",
-  "image": "boss-monster-04.jpg",
+  "startFrame": 29554,
+  "endFrame": 29906,
+  "line": "System ne Rescue the Survivors quest diya, factory mein saat zinda log bache the jinhe bachana tha.",
+  "label": "RESCUE QUEST — 7",
+  "color": "#1D4ED8",
+  "image": "v2-081.jpg",
   "pos": "50% 40%",
-  "motion": "shake"
+  "motion": [
+   "system"
+  ],
+  "keywords": [
+   "Cha",
+   "System",
+   "quest"
+  ],
+  "overlayText": "RESCUE: 7"
  },
  {
-  "startFrame": 34226,
-  "endFrame": 34595,
-  "line": "Wahan Scavenger Guild aur Asura Guild ke hunters bhi the, yehi cheez use alag banati thi.",
-  "label": "GUILDS ABROAD",
-  "color": "#334155",
-  "image": "guild-03.jpg",
+  "startFrame": 29906,
+  "endFrame": 30268,
+  "line": "Su-Ho Crow Mask pehenkar demons ke beech ghusa taaki woh factory ke andar tak pahuncha sake.",
+  "label": "INTO THE FACTORY",
+  "color": "#111827",
+  "image": "v2-082.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom",
+   "particles"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Cha"
+  ]
  },
  {
-  "startFrame": 34595,
-  "endFrame": 34946,
-  "line": "Pyramid girne laga, sabko jaan bacha kar bhaagna pada, aur ummeed ab bhi baaki thi.",
-  "label": "COLLAPSE",
-  "color": "#92400E",
-  "image": "boss-monster-05.jpg",
-  "pos": "50% 40%",
-  "motion": "shake"
- },
- {
-  "startFrame": 34946,
-  "endFrame": 35382,
-  "line": "Su-Ho ne Ammut ko chhoda nahi, use apne saath jod liya, lekin mushkil abhi khatam nahi thi.",
-  "label": "AMMUT ALLY",
+  "startFrame": 30268,
+  "endFrame": 30653,
+  "line": "Aakhir saat ke saat survivors zinda bahar nikle aur quest ke badle Su-Ho ko teen stat points mile.",
+  "label": "SEVEN RESCUED",
   "color": "#0F766E",
-  "image": "boss-monster-02.jpg",
+  "image": "v2-083.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "quest"
+  ]
  },
  {
-  "startFrame": 35382,
-  "endFrame": 35794,
-  "line": "Ammut Su-Ho ka teacher ban gaya, lekin training bahut sakht thi, aur har second keemti tha.",
+  "startFrame": 30653,
+  "endFrame": 31063,
+  "line": "Factory ki ladai mein ek ghayal demon ladki mili — Esil Radiru, demon nobles ke aakhri khandan ki ladki.",
+  "label": "ESIL RADIRU",
+  "color": "#EC4899",
+  "image": "v2-084.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Esil"
+  ]
+ },
+ {
+  "startFrame": 31063,
+  "endFrame": 31428,
+  "line": "Esil kabhi Demon Castle mein Jin-Woo ki guide reh chuki thi, isliye Beru use pehchanta tha.",
+  "label": "ESIL AND JIN-WOO",
+  "color": "#9D174D",
+  "image": "v2-085.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom",
+   "particles"
+  ],
+  "keywords": [
+   "Jin-Woo",
+   "Beru",
+   "Esil",
+   "Cha"
+  ]
+ },
+ {
+  "startFrame": 31428,
+  "endFrame": 31819,
+  "line": "Stardust peekar taakatwar hue demons ne Radiru family ke khilaf bagawat ki aur uska poora khandan maar diya.",
+  "label": "RADIRU FAMILY FALLEN",
+  "color": "#991B1B",
+  "image": "v2-086.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "shake"
+  ],
+  "keywords": [
+   "stardust"
+  ]
+ },
+ {
+  "startFrame": 31819,
+  "endFrame": 32169,
+  "line": "Su-Ho ne Esil ko healing potion pilakar bachaya aur use Shadow Dungeon mein le gaya.",
+  "label": "ESIL SAVED",
+  "color": "#EC4899",
+  "image": "v2-087.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Shadow",
+   "Esil",
+   "Cha",
+   "dungeon"
+  ]
+ },
+ {
+  "startFrame": 32169,
+  "endFrame": 32523,
+  "line": "Esil ne Su-Ho ka saath dene ka waada kiya, badle mein woh apne khandan ka badla chahti thi.",
+  "label": "ESIL JOINS",
+  "color": "#0F766E",
+  "image": "v2-088.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom",
+   "particles"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Esil",
+   "Cha"
+  ]
+ },
+ {
+  "startFrame": 32523,
+  "endFrame": 32896,
+  "line": "Esil ke saath bond skill bani Demonic Strike, jo Su-Ho ke hamle mein demon energy bhar deti hai.",
+  "label": "DEMONIC STRIKE BOND",
+  "color": "#EC4899",
+  "image": "v2-089.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "speedlines"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Esil"
+  ]
+ },
+ {
+  "startFrame": 32896,
+  "endFrame": 33308,
+  "line": "Gray Fang Monarch ka heir tha aur Esil Baran, White Flame Monarch ki successor maani jaati hai.",
+  "label": "TWO HEIRS TOGETHER",
+  "color": "#6D28D9",
+  "image": "v2-090.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Monarch",
+   "Esil",
+   "Gray",
+   "White"
+  ]
+ },
+ {
+  "startFrame": 33308,
+  "endFrame": 33695,
+  "line": "Jin-Woo akela ladta tha, lekin Su-Ho Monarchs ke heirs ko jodkar apni team bana raha tha.",
+  "label": "SU-HO'S DIFFERENT PATH",
+  "color": "#0EA5E9",
+  "image": "v2-091.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "speedlines"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Jin-Woo",
+   "Monarch"
+  ]
+ },
+ {
+  "startFrame": 33695,
+  "endFrame": 34125,
+  "line": "Korea ke paas Baek Yoonho aur Lim Tae-Gyu jaise S-rank hunters the, phir bhi Itarim ka agent pakda nahi gaya.",
+  "label": "KOREA'S S-RANKS",
+  "color": "#334155",
+  "image": "v2-092.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Im"
+  ]
+ },
+ {
+  "startFrame": 34125,
+  "endFrame": 34466,
+  "line": "Phir System ka quest Su-Ho ko Korea se bahar Egypt ke ek pyramid field dungeon tak le gaya.",
+  "label": "PYRAMID IN EGYPT",
+  "color": "#D97706",
+  "image": "v2-093.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "dungeon",
+   "System",
+   "quest"
+  ]
+ },
+ {
+  "startFrame": 34466,
+  "endFrame": 34903,
+  "line": "Pyramid ke andar America ki Scavenger Guild aur India ki Asura Guild dungeon par kabze ke liye lad rahi theen.",
+  "label": "SCAVENGER VS ASURA",
+  "color": "#92400E",
+  "image": "v2-094.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "shake"
+  ],
+  "keywords": [
+   "dungeon"
+  ]
+ },
+ {
+  "startFrame": 34903,
+  "endFrame": 35264,
+  "line": "Scavenger team ka leader A-rank tank Randolph tha, Asura ki taraf B-rank hunter Rio Singh khada tha.",
+  "label": "RANDOLPH AND RIO",
+  "color": "#78350F",
+  "image": "v2-095.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom"
+  ],
+  "keywords": []
+ },
+ {
+  "startFrame": 35264,
+  "endFrame": 35578,
+  "line": "Su-Ho quest ke liye andar ghusa to Randolph ne use bhi dushman samajhkar hamla kar diya.",
+  "label": "THREE-WAY BRAWL",
+  "color": "#DC2626",
+  "image": "v2-096.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "speedlines",
+   "particles"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "quest"
+  ]
+ },
+ {
+  "startFrame": 35578,
+  "endFrame": 35951,
+  "line": "Ladai ke shor mein Randolph apni team lekar boss room ki taraf bhaaga, taaki dungeon pehle woh clear kare.",
+  "label": "RANDOLPH RUSHES BOSS ROOM",
+  "color": "#92400E",
+  "image": "v2-097.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "speedlines"
+  ],
+  "keywords": [
+   "dungeon"
+  ]
+ },
+ {
+  "startFrame": 35951,
+  "endFrame": 36351,
+  "line": "Boss room mein zanjeeron mein band ek dev jaisa monster tha — Ammut, maut ko khaane wala magarmachh.",
+  "label": "AMMUT CHAINED",
+  "color": "#166534",
+  "image": "v2-098.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Ammut"
+  ]
+ },
+ {
+  "startFrame": 36351,
+  "endFrame": 36665,
+  "line": "Ammut ne apni hi zanjeerein todkar unhi se Scavenger hunters ko maarna shuru kar diya.",
+  "label": "AMMUT BREAKS FREE",
+  "color": "#14532D",
+  "image": "v2-099.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "shake",
+   "flash"
+  ],
+  "keywords": [
+   "Ammut"
+  ]
+ },
+ {
+  "startFrame": 36665,
+  "endFrame": 37063,
+  "line": "Randolph ke sabse taakatwar hamle bhi Ammut par asar nahi kar paaye, Ammut ne ek mukke mein use maar diya.",
+  "label": "RANDOLPH KILLED",
+  "color": "#7F1D1D",
+  "image": "v2-100.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "shake"
+  ],
+  "keywords": [
+   "Ammut"
+  ]
+ },
+ {
+  "startFrame": 37063,
+  "endFrame": 37450,
+  "line": "Phir Su-Ho Ammut ke saamne khada hua, aur System ne use bhi Su-Ho se kahin zyada taakatwar dikhaya.",
+  "label": "SU-HO VS AMMUT",
+  "color": "#166534",
+  "image": "v2-101.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Ammut",
+   "System"
+  ]
+ },
+ {
+  "startFrame": 37450,
+  "endFrame": 37841,
+  "line": "Ladai ke beech pyramid girne laga aur Rio Singh ki Asura team ko Su-Ho ne bahar nikalne mein madad ki.",
+  "label": "PYRAMID COLLAPSE",
+  "color": "#92400E",
+  "image": "v2-102.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "shake"
+  ],
+  "keywords": [
+   "Su-Ho"
+  ]
+ },
+ {
+  "startFrame": 37841,
+  "endFrame": 38210,
+  "line": "Su-Ho ne Ammut ko marne ke liye nahi chhoda, uski zanjeerein kholkar use apne saath jod liya.",
+  "label": "AMMUT FREED",
+  "color": "#0F766E",
+  "image": "v2-103.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom",
+   "particles"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Ammut"
+  ]
+ },
+ {
+  "startFrame": 38210,
+  "endFrame": 38574,
+  "line": "Ammut Tarnak, Iron Body Monarch se juda heir tha, isliye uska jism lohe se bhi sakht tha.",
+  "label": "IRON BODY HEIR",
+  "color": "#78350F",
+  "image": "v2-104.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "stamp"
+  ],
+  "keywords": [
+   "Monarch",
+   "Ammut"
+  ],
+  "stampText": "AMMUT"
+ },
+ {
+  "startFrame": 38574,
+  "endFrame": 38976,
+  "line": "Ammut Su-Ho ka teacher ban gaya, lekin uski training itni sakht thi ki har din haddiyan tootne jaisi lagti thi.",
   "label": "HARSH TRAINING",
   "color": "#78350F",
-  "image": "boss-monster-03.jpg",
+  "image": "v2-105.jpg",
   "pos": "50% 40%",
-  "motion": "speedlines"
+  "motion": [
+   "speedlines"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Ammut"
+  ]
  },
  {
-  "startFrame": 35794,
-  "endFrame": 36167,
-  "line": "Har din ki training Su-Ho ke jism ko lohe jaisa banati gayi, ye raaz gehra hota gaya.",
-  "label": "IRON BODY",
+  "startFrame": 38976,
+  "endFrame": 39343,
+  "line": "Ussi training se Su-Ho ka jism aur stamina itna badha ki woh A-rank level ke demons se takrane laga.",
+  "label": "TRAINING PAYS OFF",
   "color": "#64748B",
-  "image": "fight-action-03.jpg",
+  "image": "v2-106.jpg",
   "pos": "50% 40%",
-  "motion": "counter",
+  "motion": [
+   "counter"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "level"
+  ],
   "counterFrom": 1,
   "counterTo": 25
  },
  {
-  "startFrame": 36167,
-  "endFrame": 36535,
-  "line": "Airport par dungeon break hua, aur apostle ka plan saamne aaya, aur duniya dekh rahi thi.",
-  "label": "AIRPORT BREAK",
+  "startFrame": 39343,
+  "endFrame": 39684,
+  "line": "Gray ne bhi Ammut ke paas training ki, spoiled pup se woh asli shikaari wolf banta gaya.",
+  "label": "GRAY TRAINS TOO",
+  "color": "#475569",
+  "image": "v2-107.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Gray",
+   "Ammut"
+  ]
+ },
+ {
+  "startFrame": 39684,
+  "endFrame": 40122,
+  "line": "Rio Singh India wapas gaya aur Asura Guild ko bataya ki ek Korean hunter ne pyramid mein unki jaan bachayi.",
+  "label": "RIO REPORTS BACK",
+  "color": "#334155",
+  "image": "v2-108.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Cha"
+  ]
+ },
+ {
+  "startFrame": 40122,
+  "endFrame": 40444,
+  "line": "Korea wapas aate hi airport par dungeon break hua aur apostle ka ek aur plan saamne aaya.",
+  "label": "AIRPORT DUNGEON BREAK",
   "color": "#DC2626",
-  "image": "monarchs-war-01.jpg",
+  "image": "v2-109.jpg",
   "pos": "50% 40%",
-  "motion": "shake"
+  "motion": [
+   "shake",
+   "flash"
+  ],
+  "keywords": [
+   "dungeon"
+  ]
  },
  {
-  "startFrame": 36535,
-  "endFrame": 36992,
-  "line": "Apostle Itarim ka bheja hua agent tha, Earth ke andar chhupa hua, is baar galti ki gunjaish nahi thi.",
-  "label": "APOSTLE",
+  "startFrame": 40444,
+  "endFrame": 40830,
+  "line": "Us plan ke peeche tha Tiel, Itarim ka apostle, jo Earth ke andar chhupkar stardust faila raha tha.",
+  "label": "TIEL THE APOSTLE",
   "color": "#7F1D1D",
-  "image": "monarchs-war-02.jpg",
+  "image": "v2-110.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Im",
+   "Tiel",
+   "stardust"
+  ]
  },
  {
-  "startFrame": 36992,
-  "endFrame": 37385,
-  "line": "Uska naam tha Tiel, lekin woh Park Do-Jin bankar rehta tha, aur taakat jaag rahi thi.",
+  "startFrame": 40830,
+  "endFrame": 41221,
+  "line": "Tiel apni asli taakat ke saath Earth par aa hi nahi sakta tha, isliye usne khud ko paanch tukdon mein baant diya.",
+  "label": "FIVE FRAGMENTS",
+  "color": "#991B1B",
+  "image": "v2-111.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "speedlines"
+  ],
+  "keywords": [
+   "Tiel"
+  ]
+ },
+ {
+  "startFrame": 41221,
+  "endFrame": 41659,
+  "line": "Tiel ki khaas taakat thi amplification — woh kisi hunter ki power ko badha kar use apna hathiyaar bana sakta tha.",
+  "label": "AMPLIFICATION POWER",
+  "color": "#B91C1C",
+  "image": "v2-112.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom",
+   "particles"
+  ],
+  "keywords": [
+   "Tiel"
+  ]
+ },
+ {
+  "startFrame": 41659,
+  "endFrame": 42021,
+  "line": "Tiel ka naya roop tha Park Do-Jin, jise Korea mein officially S-rank hunter maana jaata tha.",
   "label": "PARK DO-JIN",
   "color": "#111827",
-  "image": "monarchs-war-03.jpg",
+  "image": "v2-113.jpg",
   "pos": "50% 40%",
-  "motion": "stamp",
+  "motion": [
+   "stamp"
+  ],
+  "keywords": [
+   "Tiel"
+  ],
   "stampText": "PARK DO-JIN"
  },
  {
-  "startFrame": 37385,
-  "endFrame": 37784,
-  "line": "Park Do-Jin officially S-rank hunter mana jata tha, aur yahi asli twist tha.",
-  "label": "S-RANK FAKE",
-  "color": "#B91C1C",
-  "image": "hunters-02.jpg",
-  "pos": "50% 40%",
-  "motion": "system",
-  "overlayText": "SYSTEM ALERT!"
- },
- {
-  "startFrame": 37784,
-  "endFrame": 38146,
-  "line": "Sochho, dushman khud hunter bankar system ke andar baitha tha, aur kahani yahin palat gayi.",
-  "label": "ENEMY INSIDE",
+  "startFrame": 42021,
+  "endFrame": 42389,
+  "line": "Sochho, dushman khud S-rank hunter bankar Association ke andar baitha tha aur kisi ko shak nahi tha.",
+  "label": "ENEMY INSIDE ASSOCIATION",
   "color": "#7F1D1D",
-  "image": "guild-01.jpg",
+  "image": "v2-114.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom"
+  ],
+  "keywords": []
  },
  {
-  "startFrame": 38146,
-  "endFrame": 38516,
-  "line": "Doosri taraf Lee Minsung stardust factory chala raha tha, ye baat sabse khaas thi.",
-  "label": "LEE MINSUNG",
+  "startFrame": 42389,
+  "endFrame": 42741,
+  "line": "Doosri taraf Lee Minsung chhupkar apni stardust factory chala raha tha, jahan demons kaam karte the.",
+  "label": "MINSUNG'S FACTORY",
   "color": "#7C2D12",
-  "image": "fight-action-04.jpg",
+  "image": "v2-115.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom",
+   "particles"
+  ],
+  "keywords": [
+   "Cha",
+   "Minsung",
+   "stardust"
+  ]
  },
  {
-  "startFrame": 38516,
-  "endFrame": 38904,
-  "line": "Lee Minsung mashhoor tha, lekin andar se woh criminal tha, aur khatra badhta ja raha tha.",
-  "label": "FAMOUS CRIMINAL",
-  "color": "#334155",
-  "image": "hunters-03.jpg",
+  "startFrame": 42741,
+  "endFrame": 43114,
+  "line": "Su-Ho ne factory ka suraag lagaya aur andar ghuskar A-rank demon Murmu ko ek hamle mein hara diya.",
+  "label": "SU-HO RAIDS FACTORY",
+  "color": "#F97316",
+  "image": "v2-116.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "speedlines",
+   "particles"
+  ],
+  "keywords": [
+   "Su-Ho"
+  ]
  },
  {
-  "startFrame": 38904,
-  "endFrame": 39292,
-  "line": "Hunters Association ne Paju field dungeon mein raid plan ki, lekin waqt bahut kam tha.",
-  "label": "PAJU RAID",
+  "startFrame": 43114,
+  "endFrame": 43443,
+  "line": "Usne poori stardust factory tabah kar di, lekin Lee Minsung khud wahan se nikal gaya.",
+  "label": "FACTORY DESTROYED",
+  "color": "#991B1B",
+  "image": "v2-117.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "shake",
+   "flash"
+  ],
+  "keywords": [
+   "Minsung",
+   "stardust"
+  ]
+ },
+ {
+  "startFrame": 43443,
+  "endFrame": 43824,
+  "line": "Phir Hunters Association ne Paju field dungeon mein raid plan ki taaki Lee Minsung ke khilaf saboot mile.",
+  "label": "PAJU RAID PLANNED",
   "color": "#2563EB",
-  "image": "dungeon-03.jpg",
+  "image": "v2-118.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom",
+   "particles"
+  ],
+  "keywords": [
+   "Minsung",
+   "dungeon"
+  ]
  },
  {
-  "startFrame": 39292,
-  "endFrame": 39605,
-  "line": "Maksad tha Lee Minsung ki factory ka saboot dhoondhna, aur ye sirf shuruaat thi.",
-  "label": "EVIDENCE",
-  "color": "#D97706",
-  "image": "dungeon-01.jpg",
-  "pos": "50% 40%",
-  "motion": "zoom"
- },
- {
-  "startFrame": 39605,
-  "endFrame": 40026,
-  "line": "Su-Ho bhi raid mein gaya, kyunki clue Itarim tak jata tha, isiliye sab hairaan reh gaye.",
-  "label": "SU-HO JOINS",
+  "startFrame": 43824,
+  "endFrame": 44193,
+  "line": "Su-Ho bhi Paju raid mein gaya, kyunki stardust ka suraag seedha Itarim ke apostle tak jaata tha.",
+  "label": "SU-HO JOINS PAJU RAID",
   "color": "#0F766E",
-  "image": "monarchs-war-04.jpg",
+  "image": "v2-119.jpg",
   "pos": "50% 40%",
-  "motion": "speedlines"
+  "motion": [
+   "speedlines"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Im",
+   "stardust"
+  ]
  },
  {
-  "startFrame": 40026,
-  "endFrame": 40447,
-  "line": "Raid mein Su-Ho ki mulaqat Park Do-Jin se hui, aur sach dheere dheere khula.",
-  "label": "MEETING KAISER",
+  "startFrame": 44193,
+  "endFrame": 44544,
+  "line": "Paju dungeon ke andar Su-Ho ki pehli mulaqat Park Do-Jin se hui, dono ne ek doosre ko parkha.",
+  "label": "MEETING PARK DO-JIN",
   "color": "#111827",
-  "image": "dungeon-02.jpg",
+  "image": "v2-120.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "dungeon"
+  ]
  },
  {
-  "startFrame": 40447,
-  "endFrame": 40852,
-  "line": "Su-Ho ne usse stardust aur apostle ke baare mein poochha, ye pal bahut bhaari tha.",
-  "label": "QUESTIONS",
+  "startFrame": 44544,
+  "endFrame": 44861,
+  "line": "Su-Ho ne Park Do-Jin se stardust aur apostle ke baare mein seedhe sawaal poochhe.",
+  "label": "SU-HO QUESTIONS DO-JIN",
   "color": "#475569",
-  "image": "system-window-03.jpg",
+  "image": "v2-121.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom",
+   "particles"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "stardust"
+  ]
  },
  {
-  "startFrame": 40852,
-  "endFrame": 41282,
-  "line": "Park Do-Jin ne muskurakar baat taal di, lekin Su-Ho ko shak ho gaya, aur peeche hatna mumkin nahi tha.",
-  "label": "SUSPICION",
+  "startFrame": 44861,
+  "endFrame": 45190,
+  "line": "Park Do-Jin muskurakar baat taal gaya, lekin Su-Ho ko uspar shak pakka ho gaya tha.",
+  "label": "DO-JIN SMILES IT OFF",
   "color": "#7F1D1D",
-  "image": "fight-action-05.jpg",
+  "image": "v2-122.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Su-Ho"
+  ]
  },
  {
-  "startFrame": 41282,
-  "endFrame": 41636,
-  "line": "Phir Lee Minsung saamne aaya, aur ladai shuru ho gayi, tabhi mahaul badal gaya tha.",
-  "label": "MINSUNG FIGHT",
+  "startFrame": 45190,
+  "endFrame": 45519,
+  "line": "Tabhi Lee Minsung khud Paju dungeon mein saamne aaya aur Su-Ho se ladai shuru ho gayi.",
+  "label": "LEE MINSUNG APPEARS",
   "color": "#DC2626",
-  "image": "dungeon-03.jpg",
+  "image": "v2-123.jpg",
   "pos": "50% 40%",
-  "motion": "speedlines"
+  "motion": [
+   "speedlines"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Minsung",
+   "dungeon"
+  ]
  },
  {
-  "startFrame": 41636,
-  "endFrame": 41964,
-  "line": "Uski taakat S-rank level tak badha di gayi thi, aur ladai aur tez ho gayi.",
-  "label": "S-RANK POWER",
+  "startFrame": 45519,
+  "endFrame": 45941,
+  "line": "Ladai mein Tiel ne Lee Minsung ke shareer par kabza kiya aur amplification se uski taakat S-rank level tak badha di.",
+  "label": "POSSESSED MINSUNG",
   "color": "#B91C1C",
-  "image": "level-up-claw-03.jpg",
+  "image": "v2-124.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom",
+   "particles"
+  ],
+  "keywords": [
+   "Minsung",
+   "Tiel",
+   "level"
+  ]
  },
  {
-  "startFrame": 41964,
-  "endFrame": 42335,
-  "line": "Ye Su-Ho ki ab tak ki sabse khatarnaak ladai thi, yehi cheez use alag banati thi.",
-  "label": "HARDEST FIGHT",
+  "startFrame": 45941,
+  "endFrame": 46327,
+  "line": "Ye Su-Ho ki ab tak ki sabse khatarnaak ladai thi, kyunki saamne ek S-rank level ka possessed hunter tha.",
+  "label": "HARDEST FIGHT YET",
   "color": "#7F1D1D",
-  "image": "fight-action-01.jpg",
+  "image": "v2-125.jpg",
   "pos": "50% 40%",
-  "motion": "shake"
+  "motion": [
+   "shake",
+   "flash"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "level"
+  ]
  },
  {
-  "startFrame": 42335,
-  "endFrame": 42708,
-  "line": "Su-Ho ne Gray ke saath bond skill use ki, Beast Possession, aur ummeed ab bhi baaki thi.",
-  "label": "BEAST POSSESSION",
+  "startFrame": 46327,
+  "endFrame": 46772,
+  "line": "Su-Ho ne Gray ke saath Beast Possession use ki, uske baal safed ho gaye aur senses janwar jaise tez ho gaye.",
+  "label": "BEAST POSSESSION AGAIN",
   "color": "#F8FAFC",
-  "image": "boss-monster-04.jpg",
+  "image": "v2-126.jpg",
   "pos": "50% 40%",
-  "motion": "speedlines"
+  "motion": [
+   "speedlines",
+   "particles"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Gray"
+  ]
  },
  {
-  "startFrame": 42708,
-  "endFrame": 43117,
-  "line": "Uske baal safed ho gaye, senses janwar jaise tez ho gaye, lekin mushkil abhi khatam nahi thi.",
-  "label": "TRANSFORMED",
-  "color": "#E2E8F0",
-  "image": "monarchs-war-01.jpg",
-  "pos": "50% 40%",
-  "motion": "zoom"
- },
- {
-  "startFrame": 43117,
-  "endFrame": 43514,
-  "line": "Esil ke saath Demonic Strike ne ek fatal hamla diya, aur har second keemti tha.",
-  "label": "DEMONIC STRIKE",
+  "startFrame": 46772,
+  "endFrame": 47106,
+  "line": "Esil ki Demonic Strike ne us hamle ko fatal bana diya jo possessed Lee Minsung ko laga.",
+  "label": "DEMONIC STRIKE LANDS",
   "color": "#EC4899",
-  "image": "fight-action-02.jpg",
+  "image": "v2-127.jpg",
   "pos": "50% 40%",
-  "motion": "speedlines"
+  "motion": [
+   "speedlines"
+  ],
+  "keywords": [
+   "Esil",
+   "Minsung"
+  ]
  },
  {
-  "startFrame": 43514,
-  "endFrame": 43876,
-  "line": "Aakhir Su-Ho ne possessed Lee Minsung ko hara diya, ye raaz gehra hota gaya.",
-  "label": "MINSUNG DEFEATED",
+  "startFrame": 47106,
+  "endFrame": 47439,
+  "line": "Aakhir Su-Ho ne possessed Lee Minsung ko maar diya, lekin Tiel ka asal roop phir bhi bach nikla.",
+  "label": "MINSUNG KILLED",
   "color": "#111827",
-  "image": "fight-action-03.jpg",
+  "image": "v2-128.jpg",
   "pos": "50% 40%",
-  "motion": "stamp",
-  "stampText": "MINSUNG DEFEATED"
+  "motion": [
+   "stamp"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Minsung",
+   "Tiel"
+  ],
+  "stampText": "MINSUNG DEAD"
  },
  {
-  "startFrame": 43876,
-  "endFrame": 44194,
-  "line": "Lekin jeet ke baad Su-Ho ke mann mein ek sawaal utha, aur duniya dekh rahi thi.",
-  "label": "NEW QUESTION",
+  "startFrame": 47439,
+  "endFrame": 47736,
+  "line": "Us ladai mein apostle ke hamle se Su-Ho ka System corrupt ho gaya tha.",
+  "label": "SYSTEM CORRUPTED",
+  "color": "#DC2626",
+  "image": "v2-129.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "shake",
+   "flash"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "System"
+  ]
+ },
+ {
+  "startFrame": 47736,
+  "endFrame": 48109,
+  "line": "Bahari duniya ke liye Su-Ho Lee Minsung ke murder ka suspect ban gaya, kyunki sach koi jaanta nahi tha.",
+  "label": "MURDER SUSPECT",
   "color": "#334155",
-  "image": "system-window-04.jpg",
+  "image": "v2-130.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "stamp"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Minsung"
+  ],
+  "stampText": "SUSPECT"
  },
  {
-  "startFrame": 44194,
-  "endFrame": 44591,
-  "line": "Woh maa ko dhoondh raha tha, papa ke kaam ka ban-na chahta tha, is baar galti ki gunjaish nahi thi.",
-  "label": "MOTHER SEARCH",
+  "startFrame": 48109,
+  "endFrame": 48434,
+  "line": "Yoo Jinho aur Woo Jinchul dono ko yakeen tha Su-Ho bekasoor hai, woh uske liye khade ho gaye.",
+  "label": "JINHO AND JINCHUL DEFEND HIM",
+  "color": "#0F766E",
+  "image": "v2-131.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Su-Ho"
+  ]
+ },
+ {
+  "startFrame": 48434,
+  "endFrame": 48815,
+  "line": "Jeet ke baad Su-Ho ke mann mein sawaal utha — woh maa ko dhoondh raha tha, lekin uska apna maksad kya tha?",
+  "label": "SU-HO'S OWN QUESTION",
   "color": "#9D174D",
-  "image": "cha-haein-03.jpg",
+  "image": "v2-132.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Su-Ho"
+  ]
  },
  {
-  "startFrame": 44591,
-  "endFrame": 44954,
-  "line": "Lekin uska apna maksad kya tha, ye woh khud nahi jaanta tha, aur taakat jaag rahi thi.",
-  "label": "OWN GOAL",
+  "startFrame": 48815,
+  "endFrame": 49165,
+  "line": "Su-Ho ko drawing pasand thi, woh sirf papa ki copy nahi, apni pehchan wala insaan banna chahta tha.",
+  "label": "DRAWING, NOT JUST FIGHTING",
   "color": "#0EA5E9",
-  "image": "fight-action-04.jpg",
+  "image": "v2-133.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom",
+   "particles"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Cha"
+  ]
  },
  {
-  "startFrame": 44954,
-  "endFrame": 45380,
-  "line": "Yahi pal Su-Ho ko papa ki copy se alag insaan banata hai, aur yahi asli twist tha.",
-  "label": "NOT A COPY",
-  "color": "#7C3AED",
-  "image": "jinwoo-shadow-monarch-01.jpg",
-  "pos": "50% 40%",
-  "motion": "stamp",
-  "stampText": "NOT A COPY"
- },
- {
-  "startFrame": 45380,
-  "endFrame": 45715,
-  "line": "Tabhi System ne use Advancement Quest mein kheench liya, aur kahani yahin palat gayi.",
+  "startFrame": 49165,
+  "endFrame": 49496,
+  "line": "Tabhi corrupt System ne use Advancement Quest mein kheench liya, jahan se nikalna aasan nahi tha.",
   "label": "ADVANCEMENT QUEST",
   "color": "#2563EB",
-  "image": "system-window-01.jpg",
+  "image": "v2-134.jpg",
   "pos": "50% 40%",
-  "motion": "system",
-  "overlayText": "SYSTEM ALERT!"
+  "motion": [
+   "system"
+  ],
+  "keywords": [
+   "System",
+   "quest"
+  ],
+  "overlayText": "ADVANCEMENT QUEST"
  },
  {
-  "startFrame": 45715,
-  "endFrame": 46115,
-  "line": "Ye ek labyrinth tha, jahan har raasta maut ki taraf jata tha, ye baat sabse khaas thi.",
-  "label": "LABYRINTH",
+  "startFrame": 49496,
+  "endFrame": 49816,
+  "line": "Quest ek vishaal labyrinth tha, jahan har raasta ek naye khatre ki taraf jaata tha.",
+  "label": "THE LABYRINTH",
   "color": "#111827",
-  "image": "system-window-02.jpg",
+  "image": "v2-135.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "quest"
+  ]
  },
  {
-  "startFrame": 46115,
-  "endFrame": 46478,
-  "line": "Wahan Su-Ho ko apne hi doosre versions se ladna pada, aur khatra badhta ja raha tha.",
-  "label": "DOPPELGANGERS",
+  "startFrame": 49816,
+  "endFrame": 50149,
+  "line": "Wahan Su-Ho ko apne hi doosre versions se ladna pada, har version usse zyada tajurbe wala tha.",
+  "label": "FIGHTING HIMSELF",
   "color": "#6D28D9",
-  "image": "dungeon-01.jpg",
+  "image": "v2-136.jpg",
   "pos": "50% 40%",
-  "motion": "speedlines"
+  "motion": [
+   "speedlines",
+   "particles"
+  ],
+  "keywords": [
+   "Su-Ho"
+  ]
  },
  {
-  "startFrame": 46478,
-  "endFrame": 46892,
-  "line": "Har version usse zyada tajurbe wala aur zyada khatarnaak tha, lekin waqt bahut kam tha.",
-  "label": "STRONGER SELVES",
+  "startFrame": 50149,
+  "endFrame": 50585,
+  "line": "Ek version chhota bachcha Su-Ho tha, lekin uski Ruler's Authority itni taakatwar thi ki woh cheezon ko mita sakta tha.",
+  "label": "BABY SU-HO VERSION",
+  "color": "#8B5CF6",
+  "image": "v2-137.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Cha"
+  ]
+ },
+ {
+  "startFrame": 50585,
+  "endFrame": 50899,
+  "line": "Doosra version Soul Striker class wala Su-Ho tha, level 99 ki taakat ke saath.",
+  "label": "SOUL STRIKER LEVEL 99",
   "color": "#7C3AED",
-  "image": "fight-action-05.jpg",
+  "image": "v2-138.jpg",
   "pos": "50% 40%",
-  "motion": "shake"
+  "motion": [
+   "shake"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "level"
+  ]
  },
  {
-  "startFrame": 46892,
-  "endFrame": 47273,
-  "line": "Su-Ho baar baar mara, lekin quest ne use phir khada kiya, aur ye sirf shuruaat thi.",
-  "label": "DEATHS",
-  "color": "#DC2626",
-  "image": "system-window-03.jpg",
+  "startFrame": 50899,
+  "endFrame": 51263,
+  "line": "Sabse aakhri version ek aur timeline ka Su-Ho tha, jaise kisi doosri kahani se aaya ho.",
+  "label": "NOVEL SU-HO",
+  "color": "#312E81",
+  "image": "v2-139.jpg",
   "pos": "50% 40%",
-  "motion": "counter",
+  "motion": [
+   "zoom",
+   "particles"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Im"
+  ]
+ },
+ {
+  "startFrame": 51263,
+  "endFrame": 51613,
+  "line": "Su-Ho us labyrinth mein sainkadon baar mara, har baar quest use phir zinda karke khada kar deta tha.",
+  "label": "HUNDREDS OF DEATHS",
+  "color": "#DC2626",
+  "image": "v2-140.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "counter"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "quest"
+  ],
   "counterFrom": 1,
   "counterTo": 25
  },
  {
-  "startFrame": 47273,
-  "endFrame": 47622,
-  "line": "Bahar uske dost hafton tak uska intezaar karte rahe, isiliye sab hairaan reh gaye.",
-  "label": "WAITING",
-  "color": "#475569",
-  "image": "beru-01.jpg",
-  "pos": "50% 40%",
-  "motion": "zoom"
- },
- {
-  "startFrame": 47622,
-  "endFrame": 48034,
-  "line": "Aakhir Su-Ho ne ek doppelganger ko harane ka tareeka dhoondha, aur sach dheere dheere khula.",
-  "label": "BREAKTHROUGH",
+  "startFrame": 51613,
+  "endFrame": 51932,
+  "line": "Usne mar-mar kar poore labyrinth ka map zameen par banaya, tab jaakar sahi raasta mila.",
+  "label": "MAPPING THE LABYRINTH",
   "color": "#F59E0B",
-  "image": "dungeon-02.jpg",
+  "image": "v2-141.jpg",
   "pos": "50% 40%",
-  "motion": "speedlines"
+  "motion": [
+   "zoom"
+  ],
+  "keywords": []
  },
  {
-  "startFrame": 48034,
-  "endFrame": 48373,
-  "line": "Use mila title, Champion of Adversary, ye pal bahut bhaari tha.",
-  "label": "CHAMPION",
+  "startFrame": 51932,
+  "endFrame": 52225,
+  "line": "Usne knight-grade shadow soldier ko gauntlet aur boots mein badalkar ladna seekha.",
+  "label": "SHADOW GAUNTLET",
+  "color": "#312E81",
+  "image": "v2-142.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "speedlines",
+   "particles"
+  ],
+  "keywords": [
+   "Shadow"
+  ]
+ },
+ {
+  "startFrame": 52225,
+  "endFrame": 52589,
+  "line": "Bahar Beru, Esil aur Gray teen hafte tak uska intezaar karte rahe, unhe laga Su-Ho mar gaya.",
+  "label": "THREE WEEKS OUTSIDE",
+  "color": "#475569",
+  "image": "v2-143.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Beru",
+   "Esil",
+   "Gray"
+  ]
+ },
+ {
+  "startFrame": 52589,
+  "endFrame": 52933,
+  "line": "Labyrinth jeetne par Su-Ho ko title mila — Champion of Adversary, museebat ko haraane wala.",
+  "label": "CHAMPION OF ADVERSARY",
   "color": "#D97706",
-  "image": "system-window-04.jpg",
+  "image": "v2-144.jpg",
   "pos": "50% 40%",
-  "motion": "system",
-  "overlayText": "SYSTEM ALERT!"
+  "motion": [
+   "system"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Cha"
+  ],
+  "overlayText": "CHAMPION"
  },
  {
-  "startFrame": 48373,
-  "endFrame": 48715,
-  "line": "System ne use teen jobs mein se ek chunne ko kaha, aur peeche hatna mumkin nahi tha.",
-  "label": "THREE JOBS",
+  "startFrame": 52933,
+  "endFrame": 53345,
+  "line": "Phir System ne teen classes diye — Heir of the Shadow, Soul Striker, aur ek unknown question-mark class.",
+  "label": "THREE CLASSES",
   "color": "#2563EB",
-  "image": "system-window-01.jpg",
+  "image": "v2-145.jpg",
   "pos": "50% 40%",
-  "motion": "system",
-  "overlayText": "SYSTEM ALERT!"
+  "motion": [
+   "system"
+  ],
+  "keywords": [
+   "Shadow",
+   "System",
+   "quest"
+  ],
+  "overlayText": "CHOOSE ONE"
  },
  {
-  "startFrame": 48715,
-  "endFrame": 49050,
-  "line": "Pehla tha Heir of the Shadow, papa jaisi taakat, tabhi mahaul badal gaya tha.",
-  "label": "HEIR OF SHADOW",
-  "color": "#111827",
-  "image": "monarchs-war-02.jpg",
-  "pos": "50% 40%",
-  "motion": "system",
-  "overlayText": "SYSTEM ALERT!"
- },
- {
-  "startFrame": 49050,
-  "endFrame": 49418,
-  "line": "Teesra tha question mark, ek unknown custom class, aur ladai aur tez ho gayi.",
-  "label": "UNKNOWN CLASS",
-  "color": "#64748B",
-  "image": "system-window-02.jpg",
-  "pos": "50% 40%",
-  "motion": "system",
-  "overlayText": "SYSTEM ALERT!"
- },
- {
-  "startFrame": 49418,
-  "endFrame": 49784,
-  "line": "Su-Ho ne ek nahi chuna, usne teeno maang liye, yehi cheez use alag banati thi.",
-  "label": "ALL THREE",
+  "startFrame": 53345,
+  "endFrame": 53701,
+  "line": "Su-Ho ne ek class chunne se mana kar diya aur kaha, itni baar marne ke badle mujhe teeno chahiye.",
+  "label": "ALL THREE DEMANDED",
   "color": "#7C3AED",
-  "image": "system-window-03.jpg",
+  "image": "v2-146.jpg",
   "pos": "50% 40%",
-  "motion": "stamp",
+  "motion": [
+   "stamp"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Cha"
+  ],
   "stampText": "ALL THREE"
  },
  {
-  "startFrame": 49784,
-  "endFrame": 50194,
-  "line": "System ko jhukna pada, aur nayi class bani, White Shadow, aur ummeed ab bhi baaki thi.",
-  "label": "WHITE SHADOW",
+  "startFrame": 53701,
+  "endFrame": 54036,
+  "line": "System ko jhukna pada, teeno classes milkar nayi class bani — Irregular: The White Shadow.",
+  "label": "IRREGULAR: WHITE SHADOW",
   "color": "#F8FAFC",
-  "image": "system-window-04.jpg",
+  "image": "v2-147.jpg",
   "pos": "50% 40%",
-  "motion": "stamp",
+  "motion": [
+   "stamp"
+  ],
+  "keywords": [
+   "Shadow",
+   "System",
+   "White"
+  ],
   "stampText": "WHITE SHADOW"
  },
  {
-  "startFrame": 50194,
-  "endFrame": 50548,
-  "line": "Poora naam tha Irregular, The White Shadow, lekin mushkil abhi khatam nahi thi.",
-  "label": "IRREGULAR",
-  "color": "#E2E8F0",
-  "image": "system-window-01.jpg",
-  "pos": "50% 40%",
-  "motion": "system",
-  "overlayText": "SYSTEM ALERT!"
- },
- {
-  "startFrame": 50548,
-  "endFrame": 50923,
-  "line": "Is class se Su-Ho shadow soldiers ko hathiyaar bana sakta tha, aur har second keemti tha.",
+  "startFrame": 54036,
+  "endFrame": 54367,
+  "line": "Is class ki skill thi Shadow Creation — shadow soldiers ko hathiyaar aur items mein badalna.",
   "label": "SHADOW CREATION",
-  "color": "#312E81",
-  "image": "shadow-soldiers-arise-03.jpg",
+  "color": "#111827",
+  "image": "v2-148.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom",
+   "particles"
+  ],
+  "keywords": [
+   "Shadow"
+  ]
  },
  {
-  "startFrame": 50923,
-  "endFrame": 51323,
-  "line": "Ye Shadow Creation woh taakat thi jo Jin-Woo ne bhi master nahi ki thi, ye raaz gehra hota gaya.",
+  "startFrame": 54367,
+  "endFrame": 54742,
+  "line": "Beru hairaan reh gaya, kyunki Shadow Creation woh skill thi jo Jin-Woo ne bhi kabhi use nahi ki thi.",
   "label": "BEYOND JIN-WOO",
   "color": "#111827",
-  "image": "beru-02.jpg",
+  "image": "v2-149.jpg",
   "pos": "50% 40%",
-  "motion": "shake"
+  "motion": [
+   "shake",
+   "flash"
+  ],
+  "keywords": [
+   "Jin-Woo",
+   "Shadow",
+   "Beru"
+  ]
  },
  {
-  "startFrame": 51323,
-  "endFrame": 51701,
-  "line": "Su-Ho ab papa ke raaste par nahi, apne raaste par tha, aur duniya dekh rahi thi.",
-  "label": "OWN PATH",
+  "startFrame": 54742,
+  "endFrame": 55125,
+  "line": "Season 1 ke end tak Su-Ho level 42 tak pahuncha tha, E-rank wale jhooth se kahin aage.",
+  "label": "LEVEL 42",
   "color": "#0EA5E9",
-  "image": "fight-action-01.jpg",
+  "image": "v2-150.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "counter"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Cha",
+   "level"
+  ],
+  "counterFrom": 1,
+  "counterTo": 42
  },
  {
-  "startFrame": 51701,
-  "endFrame": 52151,
-  "line": "Season 1 ke aakhir mein Thomas Andre Korea ki taraf badha, is baar galti ki gunjaish nahi thi.",
-  "label": "THOMAS ANDRE",
-  "color": "#B45309",
-  "image": "fight-action-02.jpg",
-  "pos": "50% 40%",
-  "motion": "zoom"
- },
- {
-  "startFrame": 52151,
-  "endFrame": 52524,
-  "line": "Thomas Andre America ka sabse taakatwar hunter tha, aur taakat jaag rahi thi.",
-  "label": "STRONGEST",
-  "color": "#92400E",
-  "image": "monarchs-war-03.jpg",
-  "pos": "50% 40%",
-  "motion": "zoom"
- },
- {
-  "startFrame": 52524,
-  "endFrame": 52880,
-  "line": "Aur doosri taraf Cha Hae-In ek gate se bahar nikli, aur yahi asli twist tha.",
-  "label": "CHAE RETURNS",
-  "color": "#EC4899",
-  "image": "cha-haein-01.jpg",
-  "pos": "50% 40%",
-  "motion": "zoom"
- },
- {
-  "startFrame": 52880,
-  "endFrame": 53282,
-  "line": "Itarim ab bhi aa rahe the, aur asli jung abhi baaki thi, aur kahani yahin palat gayi.",
-  "label": "WAR COMING",
+  "startFrame": 55125,
+  "endFrame": 55475,
+  "line": "Su-Ho quest se lauta to bahar ek vishaal gate khula tha jise Tiel control kar raha tha.",
+  "label": "RETURN TO A MASSIVE GATE",
   "color": "#991B1B",
-  "image": "monarchs-war-04.jpg",
+  "image": "v2-151.jpg",
   "pos": "50% 40%",
-  "motion": "speedlines"
+  "motion": [
+   "shake",
+   "flash"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Tiel",
+   "gate",
+   "quest"
+  ]
  },
  {
-  "startFrame": 53282,
-  "endFrame": 53658,
-  "line": "Su-Ho ke paas Gray, Esil, Ammut aur Beru ki team thi, ye baat sabse khaas thi.",
-  "label": "THE TEAM",
+  "startFrame": 55475,
+  "endFrame": 55856,
+  "line": "Us gate ki wajah se kai low-rank hunters mar chuke the, aur Tiel Su-Ho ki nayi taakat dekh kar chaunk gaya.",
+  "label": "LOW-RANK HUNTERS DEAD",
+  "color": "#7F1D1D",
+  "image": "v2-152.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Cha",
+   "Tiel",
+   "gate"
+  ]
+ },
+ {
+  "startFrame": 55856,
+  "endFrame": 56229,
+  "line": "Udhar India mein Thomas Andre Asura Guild ke Rio Singh aur uske saathiyon ko peet raha tha.",
+  "label": "THOMAS ANDRE IN INDIA",
+  "color": "#B45309",
+  "image": "v2-153.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "shake",
+   "flash"
+  ],
+  "keywords": [
+   "Thomas"
+  ]
+ },
+ {
+  "startFrame": 56229,
+  "endFrame": 56671,
+  "line": "Thomas Andre Scavenger Guild ka malik hai, woh Egypt mein mari apni team ka badla Su-Ho se lena chahta tha.",
+  "label": "THOMAS WANTS SU-HO",
+  "color": "#92400E",
+  "image": "v2-154.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom",
+   "particles"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Thomas",
+   "Cha"
+  ]
+ },
+ {
+  "startFrame": 56671,
+  "endFrame": 57037,
+  "line": "America ka sabse taakatwar hunter Korea ki taraf badh raha tha, aur Su-Ho uske nishaane par tha.",
+  "label": "STRONGEST HUNTER COMING",
+  "color": "#78350F",
+  "image": "v2-155.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Su-Ho"
+  ]
+ },
+ {
+  "startFrame": 57037,
+  "endFrame": 57433,
+  "line": "Aur aakhri panel mein barf se dhaki duniya ke gate se ek aurat bahar nikli — Cha Hae-In wapas aa gayi thi.",
+  "label": "CHA HAE-IN RETURNS",
+  "color": "#EC4899",
+  "image": "v2-156.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Cha",
+   "Hae-In",
+   "gate"
+  ]
+ },
+ {
+  "startFrame": 57433,
+  "endFrame": 57751,
+  "line": "Uske saath Jin-Woo ka wyvern Kaisel bhi tha, jo ab ek poora dragon ban chuka tha.",
+  "label": "KAISEL THE DRAGON",
+  "color": "#1E3A8A",
+  "image": "v2-157.jpg",
+  "pos": "50% 40%",
+  "motion": [
+   "speedlines"
+  ],
+  "keywords": [
+   "Jin-Woo"
+  ]
+ },
+ {
+  "startFrame": 57751,
+  "endFrame": 58203,
+  "line": "Su-Ho ke paas ab Gray, Esil, Ammut aur Beru ki team thi, lekin saamne Itarim gods ki poori fauj thi.",
+  "label": "THE TEAM VS GODS",
   "color": "#7C3AED",
-  "image": "beru-03.jpg",
+  "image": "v2-158.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Beru",
+   "Esil",
+   "Gray",
+   "Ammut",
+   "Im"
+  ]
  },
  {
-  "startFrame": 53658,
-  "endFrame": 54106,
-  "line": "Lekin kya ye team gods ko rok payegi, ye Season 2 ka sawaal hai, aur khatra badhta ja raha tha.",
+  "startFrame": 58203,
+  "endFrame": 58595,
+  "line": "Kya maa se mulaqat hogi, kya Thomas Andre se ladai hogi — ye sawaal Season 2 ke liye chhod diye gaye.",
   "label": "SEASON 2 QUESTION",
   "color": "#111827",
-  "image": "system-window-02.jpg",
+  "image": "v2-159.jpg",
   "pos": "50% 40%",
-  "motion": "zoom"
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Thomas"
+  ]
  },
  {
-  "startFrame": 54106,
-  "endFrame": 54419,
-  "line": "Aapko kya lagta hai, Su-Ho Jin-Woo se zyada taakatwar banega ya nahi?",
+  "startFrame": 58595,
+  "endFrame": 59023,
+  "line": "Comment karke batao, White Shadow Su-Ho aage chalkar Jin-Woo se zyada taakatwar banega ya nahi?",
   "label": "COMMENT KARO",
   "color": "#F59E0B",
-  "image": "system-window-03.jpg",
+  "image": "v2-160.jpg",
   "pos": "50% 40%",
-  "motion": "stamp",
+  "motion": [
+   "stamp"
+  ],
+  "keywords": [
+   "Su-Ho",
+   "Jin-Woo",
+   "Shadow",
+   "Cha",
+   "White"
+  ],
   "stampText": "COMMENT KARO"
  }
 ];

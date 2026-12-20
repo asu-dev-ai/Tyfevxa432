@@ -151,18 +151,24 @@ const SceneView: React.FC<{scene: SoloScene; index: number}> = ({scene, index}) 
 
   return (
     <AbsoluteFill style={{opacity: fadeIn, overflow: 'hidden', background: '#050208'}}>
+      {/* v2 template: blurred backdrop + FULL panel contained (portrait manhwa
+          panels never cropped/cut), slow push-in on the panel itself. */}
       <Img
-        src={staticFile(`solo-ragnarok-long/${scene.image}`)}
-        style={{
-          width: '100%',
-          height: '100%',
-          objectFit: 'cover',
-          objectPosition: scene.pos,
-          transform: `scale(${zoom}) translate(${panX + Math.sin(local * 2.4) * shake}px, ${
-            panY + Math.cos(local * 3.1) * shake * 0.7
-          }px)`,
-        }}
+        src={staticFile(`solo-ragnarok-long-v2/${scene.image}`)}
+        style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: scene.pos, filter: 'blur(46px) brightness(0.55) saturate(1.25)', transform: 'scale(1.25)'}}
       />
+      <div style={{position: 'absolute', inset: 0, display: 'flex', justifyContent: 'center', alignItems: 'center'}}>
+        <Img
+          src={staticFile(`solo-ragnarok-long-v2/${scene.image}`)}
+          style={{
+            height: '100%',
+            maxWidth: '72%',
+            objectFit: 'contain',
+            transform: `scale(${0.97 + p * 0.06}) translate(${panX * 0.35 + Math.sin(local * 2.4) * shake}px, ${panY * 0.35 + Math.cos(local * 3.1) * shake * 0.7}px)`,
+            boxShadow: `0 0 90px rgba(0,0,0,0.85), 0 0 46px ${scene.color}66`,
+          }}
+        />
+      </div>
       <AbsoluteFill
         style={{
           background:
