@@ -1,0 +1,38 @@
+[
+ {
+  "start": 49.618,
+  "end": 51.935,
+  "type": "count",
+  "label": "counter S11 2.32s"
+ },
+ {
+  "start": 176.91,
+  "end": 179.227,
+  "type": "count",
+  "label": "counter S37 2.32s"
+ },
+ {
+  "start": 298.324,
+  "end": 299.224,
+  "type": "count",
+  "label": "counter S63 0.90s"
+ },
+ {
+  "start": 419.181,
+  "end": 423.414,
+  "type": "count",
+  "label": "counter S89 4.23s"
+ },
+ {
+  "start": 547.134,
+  "end": 549.451,
+  "type": "count",
+  "label": "counter S115 2.32s"
+ },
+ {
+  "start": 682.669,
+  "end": 687.502,
+  "type": "count",
+  "label": "counter S141 4.83s"
+ }
+]
