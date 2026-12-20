@@ -2174,79 +2174,97 @@ export const SCENES: DoomScene[] = [
  },
  {
   "startFrame": 37223,
-  "endFrame": 37481,
+  "endFrame": 37928,
+  "line": "Johnny is liye badla hai kyunki ye Fantastic Four Earth-828 ki nayi team hai. Purana Johnny Chris Evans tha, jo MCU mein Captain America ban chuka hai, is liye naya Johnny Joseph Quinn hai.",
+  "label": "EARTH-828 — JOHNNY RECAST CHRIS EVANS TO JOS",
+  "node": "THE FANTASTIC FOUR: FIRST STEPS",
+  "color": "#f59e0b",
+  "image": "johnny_recast_split_evans_quinn.jpg",
+  "pos": "50% 38%",
+  "layout": "ring-left",
+  "motion": [
+   "zoom"
+  ],
+  "keywords": [
+   "Fantastic"
+  ]
+ },
+ {
+  "startFrame": 37928,
+  "endFrame": 38186,
   "line": "Unki duniya retro-future hai: purani shakal, aage ki technology.",
   "label": "EARTH-828 — 1960S RETROFUTURE BAXTER BUILDIN",
   "node": "THE FANTASTIC FOUR: FIRST STEPS",
   "color": "#10b981",
   "image": "fantastic_four_07_johnny_storm_human_torch.jpg",
   "pos": "50% 38%",
-  "layout": "ring-left",
+  "layout": "timeline-map",
   "motion": [
-   "zoom"
+   "zoom",
+   "orbit"
   ],
   "keywords": []
  },
  {
-  "startFrame": 37481,
-  "endFrame": 37843,
+  "startFrame": 38186,
+  "endFrame": 38548,
   "line": "Galactus Earth-828 ko khaane aaya aur badle mein Reed-Sue ka bachcha manga.",
   "label": "EARTH-828 — GALACTUS TOWERING OVER EARTH828 ",
   "node": "THE FANTASTIC FOUR: FIRST STEPS",
   "color": "#8b5cf6",
   "image": "fantastic_four_03_galactus.jpg",
   "pos": "50% 38%",
-  "layout": "timeline-map",
+  "layout": "ring-right",
   "motion": [
-   "timeline"
+   "timeline",
+   "rings"
   ],
   "keywords": [
    "Galactus"
   ]
  },
  {
-  "startFrame": 37843,
-  "endFrame": 38151,
+  "startFrame": 38548,
+  "endFrame": 38856,
   "line": "Bachcha Franklin Richards paida hua, jisme Power Cosmic ka ishara mila.",
   "label": "EARTH-828 — BABY FRANKLIN RICHARDS GLOWING W",
   "node": "THE FANTASTIC FOUR: FIRST STEPS",
   "color": "#7dd3fc",
   "image": "fantastic_four_10_ben_grimm_the_thing.jpg",
   "pos": "50% 38%",
-  "layout": "ring-right",
+  "layout": "orbit-center",
   "motion": [
    "zoom"
   ],
   "keywords": []
  },
  {
-  "startFrame": 38151,
-  "endFrame": 38430,
+  "startFrame": 38856,
+  "endFrame": 39135,
   "line": "Family ne Galactus ko teleport karke door bhej diya, bachcha nahi diya.",
   "label": "EARTH-828 — FANTASTIC FOUR TELEPORTING GALAC",
   "node": "THE FANTASTIC FOUR: FIRST STEPS",
   "color": "#b91c1c",
   "image": "fantastic_four_04_silver_surfer_shalla_bal.jpg",
   "pos": "50% 38%",
-  "layout": "orbit-center",
+  "layout": "ring-left",
   "motion": [
-   "rings",
-   "orbit"
+   "rings"
   ],
   "keywords": [
    "Galactus"
   ]
  },
  {
-  "startFrame": 38430,
-  "endFrame": 38673,
+  "startFrame": 39135,
+  "endFrame": 39378,
   "line": "Sue ki qurbani ke baad Franklin ne use wapas zinda kar diya.",
   "label": "EARTH-828 — BABY FRANKLIN TOUCHING SUE STORM",
   "node": "THE FANTASTIC FOUR: FIRST STEPS",
   "color": "#22c55e",
   "image": "fantastic_four_02_sue_storm_invisible_woman.webp",
   "pos": "50% 38%",
-  "layout": "ring-left",
+  "layout": "timeline-map",
   "motion": [
    "seal"
   ],
@@ -2254,30 +2272,31 @@ export const SCENES: DoomScene[] = [
   "stampText": "THE FANTASTIC FOUR: FI"
  },
  {
-  "startFrame": 38673,
-  "endFrame": 38938,
+  "startFrame": 39378,
+  "endFrame": 39642,
   "line": "Mid-credits chaar saal baad ka hai: Sue Franklin ko kahani suna rahi thi.",
   "label": "EARTH-828 — SUE STORM READING BOOK TO",
   "node": "THE FANTASTIC FOUR: FIRST STEPS",
   "color": "#dc2626",
   "image": "fantastic_four_08_ben_grimm_the_thing.jpg",
   "pos": "50% 38%",
-  "layout": "timeline-map",
+  "layout": "ring-right",
   "motion": [
-   "timeline"
+   "timeline",
+   "rings"
   ],
   "keywords": []
  },
  {
-  "startFrame": 38938,
-  "endFrame": 39208,
+  "startFrame": 39642,
+  "endFrame": 39913,
   "line": "Kamre mein hara cloak pehne Doom khada tha, haath mein metal mask.",
   "label": "EARTH-828 — GREENCLOAKED DOOM HOLDING METAL ",
   "node": "THE FANTASTIC FOUR: FIRST STEPS",
   "color": "#38bdf8",
   "image": "doom_rdj_08_doctor_doom_mask_close_up.jpg",
   "pos": "50% 38%",
-  "layout": "ring-right",
+  "layout": "orbit-center",
   "motion": [
    "orbit"
   ],
@@ -2287,30 +2306,31 @@ export const SCENES: DoomScene[] = [
   ]
  },
  {
-  "startFrame": 39208,
-  "endFrame": 39537,
+  "startFrame": 39913,
+  "endFrame": 40242,
   "line": "Usne Franklin se kya kaha, kyun aaya — yeh confirm nahi, sirf theory chalegi.",
   "label": "EARTH-828 — THEORY TAG OVER DOOM KNEELING",
   "node": "THE FANTASTIC FOUR: FIRST STEPS",
   "color": "#a855f7",
   "image": "doom_rdj_11_doctor_doom_avengers_doomsday.jpg",
   "pos": "50% 16%",
-  "layout": "orbit-center",
+  "layout": "ring-left",
   "motion": [
-   "timeline"
+   "timeline",
+   "rings"
   ],
   "keywords": []
  },
  {
-  "startFrame": 39537,
-  "endFrame": 39908,
+  "startFrame": 40242,
+  "endFrame": 40612,
   "line": "Avengers: Doomsday mein Robert Downey Jr. Tony Stark nahi, Victor von Doom hai.",
   "label": "TEAMS — ROBERT DOWNEY JR REVEALED AS",
   "node": "AVENGERS: DOOMSDAY",
   "color": "#f59e0b",
   "image": "doom_rdj_06_doctor_doom_robert_downey_jr.jpg",
   "pos": "50% 38%",
-  "layout": "ring-left",
+  "layout": "timeline-map",
   "motion": [
    "zoom"
   ],
@@ -2324,15 +2344,15 @@ export const SCENES: DoomScene[] = [
   ]
  },
  {
-  "startFrame": 39908,
-  "endFrame": 40291,
+  "startFrame": 40612,
+  "endFrame": 40995,
   "line": "Doom ka chehra Tony jaisa kyun hai, iska jawab film degi; variant theory abhi theory hai.",
   "label": "TEAMS — THEORY TAG OVER TONY STARK",
   "node": "AVENGERS: DOOMSDAY",
   "color": "#2dd4bf",
   "image": "avengers_teams_06_iron_man_tony_stark.jpg",
   "pos": "50% 38%",
-  "layout": "timeline-map",
+  "layout": "ring-right",
   "motion": [
    "alert"
   ],
@@ -2343,31 +2363,30 @@ export const SCENES: DoomScene[] = [
   "overlayText": "AVENGERS: DOOMSDAY — TEAMS"
  },
  {
-  "startFrame": 40291,
-  "endFrame": 40597,
+  "startFrame": 40995,
+  "endFrame": 41301,
   "line": "Directors Russo brothers hain, jinhone Infinity War aur Endgame banaye thay.",
   "label": "TEAMS — ANTHONY AND JOE RUSSO DIRECTING",
   "node": "AVENGERS: DOOMSDAY",
   "color": "#ef4444",
   "image": "avengers_teams_11_avengers_doomsday_cast.jpg",
   "pos": "50% 38%",
-  "layout": "ring-right",
+  "layout": "orbit-center",
   "motion": [
-   "shake",
-   "flash"
+   "shake"
   ],
   "keywords": []
  },
  {
-  "startFrame": 40597,
-  "endFrame": 40936,
+  "startFrame": 41301,
+  "endFrame": 41641,
   "line": "Earth-616 se Avengers, New Avengers aur Wakanda ke heroes judenge.",
   "label": "TEAMS — EARTH616 AVENGERS NEW AVENGERS AND",
   "node": "AVENGERS: DOOMSDAY",
   "color": "#3b82f6",
   "image": "avengers_teams_13_avengers_assemble_team.jpg",
   "pos": "50% 38%",
-  "layout": "orbit-center",
+  "layout": "ring-left",
   "motion": [
    "portal"
   ],
@@ -2376,15 +2395,15 @@ export const SCENES: DoomScene[] = [
   ]
  },
  {
-  "startFrame": 40936,
-  "endFrame": 41290,
+  "startFrame": 41641,
+  "endFrame": 41995,
   "line": "Earth-828 se Fantastic Four apni duniya chhodkar is takraav mein aayenge.",
   "label": "TEAMS — FANTASTIC FOUR LEAVING EARTH828 IN",
   "node": "AVENGERS: DOOMSDAY",
   "color": "#10b981",
   "image": "fantastic_four_05_reed_richards_mister_fantastic.jpg",
   "pos": "50% 38%",
-  "layout": "ring-left",
+  "layout": "timeline-map",
   "motion": [
    "counter"
   ],
@@ -2396,48 +2415,47 @@ export const SCENES: DoomScene[] = [
   "counterLabel": "STONES"
  },
  {
-  "startFrame": 41290,
-  "endFrame": 41617,
+  "startFrame": 41995,
+  "endFrame": 42321,
   "line": "Earth-10005 se purane X-Men chehre is kahani ka hissa banenge.",
   "label": "TEAMS — CLASSIC XMEN FROM EARTH10005 ASSEMBL",
   "node": "AVENGERS: DOOMSDAY",
   "color": "#8b5cf6",
   "image": "xmen_legacy_06_cyclops_james_marsden.jpg",
   "pos": "50% 38%",
-  "layout": "timeline-map",
+  "layout": "ring-right",
   "motion": [
    "flash"
   ],
   "keywords": []
  },
  {
-  "startFrame": 41617,
-  "endFrame": 41850,
+  "startFrame": 42321,
+  "endFrame": 42554,
   "line": "Teen Earths, teen teamen, aur beech mein ek hi Doom.",
   "label": "TEAMS — THREE EARTHS AND THREE HERO",
   "node": "AVENGERS: DOOMSDAY",
   "color": "#7dd3fc",
   "image": "avengers_teams_12_avengers_doomsday_cast.jpg",
   "pos": "50% 16%",
-  "layout": "ring-right",
+  "layout": "orbit-center",
   "motion": [
-   "timeline",
-   "rings"
+   "timeline"
   ],
   "keywords": [
    "Doom"
   ]
  },
  {
-  "startFrame": 41850,
-  "endFrame": 42179,
+  "startFrame": 42554,
+  "endFrame": 42883,
   "line": "Theory hai ke incursion rokne ke naam par Doom apna nizaam thopna chahega.",
   "label": "TEAMS — THEORY TAG OVER DOOM RULING",
   "node": "AVENGERS: DOOMSDAY",
   "color": "#b91c1c",
   "image": "secret_wars_01_secret_wars_battleworld.webp",
   "pos": "50% 16%",
-  "layout": "orbit-center",
+  "layout": "ring-left",
   "motion": [
    "orbit"
   ],
@@ -2447,66 +2465,65 @@ export const SCENES: DoomScene[] = [
   ]
  },
  {
-  "startFrame": 42179,
-  "endFrame": 42462,
+  "startFrame": 42883,
+  "endFrame": 43166,
   "line": "Theory hai ke Franklin ki shakti Doom ke plan ki kunji ho sakti hai.",
   "label": "TEAMS — THEORY TAG OVER FRANKLIN RICHARDS",
   "node": "AVENGERS: DOOMSDAY",
   "color": "#22c55e",
   "image": "secret_wars_03_god_emperor_doom_secret_wars.jpg",
   "pos": "50% 16%",
-  "layout": "ring-left",
+  "layout": "timeline-map",
   "motion": [
-   "rings"
+   "rings",
+   "orbit"
   ],
   "keywords": [
    "Doom"
   ]
  },
  {
-  "startFrame": 42462,
-  "endFrame": 42736,
+  "startFrame": 43166,
+  "endFrame": 43441,
   "line": "Lekin kaun marega, kaun jeetega — yeh spoiler hum invent nahi karenge.",
   "label": "TEAMS — NOSPOILER STAMP OVER BLANK DOOMSDAY",
   "node": "AVENGERS: DOOMSDAY",
   "color": "#dc2626",
   "image": "secret_wars_10_secret_wars_comic_cover.jpg",
   "pos": "50% 16%",
-  "layout": "timeline-map",
+  "layout": "ring-right",
   "motion": [
    "portal"
   ],
   "keywords": []
  },
  {
-  "startFrame": 42736,
-  "endFrame": 43003,
+  "startFrame": 43441,
+  "endFrame": 43707,
   "line": "Confirm sirf itna hai: yeh takraav Secret Wars ki taraf le jayega.",
   "label": "TEAMS — DOOMSDAY LOGO ARROW POINTING TO",
   "node": "AVENGERS: DOOMSDAY",
   "color": "#38bdf8",
   "image": "secret_wars_04_avengers_secret_wars_logo.jpg",
   "pos": "50% 38%",
-  "layout": "ring-right",
+  "layout": "orbit-center",
   "motion": [
-   "shake",
-   "flash"
+   "shake"
   ],
   "keywords": []
  },
  {
-  "startFrame": 43003,
-  "endFrame": 43357,
+  "startFrame": 43707,
+  "endFrame": 44061,
   "line": "Avengers: Secret Wars December 2027 mein aayegi, Doomsday ke baad ki badi jung.",
   "label": "DECEMBER 2027 — AVENGERS SECRET WARS DECEMBE",
   "node": "SECRET WARS",
   "color": "#a855f7",
   "image": "secret_wars_02_avengers_secret_wars_logo.jpg",
   "pos": "50% 38%",
-  "layout": "orbit-center",
+  "layout": "ring-left",
   "motion": [
-   "zoom",
-   "orbit"
+   "zoom"
   ],
   "keywords": [
    "Doom",
@@ -2515,15 +2532,15 @@ export const SCENES: DoomScene[] = [
   ]
  },
  {
-  "startFrame": 43357,
-  "endFrame": 43742,
+  "startFrame": 44061,
+  "endFrame": 44446,
   "line": "Comics mein Secret Wars ne tooti duniyaon se Battleworld banaya tha; film kitna legi, theory hai.",
   "label": "DECEMBER 2027 — COMIC BATTLEWORLD PATCHWORK ",
   "node": "SECRET WARS",
   "color": "#f59e0b",
   "image": "secret_wars_09_secret_wars_battleworld.jpg",
   "pos": "50% 16%",
-  "layout": "ring-left",
+  "layout": "timeline-map",
   "motion": [
    "zoom"
   ],
@@ -2532,15 +2549,15 @@ export const SCENES: DoomScene[] = [
   ]
  },
  {
-  "startFrame": 43742,
-  "endFrame": 44060,
+  "startFrame": 44446,
+  "endFrame": 44764,
   "line": "Aap batao: Doom duniya bachane aaya hai, ya duniya par raaj karne?",
   "label": "DECEMBER 2027 — DOCTOR DOOM MASK BETWEEN SAV",
   "node": "SECRET WARS",
   "color": "#2dd4bf",
   "image": "secret_wars_07_doctor_doom_secret_wars.jpg",
   "pos": "50% 16%",
-  "layout": "timeline-map",
+  "layout": "ring-right",
   "motion": [
    "portal"
   ],
