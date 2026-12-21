@@ -22,11 +22,7 @@ const CaptionBar:React.FC=()=>{
     return <span key={i} style={isCur?{background:'#FFF',color:'#0B0F19',fontWeight:800,borderRadius:10,padding:'3px 10px',margin:'0 3px'}:{color:key&&spoken?'#FFD60A':spoken?'#FFF':'rgba(255,255,255,0.42)',fontWeight:key&&spoken?800:600,margin:'0 3px'}}>{w.w}</span>;})}
   </div></div>;
 };
-const Chip:React.FC<{children:React.ReactNode;at:number;lt:number;until?:number;bg?:string;bottom?:number;fontSize?:number}>=({children,at,lt,until=999,bg='#111',bottom=230,fontSize=54})=>{
- if(lt<at||lt>=until)return null;
- return <div style={{position:'absolute',left:0,right:0,bottom,display:'flex',justifyContent:'center',zIndex:80}}>
-  <div style={{background:bg,color:'#FFF',borderRadius:999,padding:'20px 42px',fontSize,fontWeight:800,fontFamily:FF,transform:`scale(${pop((lt-at)/0.4)})`,boxShadow:'0 22px 50px rgba(0,0,0,0.28)',whiteSpace:'nowrap'}}>{children}</div></div>;
-};
+const Chip:React.FC<{children:React.ReactNode;at:number;lt:number;until?:number;bg?:string;bottom?:number;fontSize?:number}>=()=>null; // caption sirf ek bar
 // user clip ONLY where its concept matches the VO line
 const PhoneClip:React.FC<{src:number;rate:number;lt:number;dur:number;dim?:number}>=({src,rate,lt,dur,dim=1})=>{
  const zoom=1+0.04*ease(lt/Math.max(dur,0.1));
@@ -116,11 +112,11 @@ const Scene:React.FC<{si:number}>=({si})=>{
  // REMOTION CTA
  return <AbsoluteFill style={{background:'linear-gradient(180deg,#FFF7F7,#FFE1E1)',overflow:'hidden',fontFamily:FF}}>
   <Dots color="rgba(255,0,0,0.10)"/>
-  <div style={{position:'absolute',top:420,left:100,right:100,background:'#FFF',borderRadius:48,padding:'60px 56px',textAlign:'center',zIndex:70,transform:`scale(${pop(lt/0.45)})`,boxShadow:'0 34px 80px rgba(0,0,0,0.25)'}}>
-   <div style={{fontSize:130}}>💬</div>
+  <div style={{position:'absolute',top:420,left:100,right:100,background:'#FFF',borderRadius:48,padding:'60px 56px',textAlign:'center',zIndex:70,transform:`scale(${pop(lt/0.45)}) translateY(${Math.sin(lt*2.4)*16}px)`,boxShadow:'0 34px 80px rgba(0,0,0,0.25)'}}>
+   <div style={{fontSize:130,transform:`scale(${1+0.08*Math.sin(lt*4)})`}}>💬</div>
    <div style={{fontFamily:FB,fontSize:104,color:'#111',lineHeight:1.08,marginTop:20}}>TUM IDEA KAHAN SE<br/>LE RAHE HO?</div>
   </div>
-  <Chip at={1.5} lt={lt} bg="#FF0000" bottom={520} fontSize={60}>Comment mein batao 👇</Chip>
+  <div style={{position:'absolute',left:0,right:0,bottom:430,textAlign:'center',fontSize:110,zIndex:80,transform:`translateY(${Math.abs(Math.sin(lt*3.2))*36}px)`}}>👇</div>
  </AbsoluteFill>;
 };
 export const CustomFeedV3:React.FC=()=>{
