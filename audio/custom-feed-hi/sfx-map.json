@@ -37,10 +37,10 @@
    "duck": true
   },
   {
-   "t": 4.433,
+   "t": 4.55,
    "event": "plus_tap",
-   "file": "../../public/sfx/earshot/fit__land.light__finger_phone.wav",
-   "gain": 0.55,
+   "file": "../../public/sfx/earshot/pro_notify__ding_2045.wav",
+   "gain": 0.3,
    "scene": "S",
    "note": "plus tap click",
    "duck": true
