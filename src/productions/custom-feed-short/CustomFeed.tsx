@@ -64,7 +64,7 @@ export const CustomFeed:React.FC=()=>{
   const idx=lt<1.7?0:lt<3.3?1:2; const it=items[idx];
   const at=[0,1.7,3.3][idx];
   scene=<Center>
-   <div key={idx} style={{textAlign:'center',transform:`scale(${pop((lt-at)/0.45)})`}}>
+   <div key={idx} style={{textAlign:'center',transform:`scale(${pop((lt-at)/0.45)*(1+0.025*Math.sin(t*2.2))}) translateY(${bob}px)`}}>
     <div style={{fontFamily:FB,fontSize:300,lineHeight:0.95,color:'#111'}}>{it.big}</div>
     <div style={{fontSize:64,fontWeight:800,color:'#B45309',marginTop:10}}>{it.small}</div>
    </div>
@@ -72,7 +72,7 @@ export const CustomFeed:React.FC=()=>{
  } else if(si===4){
   const grow=ease((lt-1.2)/1.4);
   scene=<Center>
-   <div style={{display:'flex',alignItems:'flex-end',gap:110,height:760}}>
+   <div style={{display:'flex',alignItems:'flex-end',gap:110,height:760,transform:`translateY(${bob*0.6}px)`}}>
     <div style={{textAlign:'center'}}>
      <div style={{width:210,height:170,borderRadius:'26px 26px 0 0',background:'#C7CDD6',margin:'0 auto',transform:`scaleY(${pop(lt/0.5)})`,transformOrigin:'bottom'}}/>
      <div style={{fontSize:46,fontWeight:800,color:'#555',marginTop:24}}>channel</div>

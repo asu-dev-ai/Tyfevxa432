@@ -39,8 +39,8 @@
   {
    "t": 4.433,
    "event": "plus_tap",
-   "file": "../../public/sfx/earshot/click__soft.wav",
-   "gain": 0.24,
+   "file": "../../public/sfx/earshot/click__thock.wav",
+   "gain": 0.4,
    "scene": "S",
    "note": "plus tap click",
    "duck": true
