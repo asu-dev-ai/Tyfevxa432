@@ -1,0 +1,148 @@
+{
+ "events": [
+  {
+   "t": 0.25,
+   "event": "question_pop",
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.22,
+   "scene": "S",
+   "note": "question_pop",
+   "duck": true
+  },
+  {
+   "t": 2.15,
+   "event": "yt_chip",
+   "file": "../../public/sfx/earshot/pro_pop_in__deep.wav",
+   "gain": 0.22,
+   "scene": "S",
+   "note": "yt_chip",
+   "duck": true
+  },
+  {
+   "t": 6.194,
+   "event": "plus_ring",
+   "file": "../../public/sfx/earshot/pro_pop__tink.wav",
+   "gain": 0.24,
+   "scene": "S",
+   "note": "plus_ring",
+   "duck": true
+  },
+  {
+   "t": 7.644,
+   "event": "plus_tap",
+   "file": "../../public/sfx/earshot/click__soft.wav",
+   "gain": 0.32,
+   "scene": "S",
+   "note": "plus_tap",
+   "duck": true
+  },
+  {
+   "t": 9.534,
+   "event": "feed_card",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.22,
+   "scene": "S",
+   "note": "feed_card",
+   "duck": true
+  },
+  {
+   "t": 11.134,
+   "event": "pin_prompt",
+   "file": "../../public/sfx/earshot/pro_pop__boop.wav",
+   "gain": 0.22,
+   "scene": "S",
+   "note": "pin_prompt",
+   "duck": true
+  },
+  {
+   "t": 12.284,
+   "event": "copy_done",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.22,
+   "scene": "S",
+   "note": "copy_done",
+   "duck": true
+  },
+  {
+   "t": 13.645,
+   "event": "paste_chip",
+   "file": "../../public/sfx/earshot/ui_pop__soft.wav",
+   "gain": 0.22,
+   "scene": "S",
+   "note": "paste_chip",
+   "duck": true
+  },
+  {
+   "t": 14.145,
+   "event": "typing",
+   "file": "../../public/sfx_raw/typing.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "typing",
+   "duck": true
+  },
+  {
+   "t": 14.995,
+   "event": "your_topic",
+   "file": "../../public/sfx/earshot/pro_pop__tink.wav",
+   "gain": 0.22,
+   "scene": "S",
+   "note": "your_topic",
+   "duck": true
+  },
+  {
+   "t": 16.995,
+   "event": "search_go",
+   "file": "../../public/sfx/earshot/logo_sting__spark.wav",
+   "gain": 0.22,
+   "scene": "S",
+   "note": "search_go",
+   "duck": true
+  },
+  {
+   "t": 20.321,
+   "event": "subs_bar",
+   "file": "../../public/sfx/earshot/pro_pop_in__knock.wav",
+   "gain": 0.22,
+   "scene": "S",
+   "note": "subs_bar",
+   "duck": true
+  },
+  {
+   "t": 20.971,
+   "event": "views_chart",
+   "file": "../../public/sfx_raw/chart_up.wav",
+   "gain": 0.22,
+   "scene": "S",
+   "note": "views_chart",
+   "duck": true
+  },
+  {
+   "t": 25.635,
+   "event": "viral_chip",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.22,
+   "scene": "S",
+   "note": "viral_chip",
+   "duck": true
+  },
+  {
+   "t": 27.953,
+   "event": "prompt_card",
+   "file": "../../public/sfx/earshot/notify__mid_tine.wav",
+   "gain": 0.24,
+   "scene": "S",
+   "note": "prompt_card",
+   "duck": true
+  },
+  {
+   "t": 30.753,
+   "event": "follow_btn",
+   "file": "../../public/sfx/earshot/pro_notify__ding_2045.wav",
+   "gain": 0.3,
+   "scene": "S",
+   "note": "follow_btn",
+   "duck": true
+  }
+ ]
+}

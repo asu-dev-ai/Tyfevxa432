@@ -1,0 +1,66 @@
+[
+ {
+  "t": 0.25,
+  "event": "question_pop"
+ },
+ {
+  "t": 2.15,
+  "event": "yt_chip"
+ },
+ {
+  "t": 6.194,
+  "event": "plus_ring"
+ },
+ {
+  "t": 7.644,
+  "event": "plus_tap"
+ },
+ {
+  "t": 9.534,
+  "event": "feed_card"
+ },
+ {
+  "t": 11.134,
+  "event": "pin_prompt"
+ },
+ {
+  "t": 12.284,
+  "event": "copy_done"
+ },
+ {
+  "t": 13.645,
+  "event": "paste_chip"
+ },
+ {
+  "t": 14.145,
+  "event": "typing"
+ },
+ {
+  "t": 14.995,
+  "event": "your_topic"
+ },
+ {
+  "t": 16.995,
+  "event": "search_go"
+ },
+ {
+  "t": 20.321,
+  "event": "subs_bar"
+ },
+ {
+  "t": 20.971,
+  "event": "views_chart"
+ },
+ {
+  "t": 25.635,
+  "event": "viral_chip"
+ },
+ {
+  "t": 27.953,
+  "event": "prompt_card"
+ },
+ {
+  "t": 30.753,
+  "event": "follow_btn"
+ }
+]
