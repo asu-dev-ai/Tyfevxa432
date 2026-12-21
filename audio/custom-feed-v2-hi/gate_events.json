@@ -1,66 +1,82 @@
 [
  {
-  "t": 0.25,
-  "event": "question_pop"
+  "time": 0.25,
+  "type": "question_pop",
+  "label": "question_pop"
  },
  {
-  "t": 2.15,
-  "event": "yt_chip"
+  "time": 2.15,
+  "type": "yt_chip",
+  "label": "yt_chip"
  },
  {
-  "t": 6.194,
-  "event": "plus_ring"
+  "time": 6.194,
+  "type": "plus_ring",
+  "label": "plus_ring"
  },
  {
-  "t": 7.644,
-  "event": "plus_tap"
+  "time": 7.644,
+  "type": "plus_tap",
+  "label": "plus_tap"
  },
  {
-  "t": 9.534,
-  "event": "feed_card"
+  "time": 9.534,
+  "type": "feed_card",
+  "label": "feed_card"
  },
  {
-  "t": 11.134,
-  "event": "pin_prompt"
+  "time": 11.134,
+  "type": "pin_prompt",
+  "label": "pin_prompt"
  },
  {
-  "t": 12.284,
-  "event": "copy_done"
+  "time": 12.284,
+  "type": "copy_done",
+  "label": "copy_done"
  },
  {
-  "t": 13.645,
-  "event": "paste_chip"
+  "time": 13.645,
+  "type": "paste_chip",
+  "label": "paste_chip"
  },
  {
-  "t": 14.145,
-  "event": "typing"
+  "time": 14.145,
+  "type": "typing",
+  "label": "typing"
  },
  {
-  "t": 14.995,
-  "event": "your_topic"
+  "time": 14.995,
+  "type": "your_topic",
+  "label": "your_topic"
  },
  {
-  "t": 16.995,
-  "event": "search_go"
+  "time": 16.995,
+  "type": "search_go",
+  "label": "search_go"
  },
  {
-  "t": 20.321,
-  "event": "subs_bar"
+  "time": 20.321,
+  "type": "subs_bar",
+  "label": "subs_bar"
  },
  {
-  "t": 20.971,
-  "event": "views_chart"
+  "time": 20.971,
+  "type": "views_chart",
+  "label": "views_chart"
  },
  {
-  "t": 25.635,
-  "event": "viral_chip"
+  "time": 25.635,
+  "type": "viral_chip",
+  "label": "viral_chip"
  },
  {
-  "t": 27.953,
-  "event": "prompt_card"
+  "time": 27.953,
+  "type": "prompt_card",
+  "label": "prompt_card"
  },
  {
-  "t": 30.753,
-  "event": "follow_btn"
+  "time": 30.753,
+  "type": "follow_btn",
+  "label": "follow_btn"
  }
 ]
