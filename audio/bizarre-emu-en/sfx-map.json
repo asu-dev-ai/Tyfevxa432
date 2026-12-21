@@ -30,8 +30,8 @@
   {
    "t": 8.069,
    "event": "soldier_react",
-   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
-   "gain": 0.38,
+   "file": "../../public/sfx/earshot/swish__bright.wav",
+   "gain": 0.32,
    "scene": "S",
    "note": "soldier_react",
    "duck": true
@@ -226,10 +226,10 @@
    "duck": true
   },
   {
-   "t": 65.514,
+   "t": 66.214,
    "event": "sunset_note",
-   "file": "../../public/sfx/earshot/mallet__glock.wav",
-   "gain": 0.34,
+   "file": "../../public/sfx/earshot/swish__zing.wav",
+   "gain": 0.32,
    "scene": "S",
    "note": "sunset_note",
    "duck": true
