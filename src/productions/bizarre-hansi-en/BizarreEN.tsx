@@ -77,7 +77,7 @@ const KEY = new Set([
   'laughing', 'crying.', 'joke.', '95', '159', 'teacher', 'students', 'lessons',
   'march', '18,', 'closed', 'villages', 'may,', '57', 'doctors', 'poison.',
   'nothing.', 'virus.', 'infection.', 'fourteen', '1,000', '18', 'months,',
-  'psychogenic', 'stress', 'germ.', 'disease', 'comments.', 'subscribe',
+  'psychogenic', 'stress', 'germ.', 'disease', 'comments.',
 ]);
 const Caption: React.FC<{words: Word[]}> = ({words}) => {
   const f = useCurrentFrame();
@@ -125,47 +125,43 @@ const PeepChar: React.FC<{
   action?: Action; t: number; phase?: number; flip?: boolean; glasses?: boolean; bust?: boolean;
 }> = ({x, y, s, pose: Pose, hair: Hair, face, faceAlt, skin = '#C68642', cloth = '#2E7D5B', action = 'laugh', t, phase = 0, flip, glasses, bust}) => {
   const ph = phase * 1.7;
-  let bounce = 0, rock = 0, headTilt = 0, headBob = 0, squash = 1;
+  // No left-right dancing/swaying (user correction): no body rock, no
+  // oscillating head tilt. Subtle vertical bob only, so the head stays
+  // fully inside the safe margin in every frame. Laughing is shown by
+  // the open laughing mouth (SmileLol/SmileBig faces), not by dancing.
+  let bounce = 0, headTilt = 0, headBob = 0, squash = 1;
   if (action === 'laugh') {
-    bounce = -Math.abs(Math.sin(t * 5.2 + ph)) * 26;
-    rock = Math.sin(t * 5.2 + ph) * 3.2;
-    headTilt = Math.sin(t * 5.2 + ph) * 9;
-    headBob = Math.sin(t * 10.4 + ph) * 7;
-    squash = 1 + Math.sin(t * 10.4 + ph) * 0.022;
+    bounce = -Math.abs(Math.sin(t * 5.2 + ph)) * 13;
+    headBob = Math.sin(t * 10.4 + ph) * 4;
+    squash = 1 + Math.sin(t * 10.4 + ph) * 0.012;
   } else if (action === 'cry') {
-    bounce = Math.sin(t * 7 + ph) * 7;
-    rock = Math.sin(t * 3.4 + ph) * 2.4;
-    headTilt = 7 + Math.sin(t * 3.4 + ph) * 5;
-    headBob = Math.abs(Math.sin(t * 7 + ph)) * 9;
+    bounce = Math.sin(t * 7 + ph) * 4;
+    headTilt = 4;
+    headBob = Math.abs(Math.sin(t * 7 + ph)) * 5;
   } else if (action === 'walk') {
-    bounce = -Math.abs(Math.sin(t * 6.4 + ph)) * 20;
-    rock = Math.sin(t * 6.4 + ph) * 2.6;
-    headTilt = Math.sin(t * 6.4 + ph) * 4;
-    headBob = Math.sin(t * 12.8 + ph) * 5;
+    bounce = -Math.abs(Math.sin(t * 6.4 + ph)) * 11;
+    headBob = Math.sin(t * 12.8 + ph) * 3;
   } else if (action === 'dance') {
-    bounce = -Math.abs(Math.sin(t * 4.6 + ph)) * 34;
-    rock = Math.sin(t * 4.6 + ph) * 5;
-    headTilt = Math.sin(t * 4.6 + ph) * 11;
-    squash = 1 + Math.sin(t * 9.2 + ph) * 0.03;
+    // former dance = gentle vertical bob only, no side-to-side motion
+    bounce = -Math.abs(Math.sin(t * 4.6 + ph)) * 15;
+    squash = 1 + Math.sin(t * 9.2 + ph) * 0.014;
   } else if (action === 'react') {
-    bounce = Math.sin(t * 2.6 + ph) * 8;
-    headTilt = Math.sin(t * 2.6 + ph) * 6;
-    headBob = Math.sin(t * 5.2 + ph) * 6;
+    bounce = Math.sin(t * 2.6 + ph) * 5;
+    headBob = Math.sin(t * 5.2 + ph) * 4;
   } else if (action === 'tired') {
-    bounce = Math.sin(t * 1.6 + ph) * 5;
-    headTilt = 10 + Math.sin(t * 1.6 + ph) * 3;
-    headBob = Math.sin(t * 1.6 + ph) * 8;
+    bounce = Math.sin(t * 1.6 + ph) * 3;
+    headTilt = 6;
+    headBob = Math.sin(t * 1.6 + ph) * 5;
   } else {
-    bounce = Math.sin(t * 1.9 + ph) * 6;
-    headTilt = Math.sin(t * 1.9 + ph) * 2.5;
-    headBob = Math.sin(t * 1.9 + ph) * 4;
+    bounce = Math.sin(t * 1.9 + ph) * 4;
+    headBob = Math.sin(t * 1.9 + ph) * 3;
   }
   const swap = faceAlt ? Math.floor(t * 2.4 + phase) % 2 === 0 : true;
   const Face = swap ? face : faceAlt;
-  const w = (bust ? 840 : 1400) * s, h = (bust ? 1200 : 3000) * s;
+  const w = (bust ? 1080 : 1640) * s, h = (bust ? 1540 : 3340) * s;
   return (
-    <div style={{position: 'absolute', left: x - w / 2, top: y - h + (bust ? 230 : 90), width: w, height: h, transform: `translateY(${bounce}px) rotate(${rock}deg) scale(${flip ? -1 : 1}, ${squash})`, transformOrigin: '50% 100%'}}>
-      <svg viewBox={bust ? "-20 40 840 1200" : "-300 40 1400 3000"} width={w} height={h}>
+    <div style={{position: 'absolute', left: x - w / 2, top: y - h + (bust ? 230 : 90), width: w, height: h, transform: `translateY(${bounce}px) scale(${flip ? -1 : 1}, ${squash})`, transformOrigin: '50% 100%'}}>
+      <svg viewBox={bust ? "-140 -300 1080 1540" : "-420 -300 1640 3340"} width={w} height={h}>
         <ellipse cx="425" cy={bust ? 1168 : 2960} rx={bust ? 265 : 430} ry={bust ? 30 : 52} fill="rgba(0,0,0,.30)" />
         <Pose strokeColor="#1A120B" backgroundColor={cloth} />
         <g transform={`translate(0 ${headBob}) rotate(${headTilt} 425 450)`}>
@@ -189,7 +185,7 @@ const PeepChar: React.FC<{
 };
 
 const LottieFace: React.FC<{data: unknown; x: number; y: number; size: number; t: number; phase?: number}> = ({data, x, y, size, t, phase = 0}) => (
-  <div style={{position: 'absolute', left: x - size / 2, top: y - size / 2 + Math.sin(t * 3 + phase) * 12, width: size, height: size, transform: `rotate(${Math.sin(t * 2.4 + phase) * 6}deg)`, filter: 'drop-shadow(0 18px 30px rgba(0,0,0,.35))'}}>
+  <div style={{position: 'absolute', left: x - size / 2, top: y - size / 2 + Math.sin(t * 3 + phase) * 12, width: size, height: size, filter: 'drop-shadow(0 18px 30px rgba(0,0,0,.35))'}}>
     <Lottie animationData={data as never} loop style={{width: size, height: size}} />
   </div>
 );
@@ -249,37 +245,37 @@ export const BizarreEN: React.FC<{words: Word[]; starts: number[]; scenes: strin
 
       <div style={{position: 'absolute', inset: 0, opacity: enter, transform: `translateY(${(1 - enter) * 40}px)`}}>
         {scene === 'hook' && <>
-          <PeepChar x={470} y={1330} s={0.405} pose={RoboDanceWB} hair={BantuKnots} face={SmileLol} faceAlt={EyesClosed} cloth="#16A34A" action="laugh" t={t} />
-          <LottieFace data={joy} x={830} y={430} size={330} t={t} />
+          <PeepChar x={460} y={1400} s={0.38} pose={RoboDanceWB} hair={BantuKnots} face={SmileLol} faceAlt={SmileBig} cloth="#16A34A" action="laugh" t={t} />
+          <LottieFace data={joy} x={815} y={470} size={300} t={t} />
         </>}
         {scene === 'three' && <>
-          <PeepChar x={walkIn(90, 265)} y={1300} s={0.317} pose={WalkingWB} hair={Buns} face={SmileLol} faceAlt={EyesClosed} cloth="#0EA5E9" action="walk" t={t} phase={1} />
-          <PeepChar x={540} y={1350} s={0.37} pose={WalkingBW} hair={LongCurly} face={SmileLol} faceAlt={Concerned} skin="#8D5524" cloth="#F59E0B" action="laugh" t={t} />
-          <PeepChar x={walkIn(990, 815, 0.25)} y={1300} s={0.317} pose={WalkingWB} hair={CornRows} face={Concerned} faceAlt={Tired} skin="#6B3F1D" cloth="#EC4899" action="cry" t={t} phase={2} flip />
+          <PeepChar x={walkIn(130, 265)} y={1320} s={0.317} pose={WalkingWB} hair={Buns} face={SmileLol} faceAlt={SmileBig} cloth="#0EA5E9" action="walk" t={t} phase={1} />
+          <PeepChar x={540} y={1380} s={0.37} pose={WalkingBW} hair={LongCurly} face={SmileLol} faceAlt={SmileBig} skin="#8D5524" cloth="#F59E0B" action="laugh" t={t} />
+          <PeepChar x={walkIn(950, 815, 0.25)} y={1320} s={0.317} pose={WalkingWB} hair={CornRows} face={Concerned} faceAlt={Tired} skin="#6B3F1D" cloth="#EC4899" action="cry" t={t} phase={2} flip />
         </>}
         {scene === 'cantstop' && <>
-          <PeepChar x={450} y={1340} s={0.9} pose={Whatever} hair={Twists} face={SmileLol} faceAlt={Concerned} cloth="#9333EA" bust action="laugh" t={t} />
+          <PeepChar x={450} y={1340} s={0.9} pose={Whatever} hair={Twists} face={SmileLol} faceAlt={SmileBig} cloth="#9333EA" bust action="laugh" t={t} />
           <LottieFace data={loudCry} x={845} y={470} size={310} t={t} phase={1} />
         </>}
         {scene === 'counter95' && <>
-          <PeepChar x={300} y={1310} s={0.334} pose={EasingWB} hair={Afro} face={SmileLol} faceAlt={EyesClosed} cloth="#EA580C" action="laugh" t={t} />
-          <PeepChar x={780} y={1310} s={0.334} pose={PolkaDots} hair={MediumBangs} face={Concerned} faceAlt={SmileLol} skin="#8D5524" cloth="#0F766E" action="cry" t={t} phase={2} />
-          <div style={{position: 'absolute', left: 0, right: 0, top: 245, textAlign: 'center', fontFamily: FB, fontSize: 235, color: '#fff', letterSpacing: 2, textShadow: '0 10px 0 rgba(0,0,0,.35),0 26px 54px rgba(0,0,0,.55)', transform: `scale(${pop(lt / 0.5)})`}}>
-            {count(95)}<span style={{fontSize: 120, color: pal[2]}}> / 159</span>
+          <PeepChar x={255} y={1400} s={0.32} pose={EasingWB} hair={Afro} face={SmileLol} faceAlt={SmileBig} cloth="#EA580C" action="laugh" t={t} />
+          <PeepChar x={825} y={1400} s={0.32} pose={PolkaDots} hair={MediumBangs} face={Concerned} faceAlt={SmileLol} skin="#8D5524" cloth="#0F766E" action="cry" t={t} phase={2} />
+          <div style={{position: 'absolute', left: 0, right: 0, top: 205, textAlign: 'center', fontFamily: FB, fontSize: 195, color: '#fff', letterSpacing: 2, textShadow: '0 10px 0 rgba(0,0,0,.35),0 26px 54px rgba(0,0,0,.55)', transform: `scale(${pop(lt / 0.5)})`}}>
+            {count(95)}<span style={{fontSize: 100, color: pal[2]}}> / 159</span>
           </div>
         </>}
         {scene === 'teacher' && <>
-          <PeepChar x={300} y={1310} s={0.334} pose={RoboDanceWB} hair={Buns} face={SmileLol} faceAlt={EyesClosed} cloth="#2563EB" action="laugh" t={t} />
-          <PeepChar x={790} y={1330} s={0.37} pose={CrossedArmsWB} hair={GrayBun} face={Calm} skin="#E8B48C" cloth="#334155" action="calm" t={t} glasses />
+          <PeepChar x={290} y={1340} s={0.334} pose={RoboDanceWB} hair={Buns} face={SmileLol} faceAlt={SmileBig} cloth="#2563EB" action="laugh" t={t} />
+          <PeepChar x={800} y={1370} s={0.36} pose={CrossedArmsWB} hair={GrayBun} face={Calm} skin="#E8B48C" cloth="#334155" action="calm" t={t} glasses />
           <LottieFace data={astonished} x={545} y={400} size={240} t={t} />
         </>}
         {scene === 'class' && <>
           <div style={{position: 'absolute', left: 130, top: 300, width: 820, height: 430, borderRadius: 28, background: '#14532D', border: '14px solid #7A5230', boxShadow: '0 30px 70px rgba(0,0,0,.45)'}}>
-            <div style={{fontFamily: FB, fontSize: 92, color: 'rgba(255,255,255,.85)', textAlign: 'center', marginTop: 55, letterSpacing: 4, transform: `rotate(${Math.sin(t * 2) * 1.6}deg)`}}>HA HA HA!</div>
+            <div style={{fontFamily: FB, fontSize: 92, color: 'rgba(255,255,255,.85)', textAlign: 'center', marginTop: 55, letterSpacing: 4}}>HA HA HA!</div>
           </div>
-          <PeepChar x={265} y={1360} s={0.68} pose={Dress} hair={BantuKnots} face={SmileLol} faceAlt={EyesClosed} cloth="#D97706" bust action="laugh" t={t} />
-          <PeepChar x={545} y={1400} s={0.74} pose={Explaining} hair={LongCurly} face={Concerned} faceAlt={SmileLol} skin="#8D5524" cloth="#7C3AED" bust action="cry" t={t} phase={1} />
-          <PeepChar x={820} y={1360} s={0.68} pose={Whatever} hair={CornRows} face={SmileBig} faceAlt={Tired} skin="#6B3F1D" cloth="#0891B2" bust action="laugh" t={t} phase={2} />
+          <PeepChar x={292} y={1400} s={0.60} pose={Dress} hair={BantuKnots} face={SmileLol} faceAlt={SmileBig} cloth="#D97706" bust action="laugh" t={t} />
+          <PeepChar x={540} y={1440} s={0.66} pose={Explaining} hair={LongCurly} face={Concerned} faceAlt={SmileLol} skin="#8D5524" cloth="#7C3AED" bust action="cry" t={t} phase={1} />
+          <PeepChar x={742} y={1400} s={0.60} pose={Whatever} hair={CornRows} face={SmileBig} faceAlt={SmileLol} skin="#6B3F1D" cloth="#0891B2" bust action="laugh" t={t} phase={2} />
         </>}
         {scene === 'closed' && <>
           <House x={540} y={760} s={2.5} c="#FDE68A" />
@@ -292,24 +288,24 @@ export const BizarreEN: React.FC<{words: Word[]; starts: number[]; scenes: strin
           <House x={255} y={830} s={1.5} c="#FDE68A" />
           <House x={560} y={720} s={1.75} c="#FBCFE8" roof="#5B3A8E" />
           <House x={850} y={840} s={1.45} c="#BFDBFE" roof="#14532D" />
-          <PeepChar x={walkIn(120, 330)} y={1400} s={0.29} pose={WalkingBW} hair={Afro} face={SmileLol} faceAlt={EyesClosed} cloth="#14B8A6" action="walk" t={t} />
-          <PeepChar x={720} y={1420} s={0.308} pose={EasingWB} hair={Buns} face={Concerned} faceAlt={SmileLol} skin="#8D5524" cloth="#F97316" action="laugh" t={t} phase={2} />
+          <PeepChar x={walkIn(120, 330)} y={1400} s={0.29} pose={WalkingBW} hair={Afro} face={SmileLol} faceAlt={SmileBig} cloth="#14B8A6" action="walk" t={t} />
+          <PeepChar x={720} y={1420} s={0.308} pose={EasingWB} hair={Buns} face={SmileLol} faceAlt={SmileBig} skin="#8D5524" cloth="#F97316" action="laugh" t={t} phase={2} />
         </>}
         {scene === 'reopen' && <>
           <House x={540} y={700} s={2.2} c="#E0E7FF" roof="#3730A3" />
-          <PeepChar x={300} y={1380} s={0.308} pose={WalkingWB} hair={LongCurly} face={SmileLol} faceAlt={EyesClosed} cloth="#7C3AED" action="walk" t={t} />
+          <PeepChar x={300} y={1380} s={0.308} pose={WalkingWB} hair={LongCurly} face={SmileLol} faceAlt={SmileBig} cloth="#7C3AED" action="walk" t={t} />
           <PeepChar x={780} y={1380} s={0.308} pose={WalkingBW} hair={BantuKnots} face={Concerned} faceAlt={Tired} skin="#6B3F1D" cloth="#DB2777" action="cry" t={t} phase={1} flip />
           <div style={{position: 'absolute', left: 0, right: 0, top: 1010, textAlign: 'center', fontFamily: FB, fontSize: 170, color: '#fff', textShadow: '0 8px 0 rgba(0,0,0,.35),0 22px 50px rgba(0,0,0,.55)', transform: `scale(${pop((lt - 0.6) / 0.5)})`}}>
             +{count(57)}
           </div>
         </>}
         {scene === 'doctor' && <>
-          <PeepChar x={430} y={1340} s={0.387} pose={DocStethoscope} hair={ShortCurly} face={Solemn} faceAlt={Calm} skin="#8D5524" cloth="#F8FAFC" action="react" t={t} glasses />
-          <PeepChar x={820} y={1300} s={0.299} pose={RestingWB} hair={Buns} face={Tired} faceAlt={Concerned} cloth="#059669" action="tired" t={t} phase={1} />
-          <LottieFace data={thinking} x={880} y={350} size={235} t={t} />
+          <PeepChar x={400} y={1420} s={0.37} pose={DocStethoscope} hair={ShortCurly} face={Solemn} faceAlt={Calm} skin="#8D5524" cloth="#F8FAFC" action="react" t={t} glasses />
+          <PeepChar x={800} y={1340} s={0.299} pose={RestingWB} hair={Buns} face={Tired} faceAlt={Concerned} cloth="#059669" action="tired" t={t} phase={1} />
+          <LottieFace data={thinking} x={855} y={295} size={210} t={t} />
         </>}
         {scene === 'novirus' && <>
-          <PeepChar x={350} y={1320} s={0.352} pose={PointingFingerWB} hair={CornRows} face={SmileLol} faceAlt={EyesClosed} cloth="#A855F7" action="laugh" t={t} />
+          <PeepChar x={350} y={1320} s={0.352} pose={PointingFingerWB} hair={CornRows} face={SmileLol} faceAlt={SmileBig} cloth="#A855F7" action="laugh" t={t} />
           <LottieFace data={microbe} x={770} y={640} size={430} t={t} />
           <svg width="470" height="470" viewBox="0 0 470 470" style={{position: 'absolute', left: 770 - 235, top: 640 - 235, transform: `scale(${pop((lt - 0.8) / 0.4)})`}}>
             <circle cx="235" cy="235" r="205" fill="none" stroke="#EF4444" strokeWidth="30" />
@@ -320,27 +316,27 @@ export const BizarreEN: React.FC<{words: Word[]; starts: number[]; scenes: strin
           <House x={245} y={800} s={1.55} c="#FDE68A" />
           <House x={545} y={690} s={1.8} c="#FBCFE8" roof="#7A3B2E" />
           <House x={845} y={810} s={1.5} c="#BFDBFE" roof="#14532D" />
-          <PeepChar x={300} y={1410} s={0.282} pose={WalkingWB} hair={Twists} face={SmileLol} faceAlt={EyesClosed} cloth="#F97316" action="walk" t={t} />
+          <PeepChar x={300} y={1410} s={0.282} pose={WalkingWB} hair={Twists} face={SmileLol} faceAlt={SmileBig} cloth="#F97316" action="walk" t={t} />
           <PeepChar x={770} y={1410} s={0.282} pose={WalkingBW} hair={Afro} face={Concerned} faceAlt={SmileLol} skin="#6B3F1D" cloth="#0EA5E9" action="walk" t={t} phase={2} flip />
           <div style={{position: 'absolute', left: 0, right: 0, top: 300, textAlign: 'center', fontFamily: FB, fontSize: 190, color: '#fff', textShadow: '0 8px 0 rgba(0,0,0,.35),0 22px 50px rgba(0,0,0,.55)', transform: `scale(${pop(lt / 0.5)})`}}>
             {count(14)} <span style={{fontSize: 110, color: pal[2]}}>SCHOOLS</span>
           </div>
         </>}
         {scene === 'months18' && <>
-          <div style={{position: 'absolute', left: 540 - 250, top: 380, width: 500, height: 520, borderRadius: 34, background: '#FFF7E6', boxShadow: '0 34px 80px rgba(0,0,0,.5)', transform: `rotate(${Math.sin(t * 1.5) * 2.2}deg)`, overflow: 'hidden'}}>
+          <div style={{position: 'absolute', left: 165, top: 380, width: 480, height: 520, borderRadius: 34, background: '#FFF7E6', boxShadow: '0 34px 80px rgba(0,0,0,.5)', overflow: 'hidden'}}>
             <div style={{height: 118, background: '#DC2626', fontFamily: FB, fontSize: 76, color: '#fff', textAlign: 'center', paddingTop: 14, letterSpacing: 3}}>MONTHS</div>
             <div style={{fontFamily: FB, fontSize: 300, color: '#1F2937', textAlign: 'center', lineHeight: 1.15}}>{count(18)}</div>
           </div>
-          <PeepChar x={815} y={1450} s={0.317} pose={RestingWB} hair={MediumBangs} face={Tired} faceAlt={Calm} cloth="#475569" action="tired" t={t} />
+          <PeepChar x={835} y={1450} s={0.317} pose={RestingWB} hair={MediumBangs} face={Tired} faceAlt={Calm} cloth="#475569" action="tired" t={t} />
         </>}
         {scene === 'mind' && <>
           <PeepChar x={380} y={1330} s={0.84} pose={Explaining} hair={LongCurly} face={Awe} faceAlt={Concerned} skin="#8D5524" cloth="#DB2777" bust action="react" t={t} />
-          <LottieFace data={thinking} x={800} y={520} size={360} t={t} />
-          <LottieFace data={sparkles} x={800} y={520} size={520} t={t} phase={2} />
+          <LottieFace data={thinking} x={820} y={500} size={320} t={t} />
+          <LottieFace data={sparkles} x={820} y={500} size={440} t={t} phase={2} />
         </>}
         {scene === 'cta' && <>
           <PeepChar x={430} y={1340} s={0.9} pose={PointingUp} hair={BantuKnots} face={SmileBig} faceAlt={SmileLol} cloth="#22C55E" bust action="dance" t={t} />
-          <LottieFace data={rofl} x={835} y={460} size={330} t={t} />
+          <LottieFace data={rofl} x={845} y={430} size={300} t={t} />
           <LottieFace data={cry} x={180} y={430} size={210} t={t} phase={1} />
         </>}
       </div>
