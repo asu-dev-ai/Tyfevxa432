@@ -45,7 +45,7 @@ const Scene:React.FC<{si:number}>=({si})=>{
  if(si===0){
   overlay=<>
    <div style={{position:'absolute',right:230,top:170,fontFamily:FB,fontSize:200,color:'#FF0000',zIndex:70,transform:`scale(${pop((lt-0.25)/0.4)}) rotate(8deg)`,textShadow:'0 18px 40px rgba(255,0,0,0.3)'}}>?</div>
-   <Chip at={2.15} lt={lt} bg="#FF0000">YouTube bata raha hai</Chip>
+   <Chip at={2.15} lt={lt} bg="#16A34A" fontSize={50}>FREE VIRAL VIDEO IDEAS 💡</Chip>
   </>;
  } else if(si===1){
   const ring=ease((lt-1.7)/0.35); const tap=ease((lt-3.15)/0.3);
