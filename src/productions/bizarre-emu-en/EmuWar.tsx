@@ -6,6 +6,8 @@ const clamp=(v:number)=>Math.max(0,Math.min(1,v));
 const ease=(v:number)=>1-Math.pow(1-clamp(v),3);
 const pop=(v:number)=>{const p=clamp(v);return Math.max(.01,1+2.4*Math.pow(p-1,3)+1.4*Math.pow(p-1,2));};
 const lerp=(a:number,b:number,p:number)=>a+(b-a)*clamp(p);
+// HEAD-SAFE GUARD (2026-12-21 user): whole character (head incl.) inside 44px side margins every frame; no left-right dance/sway.
+const SAFE=44; const safeX=(x:number,w:number)=>Math.max(SAFE+w/2,Math.min(1080-SAFE-w/2,x));
 export type Word={w:string;start:number;end:number;sent:number};
 const KEY=new Set(['1932,','army','birds.','emu:','flightless,','fearless,','20,000','wheat','rabbits','machine','guns.','three','lewis','10,000','failed.','split','jammed.','truck','50','986','december','10,','withdrew.','fences.','won:','comments.','charged...','vanished.','scattering.','ruined.']);
 const Caption:React.FC<{words:Word[]}> = ({words})=>{
@@ -28,8 +30,8 @@ const Caption:React.FC<{words:Word[]}> = ({words})=>{
 const Emu:React.FC<{x:number;feet:number;h:number;t:number;speed?:number;flip?:boolean;phase?:number;helmet?:boolean;lean?:number;z?:number}> =
 ({x,feet,h,t,speed=9,flip,phase=0,helmet,lean=0,z=10})=>{
  const idx=Math.floor(t*speed+phase)%5;
- const bob=Math.abs(Math.sin(t*speed*Math.PI/2.5+phase))*-h*0.018;
- return <div style={{position:'absolute',left:x-h/2,top:feet-h*0.925+bob,width:h,height:h,transform:`scaleX(${flip?-1:1}) rotate(${lean}deg)`,transformOrigin:'50% 92%',zIndex:z}}>
+ const bob=Math.abs(Math.sin(t*speed*Math.PI/2.5+phase))*-h*0.018; const cx=safeX(x,h);
+ return <div style={{position:'absolute',left:cx-h/2,top:feet-h*0.925+bob,width:h,height:h,transform:`scaleX(${flip?-1:1})`,transformOrigin:'50% 92%',zIndex:z}}>
   <div style={{position:'absolute',left:h*0.14,bottom:h*0.045,width:h*0.72,height:h*0.055,borderRadius:'50%',background:'rgba(60,35,10,.30)'}}/>
   <Img src={staticFile(`bizarre-emu-en/emu${idx}.png`)} style={{width:'100%',height:'100%'}}/>
   {helmet&&<Img src={staticFile(`bizarre-emu-en/helmet${idx}.png`)} style={{position:'absolute',left:0,top:0,width:'100%',height:'100%'}}/>}
@@ -40,18 +42,18 @@ const Soldier:React.FC<{x:number;feet:number;h:number;t:number;pose:string;flip?
  if(pose==='walk'){name=Math.floor(t*6+phase)%2?'soldier_walk2':'soldier_walk1';bob=Math.abs(Math.sin(t*6*Math.PI+phase))*-h*0.02;}
  else if(pose==='run'){name=Math.floor(t*9+phase)%2?'soldier_walk2':'soldier_walk1';bob=Math.abs(Math.sin(t*9*Math.PI+phase))*-h*0.035;}
  else if(pose==='hold'){name=Math.floor(t*7+phase)%2?'soldier_hold2':'soldier_hold1';}
- else if(pose==='cheer'){name=Math.floor(t*5+phase)%2?'soldier_cheer2':'soldier_cheer1';bob=Math.abs(Math.sin(t*5*Math.PI+phase))*-h*0.05;}
+ else if(pose==='cheer'){name='soldier_cheer1';bob=0;}
  else if(pose==='action'){name=Math.floor(t*6+phase)%2?'soldier_action2':'soldier_action1';}
  else bob=Math.sin(t*2.4+phase)*h*0.008;
- const w=h*400/550;
- return <div style={{position:'absolute',left:x-w/2,top:feet-h+bob,width:w,height:h,transform:`scaleX(${flip?-1:1}) rotate(${lean}deg)`,transformOrigin:'50% 100%',zIndex:12}}>
+ const w=h*400/550; const cx=safeX(x,w);
+ return <div style={{position:'absolute',left:cx-w/2,top:feet-h+bob,width:w,height:h,transform:`scaleX(${flip?-1:1})`,transformOrigin:'50% 100%',zIndex:12}}>
   <div style={{position:'absolute',left:w*0.16,bottom:-4,width:w*0.68,height:h*0.045,borderRadius:'50%',background:'rgba(60,35,10,.30)'}}/>
   <Img src={staticFile(`bizarre-emu-en/${name}.png`)} style={{width:'100%',height:'100%'}}/>
  </div>;};
 const Gun:React.FC<{x:number;y:number;w:number;flip?:boolean;recoil?:number;shake?:number;t:number}> =
 ({x,y,w,flip,recoil=0,shake=0,t})=>{
- const h=w*380/620; const sx=shake?Math.sin(t*55)*7*shake:0; const sy=shake?Math.cos(t*47)*4*shake:0;
- return <div style={{position:'absolute',left:x-w/2+sx-(flip?-recoil:recoil),top:y-h/2+sy,width:w,height:h,transform:`scaleX(${flip?-1:1}) rotate(-2deg)`,zIndex:20}}>
+ const h=w*380/620; const cx=safeX(x,w); const sx=shake?Math.sin(t*55)*7*shake:0; const sy=shake?Math.cos(t*47)*4*shake:0;
+ return <div style={{position:'absolute',left:cx-w/2+sx-(flip?-recoil:recoil),top:y-h/2+sy,width:w,height:h,transform:`scaleX(${flip?-1:1}) rotate(-2deg)`,zIndex:20}}>
   <Img src={staticFile('bizarre-emu-en/gun.png')} style={{width:'100%',height:'100%'}}/>
  </div>;};
 const Flash:React.FC<{x:number;y:number;s:number;on:boolean}> = ({x,y,s,on})=> on?
@@ -89,8 +91,8 @@ const Fence:React.FC<{y:number;broken?:number;build?:number;t:number}> = ({y,bro
  </svg>;};
 const Rabbit:React.FC<{x:number;feet:number;h:number;t:number;phase?:number;flip?:boolean}> =
 ({x,feet,h,t,phase=0,flip})=>{
- const hop=Math.abs(Math.sin(t*4.6+phase)); const w=h*411/552;
- return <div style={{position:'absolute',left:x-w/2,top:feet-h-hop*105,width:w,height:h,transform:`scaleX(${flip?-1:1}) scaleY(${1-hop*0.07})`,transformOrigin:'50% 100%',zIndex:11}}>
+ const hop=Math.abs(Math.sin(t*4.6+phase)); const w=h*411/552; const cx=safeX(x,w);
+ return <div style={{position:'absolute',left:cx-w/2,top:feet-h-hop*105,width:w,height:h,transform:`scaleX(${flip?-1:1}) scaleY(${1-hop*0.07})`,transformOrigin:'50% 100%',zIndex:11}}>
   <div style={{position:'absolute',left:w*0.18,bottom:-6+hop*105,width:w*0.64,height:20,borderRadius:'50%',background:'rgba(60,35,10,.28)'}}/>
   <Img src={staticFile('bizarre-emu-en/rabbit.png')} style={{width:'100%',height:'100%'}}/>
  </div>;};
@@ -101,7 +103,7 @@ const Truck:React.FC<{x:number;feet:number;t:number}> = ({x,feet,t})=>{
    <g transform={`rotate(${rot})`} stroke="#4B5563" strokeWidth="13" strokeLinecap="round">
     <path d="M-30 0 H30 M0 -30 V30 M-21-21 L21 21 M21-21 L-21 21"/></g>
    <circle r="11" fill="#374151"/></g>);
- return <svg width="820" height="430" viewBox="0 0 820 430" style={{position:'absolute',left:x-410,top:feet-368-bounce,zIndex:8}}>
+ return <svg width="820" height="430" viewBox="0 0 820 430" style={{position:'absolute',left:safeX(x,820)-410,top:feet-368-bounce,zIndex:8}}>
   <rect x="30" y="118" width="470" height="150" rx="16" fill="#5A6248"/>
   <rect x="30" y="88" width="470" height="42" rx="12" fill="#48513B"/>
   {[90,190,290,390].map(xx=><rect key={xx} x={xx} y="118" width="20" height="150" fill="#48513B"/>)}
@@ -162,21 +164,21 @@ export const EmuWar:React.FC<{words:Word[];starts:number[];scenes:string[]}> = (
   <div style={{position:'absolute',inset:0,opacity:enter}}>
   {scene==='hook'&&<>
     <Dust x={300} y={GROUND-8} t={t}/><Dust x={790} y={GROUND-8} t={t} phase={.5}/>
-    <Soldier x={lerp(150,300,ease(lt/1.25))} feet={GROUND+34} h={610} t={t} pose={lt<1.3?'walk':'action'}/>
-    <Emu x={lerp(920,695,ease(lt/1.25))} feet={GROUND+44} h={740} t={t} flip speed={lt<1.3?9:3.2}/>
+    <Soldier x={lerp(255,320,ease(lt/1.25))} feet={GROUND+34} h={560} t={t} pose={lt<1.3?'walk':'action'}/>
+    <Emu x={lerp(700,675,ease(lt/1.25))} feet={GROUND+44} h={680} t={t} flip speed={lt<1.3?9:3.2}/>
     {lt>1.45&&<Flash x={540} y={GROUND-430} s={78*pop((lt-1.45)/.4)} on={lt<2.6}/>}
   </>}
   {scene==='emu'&&<>
     <SpeedLines t={t} y={560}/>
     <Dust x={430} y={GROUND-6} t={t} big={1.3}/>
     <Emu x={510} feet={GROUND+50} h={880} t={t} speed={10}/>
-    <Soldier x={870} feet={GROUND+34} h={470} t={t} pose="hurt" flip/>
+    <Soldier x={855} feet={GROUND+34} h={470} t={t} pose="hurt" flip/>
   </>}
   {scene==='flock'&&<>
     <Chip value={20000} lt={lt}/>
     <WheatRow t={t} y={GROUND+150} xs={[80,240,840,1000]}/>
-    <Emu x={215} feet={GROUND-122} h={430} t={t} speed={9} phase={1}/>
-    <Emu x={870} feet={GROUND-122} h={400} t={t} speed={9.6} phase={3}/>
+    <Emu x={260} feet={GROUND-122} h={430} t={t} speed={9} phase={1}/>
+    <Emu x={795} feet={GROUND-122} h={400} t={t} speed={9.6} phase={3}/>
     <Dust x={520} y={GROUND-4} t={t} big={1.4}/>
     <Emu x={545} feet={GROUND+62} h={780} t={t} speed={9.3} phase={2}/>
   </>}
@@ -184,34 +186,34 @@ export const EmuWar:React.FC<{words:Word[];starts:number[];scenes:string[]}> = (
     <Fence y={GROUND+96} broken={ease((lt-1.7)/0.8)} t={t}/>
     <WheatRow t={t} y={GROUND+170} fall={ease((lt-1.1)/1.2)} xs={[90,230,370,720,860,990]}/>
     <Dust x={540} y={GROUND-4} t={t} big={1.25}/>
-    <Emu x={lerp(300,700,ease(lt/3.4))} feet={GROUND+44} h={700} t={t} speed={8.6}/>
+    <Emu x={lerp(395,685,ease(lt/3.4))} feet={GROUND+44} h={700} t={t} speed={8.6}/>
   </>}
   {scene==='rabbits'&&<>
     <Fence y={GROUND+80} broken={1} t={t}/>
     <Rabbit x={lerp(180,430,ease(lt/2.8))} feet={GROUND+72} h={360} t={t}/>
     <Rabbit x={lerp(330,640,ease((lt-.5)/2.8))} feet={GROUND+104} h={320} t={t} phase={2}/>
     <Rabbit x={lerp(520,850,ease((lt-1)/2.8))} feet={GROUND+66} h={340} t={t} phase={4}/>
-    <Emu x={860} feet={GROUND-58} h={430} t={t} speed={5} flip/>
+    <Emu x={815} feet={GROUND-58} h={430} t={t} speed={5} flip/>
   </>}
   {scene==='farmer'&&<>
     <WheatRow t={t} y={GROUND+150} xs={[80,200,880,1000]}/>
     <Soldier x={400} feet={GROUND+40} h={560} t={t} pose="talk"/>
     {lt>1.5&&<div style={{transform:`scale(${pop((lt-1.5)/.45)})`,transformOrigin:'705px 825px'}}>
       <Gun x={705} y={825} w={430} t={t}/></div>}
-    <Emu x={855} feet={GROUND-24} h={460} t={t} speed={4.4} flip/>
+    <Emu x={805} feet={GROUND-24} h={460} t={t} speed={4.4} flip/>
   </>}
   {scene==='soldiers'&&<>
     <Chip value={10000} lt={lt}/>
-    <Soldier x={lerp(120,270,ease(lt/1.5))} feet={GROUND+22} h={470} t={t} pose="walk" phase={1}/>
-    <Soldier x={lerp(300,540,ease(lt/1.5))} feet={GROUND+58} h={540} t={t} pose="walk"/>
-    <Soldier x={lerp(480,800,ease(lt/1.5))} feet={GROUND+22} h={470} t={t} pose="walk" phase={2}/>
-    {lt>2.1&&<><Gun x={695} y={GROUND-185} w={300} t={t}/><Gun x={935} y={GROUND-170} w={270} t={t}/></>}
+    <Soldier x={lerp(215,270,ease(lt/1.5))} feet={GROUND+22} h={470} t={t} pose="walk" phase={1}/>
+    <Soldier x={lerp(380,540,ease(lt/1.5))} feet={GROUND+58} h={540} t={t} pose="walk"/>
+    <Soldier x={lerp(560,800,ease(lt/1.5))} feet={GROUND+22} h={470} t={t} pose="walk" phase={2}/>
+    {lt>2.1&&<><Gun x={695} y={GROUND-185} w={300} t={t}/><Gun x={900} y={GROUND-170} w={270} t={t}/></>}
   </>}
   {scene==='scatter'&&<>
     <Soldier x={250} feet={GROUND+36} h={500} t={t} pose="hold"/>
     <Gun x={420} y={GROUND-245} w={390} t={t} recoil={recoil}/>
     <Flash x={625} y={GROUND-258} s={62} on={fire&&lt>0.7&&lt<3.6}/>
-    <Emu x={lerp(700,880,ease(lt/2.6))} feet={GROUND+30} h={560} t={t} speed={11}/>
+    <Emu x={lerp(620,750,ease(lt/2.6))} feet={GROUND+30} h={560} t={t} speed={11}/>
     <Emu x={lerp(640,430,ease((lt-.4)/2.6))} feet={GROUND-70} h={420} t={t} speed={11} flip phase={2}/>
     <Emu x={lerp(760,600,ease((lt-.8)/2.6))} feet={GROUND+92} h={470} t={t} speed={11.6} phase={4}/>
     <Dust x={700} y={GROUND-4} t={t} big={1.3}/>
@@ -223,7 +225,7 @@ export const EmuWar:React.FC<{words:Word[];starts:number[];scenes:string[]}> = (
     <Soldier x={255} feet={GROUND+118} h={490} t={t} pose={lt>2.6?'hurt':'hold'}/>
     <Gun x={425} y={GROUND-128} w={390} t={t} recoil={lt<2.6?recoil:0} shake={lt>2.6?1:0}/>
     <Flash x={630} y={GROUND-141} s={58} on={fire&&lt>0.8&&lt<2.6}/>
-    <Emu x={lerp(890,725,ease(lt/3.2))} feet={GROUND-24} h={580} t={t} speed={10} flip/>
+    <Emu x={lerp(760,690,ease(lt/3.2))} feet={GROUND-24} h={540} t={t} speed={10} flip/>
     <Emu x={lerp(760,520,ease((lt-.6)/3.2))} feet={GROUND-96} h={430} t={t} speed={10.6} flip phase={3}/>
     {lt>2.7&&<svg width="190" height="190" viewBox="-100 -100 200 200" style={{position:'absolute',left:500,top:GROUND-540,transform:`scale(${pop((lt-2.7)/.4)}) rotate(-8deg)`,zIndex:35}}>
       <circle r="88" fill="#DC2626" stroke="#fff" strokeWidth="10"/>
@@ -232,30 +234,30 @@ export const EmuWar:React.FC<{words:Word[];starts:number[];scenes:string[]}> = (
   {scene==='truck'&&<>
     <SpeedLines t={t} y={500}/>
     <Dust x={330} y={GROUND+58} t={t} big={1.5}/>
-    <Truck x={440} feet={GROUND+74} t={t}/>
+    <Truck x={455} feet={GROUND+74} t={t}/>
     <Soldier x={330} feet={GROUND-168} h={390} t={t} pose="hold"/>
     <Gun x={500} y={GROUND-330} w={350} t={t} recoil={recoil}/>
     <Flash x={688} y={GROUND-343} s={54} on={fire&&lt>1}/>
-    <Emu x={845} feet={GROUND+40} h={500} t={t} speed={11.5}/>
+    <Emu x={785} feet={GROUND+40} h={500} t={t} speed={11.5}/>
   </>}
   {scene==='fast'&&<>
     <Chip value={50} unit="KM/H" lt={lt}/>
     <SpeedLines t={t} y={520}/>
     <Dust x={480} y={GROUND-2} t={t} big={1.6}/>
-    <Emu x={540} feet={GROUND+56} h={880} t={t} speed={12} lean={Math.sin(t*2.2)*3}/>
-    <Soldier x={205} feet={GROUND+30} h={460} t={t} pose="skid"/>
+    <Emu x={540} feet={GROUND+56} h={880} t={t} speed={12} />
+    <Soldier x={215} feet={GROUND+30} h={460} t={t} pose="skid"/>
   </>}
   {scene==='report'&&<>
     <Chip value={986} lt={lt}/>
     <WheatRow t={t} y={GROUND+160} fall={1} xs={[70,960]}/>
     <Soldier x={330} feet={GROUND+40} h={540} t={t} pose="hurt"/>
     <Gun x={330} y={GROUND+78} w={360} t={t}/>
-    <Emu x={760} feet={GROUND+36} h={640} t={t} speed={4.6}/>
+    <Emu x={715} feet={GROUND+36} h={640} t={t} speed={4.6}/>
   </>}
   {scene==='withdraw'&&<>
     <Soldier x={lerp(560,250,ease(lt/3.4))} feet={GROUND+30} h={490} t={t} pose="walk" flip/>
     <Soldier x={lerp(760,470,ease(lt/3.4))} feet={GROUND+58} h={530} t={t} pose="walk" flip phase={1.5}/>
-    <Emu x={805} feet={GROUND+34} h={580} t={t} speed={3.4} flip/>
+    <Emu x={745} feet={GROUND+34} h={580} t={t} speed={3.4} flip/>
   </>}
   {scene==='fence'&&<>
     <Emu x={lerp(320,740,ease(lt/3.8))} feet={GROUND-92} h={520} t={t} speed={8} z={4}/>
@@ -263,9 +265,9 @@ export const EmuWar:React.FC<{words:Word[];starts:number[];scenes:string[]}> = (
     <Soldier x={210} feet={GROUND+150} h={440} t={t} pose={lt>2.8?'cheer':'action'}/>
   </>}
   {scene==='cta'&&<>
-    <Soldier x={300} feet={GROUND+40} h={540} t={t} pose="cheer"/>
+    <Soldier x={260} feet={GROUND+40} h={520} t={t} pose="cheer"/>
     <Dust x={760} y={GROUND-4} t={t}/>
-    <Emu x={750} feet={GROUND+48} h={800} t={t} speed={7.5} flip helmet/>
+    <Emu x={685} feet={GROUND+48} h={700} t={t} speed={7.5} flip helmet/>
     {lt>1.6&&<svg width="300" height="230" viewBox="0 0 300 230" style={{position:'absolute',left:392,top:300,transform:`scale(${pop((lt-1.6)/.45)}) rotate(-4deg)`,zIndex:35}}>
       <path d="M28 18 H272 Q292 18 292 44 V140 Q292 166 272 166 H120 L58 216 L66 166 H28 Q8 166 8 140 V44 Q8 18 28 18Z" fill="#fff" stroke="#0B0F19" strokeWidth="9"/>
       {[82,150,218].map((cx,i)=><circle key={i} cx={cx} cy={92+Math.sin(t*6+i*1.2)*9} r="21" fill="#0B0F19"/>)}
