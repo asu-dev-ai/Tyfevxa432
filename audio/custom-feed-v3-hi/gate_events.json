@@ -1,0 +1,122 @@
+[
+ {
+  "time": 0.1,
+  "type": "hook_pop",
+  "label": "hook_pop"
+ },
+ {
+  "time": 0.6,
+  "type": "card1",
+  "label": "card1"
+ },
+ {
+  "time": 0.85,
+  "type": "card2",
+  "label": "card2"
+ },
+ {
+  "time": 1.1,
+  "type": "card3",
+  "label": "card3"
+ },
+ {
+  "time": 3.4,
+  "type": "bulb",
+  "label": "bulb"
+ },
+ {
+  "time": 4.3,
+  "type": "free_chip",
+  "label": "free_chip"
+ },
+ {
+  "time": 5.2,
+  "type": "trend",
+  "label": "trend"
+ },
+ {
+  "time": 9.279,
+  "type": "plus_ring",
+  "label": "plus_ring"
+ },
+ {
+  "time": 10.679,
+  "type": "plus_tap",
+  "label": "plus_tap"
+ },
+ {
+  "time": 12.188,
+  "type": "feed_chip",
+  "label": "feed_chip"
+ },
+ {
+  "time": 13.388,
+  "type": "pin_card",
+  "label": "pin_card"
+ },
+ {
+  "time": 14.988,
+  "type": "copy_done",
+  "label": "copy_done"
+ },
+ {
+  "time": 16.349,
+  "type": "paste_chip",
+  "label": "paste_chip"
+ },
+ {
+  "time": 17.649,
+  "type": "topic_chip",
+  "label": "topic_chip"
+ },
+ {
+  "time": 19.649,
+  "type": "search_go",
+  "label": "search_go"
+ },
+ {
+  "time": 22.725,
+  "type": "subs_bar",
+  "label": "subs_bar"
+ },
+ {
+  "time": 23.525,
+  "type": "views_bar",
+  "label": "views_bar"
+ },
+ {
+  "time": 26.163,
+  "type": "trophy_card",
+  "label": "trophy_card"
+ },
+ {
+  "time": 28.263,
+  "type": "arrow",
+  "label": "arrow"
+ },
+ {
+  "time": 28.663,
+  "type": "own_video",
+  "label": "own_video"
+ },
+ {
+  "time": 30.663,
+  "type": "rocket",
+  "label": "rocket"
+ },
+ {
+  "time": 31.463,
+  "type": "viral_chip",
+  "label": "viral_chip"
+ },
+ {
+  "time": 33.287,
+  "type": "cta_card",
+  "label": "cta_card"
+ },
+ {
+  "time": 34.687,
+  "type": "comment_chip",
+  "label": "comment_chip"
+ }
+]
