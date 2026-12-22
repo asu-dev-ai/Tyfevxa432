@@ -66,11 +66,11 @@
   {
    "t": 7.1,
    "event": "e7",
-   "file": "../../public/sfx/earshot/click__snap.wav",
-   "gain": 0.32,
+   "file": "../../public/sfx_raw/notification.wav",
+   "gain": 0.95,
    "scene": "S",
    "note": "e7",
-   "duck": true
+   "duck": false
   },
   {
    "t": 7.6,
