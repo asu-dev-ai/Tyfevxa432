@@ -185,7 +185,7 @@ export const BestUploadTime:React.FC=()=>{
    <Person left={720} top={980} scale={0.78} shirt="#0EA5E9" wave/>
    <Person left={395} top={1060} scale={0.72} shirt="#F59E0B"/>
    <Bubble label="UPLOAD AT 6 AM!" left={86} top={520} color="#F59E0B" lt={lt} delay={0.85} rot={-5}/>
-   <Bubble label="POST AT 2 PM!" left={470} top={700} color="#0EA5E9" lt={lt} delay={1.55} rot={4}/>
+   <Bubble label="POST AT 2 PM!" left={470} top={700} color="#0EA5E9" lt={lt} delay={1.85} rot={4}/>
    <Bubble label="7 PM IS BEST!" left={180} top={880} color="#DC2626" lt={lt} delay={2.3} rot={-3}/>
    {lt>2.3&&<div style={{position:'absolute',left:500,top:600,fontSize:110,zIndex:35,transform:`scale(${pop((lt-2.3)*2.6)}) rotate(${Math.sin(f/4)*10}deg)`}}>💥</div>}
   </>}

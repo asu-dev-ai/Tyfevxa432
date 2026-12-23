@@ -64,9 +64,9 @@
    "duck": true
   },
   {
-   "t": 4.15,
+   "t": 4.45,
    "event": "e7",
-   "file": "../../public/sfx/earshot/cut_hit__kick.wav",
+   "file": "../../public/sfx_raw/stamp_thud.wav",
    "gain": 0.75,
    "scene": "S",
    "note": "e7",
