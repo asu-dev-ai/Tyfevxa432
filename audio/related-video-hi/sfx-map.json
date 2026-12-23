@@ -1,0 +1,193 @@
+{
+ "events": [
+  {
+   "t": 0.1,
+   "event": "e0",
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.4,
+   "scene": "S",
+   "note": "e0",
+   "duck": true
+  },
+  {
+   "t": 1.0,
+   "event": "e1",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "e1",
+   "duck": true
+  },
+  {
+   "t": 2.4,
+   "event": "e2",
+   "file": "../../public/sfx/earshot/glitch__chirp.wav",
+   "gain": 0.4,
+   "scene": "S",
+   "note": "e2",
+   "duck": true
+  },
+  {
+   "t": 3.9,
+   "event": "e3",
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "e3",
+   "duck": true
+  },
+  {
+   "t": 5.38,
+   "event": "e4",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__swell.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "e4",
+   "duck": true
+  },
+  {
+   "t": 6.3,
+   "event": "e5",
+   "file": "../../public/sfx/earshot/pro_shimmer__m2.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "e5",
+   "duck": true
+  },
+  {
+   "t": 7.1,
+   "event": "e6",
+   "file": "../../public/sfx/earshot/pro_notify__ding_2045.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "e6",
+   "duck": true
+  },
+  {
+   "t": 8.14,
+   "event": "e7",
+   "file": "../../public/sfx/earshot/pro_pop__bloop.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "e7",
+   "duck": true
+  },
+  {
+   "t": 9.6,
+   "event": "e8",
+   "file": "../../public/sfx/earshot/pro_pop__boop.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "e8",
+   "duck": true
+  },
+  {
+   "t": 11.2,
+   "event": "e9",
+   "file": "../../public/sfx/earshot/click__soft.wav",
+   "gain": 0.55,
+   "scene": "S",
+   "note": "e9",
+   "duck": true
+  },
+  {
+   "t": 12.0,
+   "event": "e10",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "e10",
+   "duck": true
+  },
+  {
+   "t": 13.42,
+   "event": "e11",
+   "file": "../../public/sfx/earshot/swipe__glide.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "e11",
+   "duck": true
+  },
+  {
+   "t": 14.6,
+   "event": "e12",
+   "file": "../../public/sfx/earshot/pro_pop__tink.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "e12",
+   "duck": true
+  },
+  {
+   "t": 15.5,
+   "event": "e13",
+   "file": "../../public/sfx/earshot/pro_click__mouse.wav",
+   "gain": 0.5,
+   "scene": "S",
+   "note": "e13",
+   "duck": true
+  },
+  {
+   "t": 16.66,
+   "event": "e14",
+   "file": "../../public/sfx/earshot/toggle__latch.wav",
+   "gain": 0.5,
+   "scene": "S",
+   "note": "e14",
+   "duck": true
+  },
+  {
+   "t": 17.6,
+   "event": "e15",
+   "file": "../../public/sfx/earshot/mallet__glock.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "e15",
+   "duck": true
+  },
+  {
+   "t": 18.5,
+   "event": "e16",
+   "file": "../../public/sfx/earshot/pro_logo_sting__spark.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "e16",
+   "duck": true
+  },
+  {
+   "t": 19.58,
+   "event": "e17",
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "e17",
+   "duck": true
+  },
+  {
+   "t": 20.9,
+   "event": "e18",
+   "file": "../../public/sfx/earshot/glitch__data.wav",
+   "gain": 0.4,
+   "scene": "S",
+   "note": "e18",
+   "duck": true
+  },
+  {
+   "t": 22.2,
+   "event": "e19",
+   "file": "../../public/sfx/earshot/pro_notify__ding_2296.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "e19",
+   "duck": true
+  },
+  {
+   "t": 23.6,
+   "event": "e20",
+   "file": "../../public/sfx/earshot/click__snap.wav",
+   "gain": 0.5,
+   "scene": "S",
+   "note": "e20",
+   "duck": true
+  }
+ ]
+}

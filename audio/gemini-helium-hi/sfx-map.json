@@ -48,8 +48,8 @@
   {
    "t": 3.94,
    "event": "e5",
-   "file": "../../public/sfx/earshot/click__tink.wav",
-   "gain": 0.32,
+   "file": "../../public/sfx_raw/notification.wav",
+   "gain": 0.5,
    "scene": "S",
    "note": "e5",
    "duck": true
@@ -219,8 +219,8 @@
   {
    "t": 24.1,
    "event": "e24",
-   "file": "../../public/sfx_raw/impact_soft.wav",
-   "gain": 0.32,
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.6,
    "scene": "S",
    "note": "e24",
    "duck": true
