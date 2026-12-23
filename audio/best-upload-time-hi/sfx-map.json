@@ -67,7 +67,7 @@
    "t": 4.15,
    "event": "e7",
    "file": "../../public/sfx/earshot/pro_pop__double.wav",
-   "gain": 0.5,
+   "gain": 0.9,
    "scene": "S",
    "note": "e7",
    "duck": true
@@ -130,7 +130,7 @@
    "t": 9.35,
    "event": "e14",
    "file": "../../public/sfx/earshot/pro_whoosh_big__swell.wav",
-   "gain": 0.5,
+   "gain": 0.85,
    "scene": "S",
    "note": "e14",
    "duck": true
@@ -291,8 +291,8 @@
   {
    "t": 28.15,
    "event": "e32",
-   "file": "../../public/sfx/earshot/pro_pop_in__airy.wav",
-   "gain": 0.5,
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.8,
    "scene": "S",
    "note": "e32",
    "duck": true
