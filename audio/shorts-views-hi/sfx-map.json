@@ -1,0 +1,220 @@
+{
+ "events": [
+  {
+   "t": 0,
+   "event": "scene_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.15,
+   "scene": "S",
+   "note": "hook in",
+   "duck": true
+  },
+  {
+   "t": 0.3,
+   "event": "logo_in",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "shorts logo slide",
+   "duck": true
+  },
+  {
+   "t": 0.9,
+   "event": "views_counter",
+   "file": "../../public/sfx_raw/count_up.wav",
+   "gain": 0.39,
+   "scene": "S",
+   "note": "views counter 0->250K continuous stretch",
+   "duck": true
+  },
+  {
+   "t": 2.5,
+   "event": "views_up",
+   "file": "../../public/sfx_raw/error.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "views up alert",
+   "duck": true
+  },
+  {
+   "t": 3.3,
+   "event": "paisa_q",
+   "file": "../../public/sfx/earshot/pro_pop__tink.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "paisa question chip",
+   "duck": true
+  },
+  {
+   "t": 4.422,
+   "event": "card_play",
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "play replay card",
+   "duck": true
+  },
+  {
+   "t": 4.922,
+   "event": "chip_play",
+   "file": "../../public/sfx/earshot/click__soft.wav",
+   "gain": 0.24,
+   "scene": "S",
+   "note": "play chip click",
+   "duck": true
+  },
+  {
+   "t": 5.522,
+   "event": "chip_replay",
+   "file": "../../public/sfx/earshot/ui_pop__blip.wav",
+   "gain": 0.17,
+   "scene": "S",
+   "note": "replay chip",
+   "duck": true
+  },
+  {
+   "t": 6.222,
+   "event": "stamp_count",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "view count stamp",
+   "duck": true
+  },
+  {
+   "t": 7.222,
+   "event": "stamp_shart",
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.24,
+   "scene": "S",
+   "note": "watch time shart nahi stamp",
+   "duck": true
+  },
+  {
+   "t": 7.822,
+   "event": "chip_date",
+   "file": "../../public/sfx/earshot/pro_pop__bloop.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "31 march 2025 chip",
+   "duck": true
+  },
+  {
+   "t": 8.72,
+   "event": "card_engaged",
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "partner earning card",
+   "duck": true
+  },
+  {
+   "t": 9.22,
+   "event": "chip_partner",
+   "file": "../../public/sfx_raw/notification.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "partner program",
+   "duck": true
+  },
+  {
+   "t": 10.32,
+   "event": "chip_earning",
+   "file": "../../public/sfx/earshot/pro_notify__ding_1822.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "earning",
+   "duck": true
+  },
+  {
+   "t": 11.32,
+   "event": "engaged_big",
+   "file": "../../public/sfx_raw/impact_soft.wav",
+   "gain": 0.24,
+   "scene": "S",
+   "note": "engaged views lock-in",
+   "duck": true
+  },
+  {
+   "t": 13.32,
+   "event": "chip_ruk",
+   "file": "../../public/sfx/earshot/ui_pop__step.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "ruk kar dekhne wale chip",
+   "duck": true
+  },
+  {
+   "t": 15.596,
+   "event": "card_retention",
+   "file": "../../public/sfx/earshot/fit__snap__switch_flip.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "retention card flip",
+   "duck": true
+  },
+  {
+   "t": 16.096,
+   "event": "sirf_views",
+   "file": "../../public/sfx_raw/sweep_down.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "sirf views cross swipe",
+   "duck": true
+  },
+  {
+   "t": 17.2,
+   "event": "retention_chart",
+   "file": "../../public/sfx_raw/chart_up.wav",
+   "gain": 0.22,
+   "scene": "S",
+   "note": "retention chart up v1 once",
+   "duck": true
+  },
+  {
+   "t": 17.196,
+   "event": "chip_retention",
+   "file": "../../public/sfx_raw/whoosh_up.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "retention dekho chip",
+   "duck": true
+  },
+  {
+   "t": 18.679,
+   "event": "logo_final",
+   "file": "../../public/sfx/earshot/pro_notify__ding_2045.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "closing logo",
+   "duck": true
+  },
+  {
+   "t": 19.179,
+   "event": "question",
+   "file": "../../public/sfx/earshot/pro_pop_in__round.wav",
+   "gain": 0.18,
+   "scene": "S",
+   "note": "closing question",
+   "duck": true
+  },
+  {
+   "t": 19.879,
+   "event": "chip_comment",
+   "file": "../../public/sfx/earshot/click__tink.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "comment chip",
+   "duck": true
+  },
+  {
+   "t": 20.9,
+   "event": "done",
+   "file": "../../public/sfx_raw/done_chime.wav",
+   "gain": 0.16,
+   "scene": "S",
+   "note": "done chime",
+   "duck": true
+  }
+ ]
+}

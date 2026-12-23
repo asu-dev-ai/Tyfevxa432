@@ -1,0 +1,342 @@
+[
+ {
+  "time": 0.0,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 0.15,
+  "type": "card_slide",
+  "label": "storefront card"
+ },
+ {
+  "time": 5.99,
+  "type": "stamp_nowarning",
+  "label": "no warning stamp"
+ },
+ {
+  "time": 6.79,
+  "type": "chip_workers",
+  "label": "hundreds workers chip"
+ },
+ {
+  "time": 7.29,
+  "type": "chip_oneannounce",
+  "label": "one announcement chip"
+ },
+ {
+  "time": 8.43,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 8.63,
+  "type": "card_slide",
+  "label": "closed card"
+ },
+ {
+  "time": 8.83,
+  "type": "chip_dec5",
+  "label": "dec 5 chip"
+ },
+ {
+  "time": 11.03,
+  "type": "stamp_suspended",
+  "label": "suspended stamp"
+ },
+ {
+  "time": 14.25,
+  "type": "chip_noreason",
+  "label": "no reason chip"
+ },
+ {
+  "time": 15.15,
+  "type": "chip_nodate",
+  "label": "no date chip"
+ },
+ {
+  "time": 15.65,
+  "type": "chip_allsix",
+  "label": "all six chip"
+ },
+ {
+  "time": 15.75,
+  "type": "chip_socal",
+  "label": "socal chip"
+ },
+ {
+  "time": 16.8,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 17.0,
+  "type": "card_slide",
+  "label": "founding card"
+ },
+ {
+  "time": 21.5,
+  "type": "chip_chicken",
+  "label": "fried chicken chip"
+ },
+ {
+  "time": 22.2,
+  "type": "chip_waffles",
+  "label": "waffles chip"
+ },
+ {
+  "time": 22.9,
+  "type": "chip_line",
+  "label": "line chip"
+ },
+ {
+  "time": 23.5,
+  "type": "chip_original",
+  "label": "long beach original chip"
+ },
+ {
+  "time": 24.34,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 24.54,
+  "type": "card_slide",
+  "label": "storefront card"
+ },
+ {
+  "time": 24.94,
+  "type": "kinetic_famous",
+  "label": "famous faces kinetic"
+ },
+ {
+  "time": 26.68,
+  "type": "chip_obama",
+  "label": "obama chip"
+ },
+ {
+  "time": 28.48,
+  "type": "chip_snoop",
+  "label": "snoop chip"
+ },
+ {
+  "time": 29.48,
+  "type": "chip_larry",
+  "label": "larry king chip"
+ },
+ {
+  "time": 30.18,
+  "type": "chip_legend",
+  "label": "soul food legend chip"
+ },
+ {
+  "time": 31.79,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 31.99,
+  "type": "card_slide",
+  "label": "court card"
+ },
+ {
+  "time": 32.99,
+  "type": "kinetic_drowning",
+  "label": "buildings drowning"
+ },
+ {
+  "time": 34.93,
+  "type": "chip_5comp",
+  "label": "5 companies chip"
+ },
+ {
+  "time": 36.43,
+  "type": "stamp_chapter7",
+  "label": "chapter 7 stamp"
+ },
+ {
+  "time": 37.43,
+  "type": "chip_october",
+  "label": "liquidation october chip"
+ },
+ {
+  "time": 38.39,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 41.29,
+  "type": "chip_loandebt",
+  "label": "loan debt chip"
+ },
+ {
+  "time": 41.39,
+  "type": "panel_pop",
+  "label": "chart panel"
+ },
+ {
+  "time": 41.49,
+  "type": "chart_down",
+  "label": "buildings sinking chart_down v1 ONCE"
+ },
+ {
+  "time": 45.2,
+  "type": "chip_rent",
+  "label": "unpaid rent chip"
+ },
+ {
+  "time": 46.31,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 46.51,
+  "type": "card_slide",
+  "label": "court card"
+ },
+ {
+  "time": 48.31,
+  "type": "chip_realestate",
+  "label": "real estate chip"
+ },
+ {
+  "time": 49.68,
+  "type": "chip_notsaving",
+  "label": "not saving chip"
+ },
+ {
+  "time": 50.63,
+  "type": "stamp_selling",
+  "label": "selling buildings stamp"
+ },
+ {
+  "time": 51.68,
+  "type": "chip_forsale",
+  "label": "buildings for sale chip"
+ },
+ {
+  "time": 52.69,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 52.89,
+  "type": "card_drop",
+  "label": "closed card drop"
+ },
+ {
+  "time": 54.69,
+  "type": "stamp_vacate",
+  "label": "vacate dec 10 stamp"
+ },
+ {
+  "time": 57.0,
+  "type": "chip_hollywood",
+  "label": "hollywood location chip"
+ },
+ {
+  "time": 57.65,
+  "type": "chip_inglewood",
+  "label": "inglewood location chip"
+ },
+ {
+  "time": 58.3,
+  "type": "chip_anaheim",
+  "label": "anaheim location chip"
+ },
+ {
+  "time": 58.95,
+  "type": "chip_longbeach",
+  "label": "longbeach location chip"
+ },
+ {
+  "time": 59.6,
+  "type": "chip_southla",
+  "label": "southla location chip"
+ },
+ {
+  "time": 60.25,
+  "type": "chip_labrea",
+  "label": "labrea location chip"
+ },
+ {
+  "time": 60.5,
+  "type": "chip_sixdoors",
+  "label": "six doors closed chip"
+ },
+ {
+  "time": 61.15,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 61.35,
+  "type": "card_slide",
+  "label": "closed card"
+ },
+ {
+  "time": 62.55,
+  "type": "kinetic_hours",
+  "label": "only hours before"
+ },
+ {
+  "time": 63.75,
+  "type": "alert",
+  "label": "warning alert"
+ },
+ {
+  "time": 65.24,
+  "type": "chip_outofwork",
+  "label": "hundreds out chip"
+ },
+ {
+  "time": 66.14,
+  "type": "stamp_christmas",
+  "label": "weeks before christmas stamp"
+ },
+ {
+  "time": 66.84,
+  "type": "chip_nowarning2",
+  "label": "almost no warning chip"
+ },
+ {
+  "time": 68.19,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 68.39,
+  "type": "card_pop",
+  "label": "storefront card"
+ },
+ {
+  "time": 68.99,
+  "type": "chip_hopes",
+  "label": "welcome back chip"
+ },
+ {
+  "time": 73.15,
+  "type": "stamp_notdeclared",
+  "label": "not declared stamp"
+ },
+ {
+  "time": 75.72,
+  "type": "question_rise",
+  "label": "question rise"
+ },
+ {
+  "time": 78.32,
+  "type": "chip_comment",
+  "label": "comment chip"
+ },
+ {
+  "time": 80.78,
+  "type": "subscribe_bell",
+  "label": "subscribe + bell"
+ },
+ {
+  "time": 81.08,
+  "type": "click_sub",
+  "label": "subscribe click"
+ }
+]

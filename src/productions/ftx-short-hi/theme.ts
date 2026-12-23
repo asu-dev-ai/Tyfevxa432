@@ -1,0 +1,23 @@
+// VOX explainer theme — bright paper, flat bold accents, black edges, hard shadows.
+export const VX = {
+  paper: '#F7F2E7',
+  paperDeep: '#EFE6D0',
+  card: '#FFFFFF',
+  ink: '#17191F',
+  inkSoft: '#2A2D34',
+  dim: '#5C6068',
+  edge: '#17191F',
+  yellow: '#FFCF0A',
+  yellowSoft: '#FFE45C',
+  red: '#E63B2E',
+  redDark: '#B92418',
+  blue: '#2B50C8',
+  blueSoft: '#7C97E8',
+  money: '#1F9D55',
+  moneyDark: '#14663A',
+  gold: '#F5C518',
+  goldDark: '#8A6508',
+  highlight: 'rgba(255,207,10,0.55)',
+  shadow: '10px 12px 0 rgba(23,25,31,0.90)',
+  shadowSm: '6px 7px 0 rgba(23,25,31,0.90)',
+};

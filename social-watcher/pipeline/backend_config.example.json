@@ -1,0 +1,5 @@
+{
+  "enabled": false,
+  "endpoint": "https://your-backend.example.com/api/upload",
+  "_comment": "API key via environment variable only, never stored in files"
+}

@@ -1,0 +1,252 @@
+[
+ {
+  "time": 0.1,
+  "type": "hook",
+  "label": "hook"
+ },
+ {
+  "time": 0.5,
+  "type": "card0",
+  "label": "card0"
+ },
+ {
+  "time": 0.78,
+  "type": "card1",
+  "label": "card1"
+ },
+ {
+  "time": 1.06,
+  "type": "card2",
+  "label": "card2"
+ },
+ {
+  "time": 1.34,
+  "type": "card3",
+  "label": "card3"
+ },
+ {
+  "time": 3.6,
+  "type": "stamp",
+  "label": "stamp"
+ },
+ {
+  "time": 5.754,
+  "type": "whoosh0",
+  "label": "whoosh0"
+ },
+ {
+  "time": 5.854,
+  "type": "mascot0",
+  "label": "mascot0"
+ },
+ {
+  "time": 6.904,
+  "type": "feat0_0",
+  "label": "feat0_0"
+ },
+ {
+  "time": 7.754,
+  "type": "feat0_1",
+  "label": "feat0_1"
+ },
+ {
+  "time": 8.604,
+  "type": "feat0_2",
+  "label": "feat0_2"
+ },
+ {
+  "time": 9.454,
+  "type": "feat0_3",
+  "label": "feat0_3"
+ },
+ {
+  "time": 12.865,
+  "type": "price0",
+  "label": "price0"
+ },
+ {
+  "time": 15.435,
+  "type": "whoosh1",
+  "label": "whoosh1"
+ },
+ {
+  "time": 15.535,
+  "type": "mascot1",
+  "label": "mascot1"
+ },
+ {
+  "time": 16.585,
+  "type": "feat1_0",
+  "label": "feat1_0"
+ },
+ {
+  "time": 17.435,
+  "type": "feat1_1",
+  "label": "feat1_1"
+ },
+ {
+  "time": 18.285,
+  "type": "feat1_2",
+  "label": "feat1_2"
+ },
+ {
+  "time": 19.135,
+  "type": "feat1_3",
+  "label": "feat1_3"
+ },
+ {
+  "time": 22.483,
+  "type": "price1",
+  "label": "price1"
+ },
+ {
+  "time": 25.053,
+  "type": "whoosh2",
+  "label": "whoosh2"
+ },
+ {
+  "time": 25.153,
+  "type": "mascot2",
+  "label": "mascot2"
+ },
+ {
+  "time": 26.203,
+  "type": "feat2_0",
+  "label": "feat2_0"
+ },
+ {
+  "time": 27.053,
+  "type": "feat2_1",
+  "label": "feat2_1"
+ },
+ {
+  "time": 27.903,
+  "type": "feat2_2",
+  "label": "feat2_2"
+ },
+ {
+  "time": 28.753,
+  "type": "feat2_3",
+  "label": "feat2_3"
+ },
+ {
+  "time": 30.697,
+  "type": "price2",
+  "label": "price2"
+ },
+ {
+  "time": 33.267,
+  "type": "whoosh3",
+  "label": "whoosh3"
+ },
+ {
+  "time": 33.367,
+  "type": "mascot3",
+  "label": "mascot3"
+ },
+ {
+  "time": 34.417,
+  "type": "feat3_0",
+  "label": "feat3_0"
+ },
+ {
+  "time": 35.267,
+  "type": "feat3_1",
+  "label": "feat3_1"
+ },
+ {
+  "time": 36.117,
+  "type": "feat3_2",
+  "label": "feat3_2"
+ },
+ {
+  "time": 37.448,
+  "type": "price3",
+  "label": "price3"
+ },
+ {
+  "time": 36.967,
+  "type": "feat3_3",
+  "label": "feat3_3"
+ },
+ {
+  "time": 39.969,
+  "type": "bar0",
+  "label": "bar0"
+ },
+ {
+  "time": 40.969,
+  "type": "bar1",
+  "label": "bar1"
+ },
+ {
+  "time": 41.969,
+  "type": "bar2",
+  "label": "bar2"
+ },
+ {
+  "time": 42.969,
+  "type": "bar3",
+  "label": "bar3"
+ },
+ {
+  "time": 44.569,
+  "type": "plan_chip",
+  "label": "plan_chip"
+ },
+ {
+  "time": 46.618,
+  "type": "alert",
+  "label": "alert"
+ },
+ {
+  "time": 47.518,
+  "type": "lock0",
+  "label": "lock0"
+ },
+ {
+  "time": 48.218,
+  "type": "lock1",
+  "label": "lock1"
+ },
+ {
+  "time": 48.918,
+  "type": "lock2",
+  "label": "lock2"
+ },
+ {
+  "time": 49.618,
+  "type": "lock3",
+  "label": "lock3"
+ },
+ {
+  "time": 50.718,
+  "type": "test_chip",
+  "label": "test_chip"
+ },
+ {
+  "time": 52.651,
+  "type": "cta0",
+  "label": "cta0"
+ },
+ {
+  "time": 52.871,
+  "type": "cta1",
+  "label": "cta1"
+ },
+ {
+  "time": 53.091,
+  "type": "cta2",
+  "label": "cta2"
+ },
+ {
+  "time": 53.311,
+  "type": "cta3",
+  "label": "cta3"
+ },
+ {
+  "time": 53.951,
+  "type": "bell",
+  "label": "bell"
+ }
+]

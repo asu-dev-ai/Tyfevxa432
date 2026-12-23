@@ -1,0 +1,282 @@
+[
+ {
+  "time": 0.0,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 0.15,
+  "type": "card_slide",
+  "label": "bike card"
+ },
+ {
+  "time": 3.2,
+  "type": "chip_planned",
+  "label": "planned chip"
+ },
+ {
+  "time": 6.3,
+  "type": "stamp_653",
+  "label": "only 653 stamp"
+ },
+ {
+  "time": 6.62,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 6.82,
+  "type": "card_pop",
+  "label": "showroom card"
+ },
+ {
+  "time": 8.02,
+  "type": "stamp_bankrupt",
+  "label": "bankrupt stamp"
+ },
+ {
+  "time": 9.52,
+  "type": "kinetic_livewire",
+  "label": "this is livewire"
+ },
+ {
+  "time": 10.52,
+  "type": "chip_spinoff",
+  "label": "spinoff chip"
+ },
+ {
+  "time": 11.12,
+  "type": "chip_electric",
+  "label": "electric chip"
+ },
+ {
+  "time": 11.62,
+  "type": "chip_ch11",
+  "label": "chapter 11 chip"
+ },
+ {
+  "time": 12.36,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 12.56,
+  "type": "card_slide",
+  "label": "harley card"
+ },
+ {
+  "time": 12.86,
+  "type": "card_slide2",
+  "label": "livewire card"
+ },
+ {
+  "time": 16.16,
+  "type": "chip_valued",
+  "label": "valued chip"
+ },
+ {
+  "time": 16.96,
+  "type": "panel_pop",
+  "label": "plan chart panel"
+ },
+ {
+  "time": 17.36,
+  "type": "chart_up",
+  "label": "plan line up chart_up v1 ONCE"
+ },
+ {
+  "time": 20.7,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 20.9,
+  "type": "card_drop",
+  "label": "showroom card"
+ },
+ {
+  "time": 21.0,
+  "type": "kinetic_reality",
+  "label": "reality bit hard"
+ },
+ {
+  "time": 24.28,
+  "type": "chip_2023",
+  "label": "2023 chip"
+ },
+ {
+  "time": 24.88,
+  "type": "chip_vsplan",
+  "label": "vs plan chip"
+ },
+ {
+  "time": 25.61,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 26.01,
+  "type": "chip_612",
+  "label": "612 pop"
+ },
+ {
+  "time": 26.61,
+  "type": "panel_pop",
+  "label": "flatline panel"
+ },
+ {
+  "time": 26.91,
+  "type": "chart_down",
+  "label": "sales flatline chart_down v1 ONCE"
+ },
+ {
+  "time": 28.09,
+  "type": "chip_653",
+  "label": "653 pop"
+ },
+ {
+  "time": 31.29,
+  "type": "stamp_loss",
+  "label": "lost stamp"
+ },
+ {
+  "time": 32.09,
+  "type": "alert_revenue",
+  "label": "revenue alert"
+ },
+ {
+  "time": 32.58,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 34.78,
+  "type": "chip_cash",
+  "label": "cash chip"
+ },
+ {
+  "time": 35.38,
+  "type": "chip_9months",
+  "label": "9 months chip"
+ },
+ {
+  "time": 35.58,
+  "type": "panel_pop",
+  "label": "cash panel"
+ },
+ {
+  "time": 35.88,
+  "type": "chart_down",
+  "label": "cash falling chart_down v1 ONCE"
+ },
+ {
+  "time": 38.45,
+  "type": "chip_89",
+  "label": "89 percent chip"
+ },
+ {
+  "time": 39.85,
+  "type": "stamp_nofunding",
+  "label": "no more funding stamp"
+ },
+ {
+  "time": 40.85,
+  "type": "chip_walked",
+  "label": "walked away chip"
+ },
+ {
+  "time": 42.25,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 42.45,
+  "type": "card_slide",
+  "label": "gavel card"
+ },
+ {
+  "time": 44.05,
+  "type": "stamp_ch11",
+  "label": "chapter 11 stamp"
+ },
+ {
+  "time": 46.53,
+  "type": "kinetic_bidder",
+  "label": "opening bidder"
+ },
+ {
+  "time": 47.98,
+  "type": "stamp_harley",
+  "label": "harley itself stamp"
+ },
+ {
+  "time": 49.08,
+  "type": "chip_25m",
+  "label": "$25M debt chip"
+ },
+ {
+  "time": 50.28,
+  "type": "chip_25cash",
+  "label": "$2.5M cash chip"
+ },
+ {
+  "time": 52.59,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 52.79,
+  "type": "card_slide",
+  "label": "livewire card"
+ },
+ {
+  "time": 53.19,
+  "type": "card_slide2",
+  "label": "harley card"
+ },
+ {
+  "time": 54.79,
+  "type": "chip_company",
+  "label": "company chip"
+ },
+ {
+  "time": 55.99,
+  "type": "stamp_loan",
+  "label": "price of loan stamp"
+ },
+ {
+  "time": 57.19,
+  "type": "chip_bid",
+  "label": "bid recap chip"
+ },
+ {
+  "time": 59.51,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 59.71,
+  "type": "card_pop",
+  "label": "question card"
+ },
+ {
+  "time": 60.31,
+  "type": "question_rise",
+  "label": "question rise"
+ },
+ {
+  "time": 62.71,
+  "type": "chip_comment",
+  "label": "comment chip"
+ },
+ {
+  "time": 65.49,
+  "type": "subscribe_bell",
+  "label": "subscribe + bell"
+ },
+ {
+  "time": 65.79,
+  "type": "click_sub",
+  "label": "subscribe click"
+ }
+]

@@ -1,0 +1,97 @@
+[
+ {
+  "time": 0,
+  "type": "scene_in",
+  "label": "hook in"
+ },
+ {
+  "time": 0.3,
+  "type": "cover_in",
+  "label": "official image slide"
+ },
+ {
+  "time": 2.2,
+  "type": "wave",
+  "label": "waveform bars"
+ },
+ {
+  "time": 3.2,
+  "type": "risk_alert",
+  "label": "channel risk alert"
+ },
+ {
+  "time": 4.7,
+  "type": "cover_yes",
+  "label": "official image card"
+ },
+ {
+  "time": 5.3,
+  "type": "chip_real",
+  "label": "real scene chip"
+ },
+ {
+  "time": 8.0,
+  "type": "yes_click",
+  "label": "YES radio click"
+ },
+ {
+  "time": 9.2,
+  "type": "lazmi",
+  "label": "yes lazmi label"
+ },
+ {
+  "time": 10.724,
+  "type": "danger_card",
+  "label": "danger card"
+ },
+ {
+  "time": 11.124,
+  "type": "chip_action",
+  "label": "youtube action chip"
+ },
+ {
+  "time": 12.224,
+  "type": "stamp_remove",
+  "label": "video remove stamp"
+ },
+ {
+  "time": 14.024,
+  "type": "stamp_partner",
+  "label": "partner program stamp"
+ },
+ {
+  "time": 16.039,
+  "type": "safe_card",
+  "label": "safe card flip"
+ },
+ {
+  "time": 16.739,
+  "type": "views_bar",
+  "label": "views bar up once"
+ },
+ {
+  "time": 17.439,
+  "type": "earning_bar",
+  "label": "earning bar up"
+ },
+ {
+  "time": 18.539,
+  "type": "chip_safe",
+  "label": "befiker chip"
+ },
+ {
+  "time": 19.442,
+  "type": "cover_final",
+  "label": "closing question"
+ },
+ {
+  "time": 19.942,
+  "type": "chip_comment",
+  "label": "comment chip"
+ },
+ {
+  "time": 21.3,
+  "type": "done",
+  "label": "done chime"
+ }
+]

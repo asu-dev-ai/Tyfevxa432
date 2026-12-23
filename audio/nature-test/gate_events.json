@@ -1,0 +1,27 @@
+[
+ {
+  "time": 0,
+  "type": "scene_in",
+  "label": "scene transition"
+ },
+ {
+  "time": 5,
+  "type": "scene_in",
+  "label": "scene transition"
+ },
+ {
+  "time": 10,
+  "type": "scene_in",
+  "label": "scene transition"
+ },
+ {
+  "time": 15,
+  "type": "scene_in",
+  "label": "scene transition"
+ },
+ {
+  "time": 20,
+  "type": "scene_in",
+  "label": "scene transition"
+ }
+]

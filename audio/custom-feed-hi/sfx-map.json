@@ -1,0 +1,175 @@
+{
+ "events": [
+  {
+   "t": 0.05,
+   "event": "play_pop",
+   "file": "../../public/sfx/earshot/pro_pop_in__deep.wav",
+   "gain": 0.22,
+   "scene": "S",
+   "note": "play badge pop",
+   "duck": true
+  },
+  {
+   "t": 0.5,
+   "event": "question_pop",
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "question mark pop",
+   "duck": true
+  },
+  {
+   "t": 1.2,
+   "event": "guess_cross",
+   "file": "../../public/sfx/earshot/swipe__flick.wav",
+   "gain": 0.22,
+   "scene": "S",
+   "note": "guess cross swipe",
+   "duck": true
+  },
+  {
+   "t": 3.433,
+   "event": "plus_pop",
+   "file": "../../public/sfx/earshot/pro_pop_in__round.wav",
+   "gain": 0.22,
+   "scene": "S",
+   "note": "plus button pop",
+   "duck": true
+  },
+  {
+   "t": 4.55,
+   "event": "plus_tap",
+   "file": "../../public/sfx/earshot/pro_notify__ding_2045.wav",
+   "gain": 0.3,
+   "scene": "S",
+   "note": "plus tap click",
+   "duck": true
+  },
+  {
+   "t": 5.333,
+   "event": "feed_card",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "custom feed card slide",
+   "duck": true
+  },
+  {
+   "t": 6.594,
+   "event": "prompt_box",
+   "file": "../../public/sfx/earshot/ui_pop__soft.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "prompt box pop",
+   "duck": true
+  },
+  {
+   "t": 7.744,
+   "event": "typing",
+   "file": "../../public/sfx_raw/typing.wav",
+   "gain": 0.16,
+   "scene": "S",
+   "note": "prompt typing",
+   "duck": true
+  },
+  {
+   "t": 10.094,
+   "event": "send_arrow",
+   "file": "../../public/sfx/earshot/logo_sting__spark.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "send arrow",
+   "duck": true
+  },
+  {
+   "t": 11.199,
+   "event": "num_50k",
+   "file": "../../public/sfx/earshot/pro_pop__tink.wav",
+   "gain": 0.22,
+   "scene": "S",
+   "note": "50K pop",
+   "duck": true
+  },
+  {
+   "t": 12.899,
+   "event": "num_views",
+   "file": "../../public/sfx/earshot/mallet__up4.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "5-10x pop",
+   "duck": true
+  },
+  {
+   "t": 14.499,
+   "event": "num_months",
+   "file": "../../public/sfx/earshot/ui_pop__step.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "6 months pop",
+   "duck": true
+  },
+  {
+   "t": 16.286,
+   "event": "bar_small",
+   "file": "../../public/sfx/earshot/pro_pop_in__knock.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "small channel bar",
+   "duck": true
+  },
+  {
+   "t": 17.486,
+   "event": "bar_views",
+   "file": "../../public/sfx_raw/chart_up.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "views bar chart up once",
+   "duck": true
+  },
+  {
+   "t": 20.631,
+   "event": "topic_card",
+   "file": "../../public/sfx/earshot/pro_pop__boop.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "topic card",
+   "duck": true
+  },
+  {
+   "t": 21.831,
+   "event": "angle_arrow",
+   "file": "../../public/sfx/earshot/swipe__glide.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "angle arrow swipe",
+   "duck": true
+  },
+  {
+   "t": 22.331,
+   "event": "angle_card",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "your angle card",
+   "duck": true
+  },
+  {
+   "t": 22.981,
+   "event": "copy_no",
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.22,
+   "scene": "S",
+   "note": "copy cross stamp",
+   "duck": true
+  },
+  {
+   "t": 24.163,
+   "event": "comment_pop",
+   "file": "../../public/sfx/earshot/notify__mid_tine.wav",
+   "gain": 0.2,
+   "scene": "S",
+   "note": "comment bubble pop",
+   "duck": true
+  }
+ ]
+}

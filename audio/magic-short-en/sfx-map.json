@@ -1,0 +1,623 @@
+{
+ "events": [
+  {
+   "t": 0.0,
+   "event": "scene_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.14,
+   "scene": "S1",
+   "note": "scene in",
+   "duck": true
+  },
+  {
+   "t": 0.15,
+   "event": "card_slide",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.14,
+   "scene": "S1",
+   "note": "reject card",
+   "duck": true
+  },
+  {
+   "t": 1.2,
+   "event": "counter_10b",
+   "file": "../../public/sfx_raw/count_up.wav",
+   "gain": 0.5,
+   "scene": "S1",
+   "note": "0->$10B (ONE continuous stretch, no tiling, no riser)",
+   "duck": true,
+   "atempo": 1.0
+  },
+  {
+   "t": 3.72,
+   "event": "stamp_no",
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.25,
+   "scene": "S1",
+   "note": "he said no stamp",
+   "duck": true
+  },
+  {
+   "t": 4.72,
+   "event": "chip_quit",
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.14,
+   "scene": "S1",
+   "note": "quit chip",
+   "duck": true
+  },
+  {
+   "t": 5.32,
+   "event": "chip_frontier",
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.14,
+   "scene": "S1",
+   "note": "frontier chip",
+   "duck": true
+  },
+  {
+   "t": 6.35,
+   "event": "scene_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.14,
+   "scene": "S2",
+   "note": "scene in",
+   "duck": true
+  },
+  {
+   "t": 6.55,
+   "event": "card_slide",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.14,
+   "scene": "S2",
+   "note": "core card",
+   "duck": true
+  },
+  {
+   "t": 8.15,
+   "event": "kinetic",
+   "file": "../../public/sfx_raw/whoosh_up.wav",
+   "gain": 0.14,
+   "scene": "S2",
+   "note": "coding models",
+   "duck": true
+  },
+  {
+   "t": 9.64,
+   "event": "chip_dec9",
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.14,
+   "scene": "S2",
+   "note": "dec 9 chip",
+   "duck": true
+  },
+  {
+   "t": 10.34,
+   "event": "chip_announce",
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.14,
+   "scene": "S2",
+   "note": "announce chip",
+   "duck": true
+  },
+  {
+   "t": 11.14,
+   "event": "stamp_pivot",
+   "file": "../../public/sfx_raw/impact_soft.wav",
+   "gain": 0.2,
+   "scene": "S2",
+   "note": "pivot stamp",
+   "duck": true
+  },
+  {
+   "t": 12.29,
+   "event": "scene_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.14,
+   "scene": "S3",
+   "note": "scene in",
+   "duck": true
+  },
+  {
+   "t": 13.29,
+   "event": "counter_768",
+   "file": "../../public/sfx_raw/count_up.wav",
+   "gain": 0.5,
+   "scene": "S3",
+   "note": "0->$768M (ONE continuous stretch, no tiling, no riser)",
+   "duck": true,
+   "atempo": 1.0
+  },
+  {
+   "t": 14.29,
+   "event": "chip_raised",
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.14,
+   "scene": "S3",
+   "note": "raised chip",
+   "duck": true
+  },
+  {
+   "t": 15.34,
+   "event": "panel_pop",
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.14,
+   "scene": "S3",
+   "note": "chart panel",
+   "duck": true
+  },
+  {
+   "t": 15.64,
+   "event": "chart_up",
+   "file": "../../public/sfx_raw/chart_up.wav",
+   "gain": 0.25,
+   "scene": "S3",
+   "note": "valuation up chart_up v1 ONCE",
+   "duck": true
+  },
+  {
+   "t": 16.64,
+   "event": "counter_275",
+   "file": "../../public/sfx_raw/count_up.wav",
+   "gain": 0.5,
+   "scene": "S3",
+   "note": "0->$2.75B (ONE continuous stretch, no tiling, no riser)",
+   "duck": true,
+   "atempo": 1.0
+  },
+  {
+   "t": 17.74,
+   "event": "chip_value",
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.14,
+   "scene": "S3",
+   "note": "last valuation chip",
+   "duck": true
+  },
+  {
+   "t": 18.59,
+   "event": "scene_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.14,
+   "scene": "S4",
+   "note": "scene in",
+   "duck": true
+  },
+  {
+   "t": 18.79,
+   "event": "card_slide",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.14,
+   "scene": "S4",
+   "note": "gpu card",
+   "duck": true
+  },
+  {
+   "t": 20.79,
+   "event": "counter_10x",
+   "file": "../../public/sfx_raw/count_up.wav",
+   "gain": 0.5,
+   "scene": "S4",
+   "note": "0->10x (ONE continuous stretch, no tiling, no riser)",
+   "duck": true,
+   "atempo": 1.0
+  },
+  {
+   "t": 21.99,
+   "event": "chip_vs",
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.14,
+   "scene": "S4",
+   "note": "vs open models chip",
+   "duck": true
+  },
+  {
+   "t": 23.91,
+   "event": "stamp_unverified",
+   "file": "../../public/sfx_raw/error.wav",
+   "gain": 0.2,
+   "scene": "S4",
+   "note": "unverified stamp",
+   "duck": true
+  },
+  {
+   "t": 25.23,
+   "event": "scene_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.14,
+   "scene": "S5",
+   "note": "scene in",
+   "duck": true
+  },
+  {
+   "t": 25.43,
+   "event": "card_slide",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.14,
+   "scene": "S5",
+   "note": "offer card",
+   "duck": true
+  },
+  {
+   "t": 27.03,
+   "event": "counter_offer10b",
+   "file": "../../public/sfx_raw/count_up.wav",
+   "gain": 0.5,
+   "scene": "S5",
+   "note": "0->$10B offer (ONE continuous stretch, no tiling, no riser)",
+   "duck": true,
+   "atempo": 1.0
+  },
+  {
+   "t": 28.23,
+   "event": "chip_headline",
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.14,
+   "scene": "S5",
+   "note": "headline chip",
+   "duck": true
+  },
+  {
+   "t": 30.85,
+   "event": "stamp_oldpath",
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.25,
+   "scene": "S5",
+   "note": "old path stamp",
+   "duck": true
+  },
+  {
+   "t": 32.09,
+   "event": "scene_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.14,
+   "scene": "S6",
+   "note": "scene in",
+   "duck": true
+  },
+  {
+   "t": 32.29,
+   "event": "card_slide",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.14,
+   "scene": "S6",
+   "note": "pause card",
+   "duck": true
+  },
+  {
+   "t": 32.99,
+   "event": "card_slide2",
+   "file": "../../public/sfx_raw/whoosh.wav",
+   "gain": 0.14,
+   "scene": "S6",
+   "note": "race card",
+   "duck": true
+  },
+  {
+   "t": 33.69,
+   "event": "kinetic_hypo",
+   "file": "../../public/sfx_raw/sweep_down.wav",
+   "gain": 0.16,
+   "scene": "S6",
+   "note": "hypocritical",
+   "duck": true
+  },
+  {
+   "t": 34.89,
+   "event": "chip_pause",
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.14,
+   "scene": "S6",
+   "note": "pause chip",
+   "duck": true
+  },
+  {
+   "t": 35.69,
+   "event": "chip_race",
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.3,
+   "scene": "S6",
+   "note": "race chip",
+   "duck": false
+  },
+  {
+   "t": 37.53,
+   "event": "stamp_refused",
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.25,
+   "scene": "S6",
+   "note": "refused stamp",
+   "duck": true
+  },
+  {
+   "t": 38.27,
+   "event": "scene_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.14,
+   "scene": "S7",
+   "note": "scene in",
+   "duck": true
+  },
+  {
+   "t": 38.67,
+   "event": "stamp_third",
+   "file": "../../public/sfx_raw/impact_soft.wav",
+   "gain": 0.2,
+   "scene": "S7",
+   "note": "one in three stamp",
+   "duck": true
+  },
+  {
+   "t": 40.52,
+   "event": "counter_33cut",
+   "file": "../../public/sfx_raw/count_up.wav",
+   "gain": 0.5,
+   "scene": "S7",
+   "note": "0->33% cut (ONE continuous stretch, no tiling, no riser)",
+   "duck": true,
+   "atempo": 1.0
+  },
+  {
+   "t": 40.72,
+   "event": "panel_pop",
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.14,
+   "scene": "S7",
+   "note": "chart panel",
+   "duck": true
+  },
+  {
+   "t": 41.02,
+   "event": "chart_down",
+   "file": "../../public/sfx_raw/chart_down.wav",
+   "gain": 0.25,
+   "scene": "S7",
+   "note": "staff down chart_down v1 ONCE",
+   "duck": true
+  },
+  {
+   "t": 42.32,
+   "event": "counter_6mo",
+   "file": "../../public/sfx_raw/count_up.wav",
+   "gain": 0.5,
+   "scene": "S7",
+   "note": "0->6 months (ONE continuous stretch, no tiling, no riser)",
+   "duck": true,
+   "atempo": 1.0
+  },
+  {
+   "t": 43.12,
+   "event": "chip_severance",
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.14,
+   "scene": "S7",
+   "note": "severance chip",
+   "duck": true
+  },
+  {
+   "t": 43.62,
+   "event": "chip_health",
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.14,
+   "scene": "S7",
+   "note": "healthcare chip",
+   "duck": true
+  },
+  {
+   "t": 44.11,
+   "event": "scene_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.14,
+   "scene": "S8",
+   "note": "scene in",
+   "duck": true
+  },
+  {
+   "t": 44.31,
+   "event": "card_slide",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.14,
+   "scene": "S8",
+   "note": "shield card",
+   "duck": true
+  },
+  {
+   "t": 44.81,
+   "event": "stamp_notsale",
+   "file": "../../public/sfx_raw/done_chime.wav",
+   "gain": 0.2,
+   "scene": "S8",
+   "note": "not for sale stamp",
+   "duck": true
+  },
+  {
+   "t": 47.72,
+   "event": "kinetic_well",
+   "file": "../../public/sfx_raw/whoosh_up.wav",
+   "gain": 0.14,
+   "scene": "S8",
+   "note": "make ai go well",
+   "duck": true
+  },
+  {
+   "t": 48.82,
+   "event": "chip_align",
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.14,
+   "scene": "S8",
+   "note": "alignment chip",
+   "duck": true
+  },
+  {
+   "t": 49.87,
+   "event": "scene_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.14,
+   "scene": "S9",
+   "note": "scene in",
+   "duck": true
+  },
+  {
+   "t": 50.07,
+   "event": "card_pop",
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.14,
+   "scene": "S9",
+   "note": "core card",
+   "duck": true
+  },
+  {
+   "t": 51.07,
+   "event": "chip_apollo",
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.14,
+   "scene": "S9",
+   "note": "apollo chip",
+   "duck": true
+  },
+  {
+   "t": 53.29,
+   "event": "chip_evals",
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.14,
+   "scene": "S9",
+   "note": "evals chip",
+   "duck": true
+  },
+  {
+   "t": 54.29,
+   "event": "chip_frontier2",
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.14,
+   "scene": "S9",
+   "note": "frontier chip",
+   "duck": true
+  },
+  {
+   "t": 55.69,
+   "event": "stamp_audit",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.18,
+   "scene": "S9",
+   "note": "audit stamp",
+   "duck": true
+  },
+  {
+   "t": 57.67,
+   "event": "scene_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.14,
+   "scene": "S10",
+   "note": "scene in",
+   "duck": true
+  },
+  {
+   "t": 57.87,
+   "event": "card_slide",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.14,
+   "scene": "S10",
+   "note": "gpu card",
+   "duck": true
+  },
+  {
+   "t": 59.07,
+   "event": "chip_ip",
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.14,
+   "scene": "S10",
+   "note": "ip chip",
+   "duck": true
+  },
+  {
+   "t": 59.87,
+   "event": "chip_ent",
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.14,
+   "scene": "S10",
+   "note": "enterprise chip",
+   "duck": true
+  },
+  {
+   "t": 61.75,
+   "event": "kinetic_gpu",
+   "file": "../../public/sfx_raw/whoosh_up.wav",
+   "gain": 0.14,
+   "scene": "S10",
+   "note": "gpu infra",
+   "duck": true
+  },
+  {
+   "t": 62.95,
+   "event": "chip_startups",
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.14,
+   "scene": "S10",
+   "note": "startups chip",
+   "duck": true
+  },
+  {
+   "t": 63.65,
+   "event": "chip_cloud",
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.14,
+   "scene": "S10",
+   "note": "cloud chip",
+   "duck": true
+  },
+  {
+   "t": 65.15,
+   "event": "scene_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.14,
+   "scene": "S11",
+   "note": "scene in",
+   "duck": true
+  },
+  {
+   "t": 65.35,
+   "event": "card_pop",
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.14,
+   "scene": "S11",
+   "note": "question card",
+   "duck": true
+  },
+  {
+   "t": 65.95,
+   "event": "question_rise",
+   "file": "../../public/sfx_raw/whoosh_up.wav",
+   "gain": 0.14,
+   "scene": "S11",
+   "note": "question rise",
+   "duck": true
+  },
+  {
+   "t": 67.75,
+   "event": "chip_comment",
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.14,
+   "scene": "S11",
+   "note": "comment chip",
+   "duck": true
+  },
+  {
+   "t": 69.04,
+   "event": "subscribe_bell",
+   "file": "../../public/sfx/earshot/fit__bell__small_bell.wav",
+   "gain": 0.2,
+   "scene": "S11",
+   "note": "subscribe + bell",
+   "duck": true
+  },
+  {
+   "t": 69.34,
+   "event": "click_sub",
+   "file": "../../public/sfx/earshot/click__soft.wav",
+   "gain": 0.14,
+   "scene": "S11",
+   "note": "subscribe click",
+   "duck": true
+  }
+ ]
+}

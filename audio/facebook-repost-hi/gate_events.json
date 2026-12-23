@@ -1,0 +1,92 @@
+[
+ {
+  "time": 0,
+  "type": "scene_in",
+  "label": "hook in"
+ },
+ {
+  "time": 0.3,
+  "type": "logo_in",
+  "label": "official facebook logo slide"
+ },
+ {
+  "time": 1.2,
+  "type": "chip_repost",
+  "label": "repost chip"
+ },
+ {
+  "time": 1.5,
+  "type": "reach_down",
+  "label": "reach chart down once"
+ },
+ {
+  "time": 2.9,
+  "type": "chip_reach",
+  "label": "reach girti alert"
+ },
+ {
+  "time": 4.939,
+  "type": "chip_subtitle",
+  "label": "subtitle chip"
+ },
+ {
+  "time": 5.639,
+  "type": "chip_border",
+  "label": "border chip"
+ },
+ {
+  "time": 6.339,
+  "type": "chip_watermark",
+  "label": "watermark chip"
+ },
+ {
+  "time": 7.539,
+  "type": "stamp_original_nahi",
+  "label": "original nahi stamp"
+ },
+ {
+  "time": 9.729,
+  "type": "chip_risk",
+  "label": "repeat risk chip"
+ },
+ {
+  "time": 11.029,
+  "type": "dist_down",
+  "label": "distribution bar down"
+ },
+ {
+  "time": 12.529,
+  "type": "stamp_monetization",
+  "label": "monetization band stamp"
+ },
+ {
+  "time": 16.602,
+  "type": "chip_voice",
+  "label": "voice chip"
+ },
+ {
+  "time": 17.202,
+  "type": "chip_commentary",
+  "label": "commentary chip"
+ },
+ {
+  "time": 17.802,
+  "type": "chip_angle",
+  "label": "angle chip"
+ },
+ {
+  "time": 18.502,
+  "type": "stamp_original",
+  "label": "original banao stamp"
+ },
+ {
+  "time": 20.234,
+  "type": "chip_comment",
+  "label": "comment chip"
+ },
+ {
+  "time": 22.4,
+  "type": "done",
+  "label": "done chime"
+ }
+]

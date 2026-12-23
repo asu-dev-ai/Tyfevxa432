@@ -1,0 +1,137 @@
+[
+ {
+  "time": 0.35,
+  "type": "phone_land",
+  "label": "giant phone lands"
+ },
+ {
+  "time": 0.85,
+  "type": "export_btn",
+  "label": "export free button"
+ },
+ {
+  "time": 1.45,
+  "type": "tool_pop",
+  "label": "tool dock pops"
+ },
+ {
+  "time": 2.3,
+  "type": "finger_tap",
+  "label": "finger taps PRO pill"
+ },
+ {
+  "time": 2.75,
+  "type": "pro_click",
+  "label": "PRO pill click"
+ },
+ {
+  "time": 3.1,
+  "type": "paywall_sheet",
+  "label": "paywall sheet slides up"
+ },
+ {
+  "time": 3.6,
+  "type": "pro_alert",
+  "label": "pro alert"
+ },
+ {
+  "time": 4.35,
+  "type": "timeline_scrub",
+  "label": "timeline scrub to editor clip"
+ },
+ {
+  "time": 4.7,
+  "type": "free_stamp",
+  "label": "editor free stamp"
+ },
+ {
+  "time": 5.6,
+  "type": "export_progress",
+  "label": "export progress ticks"
+ },
+ {
+  "time": 6.2,
+  "type": "watermark_fade",
+  "label": "watermark fades out"
+ },
+ {
+  "time": 7.0,
+  "type": "export_done",
+  "label": "export done"
+ },
+ {
+  "time": 7.8,
+  "type": "credits_meter",
+  "label": "ai credits meter in"
+ },
+ {
+  "time": 9.0,
+  "type": "credits_drain",
+  "label": "credits drain to zero"
+ },
+ {
+  "time": 10.1,
+  "type": "storage_meter",
+  "label": "cloud storage meter in"
+ },
+ {
+  "time": 11.0,
+  "type": "zero_hit",
+  "label": "zero lock-in"
+ },
+ {
+  "time": 12.0,
+  "type": "gb_pop",
+  "label": "0 GB pop"
+ },
+ {
+  "time": 13.6,
+  "type": "template_flip",
+  "label": "pro template clip flip"
+ },
+ {
+  "time": 14.5,
+  "type": "ai_swap",
+  "label": "preview swaps to AI feature"
+ },
+ {
+  "time": 15.4,
+  "type": "export_stuck",
+  "label": "export progress stuck"
+ },
+ {
+  "time": 16.0,
+  "type": "block_impact",
+  "label": "export blocked impact"
+ },
+ {
+  "time": 17.3,
+  "type": "price_sheet",
+  "label": "price paywall sheet"
+ },
+ {
+  "time": 18.0,
+  "type": "price_counter",
+  "label": "19.99 counter"
+ },
+ {
+  "time": 19.6,
+  "type": "monthly_chip",
+  "label": "monthly lock"
+ },
+ {
+  "time": 20.95,
+  "type": "question_notify",
+  "label": "free ya pro question"
+ },
+ {
+  "time": 21.75,
+  "type": "free_toggle",
+  "label": "free toggle on"
+ },
+ {
+  "time": 22.35,
+  "type": "pro_toggle",
+  "label": "pro toggle latch"
+ }
+]

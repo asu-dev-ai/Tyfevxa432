@@ -1,0 +1,12 @@
+{
+ "events": [
+  {"t":0.05,"event":"scene_in","file":"../../public/sfx/earshot/pro_whoosh_big__long.wav","gain":0.22,"scene":"S1","note":"dungeon scene in","duck":true},
+  {"t":1.4,"event":"bubble_pop","file":"../../public/sfx/earshot/pro_pop__chirp.wav","gain":0.3,"scene":"S1","note":"dialogue bubble pop","duck":true},
+  {"t":2.5,"event":"system_flash","file":"../../public/sfx_raw/sparkle.wav","gain":0.32,"scene":"S2","note":"system window sparkle","duck":true},
+  {"t":3.6,"event":"system_awakened","file":"../../public/sfx_raw/notification.wav","gain":0.3,"scene":"S2","note":"system awakened chime","duck":true},
+  {"t":5.0,"event":"power_blast","file":"../../public/sfx/earshot/impact__blast.wav","gain":0.34,"scene":"S3","note":"power awakening blast + shake","duck":true},
+  {"t":6.0,"event":"power_rise","file":"../../public/sfx_raw/whoosh_up.wav","gain":0.26,"scene":"S3","note":"aura rise whoosh","duck":true},
+  {"t":7.5,"event":"boss_rumble","file":"../../public/sfx/earshot/pro_impact__rumble.wav","gain":0.34,"scene":"S4","note":"boss reveal rumble","duck":true},
+  {"t":9.13,"event":"cliff_stamp","file":"../../public/sfx_raw/stamp_thud.wav","gain":0.32,"scene":"S4","note":"cliffhanger stamp","duck":true}
+ ]
+}

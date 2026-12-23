@@ -1,0 +1,2402 @@
+[
+ {
+  "time": 0.1,
+  "type": "scene1_in",
+  "label": "scene1_in"
+ },
+ {
+  "time": 0.13,
+  "type": "chip1",
+  "label": "chip1"
+ },
+ {
+  "time": 0.2,
+  "type": "gate_rumble",
+  "label": "gate_rumble"
+ },
+ {
+  "time": 5.617,
+  "type": "scene2_in",
+  "label": "scene2_in"
+ },
+ {
+  "time": 5.647,
+  "type": "chip2",
+  "label": "chip2"
+ },
+ {
+  "time": 6.617,
+  "type": "whoosh_in",
+  "label": "whoosh_in"
+ },
+ {
+  "time": 11.446,
+  "type": "scene3_in",
+  "label": "scene3_in"
+ },
+ {
+  "time": 11.476,
+  "type": "chip3",
+  "label": "chip3"
+ },
+ {
+  "time": 12.446,
+  "type": "chain_rattle",
+  "label": "chain_rattle"
+ },
+ {
+  "time": 17.38,
+  "type": "scene4_in",
+  "label": "scene4_in"
+ },
+ {
+  "time": 17.41,
+  "type": "chip4",
+  "label": "chip4"
+ },
+ {
+  "time": 17.48,
+  "type": "cosmic_boom",
+  "label": "cosmic_boom"
+ },
+ {
+  "time": 23.558,
+  "type": "scene5_in",
+  "label": "scene5_in"
+ },
+ {
+  "time": 23.588,
+  "type": "chip5",
+  "label": "chip5"
+ },
+ {
+  "time": 23.958,
+  "type": "title_hit",
+  "label": "title_hit"
+ },
+ {
+  "time": 29.909,
+  "type": "scene6_in",
+  "label": "scene6_in"
+ },
+ {
+  "time": 29.939,
+  "type": "chip6",
+  "label": "chip6"
+ },
+ {
+  "time": 30.909,
+  "type": "page_flip",
+  "label": "page_flip"
+ },
+ {
+  "time": 36.852,
+  "type": "scene7_in",
+  "label": "scene7_in"
+ },
+ {
+  "time": 36.882,
+  "type": "chip7",
+  "label": "chip7"
+ },
+ {
+  "time": 37.252,
+  "type": "alert_beep",
+  "label": "alert_beep"
+ },
+ {
+  "time": 44.038,
+  "type": "scene8_in",
+  "label": "scene8_in"
+ },
+ {
+  "time": 44.068,
+  "type": "chip8",
+  "label": "chip8"
+ },
+ {
+  "time": 45.038,
+  "type": "montage_hit",
+  "label": "montage_hit"
+ },
+ {
+  "time": 51.189,
+  "type": "scene9_in",
+  "label": "scene9_in"
+ },
+ {
+  "time": 51.219,
+  "type": "chip9",
+  "label": "chip9"
+ },
+ {
+  "time": 52.189,
+  "type": "time_reverse",
+  "label": "time_reverse"
+ },
+ {
+  "time": 57.019,
+  "type": "scene10_in",
+  "label": "scene10_in"
+ },
+ {
+  "time": 57.049,
+  "type": "chip10",
+  "label": "chip10"
+ },
+ {
+  "time": 58.019,
+  "type": "fade_out",
+  "label": "fade_out"
+ },
+ {
+  "time": 63.44,
+  "type": "scene11_in",
+  "label": "scene11_in"
+ },
+ {
+  "time": 63.47,
+  "type": "chip11",
+  "label": "chip11"
+ },
+ {
+  "time": 64.44,
+  "type": "soft_chime",
+  "label": "soft_chime"
+ },
+ {
+  "time": 69.061,
+  "type": "scene12_in",
+  "label": "scene12_in"
+ },
+ {
+  "time": 69.091,
+  "type": "chip12",
+  "label": "chip12"
+ },
+ {
+  "time": 70.061,
+  "type": "sparkle_pop",
+  "label": "sparkle_pop"
+ },
+ {
+  "time": 75.551,
+  "type": "scene13_in",
+  "label": "scene13_in"
+ },
+ {
+  "time": 75.581,
+  "type": "chip13",
+  "label": "chip13"
+ },
+ {
+  "time": 75.751,
+  "type": "seal_lock",
+  "label": "seal_lock"
+ },
+ {
+  "time": 80.789,
+  "type": "scene14_in",
+  "label": "scene14_in"
+ },
+ {
+  "time": 80.819,
+  "type": "chip14",
+  "label": "chip14"
+ },
+ {
+  "time": 81.789,
+  "type": "city_ambience",
+  "label": "city_ambience"
+ },
+ {
+  "time": 86.654,
+  "type": "scene15_in",
+  "label": "scene15_in"
+ },
+ {
+  "time": 86.684,
+  "type": "chip15",
+  "label": "chip15"
+ },
+ {
+  "time": 87.654,
+  "type": "deep_drone",
+  "label": "deep_drone"
+ },
+ {
+  "time": 92.414,
+  "type": "scene16_in",
+  "label": "scene16_in"
+ },
+ {
+  "time": 92.444,
+  "type": "chip16",
+  "label": "chip16"
+ },
+ {
+  "time": 92.514,
+  "type": "cosmic_boom",
+  "label": "cosmic_boom"
+ },
+ {
+  "time": 98.174,
+  "type": "scene17_in",
+  "label": "scene17_in"
+ },
+ {
+  "time": 98.204,
+  "type": "chip17",
+  "label": "chip17"
+ },
+ {
+  "time": 98.274,
+  "type": "alarm_riser",
+  "label": "alarm_riser"
+ },
+ {
+  "time": 104.838,
+  "type": "scene18_in",
+  "label": "scene18_in"
+ },
+ {
+  "time": 104.868,
+  "type": "chip18",
+  "label": "chip18"
+ },
+ {
+  "time": 105.838,
+  "type": "portal_open",
+  "label": "portal_open"
+ },
+ {
+  "time": 110.912,
+  "type": "scene19_in",
+  "label": "scene19_in"
+ },
+ {
+  "time": 110.942,
+  "type": "chip19",
+  "label": "chip19"
+ },
+ {
+  "time": 111.912,
+  "type": "sad_piano_note",
+  "label": "sad_piano_note"
+ },
+ {
+  "time": 115.906,
+  "type": "scene20_in",
+  "label": "scene20_in"
+ },
+ {
+  "time": 115.936,
+  "type": "chip20",
+  "label": "chip20"
+ },
+ {
+  "time": 116.906,
+  "type": "office_ambience",
+  "label": "office_ambience"
+ },
+ {
+  "time": 122.014,
+  "type": "scene21_in",
+  "label": "scene21_in"
+ },
+ {
+  "time": 122.044,
+  "type": "chip21",
+  "label": "chip21"
+ },
+ {
+  "time": 122.114,
+  "type": "news_beep",
+  "label": "news_beep"
+ },
+ {
+  "time": 128.087,
+  "type": "scene22_in",
+  "label": "scene22_in"
+ },
+ {
+  "time": 128.117,
+  "type": "chip22",
+  "label": "chip22"
+ },
+ {
+  "time": 129.087,
+  "type": "crowd_murmur",
+  "label": "crowd_murmur"
+ },
+ {
+  "time": 134.16,
+  "type": "scene23_in",
+  "label": "scene23_in"
+ },
+ {
+  "time": 134.19,
+  "type": "chip23",
+  "label": "chip23"
+ },
+ {
+  "time": 135.16,
+  "type": "serious_tone",
+  "label": "serious_tone"
+ },
+ {
+  "time": 140.547,
+  "type": "scene24_in",
+  "label": "scene24_in"
+ },
+ {
+  "time": 140.577,
+  "type": "chip24",
+  "label": "chip24"
+ },
+ {
+  "time": 141.547,
+  "type": "classroom_ambience",
+  "label": "classroom_ambience"
+ },
+ {
+  "time": 146.759,
+  "type": "scene25_in",
+  "label": "scene25_in"
+ },
+ {
+  "time": 146.789,
+  "type": "chip25",
+  "label": "chip25"
+ },
+ {
+  "time": 146.959,
+  "type": "levelup_chime",
+  "label": "levelup_chime"
+ },
+ {
+  "time": 152.067,
+  "type": "scene26_in",
+  "label": "scene26_in"
+ },
+ {
+  "time": 152.097,
+  "type": "chip26",
+  "label": "chip26"
+ },
+ {
+  "time": 152.167,
+  "type": "explosion",
+  "label": "explosion"
+ },
+ {
+  "time": 158.905,
+  "type": "scene27_in",
+  "label": "scene27_in"
+ },
+ {
+  "time": 158.935,
+  "type": "chip27",
+  "label": "chip27"
+ },
+ {
+  "time": 159.005,
+  "type": "monster_roar",
+  "label": "monster_roar"
+ },
+ {
+  "time": 164.909,
+  "type": "scene28_in",
+  "label": "scene28_in"
+ },
+ {
+  "time": 164.939,
+  "type": "chip28",
+  "label": "chip28"
+ },
+ {
+  "time": 165.009,
+  "type": "punch_impact",
+  "label": "punch_impact"
+ },
+ {
+  "time": 171.26,
+  "type": "scene29_in",
+  "label": "scene29_in"
+ },
+ {
+  "time": 171.29,
+  "type": "chip29",
+  "label": "chip29"
+ },
+ {
+  "time": 171.46,
+  "type": "system_alert",
+  "label": "system_alert"
+ },
+ {
+  "time": 176.637,
+  "type": "scene30_in",
+  "label": "scene30_in"
+ },
+ {
+  "time": 176.667,
+  "type": "chip30",
+  "label": "chip30"
+ },
+ {
+  "time": 176.837,
+  "type": "quest_popup",
+  "label": "quest_popup"
+ },
+ {
+  "time": 183.197,
+  "type": "scene31_in",
+  "label": "scene31_in"
+ },
+ {
+  "time": 183.227,
+  "type": "chip31",
+  "label": "chip31"
+ },
+ {
+  "time": 183.297,
+  "type": "boss_roar",
+  "label": "boss_roar"
+ },
+ {
+  "time": 189.062,
+  "type": "scene32_in",
+  "label": "scene32_in"
+ },
+ {
+  "time": 189.092,
+  "type": "chip32",
+  "label": "chip32"
+ },
+ {
+  "time": 189.162,
+  "type": "shadow_pop",
+  "label": "shadow_pop"
+ },
+ {
+  "time": 195.378,
+  "type": "scene33_in",
+  "label": "scene33_in"
+ },
+ {
+  "time": 195.408,
+  "type": "chip33",
+  "label": "chip33"
+ },
+ {
+  "time": 196.378,
+  "type": "armor_clank",
+  "label": "armor_clank"
+ },
+ {
+  "time": 201.278,
+  "type": "scene34_in",
+  "label": "scene34_in"
+ },
+ {
+  "time": 201.308,
+  "type": "chip34",
+  "label": "chip34"
+ },
+ {
+  "time": 202.278,
+  "type": "serious_tone",
+  "label": "serious_tone"
+ },
+ {
+  "time": 208.22,
+  "type": "scene35_in",
+  "label": "scene35_in"
+ },
+ {
+  "time": 208.25,
+  "type": "chip35",
+  "label": "chip35"
+ },
+ {
+  "time": 208.42,
+  "type": "quest_popup",
+  "label": "quest_popup"
+ },
+ {
+  "time": 213.702,
+  "type": "scene36_in",
+  "label": "scene36_in"
+ },
+ {
+  "time": 213.732,
+  "type": "chip36",
+  "label": "chip36"
+ },
+ {
+  "time": 214.702,
+  "type": "portal_whoosh",
+  "label": "portal_whoosh"
+ },
+ {
+  "time": 219.706,
+  "type": "scene37_in",
+  "label": "scene37_in"
+ },
+ {
+  "time": 219.736,
+  "type": "chip37",
+  "label": "chip37"
+ },
+ {
+  "time": 220.706,
+  "type": "shadow_rise",
+  "label": "shadow_rise"
+ },
+ {
+  "time": 225.848,
+  "type": "scene38_in",
+  "label": "scene38_in"
+ },
+ {
+  "time": 225.878,
+  "type": "chip38",
+  "label": "chip38"
+ },
+ {
+  "time": 226.848,
+  "type": "power_hum",
+  "label": "power_hum"
+ },
+ {
+  "time": 231.087,
+  "type": "scene39_in",
+  "label": "scene39_in"
+ },
+ {
+  "time": 231.117,
+  "type": "chip39",
+  "label": "chip39"
+ },
+ {
+  "time": 231.287,
+  "type": "skill_unlock",
+  "label": "skill_unlock"
+ },
+ {
+  "time": 236.499,
+  "type": "scene40_in",
+  "label": "scene40_in"
+ },
+ {
+  "time": 236.529,
+  "type": "chip40",
+  "label": "chip40"
+ },
+ {
+  "time": 236.799,
+  "type": "counter_tick",
+  "label": "counter_tick"
+ },
+ {
+  "time": 241.772,
+  "type": "scene41_in",
+  "label": "scene41_in"
+ },
+ {
+  "time": 241.802,
+  "type": "chip41",
+  "label": "chip41"
+ },
+ {
+  "time": 241.972,
+  "type": "scanner_beep",
+  "label": "scanner_beep"
+ },
+ {
+  "time": 248.68,
+  "type": "scene42_in",
+  "label": "scene42_in"
+ },
+ {
+  "time": 248.71,
+  "type": "chip42",
+  "label": "chip42"
+ },
+ {
+  "time": 249.68,
+  "type": "cute_pop",
+  "label": "cute_pop"
+ },
+ {
+  "time": 255.379,
+  "type": "scene43_in",
+  "label": "scene43_in"
+ },
+ {
+  "time": 255.409,
+  "type": "chip43",
+  "label": "chip43"
+ },
+ {
+  "time": 256.379,
+  "type": "pickaxe_clank",
+  "label": "pickaxe_clank"
+ },
+ {
+  "time": 260.93,
+  "type": "scene44_in",
+  "label": "scene44_in"
+ },
+ {
+  "time": 260.96,
+  "type": "chip44",
+  "label": "chip44"
+ },
+ {
+  "time": 261.33,
+  "type": "camera_flash",
+  "label": "camera_flash"
+ },
+ {
+  "time": 267.038,
+  "type": "scene45_in",
+  "label": "scene45_in"
+ },
+ {
+  "time": 267.068,
+  "type": "chip45",
+  "label": "chip45"
+ },
+ {
+  "time": 268.038,
+  "type": "gate_open",
+  "label": "gate_open"
+ },
+ {
+  "time": 274.259,
+  "type": "scene46_in",
+  "label": "scene46_in"
+ },
+ {
+  "time": 274.289,
+  "type": "chip46",
+  "label": "chip46"
+ },
+ {
+  "time": 274.359,
+  "type": "wolf_growl",
+  "label": "wolf_growl"
+ },
+ {
+  "time": 279.498,
+  "type": "scene47_in",
+  "label": "scene47_in"
+ },
+ {
+  "time": 279.528,
+  "type": "chip47",
+  "label": "chip47"
+ },
+ {
+  "time": 279.598,
+  "type": "whoosh_fast",
+  "label": "whoosh_fast"
+ },
+ {
+  "time": 285.188,
+  "type": "scene48_in",
+  "label": "scene48_in"
+ },
+ {
+  "time": 285.218,
+  "type": "chip48",
+  "label": "chip48"
+ },
+ {
+  "time": 286.188,
+  "type": "boss_roar",
+  "label": "boss_roar"
+ },
+ {
+  "time": 291.47,
+  "type": "scene49_in",
+  "label": "scene49_in"
+ },
+ {
+  "time": 291.5,
+  "type": "chip49",
+  "label": "chip49"
+ },
+ {
+  "time": 291.57,
+  "type": "storm_whoosh",
+  "label": "storm_whoosh"
+ },
+ {
+  "time": 297.682,
+  "type": "scene50_in",
+  "label": "scene50_in"
+ },
+ {
+  "time": 297.712,
+  "type": "chip50",
+  "label": "chip50"
+ },
+ {
+  "time": 297.782,
+  "type": "slash_impact",
+  "label": "slash_impact"
+ },
+ {
+  "time": 303.303,
+  "type": "scene51_in",
+  "label": "scene51_in"
+ },
+ {
+  "time": 303.333,
+  "type": "chip51",
+  "label": "chip51"
+ },
+ {
+  "time": 304.303,
+  "type": "item_reveal",
+  "label": "item_reveal"
+ },
+ {
+  "time": 309.967,
+  "type": "scene52_in",
+  "label": "scene52_in"
+ },
+ {
+  "time": 309.997,
+  "type": "chip52",
+  "label": "chip52"
+ },
+ {
+  "time": 310.967,
+  "type": "magic_hum",
+  "label": "magic_hum"
+ },
+ {
+  "time": 316.214,
+  "type": "scene53_in",
+  "label": "scene53_in"
+ },
+ {
+  "time": 316.244,
+  "type": "chip53",
+  "label": "chip53"
+ },
+ {
+  "time": 317.214,
+  "type": "magic_hum",
+  "label": "magic_hum"
+ },
+ {
+  "time": 323.505,
+  "type": "scene54_in",
+  "label": "scene54_in"
+ },
+ {
+  "time": 323.535,
+  "type": "chip54",
+  "label": "chip54"
+ },
+ {
+  "time": 324.505,
+  "type": "paper_slide",
+  "label": "paper_slide"
+ },
+ {
+  "time": 329.022,
+  "type": "scene55_in",
+  "label": "scene55_in"
+ },
+ {
+  "time": 329.052,
+  "type": "chip55",
+  "label": "chip55"
+ },
+ {
+  "time": 329.422,
+  "type": "reject_stamp",
+  "label": "reject_stamp"
+ },
+ {
+  "time": 334.573,
+  "type": "scene56_in",
+  "label": "scene56_in"
+ },
+ {
+  "time": 334.603,
+  "type": "chip56",
+  "label": "chip56"
+ },
+ {
+  "time": 334.873,
+  "type": "levelup_chime",
+  "label": "levelup_chime"
+ },
+ {
+  "time": 339.881,
+  "type": "scene57_in",
+  "label": "scene57_in"
+ },
+ {
+  "time": 339.911,
+  "type": "chip57",
+  "label": "chip57"
+ },
+ {
+  "time": 340.881,
+  "type": "wind_mountain",
+  "label": "wind_mountain"
+ },
+ {
+  "time": 346.023,
+  "type": "scene58_in",
+  "label": "scene58_in"
+ },
+ {
+  "time": 346.053,
+  "type": "chip58",
+  "label": "chip58"
+ },
+ {
+  "time": 347.023,
+  "type": "hyena_laugh",
+  "label": "hyena_laugh"
+ },
+ {
+  "time": 352.444,
+  "type": "scene59_in",
+  "label": "scene59_in"
+ },
+ {
+  "time": 352.474,
+  "type": "chip59",
+  "label": "chip59"
+ },
+ {
+  "time": 353.444,
+  "type": "pickaxe_clank",
+  "label": "pickaxe_clank"
+ },
+ {
+  "time": 358.622,
+  "type": "scene60_in",
+  "label": "scene60_in"
+ },
+ {
+  "time": 358.652,
+  "type": "chip60",
+  "label": "chip60"
+ },
+ {
+  "time": 359.622,
+  "type": "chains_rattle",
+  "label": "chains_rattle"
+ },
+ {
+  "time": 364.278,
+  "type": "scene61_in",
+  "label": "scene61_in"
+ },
+ {
+  "time": 364.308,
+  "type": "chip61",
+  "label": "chip61"
+ },
+ {
+  "time": 364.378,
+  "type": "growl",
+  "label": "growl"
+ },
+ {
+  "time": 370.594,
+  "type": "scene62_in",
+  "label": "scene62_in"
+ },
+ {
+  "time": 370.624,
+  "type": "chip62",
+  "label": "chip62"
+ },
+ {
+  "time": 370.694,
+  "type": "beast_roar",
+  "label": "beast_roar"
+ },
+ {
+  "time": 377.919,
+  "type": "scene63_in",
+  "label": "scene63_in"
+ },
+ {
+  "time": 377.949,
+  "type": "chip63",
+  "label": "chip63"
+ },
+ {
+  "time": 378.019,
+  "type": "sword_clash",
+  "label": "sword_clash"
+ },
+ {
+  "time": 383.749,
+  "type": "scene64_in",
+  "label": "scene64_in"
+ },
+ {
+  "time": 383.779,
+  "type": "chip64",
+  "label": "chip64"
+ },
+ {
+  "time": 383.849,
+  "type": "blade_break",
+  "label": "blade_break"
+ },
+ {
+  "time": 390.309,
+  "type": "scene65_in",
+  "label": "scene65_in"
+ },
+ {
+  "time": 390.339,
+  "type": "chip65",
+  "label": "chip65"
+ },
+ {
+  "time": 391.309,
+  "type": "wolf_whimper",
+  "label": "wolf_whimper"
+ },
+ {
+  "time": 397.321,
+  "type": "scene66_in",
+  "label": "scene66_in"
+ },
+ {
+  "time": 397.351,
+  "type": "chip66",
+  "label": "chip66"
+ },
+ {
+  "time": 398.321,
+  "type": "power_surge",
+  "label": "power_surge"
+ },
+ {
+  "time": 402.873,
+  "type": "scene67_in",
+  "label": "scene67_in"
+ },
+ {
+  "time": 402.903,
+  "type": "chip67",
+  "label": "chip67"
+ },
+ {
+  "time": 402.973,
+  "type": "transformation",
+  "label": "transformation"
+ },
+ {
+  "time": 408.007,
+  "type": "scene68_in",
+  "label": "scene68_in"
+ },
+ {
+  "time": 408.037,
+  "type": "chip68",
+  "label": "chip68"
+ },
+ {
+  "time": 408.107,
+  "type": "final_impact",
+  "label": "final_impact"
+ },
+ {
+  "time": 415.471,
+  "type": "scene69_in",
+  "label": "scene69_in"
+ },
+ {
+  "time": 415.501,
+  "type": "chip69",
+  "label": "chip69"
+ },
+ {
+  "time": 416.471,
+  "type": "sad_piano_note",
+  "label": "sad_piano_note"
+ },
+ {
+  "time": 422.449,
+  "type": "scene70_in",
+  "label": "scene70_in"
+ },
+ {
+  "time": 422.479,
+  "type": "chip70",
+  "label": "chip70"
+ },
+ {
+  "time": 422.849,
+  "type": "name_stamp",
+  "label": "name_stamp"
+ },
+ {
+  "time": 427.269,
+  "type": "scene71_in",
+  "label": "scene71_in"
+ },
+ {
+  "time": 427.299,
+  "type": "chip71",
+  "label": "chip71"
+ },
+ {
+  "time": 428.269,
+  "type": "memory_whoosh",
+  "label": "memory_whoosh"
+ },
+ {
+  "time": 433.273,
+  "type": "scene72_in",
+  "label": "scene72_in"
+ },
+ {
+  "time": 433.303,
+  "type": "chip72",
+  "label": "chip72"
+ },
+ {
+  "time": 434.273,
+  "type": "dark_drone",
+  "label": "dark_drone"
+ },
+ {
+  "time": 439.485,
+  "type": "scene73_in",
+  "label": "scene73_in"
+ },
+ {
+  "time": 439.515,
+  "type": "chip73",
+  "label": "chip73"
+ },
+ {
+  "time": 440.485,
+  "type": "camera_flash",
+  "label": "camera_flash"
+ },
+ {
+  "time": 446.845,
+  "type": "scene74_in",
+  "label": "scene74_in"
+ },
+ {
+  "time": 446.875,
+  "type": "chip74",
+  "label": "chip74"
+ },
+ {
+  "time": 447.845,
+  "type": "mystery_drone",
+  "label": "mystery_drone"
+ },
+ {
+  "time": 453.405,
+  "type": "scene75_in",
+  "label": "scene75_in"
+ },
+ {
+  "time": 453.435,
+  "type": "chip75",
+  "label": "chip75"
+ },
+ {
+  "time": 453.505,
+  "type": "gate_rumble",
+  "label": "gate_rumble"
+ },
+ {
+  "time": 459.409,
+  "type": "scene76_in",
+  "label": "scene76_in"
+ },
+ {
+  "time": 459.439,
+  "type": "chip76",
+  "label": "chip76"
+ },
+ {
+  "time": 459.509,
+  "type": "corruption_surge",
+  "label": "corruption_surge"
+ },
+ {
+  "time": 465.691,
+  "type": "scene77_in",
+  "label": "scene77_in"
+ },
+ {
+  "time": 465.721,
+  "type": "chip77",
+  "label": "chip77"
+ },
+ {
+  "time": 465.791,
+  "type": "sword_slash",
+  "label": "sword_slash"
+ },
+ {
+  "time": 471.52,
+  "type": "scene78_in",
+  "label": "scene78_in"
+ },
+ {
+  "time": 471.55,
+  "type": "chip78",
+  "label": "chip78"
+ },
+ {
+  "time": 472.52,
+  "type": "serious_tone",
+  "label": "serious_tone"
+ },
+ {
+  "time": 478.88,
+  "type": "scene79_in",
+  "label": "scene79_in"
+ },
+ {
+  "time": 478.91,
+  "type": "chip79",
+  "label": "chip79"
+ },
+ {
+  "time": 479.88,
+  "type": "factory_hum",
+  "label": "factory_hum"
+ },
+ {
+  "time": 485.997,
+  "type": "scene80_in",
+  "label": "scene80_in"
+ },
+ {
+  "time": 486.027,
+  "type": "chip80",
+  "label": "chip80"
+ },
+ {
+  "time": 486.097,
+  "type": "factory_hum",
+  "label": "factory_hum"
+ },
+ {
+  "time": 492.661,
+  "type": "scene81_in",
+  "label": "scene81_in"
+ },
+ {
+  "time": 492.691,
+  "type": "chip81",
+  "label": "chip81"
+ },
+ {
+  "time": 492.861,
+  "type": "quest_popup",
+  "label": "quest_popup"
+ },
+ {
+  "time": 498.526,
+  "type": "scene82_in",
+  "label": "scene82_in"
+ },
+ {
+  "time": 498.556,
+  "type": "chip82",
+  "label": "chip82"
+ },
+ {
+  "time": 499.526,
+  "type": "tension_drone",
+  "label": "tension_drone"
+ },
+ {
+  "time": 504.564,
+  "type": "scene83_in",
+  "label": "scene83_in"
+ },
+ {
+  "time": 504.594,
+  "type": "chip83",
+  "label": "chip83"
+ },
+ {
+  "time": 505.564,
+  "type": "hero_riser",
+  "label": "hero_riser"
+ },
+ {
+  "time": 510.985,
+  "type": "scene84_in",
+  "label": "scene84_in"
+ },
+ {
+  "time": 511.015,
+  "type": "chip84",
+  "label": "chip84"
+ },
+ {
+  "time": 511.985,
+  "type": "item_reveal",
+  "label": "item_reveal"
+ },
+ {
+  "time": 517.823,
+  "type": "scene85_in",
+  "label": "scene85_in"
+ },
+ {
+  "time": 517.853,
+  "type": "chip85",
+  "label": "chip85"
+ },
+ {
+  "time": 518.823,
+  "type": "memory_whoosh",
+  "label": "memory_whoosh"
+ },
+ {
+  "time": 523.896,
+  "type": "scene86_in",
+  "label": "scene86_in"
+ },
+ {
+  "time": 523.926,
+  "type": "chip86",
+  "label": "chip86"
+ },
+ {
+  "time": 523.996,
+  "type": "flame_burst",
+  "label": "flame_burst"
+ },
+ {
+  "time": 530.422,
+  "type": "scene87_in",
+  "label": "scene87_in"
+ },
+ {
+  "time": 530.452,
+  "type": "chip87",
+  "label": "chip87"
+ },
+ {
+  "time": 531.422,
+  "type": "soft_chime",
+  "label": "soft_chime"
+ },
+ {
+  "time": 536.251,
+  "type": "scene88_in",
+  "label": "scene88_in"
+ },
+ {
+  "time": 536.281,
+  "type": "chip88",
+  "label": "chip88"
+ },
+ {
+  "time": 537.251,
+  "type": "team_chime",
+  "label": "team_chime"
+ },
+ {
+  "time": 542.151,
+  "type": "scene89_in",
+  "label": "scene89_in"
+ },
+ {
+  "time": 542.181,
+  "type": "chip89",
+  "label": "chip89"
+ },
+ {
+  "time": 542.251,
+  "type": "flame_burst",
+  "label": "flame_burst"
+ },
+ {
+  "time": 548.363,
+  "type": "scene90_in",
+  "label": "scene90_in"
+ },
+ {
+  "time": 548.393,
+  "type": "chip90",
+  "label": "chip90"
+ },
+ {
+  "time": 549.363,
+  "type": "hero_riser",
+  "label": "hero_riser"
+ },
+ {
+  "time": 555.236,
+  "type": "scene91_in",
+  "label": "scene91_in"
+ },
+ {
+  "time": 555.266,
+  "type": "chip91",
+  "label": "chip91"
+ },
+ {
+  "time": 555.336,
+  "type": "march_steps",
+  "label": "march_steps"
+ },
+ {
+  "time": 561.692,
+  "type": "scene92_in",
+  "label": "scene92_in"
+ },
+ {
+  "time": 561.722,
+  "type": "chip92",
+  "label": "chip92"
+ },
+ {
+  "time": 562.692,
+  "type": "briefing_beep",
+  "label": "briefing_beep"
+ },
+ {
+  "time": 568.843,
+  "type": "scene93_in",
+  "label": "scene93_in"
+ },
+ {
+  "time": 568.873,
+  "type": "chip93",
+  "label": "chip93"
+ },
+ {
+  "time": 569.843,
+  "type": "desert_wind",
+  "label": "desert_wind"
+ },
+ {
+  "time": 574.533,
+  "type": "scene94_in",
+  "label": "scene94_in"
+ },
+ {
+  "time": 574.563,
+  "type": "chip94",
+  "label": "chip94"
+ },
+ {
+  "time": 574.633,
+  "type": "sword_clash",
+  "label": "sword_clash"
+ },
+ {
+  "time": 581.824,
+  "type": "scene95_in",
+  "label": "scene95_in"
+ },
+ {
+  "time": 581.854,
+  "type": "chip95",
+  "label": "chip95"
+ },
+ {
+  "time": 582.824,
+  "type": "tension_drone",
+  "label": "tension_drone"
+ },
+ {
+  "time": 587.827,
+  "type": "scene96_in",
+  "label": "scene96_in"
+ },
+ {
+  "time": 587.857,
+  "type": "chip96",
+  "label": "chip96"
+ },
+ {
+  "time": 587.927,
+  "type": "punch_impact",
+  "label": "punch_impact"
+ },
+ {
+  "time": 593.066,
+  "type": "scene97_in",
+  "label": "scene97_in"
+ },
+ {
+  "time": 593.096,
+  "type": "chip97",
+  "label": "chip97"
+ },
+ {
+  "time": 593.166,
+  "type": "march_steps",
+  "label": "march_steps"
+ },
+ {
+  "time": 599.278,
+  "type": "scene98_in",
+  "label": "scene98_in"
+ },
+ {
+  "time": 599.308,
+  "type": "chip98",
+  "label": "chip98"
+ },
+ {
+  "time": 600.278,
+  "type": "chain_rattle",
+  "label": "chain_rattle"
+ },
+ {
+  "time": 605.942,
+  "type": "scene99_in",
+  "label": "scene99_in"
+ },
+ {
+  "time": 605.972,
+  "type": "chip99",
+  "label": "chip99"
+ },
+ {
+  "time": 606.042,
+  "type": "chain_break",
+  "label": "chain_break"
+ },
+ {
+  "time": 611.181,
+  "type": "scene100_in",
+  "label": "scene100_in"
+ },
+ {
+  "time": 611.211,
+  "type": "chip100",
+  "label": "chip100"
+ },
+ {
+  "time": 611.281,
+  "type": "final_impact",
+  "label": "final_impact"
+ },
+ {
+  "time": 617.81,
+  "type": "scene101_in",
+  "label": "scene101_in"
+ },
+ {
+  "time": 617.84,
+  "type": "chip101",
+  "label": "chip101"
+ },
+ {
+  "time": 618.81,
+  "type": "crocodile_roar",
+  "label": "crocodile_roar"
+ },
+ {
+  "time": 624.266,
+  "type": "scene102_in",
+  "label": "scene102_in"
+ },
+ {
+  "time": 624.296,
+  "type": "chip102",
+  "label": "chip102"
+ },
+ {
+  "time": 624.366,
+  "type": "collapse_rumble",
+  "label": "collapse_rumble"
+ },
+ {
+  "time": 630.791,
+  "type": "scene103_in",
+  "label": "scene103_in"
+ },
+ {
+  "time": 630.821,
+  "type": "chip103",
+  "label": "chip103"
+ },
+ {
+  "time": 631.791,
+  "type": "chain_break",
+  "label": "chain_break"
+ },
+ {
+  "time": 636.934,
+  "type": "scene104_in",
+  "label": "scene104_in"
+ },
+ {
+  "time": 636.964,
+  "type": "chip104",
+  "label": "chip104"
+ },
+ {
+  "time": 637.334,
+  "type": "power_hum",
+  "label": "power_hum"
+ },
+ {
+  "time": 643.007,
+  "type": "scene105_in",
+  "label": "scene105_in"
+ },
+ {
+  "time": 643.037,
+  "type": "chip105",
+  "label": "chip105"
+ },
+ {
+  "time": 643.107,
+  "type": "training_impact",
+  "label": "training_impact"
+ },
+ {
+  "time": 649.706,
+  "type": "scene106_in",
+  "label": "scene106_in"
+ },
+ {
+  "time": 649.736,
+  "type": "chip106",
+  "label": "chip106"
+ },
+ {
+  "time": 650.006,
+  "type": "counter_tick",
+  "label": "counter_tick"
+ },
+ {
+  "time": 655.814,
+  "type": "scene107_in",
+  "label": "scene107_in"
+ },
+ {
+  "time": 655.844,
+  "type": "chip107",
+  "label": "chip107"
+ },
+ {
+  "time": 656.814,
+  "type": "wolf_growl",
+  "label": "wolf_growl"
+ },
+ {
+  "time": 661.505,
+  "type": "scene108_in",
+  "label": "scene108_in"
+ },
+ {
+  "time": 661.535,
+  "type": "chip108",
+  "label": "chip108"
+ },
+ {
+  "time": 662.505,
+  "type": "briefing_beep",
+  "label": "briefing_beep"
+ },
+ {
+  "time": 668.795,
+  "type": "scene109_in",
+  "label": "scene109_in"
+ },
+ {
+  "time": 668.825,
+  "type": "chip109",
+  "label": "chip109"
+ },
+ {
+  "time": 668.895,
+  "type": "explosion",
+  "label": "explosion"
+ },
+ {
+  "time": 674.173,
+  "type": "scene110_in",
+  "label": "scene110_in"
+ },
+ {
+  "time": 674.203,
+  "type": "chip110",
+  "label": "chip110"
+ },
+ {
+  "time": 675.173,
+  "type": "dark_drone",
+  "label": "dark_drone"
+ },
+ {
+  "time": 680.594,
+  "type": "scene111_in",
+  "label": "scene111_in"
+ },
+ {
+  "time": 680.624,
+  "type": "chip111",
+  "label": "chip111"
+ },
+ {
+  "time": 680.694,
+  "type": "portal_whoosh",
+  "label": "portal_whoosh"
+ },
+ {
+  "time": 687.119,
+  "type": "scene112_in",
+  "label": "scene112_in"
+ },
+ {
+  "time": 687.149,
+  "type": "chip112",
+  "label": "chip112"
+ },
+ {
+  "time": 688.119,
+  "type": "power_surge",
+  "label": "power_surge"
+ },
+ {
+  "time": 694.409,
+  "type": "scene113_in",
+  "label": "scene113_in"
+ },
+ {
+  "time": 694.439,
+  "type": "chip113",
+  "label": "chip113"
+ },
+ {
+  "time": 694.809,
+  "type": "reveal_hit",
+  "label": "reveal_hit"
+ },
+ {
+  "time": 700.448,
+  "type": "scene114_in",
+  "label": "scene114_in"
+ },
+ {
+  "time": 700.478,
+  "type": "chip114",
+  "label": "chip114"
+ },
+ {
+  "time": 701.448,
+  "type": "mystery_drone",
+  "label": "mystery_drone"
+ },
+ {
+  "time": 706.59,
+  "type": "scene115_in",
+  "label": "scene115_in"
+ },
+ {
+  "time": 706.62,
+  "type": "chip115",
+  "label": "chip115"
+ },
+ {
+  "time": 707.59,
+  "type": "factory_hum",
+  "label": "factory_hum"
+ },
+ {
+  "time": 712.455,
+  "type": "scene116_in",
+  "label": "scene116_in"
+ },
+ {
+  "time": 712.485,
+  "type": "chip116",
+  "label": "chip116"
+ },
+ {
+  "time": 712.555,
+  "type": "sword_slash",
+  "label": "sword_slash"
+ },
+ {
+  "time": 718.667,
+  "type": "scene117_in",
+  "label": "scene117_in"
+ },
+ {
+  "time": 718.697,
+  "type": "chip117",
+  "label": "chip117"
+ },
+ {
+  "time": 718.767,
+  "type": "explosion",
+  "label": "explosion"
+ },
+ {
+  "time": 724.149,
+  "type": "scene118_in",
+  "label": "scene118_in"
+ },
+ {
+  "time": 724.179,
+  "type": "chip118",
+  "label": "chip118"
+ },
+ {
+  "time": 725.149,
+  "type": "briefing_beep",
+  "label": "briefing_beep"
+ },
+ {
+  "time": 730.5,
+  "type": "scene119_in",
+  "label": "scene119_in"
+ },
+ {
+  "time": 730.53,
+  "type": "chip119",
+  "label": "chip119"
+ },
+ {
+  "time": 730.6,
+  "type": "march_steps",
+  "label": "march_steps"
+ },
+ {
+  "time": 736.643,
+  "type": "scene120_in",
+  "label": "scene120_in"
+ },
+ {
+  "time": 736.673,
+  "type": "chip120",
+  "label": "chip120"
+ },
+ {
+  "time": 737.643,
+  "type": "tension_drone",
+  "label": "tension_drone"
+ },
+ {
+  "time": 742.507,
+  "type": "scene121_in",
+  "label": "scene121_in"
+ },
+ {
+  "time": 742.537,
+  "type": "chip121",
+  "label": "chip121"
+ },
+ {
+  "time": 743.507,
+  "type": "serious_tone",
+  "label": "serious_tone"
+ },
+ {
+  "time": 747.78,
+  "type": "scene122_in",
+  "label": "scene122_in"
+ },
+ {
+  "time": 747.81,
+  "type": "chip122",
+  "label": "chip122"
+ },
+ {
+  "time": 748.78,
+  "type": "mystery_drone",
+  "label": "mystery_drone"
+ },
+ {
+  "time": 753.262,
+  "type": "scene123_in",
+  "label": "scene123_in"
+ },
+ {
+  "time": 753.292,
+  "type": "chip123",
+  "label": "chip123"
+ },
+ {
+  "time": 753.362,
+  "type": "sword_clash",
+  "label": "sword_clash"
+ },
+ {
+  "time": 758.744,
+  "type": "scene124_in",
+  "label": "scene124_in"
+ },
+ {
+  "time": 758.774,
+  "type": "chip124",
+  "label": "chip124"
+ },
+ {
+  "time": 759.744,
+  "type": "corruption_surge",
+  "label": "corruption_surge"
+ },
+ {
+  "time": 765.791,
+  "type": "scene125_in",
+  "label": "scene125_in"
+ },
+ {
+  "time": 765.821,
+  "type": "chip125",
+  "label": "chip125"
+ },
+ {
+  "time": 765.891,
+  "type": "boss_roar",
+  "label": "boss_roar"
+ },
+ {
+  "time": 772.212,
+  "type": "scene126_in",
+  "label": "scene126_in"
+ },
+ {
+  "time": 772.242,
+  "type": "chip126",
+  "label": "chip126"
+ },
+ {
+  "time": 772.312,
+  "type": "transformation",
+  "label": "transformation"
+ },
+ {
+  "time": 779.642,
+  "type": "scene127_in",
+  "label": "scene127_in"
+ },
+ {
+  "time": 779.672,
+  "type": "chip127",
+  "label": "chip127"
+ },
+ {
+  "time": 779.742,
+  "type": "flame_burst",
+  "label": "flame_burst"
+ },
+ {
+  "time": 785.193,
+  "type": "scene128_in",
+  "label": "scene128_in"
+ },
+ {
+  "time": 785.223,
+  "type": "chip128",
+  "label": "chip128"
+ },
+ {
+  "time": 785.593,
+  "type": "final_impact",
+  "label": "final_impact"
+ },
+ {
+  "time": 790.744,
+  "type": "scene129_in",
+  "label": "scene129_in"
+ },
+ {
+  "time": 790.774,
+  "type": "chip129",
+  "label": "chip129"
+ },
+ {
+  "time": 790.844,
+  "type": "system_alert",
+  "label": "system_alert"
+ },
+ {
+  "time": 795.704,
+  "type": "scene130_in",
+  "label": "scene130_in"
+ },
+ {
+  "time": 795.734,
+  "type": "chip130",
+  "label": "chip130"
+ },
+ {
+  "time": 796.104,
+  "type": "news_beep",
+  "label": "news_beep"
+ },
+ {
+  "time": 801.917,
+  "type": "scene131_in",
+  "label": "scene131_in"
+ },
+ {
+  "time": 801.947,
+  "type": "chip131",
+  "label": "chip131"
+ },
+ {
+  "time": 802.917,
+  "type": "serious_tone",
+  "label": "serious_tone"
+ },
+ {
+  "time": 807.329,
+  "type": "scene132_in",
+  "label": "scene132_in"
+ },
+ {
+  "time": 807.359,
+  "type": "chip132",
+  "label": "chip132"
+ },
+ {
+  "time": 808.329,
+  "type": "sad_piano_note",
+  "label": "sad_piano_note"
+ },
+ {
+  "time": 813.68,
+  "type": "scene133_in",
+  "label": "scene133_in"
+ },
+ {
+  "time": 813.71,
+  "type": "chip133",
+  "label": "chip133"
+ },
+ {
+  "time": 814.68,
+  "type": "photo_slide",
+  "label": "photo_slide"
+ },
+ {
+  "time": 819.51,
+  "type": "scene134_in",
+  "label": "scene134_in"
+ },
+ {
+  "time": 819.54,
+  "type": "chip134",
+  "label": "chip134"
+ },
+ {
+  "time": 819.71,
+  "type": "quest_popup",
+  "label": "quest_popup"
+ },
+ {
+  "time": 825.026,
+  "type": "scene135_in",
+  "label": "scene135_in"
+ },
+ {
+  "time": 825.056,
+  "type": "chip135",
+  "label": "chip135"
+ },
+ {
+  "time": 826.026,
+  "type": "dark_drone",
+  "label": "dark_drone"
+ },
+ {
+  "time": 830.369,
+  "type": "scene136_in",
+  "label": "scene136_in"
+ },
+ {
+  "time": 830.399,
+  "type": "chip136",
+  "label": "chip136"
+ },
+ {
+  "time": 830.469,
+  "type": "sword_clash",
+  "label": "sword_clash"
+ },
+ {
+  "time": 835.92,
+  "type": "scene137_in",
+  "label": "scene137_in"
+ },
+ {
+  "time": 835.95,
+  "type": "chip137",
+  "label": "chip137"
+ },
+ {
+  "time": 836.92,
+  "type": "power_surge",
+  "label": "power_surge"
+ },
+ {
+  "time": 843.176,
+  "type": "scene138_in",
+  "label": "scene138_in"
+ },
+ {
+  "time": 843.206,
+  "type": "chip138",
+  "label": "chip138"
+ },
+ {
+  "time": 843.276,
+  "type": "power_hum",
+  "label": "power_hum"
+ },
+ {
+  "time": 848.415,
+  "type": "scene139_in",
+  "label": "scene139_in"
+ },
+ {
+  "time": 848.445,
+  "type": "chip139",
+  "label": "chip139"
+ },
+ {
+  "time": 849.415,
+  "type": "tension_drone",
+  "label": "tension_drone"
+ },
+ {
+  "time": 854.488,
+  "type": "scene140_in",
+  "label": "scene140_in"
+ },
+ {
+  "time": 854.518,
+  "type": "chip140",
+  "label": "chip140"
+ },
+ {
+  "time": 854.788,
+  "type": "counter_tick",
+  "label": "counter_tick"
+ },
+ {
+  "time": 860.317,
+  "type": "scene141_in",
+  "label": "scene141_in"
+ },
+ {
+  "time": 860.347,
+  "type": "chip141",
+  "label": "chip141"
+ },
+ {
+  "time": 861.317,
+  "type": "search_ping",
+  "label": "search_ping"
+ },
+ {
+  "time": 865.625,
+  "type": "scene142_in",
+  "label": "scene142_in"
+ },
+ {
+  "time": 865.655,
+  "type": "chip142",
+  "label": "chip142"
+ },
+ {
+  "time": 865.725,
+  "type": "shadow_forge",
+  "label": "shadow_forge"
+ },
+ {
+  "time": 870.516,
+  "type": "scene143_in",
+  "label": "scene143_in"
+ },
+ {
+  "time": 870.546,
+  "type": "chip143",
+  "label": "chip143"
+ },
+ {
+  "time": 871.516,
+  "type": "clock_tick",
+  "label": "clock_tick"
+ },
+ {
+  "time": 876.589,
+  "type": "scene144_in",
+  "label": "scene144_in"
+ },
+ {
+  "time": 876.619,
+  "type": "chip144",
+  "label": "chip144"
+ },
+ {
+  "time": 876.789,
+  "type": "levelup_chime",
+  "label": "levelup_chime"
+ },
+ {
+  "time": 882.314,
+  "type": "scene145_in",
+  "label": "scene145_in"
+ },
+ {
+  "time": 882.344,
+  "type": "chip145",
+  "label": "chip145"
+ },
+ {
+  "time": 882.514,
+  "type": "quest_popup",
+  "label": "quest_popup"
+ },
+ {
+  "time": 889.187,
+  "type": "scene146_in",
+  "label": "scene146_in"
+ },
+ {
+  "time": 889.217,
+  "type": "chip146",
+  "label": "chip146"
+ },
+ {
+  "time": 889.587,
+  "type": "reject_stamp",
+  "label": "reject_stamp"
+ },
+ {
+  "time": 895.121,
+  "type": "scene147_in",
+  "label": "scene147_in"
+ },
+ {
+  "time": 895.151,
+  "type": "chip147",
+  "label": "chip147"
+ },
+ {
+  "time": 895.521,
+  "type": "title_hit",
+  "label": "title_hit"
+ },
+ {
+  "time": 900.707,
+  "type": "scene148_in",
+  "label": "scene148_in"
+ },
+ {
+  "time": 900.737,
+  "type": "chip148",
+  "label": "chip148"
+ },
+ {
+  "time": 901.707,
+  "type": "shadow_forge",
+  "label": "shadow_forge"
+ },
+ {
+  "time": 906.224,
+  "type": "scene149_in",
+  "label": "scene149_in"
+ },
+ {
+  "time": 906.254,
+  "type": "chip149",
+  "label": "chip149"
+ },
+ {
+  "time": 906.324,
+  "type": "gasp",
+  "label": "gasp"
+ },
+ {
+  "time": 912.471,
+  "type": "scene150_in",
+  "label": "scene150_in"
+ },
+ {
+  "time": 912.501,
+  "type": "chip150",
+  "label": "chip150"
+ },
+ {
+  "time": 912.771,
+  "type": "counter_tick",
+  "label": "counter_tick"
+ },
+ {
+  "time": 918.857,
+  "type": "scene151_in",
+  "label": "scene151_in"
+ },
+ {
+  "time": 918.887,
+  "type": "chip151",
+  "label": "chip151"
+ },
+ {
+  "time": 918.957,
+  "type": "gate_rumble",
+  "label": "gate_rumble"
+ },
+ {
+  "time": 924.687,
+  "type": "scene152_in",
+  "label": "scene152_in"
+ },
+ {
+  "time": 924.717,
+  "type": "chip152",
+  "label": "chip152"
+ },
+ {
+  "time": 925.687,
+  "type": "dark_drone",
+  "label": "dark_drone"
+ },
+ {
+  "time": 931.038,
+  "type": "scene153_in",
+  "label": "scene153_in"
+ },
+ {
+  "time": 931.068,
+  "type": "chip153",
+  "label": "chip153"
+ },
+ {
+  "time": 931.138,
+  "type": "punch_impact",
+  "label": "punch_impact"
+ },
+ {
+  "time": 937.25,
+  "type": "scene154_in",
+  "label": "scene154_in"
+ },
+ {
+  "time": 937.28,
+  "type": "chip154",
+  "label": "chip154"
+ },
+ {
+  "time": 938.25,
+  "type": "plane_whoosh",
+  "label": "plane_whoosh"
+ },
+ {
+  "time": 944.61,
+  "type": "scene155_in",
+  "label": "scene155_in"
+ },
+ {
+  "time": 944.64,
+  "type": "chip155",
+  "label": "chip155"
+ },
+ {
+  "time": 945.61,
+  "type": "power_hum",
+  "label": "power_hum"
+ },
+ {
+  "time": 950.718,
+  "type": "scene156_in",
+  "label": "scene156_in"
+ },
+ {
+  "time": 950.748,
+  "type": "chip156",
+  "label": "chip156"
+ },
+ {
+  "time": 951.718,
+  "type": "gate_open",
+  "label": "gate_open"
+ },
+ {
+  "time": 957.313,
+  "type": "scene157_in",
+  "label": "scene157_in"
+ },
+ {
+  "time": 957.343,
+  "type": "chip157",
+  "label": "chip157"
+ },
+ {
+  "time": 957.413,
+  "type": "beast_roar",
+  "label": "beast_roar"
+ },
+ {
+  "time": 962.621,
+  "type": "scene158_in",
+  "label": "scene158_in"
+ },
+ {
+  "time": 962.651,
+  "type": "chip158",
+  "label": "chip158"
+ },
+ {
+  "time": 963.621,
+  "type": "war_drum",
+  "label": "war_drum"
+ },
+ {
+  "time": 970.155,
+  "type": "scene159_in",
+  "label": "scene159_in"
+ },
+ {
+  "time": 970.185,
+  "type": "chip159",
+  "label": "chip159"
+ },
+ {
+  "time": 971.155,
+  "type": "mystery_drone",
+  "label": "mystery_drone"
+ },
+ {
+  "time": 976.68,
+  "type": "scene160_in",
+  "label": "scene160_in"
+ },
+ {
+  "time": 976.71,
+  "type": "chip160",
+  "label": "chip160"
+ },
+ {
+  "time": 977.08,
+  "type": "comment_pop",
+  "label": "comment_pop"
+ }
+]

@@ -1,0 +1,345 @@
+# Sliced long-video pipeline: plan -> parallel slice renders -> concat ->
+# VO/SFX mix -> QC + seam check.  Each slice is a separate matrix job, so a
+# failed slice can be rerun (rerun-failed-jobs) without re-rendering slices
+# that already succeeded; their artifacts stay in the run for 7 days.
+# Slices split at scene boundaries nearest to equal length when boundaries
+# are supplied, otherwise at equal frame ranges.  Frames are deterministic
+# functions of frame number, so slice boundaries do not change the video.
+name: render-sliced
+
+on:
+  workflow_dispatch:
+    inputs:
+      entry:
+        description: "Entry point, e.g. src/productions/oracle-long/index.tsx"
+        required: true
+        type: string
+      composition:
+        description: "Composition id, e.g. OracleLong"
+        required: true
+        type: string
+      output:
+        description: "Final MP4 filename, e.g. Oracle_300_Billion_Bet_60FPS.mp4"
+        required: true
+        type: string
+      total_frames:
+        description: "Total composition frames (slices cover 0..total-1 exactly)"
+        required: true
+        type: string
+      slice_count:
+        description: "Number of slices (matrix jobs), max 32; 0 = auto (~1 slice per 2 min of video, min 4, max 12)"
+        required: false
+        type: string
+        default: "0"
+      fps:
+        description: "Composition fps (auto slice sizing only)"
+        required: false
+        type: string
+        default: "60"
+      scene_boundaries:
+        description: "Optional scene-start frames, comma separated, e.g. 0,1740,5160,8460"
+        required: false
+        type: string
+        default: ""
+      audio_dir:
+        description: "Audio inputs dir in repo, e.g. audio/oracle-long (vo_full.wav, sfx-map.json, gate_events.json, gate_windows.json). Empty = render only, no mix/QC"
+        required: false
+        type: string
+        default: ""
+      target:
+        description: "Mix loudness target: long (-16 LUFS) or shorts (-14 LUFS)"
+        required: false
+        type: choice
+        options: [long, shorts]
+        default: long
+      expected_frames:
+        description: "Expected total frames for QC frame-count check (empty = total_frames)"
+        required: false
+        type: string
+        default: ""
+      concurrency:
+        description: "Render concurrency per slice job (4 cores on ubuntu-latest)"
+        required: false
+        type: string
+        default: "4"
+      crf:
+        description: "H.264 CRF (16 = visually lossless for our graphics)"
+        required: false
+        type: string
+        default: "16"
+
+# Same group as render.yml: one pipeline run at a time; slices inside the
+# run still render in parallel.
+concurrency:
+  group: remotion-render
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      cuts: ${{ steps.plan.outputs.cuts }}
+      scene_boundaries: ${{ steps.plan.outputs.scene_boundaries }}
+      slice_count: ${{ steps.plan.outputs.slice_count }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Plan slices (scene boundaries nearest equal length)
+        id: plan
+        env:
+          TOTAL_FRAMES: ${{ inputs.total_frames }}
+          SLICE_COUNT: ${{ inputs.slice_count }}
+          FPS: ${{ inputs.fps }}
+          SCENE_BOUNDARIES: ${{ inputs.scene_boundaries }}
+          EXPECTED_FRAMES: ${{ inputs.expected_frames }}
+        run: |
+          if [ -n "$EXPECTED_FRAMES" ] && [ "$EXPECTED_FRAMES" != "$TOTAL_FRAMES" ]; then
+            echo "expected_frames ($EXPECTED_FRAMES) != total_frames ($TOTAL_FRAMES)"
+            exit 1
+          fi
+          python tools/qc/slice_plan.py \
+            --total-frames "$TOTAL_FRAMES" \
+            --slice-count "$SLICE_COUNT" --fps "$FPS" \
+            --scene-boundaries "$SCENE_BOUNDARIES" \
+            --github-output "$GITHUB_OUTPUT" \
+            --out slice-plan.json
+          cat slice-plan.json
+
+  slice:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    name: slice ${{ matrix.label }} frames ${{ matrix.range }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node 24 (matches local v24)
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+
+      - name: Install Chrome system dependencies + ffmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y \
+            libnss3 libdbus-1-3 libatk1.0-0 libatk-bridge2.0-0 \
+            libgbm-dev libasound2t64 libxrandr2 libxkbcommon-dev \
+            libxfixes3 libxcomposite1 libxdamage1 libpango-1.0-0 \
+            libcairo2 libcups2 ffmpeg
+          ffmpeg -version | head -1
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Ensure Remotion browser
+        run: npx remotion browser ensure
+
+      - name: Render slice (silent MP4)
+        env:
+          ENTRY: ${{ inputs.entry }}
+          COMPOSITION: ${{ inputs.composition }}
+          RANGE: ${{ matrix.range }}
+          START: ${{ matrix.start }}
+          END: ${{ matrix.end }}
+          FRAMES: ${{ matrix.frames }}
+          INDEX: ${{ matrix.index }}
+          CONCURRENCY: ${{ inputs.concurrency }}
+          CRF: ${{ inputs.crf }}
+        run: |
+          mkdir -p out
+          STARTED=$(date +%s)
+          echo "npx remotion render $ENTRY $COMPOSITION out/slice.mp4 --frames=$RANGE"
+          npx remotion render "$ENTRY" "$COMPOSITION" "out/slice.mp4" \
+            --codec=h264 --crf="$CRF" --concurrency="$CONCURRENCY" \
+            --frames="$RANGE" --log=verbose
+          ENDED=$(date +%s)
+          python3 - "$STARTED" "$ENDED" <<'PY'
+          import json, os, sys
+          started, ended = int(sys.argv[1]), int(sys.argv[2])
+          timing = {
+              "index": int(os.environ["INDEX"]),
+              "start": int(os.environ["START"]),
+              "end": int(os.environ["END"]),
+              "frames": int(os.environ["FRAMES"]),
+              "attempt": int(os.environ.get("GITHUB_RUN_ATTEMPT", "1")),
+              "render_seconds": ended - started,
+          }
+          with open("out/timing.json", "w") as fh:
+              json.dump(timing, fh, indent=2)
+          print(json.dumps(timing))
+          PY
+          ls -lh out/
+
+      - name: Verify slice frame count
+        env:
+          FRAMES: ${{ matrix.frames }}
+        run: |
+          GOT=$(ffprobe -v error -count_frames -select_streams v:0 \
+            -show_entries stream=nb_read_frames -of csv=p=0 out/slice.mp4)
+          echo "slice frames: $GOT / $FRAMES"
+          test "$GOT" = "$FRAMES"
+
+      # Attempt suffix: upload-artifact v4 artifacts are immutable, so a
+      # rerun-failed-jobs attempt must not reuse the previous attempt's name.
+      # Successful slices keep their artifact (7-day retention) and are not
+      # re-rendered when only failed jobs rerun.
+      - name: Upload slice artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: slice-${{ matrix.label }}-frames-${{ matrix.start }}-${{ matrix.end }}-attempt-${{ github.run_attempt }}
+          path: |
+            out/slice.mp4
+            out/timing.json
+          retention-days: 7
+          if-no-files-found: error
+
+  combine:
+    needs: [plan, slice]
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node 24 (house mixer)
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Setup Python (QC scripts)
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          ffmpeg -version | head -1
+          python -m pip install --quiet numpy
+
+      - name: Download slice artifacts
+        uses: actions/download-artifact@v4
+        with:
+          pattern: slice-*
+          path: slices
+
+      - name: Rebuild slice plan (for report + seam cuts)
+        env:
+          TOTAL_FRAMES: ${{ inputs.total_frames }}
+          SLICE_COUNT: ${{ inputs.slice_count }}
+          FPS: ${{ inputs.fps }}
+          SCENE_BOUNDARIES: ${{ inputs.scene_boundaries }}
+        run: |
+          mkdir -p out
+          python tools/qc/slice_plan.py \
+            --total-frames "$TOTAL_FRAMES" \
+            --slice-count "$SLICE_COUNT" --fps "$FPS" \
+            --scene-boundaries "$SCENE_BOUNDARIES" \
+            --out out/slice-plan.json
+          find slices -type f | sort
+
+      - name: Concat slices (stream copy, re-encode fallback)
+        env:
+          TOTAL_FRAMES: ${{ inputs.total_frames }}
+          CRF: ${{ inputs.crf }}
+        run: |
+          python tools/qc/concat_slices.py \
+            --input-glob 'slices/*/slice.mp4' \
+            --expected-frames "$TOTAL_FRAMES" \
+            --crf "$CRF" \
+            --out out/silent.mp4 \
+            --report out/concat-report.json
+          ls -lh out/
+
+      - name: Mix VO + SFX (house mixer, ducked, loudnorm target)
+        if: inputs.audio_dir != ''
+        env:
+          AUDIO_DIR: ${{ inputs.audio_dir }}
+          OUTPUT: ${{ inputs.output }}
+          TARGET: ${{ inputs.target }}
+        run: |
+          test -f "$AUDIO_DIR/vo_full.wav"
+          test -f "$AUDIO_DIR/sfx-map.json"
+          node tools/sfx/mix-sfx.mjs \
+            --video out/silent.mp4 \
+            --vo "$AUDIO_DIR/vo_full.wav" \
+            --map "$AUDIO_DIR/sfx-map.json" \
+            --out "out/$OUTPUT" \
+            --target "$TARGET" --report
+          ls -lh out/
+
+      - name: QC gate (loudness/TP + mastering fix, decode, freeze, SFX gate)
+        if: inputs.audio_dir != ''
+        env:
+          AUDIO_DIR: ${{ inputs.audio_dir }}
+          OUTPUT: ${{ inputs.output }}
+          TARGET: ${{ inputs.target }}
+          TOTAL_FRAMES: ${{ inputs.total_frames }}
+          EXPECTED_FRAMES: ${{ inputs.expected_frames }}
+        run: |
+          LUFS=-16; [ "$TARGET" = "shorts" ] && LUFS=-14
+          EXPECTED="${EXPECTED_FRAMES:-$TOTAL_FRAMES}"
+          python tools/qc/qc.py \
+            --mp4 "out/$OUTPUT" --audio-dir "$AUDIO_DIR" \
+            --target-lufs "$LUFS" --report out/QC_REPORT.md \
+            --expected-frames "$EXPECTED"
+          cat out/QC_REPORT.md
+
+      - name: Render-only output (no audio_dir given)
+        if: inputs.audio_dir == ''
+        env:
+          OUTPUT: ${{ inputs.output }}
+        run: |
+          mv out/silent.mp4 "out/$OUTPUT"
+          echo "# QC report — render only (no audio_dir)" > out/QC_REPORT.md
+
+      # Named with the QC gate prefix on purpose: the auto-retry helper
+      # classifies QC failures as fix-then-rerun, never blind retry.
+      - name: QC gate (slice seams)
+        env:
+          OUTPUT: ${{ inputs.output }}
+          CUTS: ${{ needs.plan.outputs.cuts }}
+          SCENE_BOUNDARIES: ${{ needs.plan.outputs.scene_boundaries }}
+        run: |
+          python tools/qc/seam_check.py \
+            --mp4 "out/$OUTPUT" \
+            --cuts "$CUTS" \
+            --scene-boundaries "$SCENE_BOUNDARIES" \
+            --out-dir out/seams \
+            --report out/QC_REPORT.md \
+            --json-report out/seam-report.json
+          cat out/QC_REPORT.md
+          ls -lh out/seams/ || true
+
+      - name: Upload final MP4 + QC report artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.output }}-attempt-${{ github.run_attempt }}
+          path: |
+            out/${{ inputs.output }}
+            out/QC_REPORT.md
+            out/slice-plan.json
+            out/concat-report.json
+            out/seam-report.json
+            out/seams/*.jpg
+          retention-days: 7
+          if-no-files-found: error

@@ -1,0 +1,2618 @@
+{
+ "events": [
+  {
+   "t": 0.1,
+   "event": "scene1_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.3,
+   "scene": "S1",
+   "note": "scene1_in",
+   "duck": true
+  },
+  {
+   "t": 1.2,
+   "event": "gate_rumble",
+   "file": "../../public/sfx/earshot/impact__blast.wav",
+   "gain": 0.32,
+   "scene": "S1",
+   "note": "gate_rumble",
+   "duck": true
+  },
+  {
+   "t": 4.6,
+   "event": "scene2_in",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.3,
+   "scene": "S2",
+   "note": "scene2_in",
+   "duck": true
+  },
+  {
+   "t": 5.7,
+   "event": "whoosh_in",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S2",
+   "note": "whoosh_in",
+   "duck": true
+  },
+  {
+   "t": 10.02,
+   "event": "scene3_in",
+   "file": "../../public/sfx/earshot/whoosh_fast__heavy.wav",
+   "gain": 0.3,
+   "scene": "S3",
+   "note": "scene3_in",
+   "duck": true
+  },
+  {
+   "t": 11.12,
+   "event": "chain_rattle",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S3",
+   "note": "chain_rattle",
+   "duck": true
+  },
+  {
+   "t": 14.16,
+   "event": "scene4_in",
+   "file": "../../public/sfx/earshot/cut_hit__rumble.wav",
+   "gain": 0.3,
+   "scene": "S4",
+   "note": "scene4_in",
+   "duck": true
+  },
+  {
+   "t": 15.26,
+   "event": "cosmic_boom",
+   "file": "../../public/sfx_raw/riser_short.wav",
+   "gain": 0.32,
+   "scene": "S4",
+   "note": "cosmic_boom",
+   "duck": true
+  },
+  {
+   "t": 17.98,
+   "event": "scene5_in",
+   "file": "../../public/sfx/earshot/impact__deep.wav",
+   "gain": 0.3,
+   "scene": "S5",
+   "note": "scene5_in",
+   "duck": true
+  },
+  {
+   "t": 18.38,
+   "event": "title_hit",
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.55,
+   "scene": "S5",
+   "note": "title_hit",
+   "duck": true
+  },
+  {
+   "t": 23.36,
+   "event": "scene6_in",
+   "file": "../../public/sfx/earshot/whoosh_big__deep.wav",
+   "gain": 0.3,
+   "scene": "S6",
+   "note": "scene6_in",
+   "duck": true
+  },
+  {
+   "t": 24.46,
+   "event": "page_flip",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S6",
+   "note": "page_flip",
+   "duck": true
+  },
+  {
+   "t": 30.06,
+   "event": "scene7_in",
+   "file": "../../public/sfx/earshot/glitch__burst.wav",
+   "gain": 0.3,
+   "scene": "S7",
+   "note": "scene7_in",
+   "duck": true
+  },
+  {
+   "t": 30.46,
+   "event": "alert_beep",
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.55,
+   "scene": "S7",
+   "note": "alert_beep",
+   "duck": true
+  },
+  {
+   "t": 37.6,
+   "event": "scene8_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.3,
+   "scene": "S8",
+   "note": "scene8_in",
+   "duck": true
+  },
+  {
+   "t": 38.7,
+   "event": "memory_whoosh",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S8",
+   "note": "memory_whoosh",
+   "duck": true
+  },
+  {
+   "t": 44.22,
+   "event": "scene9_in",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.3,
+   "scene": "S9",
+   "note": "scene9_in",
+   "duck": true
+  },
+  {
+   "t": 45.32,
+   "event": "time_reverse",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S9",
+   "note": "time_reverse",
+   "duck": true
+  },
+  {
+   "t": 49.64,
+   "event": "scene10_in",
+   "file": "../../public/sfx/earshot/whoosh_fast__heavy.wav",
+   "gain": 0.3,
+   "scene": "S10",
+   "note": "scene10_in",
+   "duck": true
+  },
+  {
+   "t": 50.74,
+   "event": "fade_out",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S10",
+   "note": "fade_out",
+   "duck": true
+  },
+  {
+   "t": 56.18,
+   "event": "scene11_in",
+   "file": "../../public/sfx/earshot/cut_hit__rumble.wav",
+   "gain": 0.3,
+   "scene": "S11",
+   "note": "scene11_in",
+   "duck": true
+  },
+  {
+   "t": 57.28,
+   "event": "soft_chime",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S11",
+   "note": "soft_chime",
+   "duck": true
+  },
+  {
+   "t": 62.12,
+   "event": "scene12_in",
+   "file": "../../public/sfx/earshot/impact__deep.wav",
+   "gain": 0.3,
+   "scene": "S12",
+   "note": "scene12_in",
+   "duck": true
+  },
+  {
+   "t": 63.22,
+   "event": "sparkle_pop",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S12",
+   "note": "sparkle_pop",
+   "duck": true
+  },
+  {
+   "t": 68.38,
+   "event": "scene13_in",
+   "file": "../../public/sfx/earshot/whoosh_big__deep.wav",
+   "gain": 0.3,
+   "scene": "S13",
+   "note": "scene13_in",
+   "duck": true
+  },
+  {
+   "t": 68.58,
+   "event": "seal_lock",
+   "file": "../../public/sfx_raw/notification.wav",
+   "gain": 0.32,
+   "scene": "S13",
+   "note": "seal_lock",
+   "duck": true
+  },
+  {
+   "t": 75.48,
+   "event": "scene14_in",
+   "file": "../../public/sfx/earshot/glitch__burst.wav",
+   "gain": 0.3,
+   "scene": "S14",
+   "note": "scene14_in",
+   "duck": true
+  },
+  {
+   "t": 75.68,
+   "event": "lock_click",
+   "file": "../../public/sfx_raw/notification.wav",
+   "gain": 0.32,
+   "scene": "S14",
+   "note": "lock_click",
+   "duck": true
+  },
+  {
+   "t": 80.82,
+   "event": "scene15_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.3,
+   "scene": "S15",
+   "note": "scene15_in",
+   "duck": true
+  },
+  {
+   "t": 81.92,
+   "event": "city_ambience",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S15",
+   "note": "city_ambience",
+   "duck": true
+  },
+  {
+   "t": 87.68,
+   "event": "scene16_in",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.3,
+   "scene": "S16",
+   "note": "scene16_in",
+   "duck": true
+  },
+  {
+   "t": 88.78,
+   "event": "deep_drone",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S16",
+   "note": "deep_drone",
+   "duck": true
+  },
+  {
+   "t": 94.3,
+   "event": "scene17_in",
+   "file": "../../public/sfx/earshot/whoosh_fast__heavy.wav",
+   "gain": 0.3,
+   "scene": "S17",
+   "note": "scene17_in",
+   "duck": true
+  },
+  {
+   "t": 95.4,
+   "event": "cosmic_boom",
+   "file": "../../public/sfx/earshot/impact__blast.wav",
+   "gain": 0.32,
+   "scene": "S17",
+   "note": "cosmic_boom",
+   "duck": true
+  },
+  {
+   "t": 100.44,
+   "event": "scene18_in",
+   "file": "../../public/sfx/earshot/cut_hit__rumble.wav",
+   "gain": 0.3,
+   "scene": "S18",
+   "note": "scene18_in",
+   "duck": true
+  },
+  {
+   "t": 101.54,
+   "event": "alarm_riser",
+   "file": "../../public/sfx_raw/riser_short.wav",
+   "gain": 0.32,
+   "scene": "S18",
+   "note": "alarm_riser",
+   "duck": true
+  },
+  {
+   "t": 106.74,
+   "event": "scene19_in",
+   "file": "../../public/sfx/earshot/impact__deep.wav",
+   "gain": 0.3,
+   "scene": "S19",
+   "note": "scene19_in",
+   "duck": true
+  },
+  {
+   "t": 107.84,
+   "event": "war_drum",
+   "file": "../../public/sfx/earshot/impact__blast.wav",
+   "gain": 0.85,
+   "scene": "S19",
+   "note": "war_drum",
+   "duck": true
+  },
+  {
+   "t": 114.24,
+   "event": "scene20_in",
+   "file": "../../public/sfx/earshot/whoosh_big__deep.wav",
+   "gain": 0.3,
+   "scene": "S20",
+   "note": "scene20_in",
+   "duck": true
+  },
+  {
+   "t": 115.34,
+   "event": "portal_open",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S20",
+   "note": "portal_open",
+   "duck": true
+  },
+  {
+   "t": 119.7,
+   "event": "scene21_in",
+   "file": "../../public/sfx/earshot/glitch__burst.wav",
+   "gain": 0.3,
+   "scene": "S21",
+   "note": "scene21_in",
+   "duck": true
+  },
+  {
+   "t": 120.8,
+   "event": "portal_whoosh",
+   "file": "../../public/sfx_raw/riser_short.wav",
+   "gain": 0.32,
+   "scene": "S21",
+   "note": "portal_whoosh",
+   "duck": true
+  },
+  {
+   "t": 126.76,
+   "event": "scene22_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.3,
+   "scene": "S22",
+   "note": "scene22_in",
+   "duck": true
+  },
+  {
+   "t": 127.86,
+   "event": "sad_piano_note",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S22",
+   "note": "sad_piano_note",
+   "duck": true
+  },
+  {
+   "t": 132.78,
+   "event": "scene23_in",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.3,
+   "scene": "S23",
+   "note": "scene23_in",
+   "duck": true
+  },
+  {
+   "t": 133.88,
+   "event": "photo_slide",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S23",
+   "note": "photo_slide",
+   "duck": true
+  },
+  {
+   "t": 138.48,
+   "event": "scene24_in",
+   "file": "../../public/sfx/earshot/whoosh_fast__heavy.wav",
+   "gain": 0.3,
+   "scene": "S24",
+   "note": "scene24_in",
+   "duck": true
+  },
+  {
+   "t": 139.58,
+   "event": "classroom_ambience",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S24",
+   "note": "classroom_ambience",
+   "duck": true
+  },
+  {
+   "t": 144.26,
+   "event": "scene25_in",
+   "file": "../../public/sfx/earshot/cut_hit__rumble.wav",
+   "gain": 0.3,
+   "scene": "S25",
+   "note": "scene25_in",
+   "duck": true
+  },
+  {
+   "t": 145.36,
+   "event": "footsteps",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S25",
+   "note": "footsteps",
+   "duck": true
+  },
+  {
+   "t": 150.4,
+   "event": "scene26_in",
+   "file": "../../public/sfx/earshot/impact__deep.wav",
+   "gain": 0.3,
+   "scene": "S26",
+   "note": "scene26_in",
+   "duck": true
+  },
+  {
+   "t": 151.5,
+   "event": "gate_rumble",
+   "file": "../../public/sfx/earshot/impact__blast.wav",
+   "gain": 0.32,
+   "scene": "S26",
+   "note": "gate_rumble",
+   "duck": true
+  },
+  {
+   "t": 155.94,
+   "event": "scene27_in",
+   "file": "../../public/sfx/earshot/whoosh_big__deep.wav",
+   "gain": 0.3,
+   "scene": "S27",
+   "note": "scene27_in",
+   "duck": true
+  },
+  {
+   "t": 157.04,
+   "event": "crowd_murmur",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S27",
+   "note": "crowd_murmur",
+   "duck": true
+  },
+  {
+   "t": 162.24,
+   "event": "scene28_in",
+   "file": "../../public/sfx/earshot/glitch__burst.wav",
+   "gain": 0.3,
+   "scene": "S28",
+   "note": "scene28_in",
+   "duck": true
+  },
+  {
+   "t": 163.34,
+   "event": "news_beep",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S28",
+   "note": "news_beep",
+   "duck": true
+  },
+  {
+   "t": 168.98,
+   "event": "scene29_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.3,
+   "scene": "S29",
+   "note": "scene29_in",
+   "duck": true
+  },
+  {
+   "t": 169.18,
+   "event": "levelup_chime",
+   "file": "../../public/sfx_raw/notification.wav",
+   "gain": 0.32,
+   "scene": "S29",
+   "note": "levelup_chime",
+   "duck": true
+  },
+  {
+   "t": 175.12,
+   "event": "scene30_in",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.3,
+   "scene": "S30",
+   "note": "scene30_in",
+   "duck": true
+  },
+  {
+   "t": 176.22,
+   "event": "explosion",
+   "file": "../../public/sfx/earshot/impact__blast.wav",
+   "gain": 0.32,
+   "scene": "S30",
+   "note": "explosion",
+   "duck": true
+  },
+  {
+   "t": 181.1,
+   "event": "scene31_in",
+   "file": "../../public/sfx/earshot/whoosh_fast__heavy.wav",
+   "gain": 0.3,
+   "scene": "S31",
+   "note": "scene31_in",
+   "duck": true
+  },
+  {
+   "t": 182.2,
+   "event": "monster_roar",
+   "file": "../../public/sfx_raw/riser_short.wav",
+   "gain": 0.32,
+   "scene": "S31",
+   "note": "monster_roar",
+   "duck": true
+  },
+  {
+   "t": 188.0,
+   "event": "scene32_in",
+   "file": "../../public/sfx/earshot/cut_hit__rumble.wav",
+   "gain": 0.3,
+   "scene": "S32",
+   "note": "scene32_in",
+   "duck": true
+  },
+  {
+   "t": 189.1,
+   "event": "heartbeat",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S32",
+   "note": "heartbeat",
+   "duck": true
+  },
+  {
+   "t": 194.18,
+   "event": "scene33_in",
+   "file": "../../public/sfx/earshot/impact__deep.wav",
+   "gain": 0.3,
+   "scene": "S33",
+   "note": "scene33_in",
+   "duck": true
+  },
+  {
+   "t": 194.38,
+   "event": "system_alert",
+   "file": "../../public/sfx_raw/notification.wav",
+   "gain": 0.32,
+   "scene": "S33",
+   "note": "system_alert",
+   "duck": true
+  },
+  {
+   "t": 199.56,
+   "event": "scene34_in",
+   "file": "../../public/sfx/earshot/whoosh_big__deep.wav",
+   "gain": 0.3,
+   "scene": "S34",
+   "note": "scene34_in",
+   "duck": true
+  },
+  {
+   "t": 199.76,
+   "event": "quest_popup",
+   "file": "../../public/sfx_raw/notification.wav",
+   "gain": 0.32,
+   "scene": "S34",
+   "note": "quest_popup",
+   "duck": true
+  },
+  {
+   "t": 205.7,
+   "event": "scene35_in",
+   "file": "../../public/sfx/earshot/glitch__burst.wav",
+   "gain": 0.3,
+   "scene": "S35",
+   "note": "scene35_in",
+   "duck": true
+  },
+  {
+   "t": 206.8,
+   "event": "memory_whoosh",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S35",
+   "note": "memory_whoosh",
+   "duck": true
+  },
+  {
+   "t": 212.6,
+   "event": "scene36_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.3,
+   "scene": "S36",
+   "note": "scene36_in",
+   "duck": true
+  },
+  {
+   "t": 213.7,
+   "event": "punch_impact",
+   "file": "../../public/sfx_raw/riser_short.wav",
+   "gain": 0.32,
+   "scene": "S36",
+   "note": "punch_impact",
+   "duck": true
+  },
+  {
+   "t": 219.1,
+   "event": "scene37_in",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.3,
+   "scene": "S37",
+   "note": "scene37_in",
+   "duck": true
+  },
+  {
+   "t": 220.2,
+   "event": "power_surge",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S37",
+   "note": "power_surge",
+   "duck": true
+  },
+  {
+   "t": 225.36,
+   "event": "scene38_in",
+   "file": "../../public/sfx/earshot/whoosh_fast__heavy.wav",
+   "gain": 0.3,
+   "scene": "S38",
+   "note": "scene38_in",
+   "duck": true
+  },
+  {
+   "t": 226.46,
+   "event": "shadow_pop",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S38",
+   "note": "shadow_pop",
+   "duck": true
+  },
+  {
+   "t": 231.38,
+   "event": "scene39_in",
+   "file": "../../public/sfx/earshot/cut_hit__rumble.wav",
+   "gain": 0.3,
+   "scene": "S39",
+   "note": "scene39_in",
+   "duck": true
+  },
+  {
+   "t": 232.48,
+   "event": "armor_clank",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S39",
+   "note": "armor_clank",
+   "duck": true
+  },
+  {
+   "t": 238.0,
+   "event": "scene40_in",
+   "file": "../../public/sfx/earshot/impact__deep.wav",
+   "gain": 0.3,
+   "scene": "S40",
+   "note": "scene40_in",
+   "duck": true
+  },
+  {
+   "t": 239.1,
+   "event": "shield_block",
+   "file": "../../public/sfx/earshot/impact__blast.wav",
+   "gain": 0.32,
+   "scene": "S40",
+   "note": "shield_block",
+   "duck": true
+  },
+  {
+   "t": 243.9,
+   "event": "scene41_in",
+   "file": "../../public/sfx/earshot/whoosh_big__deep.wav",
+   "gain": 0.3,
+   "scene": "S41",
+   "note": "scene41_in",
+   "duck": true
+  },
+  {
+   "t": 244.1,
+   "event": "seal_break",
+   "file": "../../public/sfx_raw/notification.wav",
+   "gain": 0.32,
+   "scene": "S41",
+   "note": "seal_break",
+   "duck": true
+  },
+  {
+   "t": 250.04,
+   "event": "scene42_in",
+   "file": "../../public/sfx/earshot/glitch__burst.wav",
+   "gain": 0.3,
+   "scene": "S42",
+   "note": "scene42_in",
+   "duck": true
+  },
+  {
+   "t": 250.44,
+   "event": "title_hit",
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.55,
+   "scene": "S42",
+   "note": "title_hit",
+   "duck": true
+  },
+  {
+   "t": 256.86,
+   "event": "scene43_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.3,
+   "scene": "S43",
+   "note": "scene43_in",
+   "duck": true
+  },
+  {
+   "t": 257.96,
+   "event": "serious_tone",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S43",
+   "note": "serious_tone",
+   "duck": true
+  },
+  {
+   "t": 263.16,
+   "event": "scene44_in",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.3,
+   "scene": "S44",
+   "note": "scene44_in",
+   "duck": true
+  },
+  {
+   "t": 264.26,
+   "event": "hero_riser",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S44",
+   "note": "hero_riser",
+   "duck": true
+  },
+  {
+   "t": 270.38,
+   "event": "scene45_in",
+   "file": "../../public/sfx/earshot/whoosh_fast__heavy.wav",
+   "gain": 0.3,
+   "scene": "S45",
+   "note": "scene45_in",
+   "duck": true
+  },
+  {
+   "t": 271.48,
+   "event": "power_hum",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S45",
+   "note": "power_hum",
+   "duck": true
+  },
+  {
+   "t": 276.44,
+   "event": "scene46_in",
+   "file": "../../public/sfx/earshot/cut_hit__rumble.wav",
+   "gain": 0.3,
+   "scene": "S46",
+   "note": "scene46_in",
+   "duck": true
+  },
+  {
+   "t": 277.54,
+   "event": "sparkle_pop",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S46",
+   "note": "sparkle_pop",
+   "duck": true
+  },
+  {
+   "t": 281.98,
+   "event": "scene47_in",
+   "file": "../../public/sfx/earshot/impact__deep.wav",
+   "gain": 0.3,
+   "scene": "S47",
+   "note": "scene47_in",
+   "duck": true
+  },
+  {
+   "t": 282.28,
+   "event": "counter_tick",
+   "file": "../../public/sfx_raw/count_up.wav",
+   "gain": 0.98,
+   "scene": "S47",
+   "note": "counter_tick",
+   "duck": true,
+   "atempo": 0.7368
+  },
+  {
+   "t": 287.56,
+   "event": "scene48_in",
+   "file": "../../public/sfx/earshot/whoosh_big__deep.wav",
+   "gain": 0.3,
+   "scene": "S48",
+   "note": "scene48_in",
+   "duck": true
+  },
+  {
+   "t": 287.76,
+   "event": "quest_popup",
+   "file": "../../public/sfx_raw/notification.wav",
+   "gain": 0.32,
+   "scene": "S48",
+   "note": "quest_popup",
+   "duck": true
+  },
+  {
+   "t": 294.34,
+   "event": "scene49_in",
+   "file": "../../public/sfx/earshot/glitch__burst.wav",
+   "gain": 0.3,
+   "scene": "S49",
+   "note": "scene49_in",
+   "duck": true
+  },
+  {
+   "t": 295.44,
+   "event": "shadow_rise",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S49",
+   "note": "shadow_rise",
+   "duck": true
+  },
+  {
+   "t": 300.48,
+   "event": "scene50_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.3,
+   "scene": "S50",
+   "note": "scene50_in",
+   "duck": true
+  },
+  {
+   "t": 300.88,
+   "event": "soldier_summon",
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.55,
+   "scene": "S50",
+   "note": "soldier_summon",
+   "duck": true
+  },
+  {
+   "t": 306.74,
+   "event": "scene51_in",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.3,
+   "scene": "S51",
+   "note": "scene51_in",
+   "duck": true
+  },
+  {
+   "t": 307.84,
+   "event": "cute_pop",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S51",
+   "note": "cute_pop",
+   "duck": true
+  },
+  {
+   "t": 312.8,
+   "event": "scene52_in",
+   "file": "../../public/sfx/earshot/whoosh_fast__heavy.wav",
+   "gain": 0.3,
+   "scene": "S52",
+   "note": "scene52_in",
+   "duck": true
+  },
+  {
+   "t": 313.0,
+   "event": "scanner_beep",
+   "file": "../../public/sfx_raw/notification.wav",
+   "gain": 0.32,
+   "scene": "S52",
+   "note": "scanner_beep",
+   "duck": true
+  },
+  {
+   "t": 319.34,
+   "event": "scene53_in",
+   "file": "../../public/sfx/earshot/cut_hit__rumble.wav",
+   "gain": 0.3,
+   "scene": "S53",
+   "note": "scene53_in",
+   "duck": true
+  },
+  {
+   "t": 319.64,
+   "event": "levelup_chime",
+   "file": "../../public/sfx_raw/count_up.wav",
+   "gain": 0.98,
+   "scene": "S53",
+   "note": "levelup_chime",
+   "duck": true,
+   "atempo": 0.7368
+  },
+  {
+   "t": 326.96,
+   "event": "scene54_in",
+   "file": "../../public/sfx/earshot/impact__deep.wav",
+   "gain": 0.3,
+   "scene": "S54",
+   "note": "scene54_in",
+   "duck": true
+  },
+  {
+   "t": 328.06,
+   "event": "gate_open",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S54",
+   "note": "gate_open",
+   "duck": true
+  },
+  {
+   "t": 333.26,
+   "event": "scene55_in",
+   "file": "../../public/sfx/earshot/whoosh_big__deep.wav",
+   "gain": 0.3,
+   "scene": "S55",
+   "note": "scene55_in",
+   "duck": true
+  },
+  {
+   "t": 334.36,
+   "event": "wolf_growl",
+   "file": "../../public/sfx_raw/riser_short.wav",
+   "gain": 0.32,
+   "scene": "S55",
+   "note": "wolf_growl",
+   "duck": true
+  },
+  {
+   "t": 339.64,
+   "event": "scene56_in",
+   "file": "../../public/sfx/earshot/glitch__burst.wav",
+   "gain": 0.3,
+   "scene": "S56",
+   "note": "scene56_in",
+   "duck": true
+  },
+  {
+   "t": 340.74,
+   "event": "gasp",
+   "file": "../../public/sfx/earshot/impact__blast.wav",
+   "gain": 0.32,
+   "scene": "S56",
+   "note": "gasp",
+   "duck": true
+  },
+  {
+   "t": 346.42,
+   "event": "scene57_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.3,
+   "scene": "S57",
+   "note": "scene57_in",
+   "duck": true
+  },
+  {
+   "t": 347.52,
+   "event": "boss_roar",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S57",
+   "note": "boss_roar",
+   "duck": true
+  },
+  {
+   "t": 352.64,
+   "event": "scene58_in",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.3,
+   "scene": "S58",
+   "note": "scene58_in",
+   "duck": true
+  },
+  {
+   "t": 353.74,
+   "event": "sword_slash",
+   "file": "../../public/sfx_raw/riser_short.wav",
+   "gain": 0.32,
+   "scene": "S58",
+   "note": "sword_slash",
+   "duck": true
+  },
+  {
+   "t": 358.5,
+   "event": "scene59_in",
+   "file": "../../public/sfx/earshot/whoosh_fast__heavy.wav",
+   "gain": 0.3,
+   "scene": "S59",
+   "note": "scene59_in",
+   "duck": true
+  },
+  {
+   "t": 359.6,
+   "event": "storm_whoosh",
+   "file": "../../public/sfx_raw/riser_short.wav",
+   "gain": 0.32,
+   "scene": "S59",
+   "note": "storm_whoosh",
+   "duck": true
+  },
+  {
+   "t": 364.28,
+   "event": "scene60_in",
+   "file": "../../public/sfx/earshot/cut_hit__rumble.wav",
+   "gain": 0.3,
+   "scene": "S60",
+   "note": "scene60_in",
+   "duck": true
+  },
+  {
+   "t": 365.38,
+   "event": "slash_impact",
+   "file": "../../public/sfx/earshot/impact__blast.wav",
+   "gain": 0.32,
+   "scene": "S60",
+   "note": "slash_impact",
+   "duck": true
+  },
+  {
+   "t": 369.42,
+   "event": "scene61_in",
+   "file": "../../public/sfx/earshot/impact__deep.wav",
+   "gain": 0.3,
+   "scene": "S61",
+   "note": "scene61_in",
+   "duck": true
+  },
+  {
+   "t": 370.52,
+   "event": "item_reveal",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S61",
+   "note": "item_reveal",
+   "duck": true
+  },
+  {
+   "t": 375.16,
+   "event": "scene62_in",
+   "file": "../../public/sfx/earshot/whoosh_big__deep.wav",
+   "gain": 0.3,
+   "scene": "S62",
+   "note": "scene62_in",
+   "duck": true
+  },
+  {
+   "t": 375.56,
+   "event": "beast_roar",
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.55,
+   "scene": "S62",
+   "note": "beast_roar",
+   "duck": true
+  },
+  {
+   "t": 380.78,
+   "event": "scene63_in",
+   "file": "../../public/sfx/earshot/glitch__burst.wav",
+   "gain": 0.3,
+   "scene": "S63",
+   "note": "scene63_in",
+   "duck": true
+  },
+  {
+   "t": 381.88,
+   "event": "magic_hum",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S63",
+   "note": "magic_hum",
+   "duck": true
+  },
+  {
+   "t": 387.0,
+   "event": "scene64_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.3,
+   "scene": "S64",
+   "note": "scene64_in",
+   "duck": true
+  },
+  {
+   "t": 388.1,
+   "event": "paper_slide",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S64",
+   "note": "paper_slide",
+   "duck": true
+  },
+  {
+   "t": 392.86,
+   "event": "scene65_in",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.3,
+   "scene": "S65",
+   "note": "scene65_in",
+   "duck": true
+  },
+  {
+   "t": 393.26,
+   "event": "reject_stamp",
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.55,
+   "scene": "S65",
+   "note": "reject_stamp",
+   "duck": true
+  },
+  {
+   "t": 399.64,
+   "event": "scene66_in",
+   "file": "../../public/sfx/earshot/whoosh_fast__heavy.wav",
+   "gain": 0.3,
+   "scene": "S66",
+   "note": "scene66_in",
+   "duck": true
+  },
+  {
+   "t": 400.74,
+   "event": "wind_mountain",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S66",
+   "note": "wind_mountain",
+   "duck": true
+  },
+  {
+   "t": 405.02,
+   "event": "scene67_in",
+   "file": "../../public/sfx/earshot/cut_hit__rumble.wav",
+   "gain": 0.3,
+   "scene": "S67",
+   "note": "scene67_in",
+   "duck": true
+  },
+  {
+   "t": 406.12,
+   "event": "hyena_laugh",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S67",
+   "note": "hyena_laugh",
+   "duck": true
+  },
+  {
+   "t": 411.88,
+   "event": "scene68_in",
+   "file": "../../public/sfx/earshot/impact__deep.wav",
+   "gain": 0.3,
+   "scene": "S68",
+   "note": "scene68_in",
+   "duck": true
+  },
+  {
+   "t": 412.98,
+   "event": "growl",
+   "file": "../../public/sfx/earshot/impact__blast.wav",
+   "gain": 0.32,
+   "scene": "S68",
+   "note": "growl",
+   "duck": true
+  },
+  {
+   "t": 418.1,
+   "event": "scene69_in",
+   "file": "../../public/sfx/earshot/whoosh_big__deep.wav",
+   "gain": 0.3,
+   "scene": "S69",
+   "note": "scene69_in",
+   "duck": true
+  },
+  {
+   "t": 419.2,
+   "event": "punch_impact",
+   "file": "../../public/sfx_raw/riser_short.wav",
+   "gain": 0.32,
+   "scene": "S69",
+   "note": "punch_impact",
+   "duck": true
+  },
+  {
+   "t": 424.88,
+   "event": "scene70_in",
+   "file": "../../public/sfx/earshot/glitch__burst.wav",
+   "gain": 0.3,
+   "scene": "S70",
+   "note": "scene70_in",
+   "duck": true
+  },
+  {
+   "t": 425.98,
+   "event": "wolf_whimper",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S70",
+   "note": "wolf_whimper",
+   "duck": true
+  },
+  {
+   "t": 431.74,
+   "event": "scene71_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.3,
+   "scene": "S71",
+   "note": "scene71_in",
+   "duck": true
+  },
+  {
+   "t": 432.14,
+   "event": "name_stamp",
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.55,
+   "scene": "S71",
+   "note": "name_stamp",
+   "duck": true
+  },
+  {
+   "t": 437.72,
+   "event": "scene72_in",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.3,
+   "scene": "S72",
+   "note": "scene72_in",
+   "duck": true
+  },
+  {
+   "t": 438.82,
+   "event": "beast_roar",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S72",
+   "note": "beast_roar",
+   "duck": true
+  },
+  {
+   "t": 444.18,
+   "event": "scene73_in",
+   "file": "../../public/sfx/earshot/whoosh_fast__heavy.wav",
+   "gain": 0.3,
+   "scene": "S73",
+   "note": "scene73_in",
+   "duck": true
+  },
+  {
+   "t": 445.28,
+   "event": "mystery_drone",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S73",
+   "note": "mystery_drone",
+   "duck": true
+  },
+  {
+   "t": 451.36,
+   "event": "scene74_in",
+   "file": "../../public/sfx/earshot/cut_hit__rumble.wav",
+   "gain": 0.3,
+   "scene": "S74",
+   "note": "scene74_in",
+   "duck": true
+  },
+  {
+   "t": 451.56,
+   "event": "magic_hum",
+   "file": "../../public/sfx_raw/notification.wav",
+   "gain": 0.32,
+   "scene": "S74",
+   "note": "magic_hum",
+   "duck": true
+  },
+  {
+   "t": 457.9,
+   "event": "scene75_in",
+   "file": "../../public/sfx/earshot/impact__deep.wav",
+   "gain": 0.3,
+   "scene": "S75",
+   "note": "scene75_in",
+   "duck": true
+  },
+  {
+   "t": 459.0,
+   "event": "memory_whoosh",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S75",
+   "note": "memory_whoosh",
+   "duck": true
+  },
+  {
+   "t": 464.64,
+   "event": "scene76_in",
+   "file": "../../public/sfx/earshot/whoosh_big__deep.wav",
+   "gain": 0.3,
+   "scene": "S76",
+   "note": "scene76_in",
+   "duck": true
+  },
+  {
+   "t": 465.74,
+   "event": "dark_drone",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S76",
+   "note": "dark_drone",
+   "duck": true
+  },
+  {
+   "t": 471.14,
+   "event": "scene77_in",
+   "file": "../../public/sfx/earshot/glitch__burst.wav",
+   "gain": 0.3,
+   "scene": "S77",
+   "note": "scene77_in",
+   "duck": true
+  },
+  {
+   "t": 472.24,
+   "event": "gate_rumble",
+   "file": "../../public/sfx/earshot/impact__blast.wav",
+   "gain": 0.32,
+   "scene": "S77",
+   "note": "gate_rumble",
+   "duck": true
+  },
+  {
+   "t": 476.88,
+   "event": "scene78_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.3,
+   "scene": "S78",
+   "note": "scene78_in",
+   "duck": true
+  },
+  {
+   "t": 477.98,
+   "event": "chains_rattle",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S78",
+   "note": "chains_rattle",
+   "duck": true
+  },
+  {
+   "t": 481.94,
+   "event": "scene79_in",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.3,
+   "scene": "S79",
+   "note": "scene79_in",
+   "duck": true
+  },
+  {
+   "t": 483.04,
+   "event": "factory_hum",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S79",
+   "note": "factory_hum",
+   "duck": true
+  },
+  {
+   "t": 488.56,
+   "event": "scene80_in",
+   "file": "../../public/sfx/earshot/whoosh_fast__heavy.wav",
+   "gain": 0.3,
+   "scene": "S80",
+   "note": "scene80_in",
+   "duck": true
+  },
+  {
+   "t": 489.66,
+   "event": "corruption_surge",
+   "file": "../../public/sfx/earshot/impact__blast.wav",
+   "gain": 0.32,
+   "scene": "S80",
+   "note": "corruption_surge",
+   "duck": true
+  },
+  {
+   "t": 495.86,
+   "event": "scene81_in",
+   "file": "../../public/sfx/earshot/cut_hit__rumble.wav",
+   "gain": 0.3,
+   "scene": "S81",
+   "note": "scene81_in",
+   "duck": true
+  },
+  {
+   "t": 496.96,
+   "event": "sword_slash",
+   "file": "../../public/sfx_raw/riser_short.wav",
+   "gain": 0.32,
+   "scene": "S81",
+   "note": "sword_slash",
+   "duck": true
+  },
+  {
+   "t": 502.16,
+   "event": "scene82_in",
+   "file": "../../public/sfx/earshot/impact__deep.wav",
+   "gain": 0.3,
+   "scene": "S82",
+   "note": "scene82_in",
+   "duck": true
+  },
+  {
+   "t": 503.26,
+   "event": "item_reveal",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S82",
+   "note": "item_reveal",
+   "duck": true
+  },
+  {
+   "t": 508.74,
+   "event": "scene83_in",
+   "file": "../../public/sfx/earshot/whoosh_big__deep.wav",
+   "gain": 0.3,
+   "scene": "S83",
+   "note": "scene83_in",
+   "duck": true
+  },
+  {
+   "t": 509.84,
+   "event": "memory_whoosh",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S83",
+   "note": "memory_whoosh",
+   "duck": true
+  },
+  {
+   "t": 514.88,
+   "event": "scene84_in",
+   "file": "../../public/sfx/earshot/glitch__burst.wav",
+   "gain": 0.3,
+   "scene": "S84",
+   "note": "scene84_in",
+   "duck": true
+  },
+  {
+   "t": 515.28,
+   "event": "flame_burst",
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.55,
+   "scene": "S84",
+   "note": "flame_burst",
+   "duck": true
+  },
+  {
+   "t": 521.5,
+   "event": "scene85_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.3,
+   "scene": "S85",
+   "note": "scene85_in",
+   "duck": true
+  },
+  {
+   "t": 522.6,
+   "event": "team_chime",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S85",
+   "note": "team_chime",
+   "duck": true
+  },
+  {
+   "t": 526.32,
+   "event": "scene86_in",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.3,
+   "scene": "S86",
+   "note": "scene86_in",
+   "duck": true
+  },
+  {
+   "t": 527.42,
+   "event": "hero_riser",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S86",
+   "note": "hero_riser",
+   "duck": true
+  },
+  {
+   "t": 532.42,
+   "event": "scene87_in",
+   "file": "../../public/sfx/earshot/whoosh_fast__heavy.wav",
+   "gain": 0.3,
+   "scene": "S87",
+   "note": "scene87_in",
+   "duck": true
+  },
+  {
+   "t": 533.52,
+   "event": "team_chime",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S87",
+   "note": "team_chime",
+   "duck": true
+  },
+  {
+   "t": 539.24,
+   "event": "scene88_in",
+   "file": "../../public/sfx/earshot/cut_hit__rumble.wav",
+   "gain": 0.3,
+   "scene": "S88",
+   "note": "scene88_in",
+   "duck": true
+  },
+  {
+   "t": 540.34,
+   "event": "contrast_whoosh",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S88",
+   "note": "contrast_whoosh",
+   "duck": true
+  },
+  {
+   "t": 545.34,
+   "event": "scene89_in",
+   "file": "../../public/sfx/earshot/impact__deep.wav",
+   "gain": 0.3,
+   "scene": "S89",
+   "note": "scene89_in",
+   "duck": true
+  },
+  {
+   "t": 546.44,
+   "event": "march_steps",
+   "file": "../../public/sfx_raw/riser_short.wav",
+   "gain": 0.32,
+   "scene": "S89",
+   "note": "march_steps",
+   "duck": true
+  },
+  {
+   "t": 551.92,
+   "event": "scene90_in",
+   "file": "../../public/sfx/earshot/whoosh_big__deep.wav",
+   "gain": 0.3,
+   "scene": "S90",
+   "note": "scene90_in",
+   "duck": true
+  },
+  {
+   "t": 553.02,
+   "event": "desert_wind",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S90",
+   "note": "desert_wind",
+   "duck": true
+  },
+  {
+   "t": 558.42,
+   "event": "scene91_in",
+   "file": "../../public/sfx/earshot/glitch__burst.wav",
+   "gain": 0.3,
+   "scene": "S91",
+   "note": "scene91_in",
+   "duck": true
+  },
+  {
+   "t": 559.52,
+   "event": "chain_rattle",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S91",
+   "note": "chain_rattle",
+   "duck": true
+  },
+  {
+   "t": 564.4,
+   "event": "scene92_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.3,
+   "scene": "S92",
+   "note": "scene92_in",
+   "duck": true
+  },
+  {
+   "t": 565.5,
+   "event": "crocodile_roar",
+   "file": "../../public/sfx/earshot/impact__blast.wav",
+   "gain": 0.32,
+   "scene": "S92",
+   "note": "crocodile_roar",
+   "duck": true
+  },
+  {
+   "t": 570.54,
+   "event": "scene93_in",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.3,
+   "scene": "S93",
+   "note": "scene93_in",
+   "duck": true
+  },
+  {
+   "t": 571.64,
+   "event": "crowd_murmur",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S93",
+   "note": "crowd_murmur",
+   "duck": true
+  },
+  {
+   "t": 576.68,
+   "event": "scene94_in",
+   "file": "../../public/sfx/earshot/whoosh_fast__heavy.wav",
+   "gain": 0.3,
+   "scene": "S94",
+   "note": "scene94_in",
+   "duck": true
+  },
+  {
+   "t": 577.78,
+   "event": "collapse_rumble",
+   "file": "../../public/sfx/earshot/impact__blast.wav",
+   "gain": 0.32,
+   "scene": "S94",
+   "note": "collapse_rumble",
+   "duck": true
+  },
+  {
+   "t": 582.54,
+   "event": "scene95_in",
+   "file": "../../public/sfx/earshot/cut_hit__rumble.wav",
+   "gain": 0.3,
+   "scene": "S95",
+   "note": "scene95_in",
+   "duck": true
+  },
+  {
+   "t": 583.64,
+   "event": "chain_break",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S95",
+   "note": "chain_break",
+   "duck": true
+  },
+  {
+   "t": 589.8,
+   "event": "scene96_in",
+   "file": "../../public/sfx/earshot/impact__deep.wav",
+   "gain": 0.3,
+   "scene": "S96",
+   "note": "scene96_in",
+   "duck": true
+  },
+  {
+   "t": 590.9,
+   "event": "training_impact",
+   "file": "../../public/sfx_raw/riser_short.wav",
+   "gain": 0.32,
+   "scene": "S96",
+   "note": "training_impact",
+   "duck": true
+  },
+  {
+   "t": 596.66,
+   "event": "scene97_in",
+   "file": "../../public/sfx/earshot/whoosh_big__deep.wav",
+   "gain": 0.3,
+   "scene": "S97",
+   "note": "scene97_in",
+   "duck": true
+  },
+  {
+   "t": 596.96,
+   "event": "counter_tick",
+   "file": "../../public/sfx_raw/count_up.wav",
+   "gain": 0.98,
+   "scene": "S97",
+   "note": "counter_tick",
+   "duck": true,
+   "atempo": 0.7368
+  },
+  {
+   "t": 602.88,
+   "event": "scene98_in",
+   "file": "../../public/sfx/earshot/glitch__burst.wav",
+   "gain": 0.3,
+   "scene": "S98",
+   "note": "scene98_in",
+   "duck": true
+  },
+  {
+   "t": 603.98,
+   "event": "explosion",
+   "file": "../../public/sfx/earshot/impact__blast.wav",
+   "gain": 0.32,
+   "scene": "S98",
+   "note": "explosion",
+   "duck": true
+  },
+  {
+   "t": 609.02,
+   "event": "scene99_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.3,
+   "scene": "S99",
+   "note": "scene99_in",
+   "duck": true
+  },
+  {
+   "t": 610.12,
+   "event": "dark_drone",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S99",
+   "note": "dark_drone",
+   "duck": true
+  },
+  {
+   "t": 616.64,
+   "event": "scene100_in",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.3,
+   "scene": "S100",
+   "note": "scene100_in",
+   "duck": true
+  },
+  {
+   "t": 617.04,
+   "event": "reveal_hit",
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.55,
+   "scene": "S100",
+   "note": "reveal_hit",
+   "duck": true
+  },
+  {
+   "t": 623.18,
+   "event": "scene101_in",
+   "file": "../../public/sfx/earshot/whoosh_fast__heavy.wav",
+   "gain": 0.3,
+   "scene": "S101",
+   "note": "scene101_in",
+   "duck": true
+  },
+  {
+   "t": 623.38,
+   "event": "scanner_beep",
+   "file": "../../public/sfx_raw/notification.wav",
+   "gain": 0.32,
+   "scene": "S101",
+   "note": "scanner_beep",
+   "duck": true
+  },
+  {
+   "t": 629.84,
+   "event": "scene102_in",
+   "file": "../../public/sfx/earshot/cut_hit__rumble.wav",
+   "gain": 0.3,
+   "scene": "S102",
+   "note": "scene102_in",
+   "duck": true
+  },
+  {
+   "t": 630.94,
+   "event": "mystery_drone",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S102",
+   "note": "mystery_drone",
+   "duck": true
+  },
+  {
+   "t": 635.86,
+   "event": "scene103_in",
+   "file": "../../public/sfx/earshot/impact__deep.wav",
+   "gain": 0.3,
+   "scene": "S103",
+   "note": "scene103_in",
+   "duck": true
+  },
+  {
+   "t": 636.96,
+   "event": "factory_hum",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S103",
+   "note": "factory_hum",
+   "duck": true
+  },
+  {
+   "t": 642.04,
+   "event": "scene104_in",
+   "file": "../../public/sfx/earshot/whoosh_big__deep.wav",
+   "gain": 0.3,
+   "scene": "S104",
+   "note": "scene104_in",
+   "duck": true
+  },
+  {
+   "t": 643.14,
+   "event": "camera_flash",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S104",
+   "note": "camera_flash",
+   "duck": true
+  },
+  {
+   "t": 648.5,
+   "event": "scene105_in",
+   "file": "../../public/sfx/earshot/glitch__burst.wav",
+   "gain": 0.3,
+   "scene": "S105",
+   "note": "scene105_in",
+   "duck": true
+  },
+  {
+   "t": 649.6,
+   "event": "briefing_beep",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S105",
+   "note": "briefing_beep",
+   "duck": true
+  },
+  {
+   "t": 654.96,
+   "event": "scene106_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.3,
+   "scene": "S106",
+   "note": "scene106_in",
+   "duck": true
+  },
+  {
+   "t": 656.06,
+   "event": "search_ping",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S106",
+   "note": "search_ping",
+   "duck": true
+  },
+  {
+   "t": 660.18,
+   "event": "scene107_in",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.3,
+   "scene": "S107",
+   "note": "scene107_in",
+   "duck": true
+  },
+  {
+   "t": 661.28,
+   "event": "march_steps",
+   "file": "../../public/sfx_raw/riser_short.wav",
+   "gain": 0.32,
+   "scene": "S107",
+   "note": "march_steps",
+   "duck": true
+  },
+  {
+   "t": 667.2,
+   "event": "scene108_in",
+   "file": "../../public/sfx/earshot/whoosh_fast__heavy.wav",
+   "gain": 0.3,
+   "scene": "S108",
+   "note": "scene108_in",
+   "duck": true
+  },
+  {
+   "t": 668.3,
+   "event": "tension_drone",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S108",
+   "note": "tension_drone",
+   "duck": true
+  },
+  {
+   "t": 674.22,
+   "event": "scene109_in",
+   "file": "../../public/sfx/earshot/cut_hit__rumble.wav",
+   "gain": 0.3,
+   "scene": "S109",
+   "note": "scene109_in",
+   "duck": true
+  },
+  {
+   "t": 675.32,
+   "event": "serious_tone",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S109",
+   "note": "serious_tone",
+   "duck": true
+  },
+  {
+   "t": 680.96,
+   "event": "scene110_in",
+   "file": "../../public/sfx/earshot/impact__deep.wav",
+   "gain": 0.3,
+   "scene": "S110",
+   "note": "scene110_in",
+   "duck": true
+  },
+  {
+   "t": 682.06,
+   "event": "mystery_drone",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S110",
+   "note": "mystery_drone",
+   "duck": true
+  },
+  {
+   "t": 688.14,
+   "event": "scene111_in",
+   "file": "../../public/sfx/earshot/whoosh_big__deep.wav",
+   "gain": 0.3,
+   "scene": "S111",
+   "note": "scene111_in",
+   "duck": true
+  },
+  {
+   "t": 689.24,
+   "event": "sword_slash",
+   "file": "../../public/sfx_raw/riser_short.wav",
+   "gain": 0.32,
+   "scene": "S111",
+   "note": "sword_slash",
+   "duck": true
+  },
+  {
+   "t": 694.04,
+   "event": "scene112_in",
+   "file": "../../public/sfx/earshot/glitch__burst.wav",
+   "gain": 0.3,
+   "scene": "S112",
+   "note": "scene112_in",
+   "duck": true
+  },
+  {
+   "t": 695.14,
+   "event": "power_surge",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S112",
+   "note": "power_surge",
+   "duck": true
+  },
+  {
+   "t": 699.5,
+   "event": "scene113_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.3,
+   "scene": "S113",
+   "note": "scene113_in",
+   "duck": true
+  },
+  {
+   "t": 700.6,
+   "event": "boss_roar",
+   "file": "../../public/sfx/earshot/impact__blast.wav",
+   "gain": 0.32,
+   "scene": "S113",
+   "note": "boss_roar",
+   "duck": true
+  },
+  {
+   "t": 705.68,
+   "event": "scene114_in",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.3,
+   "scene": "S114",
+   "note": "scene114_in",
+   "duck": true
+  },
+  {
+   "t": 706.78,
+   "event": "transformation",
+   "file": "../../public/sfx_raw/riser_short.wav",
+   "gain": 0.32,
+   "scene": "S114",
+   "note": "transformation",
+   "duck": true
+  },
+  {
+   "t": 711.9,
+   "event": "scene115_in",
+   "file": "../../public/sfx/earshot/whoosh_fast__heavy.wav",
+   "gain": 0.3,
+   "scene": "S115",
+   "note": "scene115_in",
+   "duck": true
+  },
+  {
+   "t": 713.0,
+   "event": "power_surge",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S115",
+   "note": "power_surge",
+   "duck": true
+  },
+  {
+   "t": 718.72,
+   "event": "scene116_in",
+   "file": "../../public/sfx/earshot/cut_hit__rumble.wav",
+   "gain": 0.3,
+   "scene": "S116",
+   "note": "scene116_in",
+   "duck": true
+  },
+  {
+   "t": 719.82,
+   "event": "flame_burst",
+   "file": "../../public/sfx_raw/riser_short.wav",
+   "gain": 0.32,
+   "scene": "S116",
+   "note": "flame_burst",
+   "duck": true
+  },
+  {
+   "t": 725.34,
+   "event": "scene117_in",
+   "file": "../../public/sfx/earshot/impact__deep.wav",
+   "gain": 0.3,
+   "scene": "S117",
+   "note": "scene117_in",
+   "duck": true
+  },
+  {
+   "t": 725.74,
+   "event": "final_impact",
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.55,
+   "scene": "S117",
+   "note": "final_impact",
+   "duck": true
+  },
+  {
+   "t": 731.36,
+   "event": "scene118_in",
+   "file": "../../public/sfx/earshot/whoosh_big__deep.wav",
+   "gain": 0.3,
+   "scene": "S118",
+   "note": "scene118_in",
+   "duck": true
+  },
+  {
+   "t": 732.46,
+   "event": "sad_piano_note",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S118",
+   "note": "sad_piano_note",
+   "duck": true
+  },
+  {
+   "t": 736.66,
+   "event": "scene119_in",
+   "file": "../../public/sfx/earshot/glitch__burst.wav",
+   "gain": 0.3,
+   "scene": "S119",
+   "note": "scene119_in",
+   "duck": true
+  },
+  {
+   "t": 737.76,
+   "event": "photo_slide",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S119",
+   "note": "photo_slide",
+   "duck": true
+  },
+  {
+   "t": 743.28,
+   "event": "scene120_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.3,
+   "scene": "S120",
+   "note": "scene120_in",
+   "duck": true
+  },
+  {
+   "t": 744.38,
+   "event": "wind_mountain",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S120",
+   "note": "wind_mountain",
+   "duck": true
+  },
+  {
+   "t": 749.34,
+   "event": "scene121_in",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.3,
+   "scene": "S121",
+   "note": "scene121_in",
+   "duck": true
+  },
+  {
+   "t": 749.74,
+   "event": "hero_riser",
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.55,
+   "scene": "S121",
+   "note": "hero_riser",
+   "duck": true
+  },
+  {
+   "t": 756.44,
+   "event": "scene122_in",
+   "file": "../../public/sfx/earshot/whoosh_fast__heavy.wav",
+   "gain": 0.3,
+   "scene": "S122",
+   "note": "scene122_in",
+   "duck": true
+  },
+  {
+   "t": 756.64,
+   "event": "quest_popup",
+   "file": "../../public/sfx_raw/notification.wav",
+   "gain": 0.32,
+   "scene": "S122",
+   "note": "quest_popup",
+   "duck": true
+  },
+  {
+   "t": 762.02,
+   "event": "scene123_in",
+   "file": "../../public/sfx/earshot/cut_hit__rumble.wav",
+   "gain": 0.3,
+   "scene": "S123",
+   "note": "scene123_in",
+   "duck": true
+  },
+  {
+   "t": 763.12,
+   "event": "dark_drone",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S123",
+   "note": "dark_drone",
+   "duck": true
+  },
+  {
+   "t": 768.68,
+   "event": "scene124_in",
+   "file": "../../public/sfx/earshot/impact__deep.wav",
+   "gain": 0.3,
+   "scene": "S124",
+   "note": "scene124_in",
+   "duck": true
+  },
+  {
+   "t": 769.78,
+   "event": "sword_clash",
+   "file": "../../public/sfx_raw/riser_short.wav",
+   "gain": 0.32,
+   "scene": "S124",
+   "note": "sword_clash",
+   "duck": true
+  },
+  {
+   "t": 774.74,
+   "event": "scene125_in",
+   "file": "../../public/sfx/earshot/whoosh_big__deep.wav",
+   "gain": 0.3,
+   "scene": "S125",
+   "note": "scene125_in",
+   "duck": true
+  },
+  {
+   "t": 775.84,
+   "event": "tension_drone",
+   "file": "../../public/sfx/earshot/impact__blast.wav",
+   "gain": 0.32,
+   "scene": "S125",
+   "note": "tension_drone",
+   "duck": true
+  },
+  {
+   "t": 781.64,
+   "event": "scene126_in",
+   "file": "../../public/sfx/earshot/glitch__burst.wav",
+   "gain": 0.3,
+   "scene": "S126",
+   "note": "scene126_in",
+   "duck": true
+  },
+  {
+   "t": 781.94,
+   "event": "counter_tick",
+   "file": "../../public/sfx_raw/count_up.wav",
+   "gain": 0.98,
+   "scene": "S126",
+   "note": "counter_tick",
+   "duck": true,
+   "atempo": 0.7368
+  },
+  {
+   "t": 787.98,
+   "event": "scene127_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.3,
+   "scene": "S127",
+   "note": "scene127_in",
+   "duck": true
+  },
+  {
+   "t": 789.08,
+   "event": "clock_tick",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S127",
+   "note": "clock_tick",
+   "duck": true
+  },
+  {
+   "t": 793.8,
+   "event": "scene128_in",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.3,
+   "scene": "S128",
+   "note": "scene128_in",
+   "duck": true
+  },
+  {
+   "t": 794.9,
+   "event": "final_impact",
+   "file": "../../public/sfx_raw/riser_short.wav",
+   "gain": 0.32,
+   "scene": "S128",
+   "note": "final_impact",
+   "duck": true
+  },
+  {
+   "t": 800.66,
+   "event": "scene129_in",
+   "file": "../../public/sfx/earshot/whoosh_fast__heavy.wav",
+   "gain": 0.3,
+   "scene": "S129",
+   "note": "scene129_in",
+   "duck": true
+  },
+  {
+   "t": 800.86,
+   "event": "levelup_chime",
+   "file": "../../public/sfx_raw/notification.wav",
+   "gain": 0.32,
+   "scene": "S129",
+   "note": "levelup_chime",
+   "duck": true
+  },
+  {
+   "t": 806.32,
+   "event": "scene130_in",
+   "file": "../../public/sfx/earshot/cut_hit__rumble.wav",
+   "gain": 0.3,
+   "scene": "S130",
+   "note": "scene130_in",
+   "duck": true
+  },
+  {
+   "t": 806.52,
+   "event": "quest_popup",
+   "file": "../../public/sfx_raw/notification.wav",
+   "gain": 0.32,
+   "scene": "S130",
+   "note": "quest_popup",
+   "duck": true
+  },
+  {
+   "t": 812.02,
+   "event": "scene131_in",
+   "file": "../../public/sfx/earshot/impact__deep.wav",
+   "gain": 0.3,
+   "scene": "S131",
+   "note": "scene131_in",
+   "duck": true
+  },
+  {
+   "t": 812.22,
+   "event": "shadow_rise",
+   "file": "../../public/sfx_raw/notification.wav",
+   "gain": 0.32,
+   "scene": "S131",
+   "note": "shadow_rise",
+   "duck": true
+  },
+  {
+   "t": 817.6,
+   "event": "scene132_in",
+   "file": "../../public/sfx/earshot/whoosh_big__deep.wav",
+   "gain": 0.3,
+   "scene": "S132",
+   "note": "scene132_in",
+   "duck": true
+  },
+  {
+   "t": 817.8,
+   "event": "mystery_drone",
+   "file": "../../public/sfx_raw/notification.wav",
+   "gain": 0.32,
+   "scene": "S132",
+   "note": "mystery_drone",
+   "duck": true
+  },
+  {
+   "t": 823.74,
+   "event": "scene133_in",
+   "file": "../../public/sfx/earshot/glitch__burst.wav",
+   "gain": 0.3,
+   "scene": "S133",
+   "note": "scene133_in",
+   "duck": true
+  },
+  {
+   "t": 824.14,
+   "event": "reject_stamp",
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.55,
+   "scene": "S133",
+   "note": "reject_stamp",
+   "duck": true
+  },
+  {
+   "t": 829.84,
+   "event": "scene134_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.3,
+   "scene": "S134",
+   "note": "scene134_in",
+   "duck": true
+  },
+  {
+   "t": 830.24,
+   "event": "title_hit",
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.55,
+   "scene": "S134",
+   "note": "title_hit",
+   "duck": true
+  },
+  {
+   "t": 836.66,
+   "event": "scene135_in",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.3,
+   "scene": "S135",
+   "note": "scene135_in",
+   "duck": true
+  },
+  {
+   "t": 836.86,
+   "event": "levelup_chime",
+   "file": "../../public/sfx_raw/notification.wav",
+   "gain": 0.32,
+   "scene": "S135",
+   "note": "levelup_chime",
+   "duck": true
+  },
+  {
+   "t": 842.56,
+   "event": "scene136_in",
+   "file": "../../public/sfx/earshot/whoosh_fast__heavy.wav",
+   "gain": 0.3,
+   "scene": "S136",
+   "note": "scene136_in",
+   "duck": true
+  },
+  {
+   "t": 843.66,
+   "event": "shadow_forge",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S136",
+   "note": "shadow_forge",
+   "duck": true
+  },
+  {
+   "t": 848.82,
+   "event": "scene137_in",
+   "file": "../../public/sfx/earshot/cut_hit__rumble.wav",
+   "gain": 0.3,
+   "scene": "S137",
+   "note": "scene137_in",
+   "duck": true
+  },
+  {
+   "t": 849.92,
+   "event": "gasp",
+   "file": "../../public/sfx/earshot/impact__blast.wav",
+   "gain": 0.32,
+   "scene": "S137",
+   "note": "gasp",
+   "duck": true
+  },
+  {
+   "t": 855.48,
+   "event": "scene138_in",
+   "file": "../../public/sfx/earshot/impact__deep.wav",
+   "gain": 0.3,
+   "scene": "S138",
+   "note": "scene138_in",
+   "duck": true
+  },
+  {
+   "t": 856.58,
+   "event": "hero_riser",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S138",
+   "note": "hero_riser",
+   "duck": true
+  },
+  {
+   "t": 861.78,
+   "event": "scene139_in",
+   "file": "../../public/sfx/earshot/whoosh_big__deep.wav",
+   "gain": 0.3,
+   "scene": "S139",
+   "note": "scene139_in",
+   "duck": true
+  },
+  {
+   "t": 862.88,
+   "event": "plane_whoosh",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S139",
+   "note": "plane_whoosh",
+   "duck": true
+  },
+  {
+   "t": 869.28,
+   "event": "scene140_in",
+   "file": "../../public/sfx/earshot/glitch__burst.wav",
+   "gain": 0.3,
+   "scene": "S140",
+   "note": "scene140_in",
+   "duck": true
+  },
+  {
+   "t": 870.38,
+   "event": "power_hum",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S140",
+   "note": "power_hum",
+   "duck": true
+  },
+  {
+   "t": 875.5,
+   "event": "scene141_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.3,
+   "scene": "S141",
+   "note": "scene141_in",
+   "duck": true
+  },
+  {
+   "t": 876.6,
+   "event": "gate_open",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S141",
+   "note": "gate_open",
+   "duck": true
+  },
+  {
+   "t": 881.44,
+   "event": "scene142_in",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.3,
+   "scene": "S142",
+   "note": "scene142_in",
+   "duck": true
+  },
+  {
+   "t": 882.54,
+   "event": "war_drum",
+   "file": "../../public/sfx_raw/riser_short.wav",
+   "gain": 0.32,
+   "scene": "S142",
+   "note": "war_drum",
+   "duck": true
+  },
+  {
+   "t": 888.14,
+   "event": "scene143_in",
+   "file": "../../public/sfx/earshot/whoosh_fast__heavy.wav",
+   "gain": 0.3,
+   "scene": "S143",
+   "note": "scene143_in",
+   "duck": true
+  },
+  {
+   "t": 889.24,
+   "event": "team_chime",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.32,
+   "scene": "S143",
+   "note": "team_chime",
+   "duck": true
+  },
+  {
+   "t": 894.4,
+   "event": "scene144_in",
+   "file": "../../public/sfx/earshot/cut_hit__rumble.wav",
+   "gain": 0.3,
+   "scene": "S144",
+   "note": "scene144_in",
+   "duck": true
+  },
+  {
+   "t": 895.5,
+   "event": "mystery_drone",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.32,
+   "scene": "S144",
+   "note": "mystery_drone",
+   "duck": true
+  },
+  {
+   "t": 901.86,
+   "event": "scene145_in",
+   "file": "../../public/sfx/earshot/impact__deep.wav",
+   "gain": 0.3,
+   "scene": "S145",
+   "note": "scene145_in",
+   "duck": true
+  },
+  {
+   "t": 902.26,
+   "event": "comment_pop",
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.55,
+   "scene": "S145",
+   "note": "comment_pop",
+   "duck": true
+  }
+ ]
+}

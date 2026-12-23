@@ -1,0 +1,44 @@
+[
+ {
+  "start": 13.53,
+  "end": 14.93,
+  "type": "count",
+  "label": "1000 stores"
+ },
+ {
+  "start": 15.33,
+  "end": 16.73,
+  "type": "count",
+  "label": "$2B"
+ },
+ {
+  "start": 33.37,
+  "end": 34.77,
+  "type": "count",
+  "label": "$1.1B"
+ },
+ {
+  "start": 36.77,
+  "end": 38.17,
+  "type": "count",
+  "label": "-$133M"
+ },
+ {
+  "start": 42.97,
+  "end": 44.37,
+  "type": "count",
+  "label": "$881M owed"
+ },
+ {
+  "start": 50.0,
+  "end": 51.4,
+  "type": "count",
+  "label": "495 stores"
+ },
+ {
+  "start": 55.4,
+  "end": 56.8,
+  "type": "count",
+  "label": "$31M"
+ }
+]

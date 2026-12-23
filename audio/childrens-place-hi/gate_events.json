@@ -1,0 +1,302 @@
+[
+ {
+  "time": 0,
+  "type": "scene_in",
+  "label": "in"
+ },
+ {
+  "time": 0.15,
+  "type": "card",
+  "label": "gift card"
+ },
+ {
+  "time": 2.35,
+  "type": "stamp_worthless",
+  "label": "worthless stamp"
+ },
+ {
+  "time": 4.36,
+  "type": "kinetic",
+  "label": "owner buys name"
+ },
+ {
+  "time": 5.76,
+  "type": "chip",
+  "label": "not stores"
+ },
+ {
+  "time": 7.77,
+  "type": "scene_in",
+  "label": "in"
+ },
+ {
+  "time": 7.97,
+  "type": "card",
+  "label": "mall card"
+ },
+ {
+  "time": 13.78,
+  "type": "counter_1000",
+  "label": "1000 stores"
+ },
+ {
+  "time": 15.58,
+  "type": "counter_2b",
+  "label": "$2B"
+ },
+ {
+  "time": 16.78,
+  "type": "chip",
+  "label": "peak chip"
+ },
+ {
+  "time": 18.2,
+  "type": "scene_in",
+  "label": "in"
+ },
+ {
+  "time": 18.4,
+  "type": "card1",
+  "label": "cp card"
+ },
+ {
+  "time": 19.1,
+  "type": "card2",
+  "label": "gymboree card"
+ },
+ {
+  "time": 20.4,
+  "type": "kinetic",
+  "label": "bought gymboree"
+ },
+ {
+  "time": 22.3,
+  "type": "stamp",
+  "label": "bankruptcy stamp"
+ },
+ {
+  "time": 22.4,
+  "type": "chip",
+  "label": "giant chip"
+ },
+ {
+  "time": 23.32,
+  "type": "scene_in",
+  "label": "in"
+ },
+ {
+  "time": 24.12,
+  "type": "card",
+  "label": "empty mall"
+ },
+ {
+  "time": 26.04,
+  "type": "chip0",
+  "label": "retailer chip"
+ },
+ {
+  "time": 26.64,
+  "type": "chip1",
+  "label": "retailer chip"
+ },
+ {
+  "time": 27.23,
+  "type": "chip2",
+  "label": "retailer chip"
+ },
+ {
+  "time": 28.39,
+  "type": "panel",
+  "label": "chart panel"
+ },
+ {
+  "time": 28.69,
+  "type": "chart_down",
+  "label": "sales down v1 once"
+ },
+ {
+  "time": 29.59,
+  "type": "stamp",
+  "label": "losses stamp"
+ },
+ {
+  "time": 30.86,
+  "type": "scene_in",
+  "label": "in"
+ },
+ {
+  "time": 33.06,
+  "type": "counter_11b",
+  "label": "$1.1B"
+ },
+ {
+  "time": 34.26,
+  "type": "chip",
+  "label": "sold chip"
+ },
+ {
+  "time": 35.46,
+  "type": "panel",
+  "label": "chart panel"
+ },
+ {
+  "time": 35.86,
+  "type": "chart_down2",
+  "label": "profit down v1 once"
+ },
+ {
+  "time": 36.46,
+  "type": "counter_133",
+  "label": "-$133M"
+ },
+ {
+  "time": 37.66,
+  "type": "stamp",
+  "label": "lost stamp"
+ },
+ {
+  "time": 39.46,
+  "type": "scene_in",
+  "label": "in"
+ },
+ {
+  "time": 39.66,
+  "type": "card",
+  "label": "chapter card"
+ },
+ {
+  "time": 41.26,
+  "type": "stamp_ch11",
+  "label": "chapter 11 stamp"
+ },
+ {
+  "time": 43.06,
+  "type": "counter_881",
+  "label": "$881M owed"
+ },
+ {
+  "time": 46.23,
+  "type": "chip",
+  "label": "closing chip"
+ },
+ {
+  "time": 50.08,
+  "type": "counter_495",
+  "label": "495 stores"
+ },
+ {
+  "time": 51.61,
+  "type": "scene_in",
+  "label": "in"
+ },
+ {
+  "time": 52.01,
+  "type": "kinetic",
+  "label": "twist"
+ },
+ {
+  "time": 54.68,
+  "type": "counter_31",
+  "label": "$31M"
+ },
+ {
+  "time": 55.68,
+  "type": "card",
+  "label": "online card"
+ },
+ {
+  "time": 56.48,
+  "type": "chip0",
+  "label": "bid chip"
+ },
+ {
+  "time": 57.28,
+  "type": "chip1",
+  "label": "bid chip"
+ },
+ {
+  "time": 58.08,
+  "type": "chip2",
+  "label": "bid chip"
+ },
+ {
+  "time": 61.26,
+  "type": "scene_in",
+  "label": "in"
+ },
+ {
+  "time": 61.46,
+  "type": "card",
+  "label": "stores card"
+ },
+ {
+  "time": 62.16,
+  "type": "stamp_store",
+  "label": "not store"
+ },
+ {
+  "time": 63.16,
+  "type": "stamp_lease",
+  "label": "not lease"
+ },
+ {
+  "time": 63.86,
+  "type": "chip",
+  "label": "left behind"
+ },
+ {
+  "time": 64.63,
+  "type": "scene_in",
+  "label": "in"
+ },
+ {
+  "time": 64.83,
+  "type": "card",
+  "label": "online card"
+ },
+ {
+  "time": 66.03,
+  "type": "chip",
+  "label": "survive chip"
+ },
+ {
+  "time": 67.63,
+  "type": "kinetic",
+  "label": "disappear"
+ },
+ {
+  "time": 68.63,
+  "type": "chip2",
+  "label": "grew up chip"
+ },
+ {
+  "time": 70.59,
+  "type": "scene_in",
+  "label": "in"
+ },
+ {
+  "time": 70.79,
+  "type": "card",
+  "label": "gift card"
+ },
+ {
+  "time": 71.19,
+  "type": "question",
+  "label": "question"
+ },
+ {
+  "time": 72.99,
+  "type": "chip",
+  "label": "comment"
+ },
+ {
+  "time": 73.98,
+  "type": "bell",
+  "label": "subscribe bell"
+ },
+ {
+  "time": 74.28,
+  "type": "click",
+  "label": "click"
+ }
+]

@@ -1,0 +1,56 @@
+[
+ {
+  "start": 116.06,
+  "end": 117.16,
+  "type": "count",
+  "label": "15s counter rolls 1.1s (one stretch)"
+ },
+ {
+  "start": 168.28,
+  "end": 169.48,
+  "type": "count",
+  "label": "500K counter rolls 1.2s (one stretch)"
+ },
+ {
+  "start": 255.76,
+  "end": 256.66,
+  "type": "count",
+  "label": "price $0 counter 0.9s (one stretch)"
+ },
+ {
+  "start": 257.36,
+  "end": 258.26,
+  "type": "count",
+  "label": "price $20 counter 0.9s (one stretch)"
+ },
+ {
+  "start": 258.96,
+  "end": 259.86,
+  "type": "count",
+  "label": "price $100 counter 0.9s (one stretch)"
+ },
+ {
+  "start": 259.86,
+  "end": 260.76,
+  "type": "count",
+  "label": "price $0 counter 0.9s (one stretch)"
+ },
+ {
+  "start": 261.46,
+  "end": 262.36,
+  "type": "count",
+  "label": "price $8 counter 0.9s (one stretch)"
+ },
+ {
+  "start": 263.06,
+  "end": 263.96,
+  "type": "count",
+  "label": "price $30 counter 0.9s (one stretch)"
+ },
+ {
+  "start": 348.82,
+  "end": 350.02,
+  "type": "count",
+  "label": "score 3-5 counters roll 1.2s (one stretch)"
+ }
+]

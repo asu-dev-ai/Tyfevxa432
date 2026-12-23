@@ -1,0 +1,130 @@
+{
+ "events": [
+  {
+   "t": 0.0,
+   "event": "scene1_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.35,
+   "scene": "S1",
+   "note": "scene 1 cards in",
+   "duck": true
+  },
+  {
+   "t": 0.35,
+   "event": "card1_pop",
+   "file": "../../public/sfx/earshot/click__soft.wav",
+   "gain": 0.35,
+   "scene": "S1",
+   "note": "card pop 1",
+   "duck": true
+  },
+  {
+   "t": 3.133,
+   "event": "scene2_in",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.35,
+   "scene": "S2",
+   "note": "scene 2 cards in",
+   "duck": true
+  },
+  {
+   "t": 3.483,
+   "event": "card2_pop",
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.35,
+   "scene": "S2",
+   "note": "card pop 2",
+   "duck": true
+  },
+  {
+   "t": 6.02,
+   "event": "scene3_in",
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.35,
+   "scene": "S3",
+   "note": "scene 3 cards in",
+   "duck": true
+  },
+  {
+   "t": 6.37,
+   "event": "card3_pop",
+   "file": "../../public/sfx/earshot/click__soft.wav",
+   "gain": 0.35,
+   "scene": "S3",
+   "note": "card pop 3",
+   "duck": true
+  },
+  {
+   "t": 9.957,
+   "event": "scene4_in",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.35,
+   "scene": "S4",
+   "note": "scene 4 cards in",
+   "duck": true
+  },
+  {
+   "t": 10.307,
+   "event": "card4_pop",
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.35,
+   "scene": "S4",
+   "note": "card pop 4",
+   "duck": true
+  },
+  {
+   "t": 13.264,
+   "event": "scene5_in",
+   "file": "../../public/sfx_raw/count_up.wav",
+   "gain": 0.5,
+   "scene": "S5",
+   "note": "scene 5 cards in",
+   "duck": true
+  },
+  {
+   "t": 13.614,
+   "event": "card5_pop",
+   "file": "../../public/sfx/earshot/click__soft.wav",
+   "gain": 0.35,
+   "scene": "S5",
+   "note": "card pop 5",
+   "duck": true
+  },
+  {
+   "t": 17.008,
+   "event": "scene6_in",
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.35,
+   "scene": "S6",
+   "note": "scene 6 cards in",
+   "duck": true
+  },
+  {
+   "t": 17.358,
+   "event": "card6_pop",
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.35,
+   "scene": "S6",
+   "note": "card pop 6",
+   "duck": true
+  },
+  {
+   "t": 19.181,
+   "event": "scene7_in",
+   "file": "../../public/sfx_raw/done_chime.wav",
+   "gain": 0.35,
+   "scene": "S7",
+   "note": "scene 7 cards in",
+   "duck": true
+  },
+  {
+   "t": 19.531,
+   "event": "card7_pop",
+   "file": "../../public/sfx/earshot/click__soft.wav",
+   "gain": 0.35,
+   "scene": "S7",
+   "note": "card pop 7",
+   "duck": true
+  }
+ ]
+}

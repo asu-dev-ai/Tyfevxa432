@@ -1,0 +1,102 @@
+[
+ {
+  "time": 0,
+  "type": "scene_in",
+  "label": "hook in"
+ },
+ {
+  "time": 0.35,
+  "type": "photo_in",
+  "label": "photo slide"
+ },
+ {
+  "time": 0.9,
+  "type": "chip_paise",
+  "label": "paise chip"
+ },
+ {
+  "time": 1.15,
+  "type": "play_in",
+  "label": "play reveal"
+ },
+ {
+  "time": 2.773,
+  "type": "chip_credits",
+  "label": "credits chip"
+ },
+ {
+  "time": 3.073,
+  "type": "mini_1",
+  "label": "mini card"
+ },
+ {
+  "time": 3.423,
+  "type": "mini_2",
+  "label": "mini card"
+ },
+ {
+  "time": 3.773,
+  "type": "mini_3",
+  "label": "mini card"
+ },
+ {
+  "time": 5.513,
+  "type": "card_1",
+  "label": "tool card"
+ },
+ {
+  "time": 5.763,
+  "type": "count_1",
+  "label": "counter"
+ },
+ {
+  "time": 8.271,
+  "type": "card_2",
+  "label": "tool card"
+ },
+ {
+  "time": 8.521,
+  "type": "count_2",
+  "label": "counter"
+ },
+ {
+  "time": 12.416,
+  "type": "card_3",
+  "label": "tool card"
+ },
+ {
+  "time": 12.666,
+  "type": "count_3",
+  "label": "counter"
+ },
+ {
+  "time": 15.03,
+  "type": "step_upload",
+  "label": "upload click"
+ },
+ {
+  "time": 15.78,
+  "type": "step_motion",
+  "label": "typing"
+ },
+ {
+  "time": 16.63,
+  "type": "step_done",
+  "label": "video ready"
+ },
+ {
+  "time": 17.954,
+  "type": "pin",
+  "label": "pin links"
+ },
+ {
+  "time": 20.679,
+  "type": "comment",
+  "label": "comment stamp"
+ },
+ {
+  "time": 22.129,
+  "type": "done",
+  "label": "done chime"
+ }
+]

@@ -1,0 +1,1063 @@
+{
+ "about": "Machine-readable companion to visual-flow.md: narration keywords -> visual category + recipe. Used by tools/visual-flow/scan-script.mjs. Keywords are lowercase English words and common synonyms as they appear in narration (numbers are usually spelled out). Matching is word-boundary, case-insensitive; the category with the most keyword hits wins, longer keywords weigh more. Camera-language entries are director choices, not narration matches — they are here so the table stays the single source. (Ported to the Remotion system 2026-12-06: build routes name the React components in src/components/.)",
+ "categories": [
+  {
+   "build": "vector shapes + SVG path travel (frame function); deck.gl arcs",
+   "group": "Vehicles",
+   "id": "vehicle-plane",
+   "keywords": [
+    "plane",
+    "airplane",
+    "aeroplane",
+    "flight",
+    "flew",
+    "flies",
+    "airport",
+    "airline",
+    "jet",
+    "pilot",
+    "runway",
+    "boeing",
+    "airbus"
+   ],
+   "missing": "true 3D plane model — pending the 3D asset library",
+   "recipe": "2.5D plane silhouette crossing a sky layer, contrail drawing behind it; deck.gl ArcLayer when a route is named",
+   "status": "have"
+  },
+  {
+   "build": "vector environment, layered strips",
+   "group": "Vehicles",
+   "id": "vehicle-car",
+   "keywords": [
+    "car",
+    "cars",
+    "drive",
+    "drives",
+    "driving",
+    "drove",
+    "road trip",
+    "highway drive",
+    "taxi",
+    "truck",
+    "automobile"
+   ],
+   "recipe": "Car silhouette on a road strip, wheels turning, layered background parallaxing past",
+   "status": "have"
+  },
+  {
+   "build": "vector + path travel",
+   "group": "Vehicles",
+   "id": "vehicle-train",
+   "keywords": [
+    "train",
+    "trains",
+    "railway",
+    "railroad",
+    "locomotive",
+    "station",
+    "metro",
+    "subway"
+   ],
+   "recipe": "Train moving along a track line across frame, stations as ticks it passes",
+   "status": "have"
+  },
+  {
+   "build": "vector + wave layers",
+   "group": "Vehicles",
+   "id": "vehicle-ship",
+   "keywords": [
+    "ship",
+    "ships",
+    "boat",
+    "sail",
+    "sailed",
+    "voyage",
+    "cargo ship",
+    "ferry",
+    "ocean liner"
+   ],
+   "recipe": "Ship on layered waves, wake trailing, slight bob",
+   "status": "have"
+  },
+  {
+   "build": "vector + particle burst (frame function)",
+   "group": "Vehicles",
+   "id": "vehicle-rocket",
+   "keywords": [
+    "rocket",
+    "launch",
+    "launched",
+    "spacecraft",
+    "satellite",
+    "orbit",
+    "spaceship",
+    "takeoff"
+   ],
+   "missing": "true 3D rocket model — pending the 3D asset library",
+   "recipe": "Rocket rising on a drawn path, flame and smoke particles, stars fading in",
+   "status": "have"
+  },
+  {
+   "build": "deck.gl deck-map block; vector dot map",
+   "group": "Places",
+   "id": "place-map",
+   "keywords": [
+    "map",
+    "country",
+    "countries",
+    "worldwide",
+    "global",
+    "expanded",
+    "expansion",
+    "across the world",
+    "nationwide",
+    "continent",
+    "border",
+    "borders",
+    "territory"
+   ],
+   "recipe": "The map itself: regions lighting up or rising (deck.gl extruded hero shot, or vector dot-grid map for long scenes)",
+   "status": "have"
+  },
+  {
+   "build": "vector ridges, 3+ layers",
+   "group": "Places",
+   "id": "place-mountains",
+   "keywords": [
+    "mountain",
+    "mountains",
+    "peak",
+    "summit",
+    "hill",
+    "hills",
+    "cliff",
+    "valley"
+   ],
+   "missing": "real terrain — needs elevation tiles",
+   "recipe": "Layered ridge silhouettes with parallax, snow caps catching light",
+   "status": "have"
+  },
+  {
+   "build": "vector draw-on paths",
+   "group": "Places",
+   "id": "place-road",
+   "keywords": [
+    "road",
+    "roads",
+    "highway",
+    "street",
+    "route",
+    "journey",
+    "traveled",
+    "travelled",
+    "miles"
+   ],
+   "recipe": "Road strip unrolling, dashed centre line drawing on, route line travelling",
+   "status": "have"
+  },
+  {
+   "build": "vector environment",
+   "group": "Places",
+   "id": "place-city",
+   "keywords": [
+    "city",
+    "cities",
+    "downtown",
+    "skyline",
+    "urban",
+    "new york",
+    "london",
+    "tokyo",
+    "paris",
+    "los angeles",
+    "dallas",
+    "silicon valley"
+   ],
+   "recipe": "Skyline silhouette layers, windows lighting up one by one, traffic dots below",
+   "status": "have"
+  },
+  {
+   "build": "vector environment",
+   "group": "Places",
+   "id": "place-store",
+   "keywords": [
+    "store",
+    "stores",
+    "shop",
+    "shops",
+    "retail",
+    "mall",
+    "supermarket",
+    "rented",
+    "rental",
+    "checkout",
+    "customers walked"
+   ],
+   "recipe": "Storefront scene: awning, sign, door, shelves hinted inside, customer silhouette",
+   "status": "have"
+  },
+  {
+   "build": "vector environment",
+   "group": "Places",
+   "id": "place-office",
+   "keywords": [
+    "office",
+    "headquarters",
+    "boardroom",
+    "meeting",
+    "executives",
+    "conference room",
+    "desk"
+   ],
+   "recipe": "Office/boardroom environment: desk and chair silhouettes, window wall, chart on the wall when numbers come",
+   "status": "have"
+  },
+  {
+   "build": "vector flames + particle burst (frame function) sparks",
+   "group": "Nature and elements",
+   "id": "nature-fire",
+   "keywords": [
+    "fire",
+    "burn",
+    "burned",
+    "burning",
+    "flames",
+    "blaze",
+    "explosion",
+    "exploded",
+    "crash and burn"
+   ],
+   "recipe": "Flame shapes flickering (scale/skew from a noise function of frame), embers rising, warm glow pulse",
+   "status": "have"
+  },
+  {
+   "build": "vector layers",
+   "group": "Nature and elements",
+   "id": "nature-water",
+   "keywords": [
+    "water",
+    "sea",
+    "ocean",
+    "river",
+    "waves",
+    "flood",
+    "swim",
+    "underwater",
+    "lake"
+   ],
+   "recipe": "Layered waves sliding, ripples where things land",
+   "status": "have"
+  },
+  {
+   "build": "paths + particles",
+   "group": "Nature and elements",
+   "id": "nature-wind",
+   "keywords": [
+    "wind",
+    "winds",
+    "air",
+    "breeze",
+    "blew",
+    "blowing",
+    "storm winds"
+   ],
+   "recipe": "Curved streamlines travelling across frame, dust and leaves drifting with them",
+   "status": "have"
+  },
+  {
+   "build": "vector draw-on",
+   "group": "Nature and elements",
+   "id": "nature-lightning",
+   "keywords": [
+    "lightning",
+    "thunder",
+    "electric storm",
+    "bolt"
+   ],
+   "recipe": "Bolt path drawing on in one fast stroke, one-frame flash, dark cloud silhouettes",
+   "status": "have"
+  },
+  {
+   "build": "SVG path (frame function) stream / dash offset on clip time",
+   "group": "Nature and elements",
+   "id": "nature-electricity",
+   "keywords": [
+    "electricity",
+    "electric",
+    "power grid",
+    "voltage",
+    "current",
+    "spark",
+    "sparks",
+    "battery",
+    "batteries",
+    "charged"
+   ],
+   "recipe": "A glowing pulse travelling along a wire or line to its destination",
+   "status": "have"
+  },
+  {
+   "build": "gradients + blur layers",
+   "group": "Nature and elements",
+   "id": "nature-light",
+   "keywords": [
+    "light",
+    "sunrise",
+    "sunshine",
+    "dawn",
+    "hope",
+    "bright future",
+    "a new day"
+   ],
+   "recipe": "Glow orb blooming, rays, a light sweep across the scene",
+   "status": "have"
+  },
+  {
+   "build": "vector + opacity choreography",
+   "group": "Nature and elements",
+   "id": "nature-darkness",
+   "keywords": [
+    "darkness",
+    "dark",
+    "night",
+    "blackout",
+    "lights went out",
+    "shadow",
+    "midnight"
+   ],
+   "recipe": "Palette dims, moon and stars, lit windows going dark one by one",
+   "status": "have"
+  },
+  {
+   "build": "drawn vector icons (no icon font — glyphs can render blank)",
+   "group": "Nature and elements",
+   "id": "nature-gas",
+   "keywords": [
+    "gas",
+    "fuel",
+    "petrol",
+    "gasoline",
+    "oil",
+    "diesel",
+    "energy costs"
+   ],
+   "recipe": "Gauge needle swinging, pump icon, vapour wisps rising",
+   "status": "have"
+  },
+  {
+   "build": "vector streak layers",
+   "group": "Weather and time",
+   "id": "weather-rain",
+   "keywords": [
+    "rain",
+    "rained",
+    "raining",
+    "rainy",
+    "downpour",
+    "dripping",
+    "umbrella"
+   ],
+   "recipe": "Rain streaks falling on clip time over the held scene, ripples on the ground line",
+   "status": "have"
+  },
+  {
+   "build": "particles on clip time",
+   "group": "Weather and time",
+   "id": "weather-snow",
+   "keywords": [
+    "snow",
+    "snowing",
+    "snowfall",
+    "winter",
+    "frozen",
+    "ice",
+    "blizzard"
+   ],
+   "recipe": "Snow dots drifting down with sway, ground line whitening",
+   "status": "have"
+  },
+  {
+   "build": "vector layers + lightning recipe",
+   "group": "Weather and time",
+   "id": "weather-storm",
+   "keywords": [
+    "storm",
+    "storms",
+    "hurricane",
+    "tornado",
+    "tempest",
+    "turbulence",
+    "crisis hit"
+   ],
+   "recipe": "Dark clouds rolling in, wind streamlines, lightning beats (nature-lightning), scene shake on impacts only",
+   "status": "have"
+  },
+  {
+   "build": "gradient + palette choreography",
+   "group": "Weather and time",
+   "id": "time-daynight",
+   "keywords": [
+    "day and night",
+    "overnight",
+    "by morning",
+    "by evening",
+    "sunset",
+    "sunrise",
+    "the next day",
+    "days passed"
+   ],
+   "recipe": "Day/night cycle wipe: sun arcs down, palette shifts, moon and lit windows rise",
+   "status": "have"
+  },
+  {
+   "build": "vector clock",
+   "group": "Weather and time",
+   "id": "time-clock",
+   "keywords": [
+    "clock",
+    "hours",
+    "minutes",
+    "seconds",
+    "deadline",
+    "time was running out",
+    "waited",
+    "waiting"
+   ],
+   "recipe": "Clock face with hands sweeping to the named time; a deadline gets a filling ring",
+   "status": "have"
+  },
+  {
+   "build": "vector cards + timeline",
+   "group": "Weather and time",
+   "id": "time-calendar",
+   "keywords": [
+    "calendar",
+    "date",
+    "month",
+    "months later",
+    "years later",
+    "on august",
+    "on september",
+    "on january",
+    "in the year",
+    "anniversary",
+    "decade",
+    "century"
+   ],
+   "recipe": "Calendar pages flipping to the named date, the date landing as kinetic type; years passing = the progress timeline filling",
+   "status": "have"
+  },
+  {
+   "build": "palette + particle layers",
+   "group": "Weather and time",
+   "id": "time-seasons",
+   "keywords": [
+    "spring",
+    "summer",
+    "autumn",
+    "fall",
+    "season",
+    "seasons"
+   ],
+   "recipe": "The held environment cross-fades through the season's palette and particles (blossom, heat shimmer, leaves, snow)",
+   "status": "have"
+  },
+  {
+   "build": "vector device (phone block as a base) + inner UI layers",
+   "group": "Screens and UI",
+   "id": "screen-device",
+   "keywords": [
+    "phone",
+    "smartphone",
+    "iphone",
+    "android",
+    "screen",
+    "screens",
+    "tablet",
+    "laptop",
+    "computer",
+    "television",
+    "tv",
+    "device",
+    "devices"
+   ],
+   "recipe": "The device as a 2.5D object: screen glowing, content scrolling inside it, a finger/cursor tap where the beat acts",
+   "status": "have"
+  },
+  {
+   "build": "browser-window / phone blocks + cursor block + typed text (typewriter pattern (frame function))",
+   "group": "Screens and UI",
+   "id": "screen-ui",
+   "keywords": [
+    "website",
+    "app",
+    "application",
+    "platform",
+    "homepage",
+    "online",
+    "clicked",
+    "click",
+    "button",
+    "menu",
+    "search",
+    "streaming",
+    "streams",
+    "pressed play",
+    "play button",
+    "interface",
+    "software",
+    "tool"
+   ],
+   "recipe": "A browser/app window mockup of the named product (our own stylized recreation, never a copied screenshot): cursor moves, clicks, the named feature lights up; typing beats get real typed text",
+   "status": "have"
+  },
+  {
+   "build": "vector document card",
+   "group": "Documents",
+   "id": "doc-newspaper",
+   "keywords": [
+    "newspaper",
+    "headline",
+    "headlines",
+    "announced",
+    "announcement",
+    "press",
+    "news broke",
+    "reported",
+    "article"
+   ],
+   "recipe": "A newspaper front page slamming in, the headline as kinetic type, the rest of the page blurred small print",
+   "status": "have"
+  },
+  {
+   "build": "vector document + draw-on signature",
+   "group": "Documents",
+   "id": "doc-contract",
+   "keywords": [
+    "contract",
+    "signed",
+    "signature",
+    "deal was signed",
+    "agreement",
+    "signed the deal",
+    "paperwork",
+    "license",
+    "patent"
+   ],
+   "recipe": "Contract page, a signature drawing itself on the line (draw-on path), then the page slides into a folder",
+   "status": "have"
+  },
+  {
+   "build": "vector stamp (the established documentary pattern)",
+   "group": "Documents",
+   "id": "doc-stamp",
+   "keywords": [
+    "rejected",
+    "approved",
+    "bankrupt",
+    "bankruptcy",
+    "filed for bankruptcy",
+    "denied",
+    "verdict",
+    "officially",
+    "stamp"
+   ],
+   "recipe": "The word as a rubber stamp slamming onto the document/scene with a tiny shake and ink texture",
+   "status": "have"
+  },
+  {
+   "build": "vector document card",
+   "group": "Documents",
+   "id": "doc-certificate",
+   "keywords": [
+    "certificate",
+    "award",
+    "won",
+    "prize",
+    "record",
+    "medal",
+    "honor",
+    "honour",
+    "graduated"
+   ],
+   "recipe": "Certificate/award card rising with a seal and ribbon, light sweep across it",
+   "status": "have"
+  },
+  {
+   "build": "vector cards, staggered",
+   "group": "Documents",
+   "id": "doc-files",
+   "keywords": [
+    "files",
+    "documents",
+    "archive",
+    "records",
+    "a pile of",
+    "folders",
+    "letters",
+    "mail",
+    "envelope",
+    "envelopes",
+    "sent by mail",
+    "mailed"
+   ],
+   "recipe": "A pile of files/envelopes stacking or fanning; a single envelope travels when the beat is about one delivery",
+   "status": "have"
+  },
+  {
+   "build": "drawn vector icon (never a unicode glyph)",
+   "group": "Emotion and reaction icons",
+   "id": "emotion-question",
+   "keywords": [
+    "why",
+    "how could",
+    "what if",
+    "the question",
+    "nobody knew",
+    "a mystery",
+    "wondered"
+   ],
+   "recipe": "A big ? icon bouncing in over the held subject, the subject dimming behind it",
+   "status": "have"
+  },
+  {
+   "build": "vector burst + kinetic type",
+   "group": "Emotion and reaction icons",
+   "id": "emotion-shock",
+   "keywords": [
+    "shocked",
+    "shock",
+    "stunned",
+    "unbelievable",
+    "nobody expected",
+    "to everyone's surprise",
+    "jaw"
+   ],
+   "recipe": "Shock burst: radiating lines + the number/word slamming bigger, one sharp shake",
+   "status": "have"
+  },
+  {
+   "build": "vector draw-on + particle burst (frame function)",
+   "group": "Emotion and reaction icons",
+   "id": "emotion-idea",
+   "keywords": [
+    "idea",
+    "an idea",
+    "realized",
+    "realised",
+    "understood",
+    "invented",
+    "invention",
+    "insight",
+    "the answer was"
+   ],
+   "recipe": "Lightbulb drawing on above the subject, rays bursting once",
+   "status": "have"
+  },
+  {
+   "build": "drawn vector icon",
+   "group": "Emotion and reaction icons",
+   "id": "emotion-heart",
+   "keywords": [
+    "love",
+    "loved",
+    "fans",
+    "beloved",
+    "heart",
+    "passion",
+    "devoted"
+   ],
+   "recipe": "Heart icon pulsing once over the subject, warm palette lift",
+   "status": "have"
+  },
+  {
+   "build": "drawn vector icon + palette shift",
+   "group": "Emotion and reaction icons",
+   "id": "emotion-warning",
+   "keywords": [
+    "warning",
+    "warned",
+    "danger",
+    "risk",
+    "risky",
+    "threat",
+    "mistake",
+    "a fatal mistake",
+    "trouble",
+    "problem"
+   ],
+   "recipe": "Warning sign icon + the scene's accent turning amber/red, a slow pulse on the threatened element",
+   "status": "have"
+  },
+  {
+   "build": "vector draw-on + particle burst (frame function)",
+   "group": "Emotion and reaction icons",
+   "id": "emotion-success",
+   "keywords": [
+    "success",
+    "succeeded",
+    "it worked",
+    "victory",
+    "won",
+    "triumphed",
+    "breakthrough",
+    "finally"
+   ],
+   "recipe": "Check mark drawing on in a circle, subject brightening, one confetti/spark burst if the beat is a climax",
+   "status": "have"
+  },
+  {
+   "build": "vector + particle burst (frame function) dust",
+   "group": "Emotion and reaction icons",
+   "id": "emotion-failure",
+   "keywords": [
+    "failed",
+    "failure",
+    "collapsed",
+    "collapse",
+    "died",
+    "dead",
+    "shut down",
+    "closed forever",
+    "the end of"
+   ],
+   "recipe": "The subject cracking/falling/dimming, an X drawing on, dust particles settling",
+   "status": "have"
+  },
+  {
+   "build": "vector SVG, rotation on clip time",
+   "group": "Machines and infrastructure",
+   "id": "machine-factory",
+   "keywords": [
+    "machine",
+    "machines",
+    "machinery",
+    "factory",
+    "factories",
+    "industry",
+    "industrial",
+    "manufactured",
+    "production line",
+    "engine",
+    "motor",
+    "gear"
+   ],
+   "recipe": "Gears rotating into each other, conveyor line moving, factory silhouette with chimneys and drifting smoke",
+   "status": "have"
+  },
+  {
+   "build": "vector + stream pulse",
+   "group": "Machines and infrastructure",
+   "id": "machine-powerlines",
+   "keywords": [
+    "power lines",
+    "power line",
+    "grid",
+    "pylons",
+    "transmission",
+    "electricity grid"
+   ],
+   "recipe": "Poles marching past, sagging wires, a pulse travelling the wire",
+   "status": "have"
+  },
+  {
+   "build": "deck.gl arcs at map scale; vector paths in a scene",
+   "group": "Machines and infrastructure",
+   "id": "machine-traffic",
+   "keywords": [
+    "traffic",
+    "routes",
+    "network",
+    "ships between",
+    "delivered",
+    "delivery",
+    "logistics",
+    "supply chain",
+    "connected"
+   ],
+   "recipe": "Routes as arcs/lines with moving dashes and travelling dots between hubs",
+   "status": "have"
+  },
+  {
+   "build": "vector, timed to the beat",
+   "group": "Machines and infrastructure",
+   "id": "machine-lights",
+   "keywords": [
+    "traffic light",
+    "signal",
+    "signals",
+    "lights",
+    "green light",
+    "red light",
+    "beacon"
+   ],
+   "recipe": "Traffic light cycling to the beat's colour, beacons blinking on masts",
+   "status": "have"
+  },
+  {
+   "build": "vector silhouette icons",
+   "group": "Machines and infrastructure",
+   "id": "machine-weapons",
+   "keywords": [
+    "gun",
+    "guns",
+    "weapon",
+    "weapons",
+    "war",
+    "army",
+    "military",
+    "battle",
+    "soldiers"
+   ],
+   "recipe": "Iconic flat silhouettes only (gun/tank outline as an icon), a flash burst if the beat needs impact — symbolic, never graphic",
+   "status": "have"
+  },
+  {
+   "build": "vector silhouettes",
+   "group": "People (faceless)",
+   "id": "people-person",
+   "keywords": [
+    "founder",
+    "founders",
+    "he said",
+    "she said",
+    "a man",
+    "a woman",
+    "people",
+    "crowd",
+    "customers",
+    "employees",
+    "staff",
+    "team",
+    "workers",
+    "users",
+    "subscribers",
+    "audience",
+    "everyone"
+   ],
+   "missing": "faces and acted characters — the engine has no character system (hard limit)",
+   "recipe": "Faceless silhouettes: walking figures with articulated limb swing, crowd dot-fields, icon figures",
+   "status": "have"
+  },
+  {
+   "build": "drawn vector icon",
+   "group": "People (faceless)",
+   "id": "people-greeting",
+   "keywords": [
+    "hello",
+    "hi",
+    "welcome",
+    "greeted",
+    "introduced",
+    "meet",
+    "met for the first time"
+   ],
+   "recipe": "A hand icon waving (rotate back and forth twice), a speech bubble popping in",
+   "status": "have"
+  },
+  {
+   "build": "vector icons + document card",
+   "group": "People (faceless)",
+   "id": "people-deal",
+   "keywords": [
+    "deal",
+    "offer",
+    "offered",
+    "buy",
+    "bought",
+    "sell",
+    "sold",
+    "acquired",
+    "acquisition",
+    "merger",
+    "partnership",
+    "agreed",
+    "takeover"
+   ],
+   "recipe": "Two silhouette parties + the offer/deal card between them; on acceptance a handshake icon or converging arrows; on refusal the doc-stamp recipe",
+   "status": "have"
+  },
+  {
+   "build": "Counter component",
+   "group": "Abstract beats",
+   "id": "abstract-number",
+   "keywords": [
+    "million",
+    "billion",
+    "thousand",
+    "percent",
+    "per cent",
+    "subscribers",
+    "members",
+    "copies",
+    "units",
+    "downloads",
+    "views",
+    "reached",
+    "crossed",
+    "hit"
+   ],
+   "recipe": "The number counting up (tabular numerals, backing plate on bright scenes); verify a mid-count frame",
+   "status": "have"
+  },
+  {
+   "build": "counters + ChartLine component / SVG Sankey",
+   "group": "Abstract beats",
+   "id": "abstract-money",
+   "keywords": [
+    "dollars",
+    "dollar",
+    "money",
+    "revenue",
+    "profit",
+    "profits",
+    "loss",
+    "losses",
+    "price",
+    "cost",
+    "costs",
+    "paid",
+    "worth",
+    "fee",
+    "fees",
+    "debt",
+    "cash",
+    "investment",
+    "investors",
+    "funding",
+    "raised"
+   ],
+   "recipe": "Counter + coin/bill icons stacking (draining for losses); a breakdown becomes a Sankey flow",
+   "status": "have"
+  },
+  {
+   "build": "ChartLine component, chart blocks",
+   "group": "Abstract beats",
+   "id": "abstract-growth",
+   "keywords": [
+    "grew",
+    "growth",
+    "grew",
+    "rose",
+    "rising",
+    "climbed",
+    "soared",
+    "doubled",
+    "tripled",
+    "increased",
+    "fell",
+    "falling",
+    "dropped",
+    "declined",
+    "crashed",
+    "plunged",
+    "shrank"
+   ],
+   "recipe": "Line/bar chart drawing itself with a glowing head dot, arrow in the direction of the story (red for a crash)",
+   "status": "have"
+  },
+  {
+   "build": "KineticType, scramble settle (frame function), typewriter pattern (frame function)",
+   "group": "Abstract beats",
+   "id": "abstract-words",
+   "keywords": [
+    "called",
+    "named",
+    "the word",
+    "slogan",
+    "motto",
+    "quote",
+    "said it best"
+   ],
+   "recipe": "Kinetic type: per-word/per-char stagger in, scramble settle, or typewriter where it fits",
+   "status": "have"
+  },
+  {
+   "build": "split composition, both sides alive",
+   "group": "Comparisons",
+   "id": "compare-versus",
+   "keywords": [
+    "versus",
+    "vs",
+    "against",
+    "rival",
+    "rivals",
+    "competitor",
+    "competitors",
+    "competition",
+    "compared to",
+    "while blockbuster",
+    "while netflix"
+   ],
+   "recipe": "VS split screen: both subjects on screen at once, sizes/colours telling the story, a crack or seam between them",
+   "status": "have"
+  },
+  {
+   "build": "wipe transition / morph",
+   "group": "Comparisons",
+   "id": "compare-beforeafter",
+   "keywords": [
+    "before",
+    "after",
+    "used to",
+    "no longer",
+    "transformed",
+    "changed everything",
+    "from a",
+    "became"
+   ],
+   "recipe": "Before/after wipe with the subject as the wipe edge; or the same scene re-dressed in the new era's palette",
+   "status": "have"
+  },
+  {
+   "build": "deck.gl view(t) / camera wrapper follow",
+   "group": "Camera language (director's choice)",
+   "id": "camera-journey",
+   "keywords": [
+    "across",
+    "around the world",
+    "from coast to coast",
+    "the journey",
+    "spread to",
+    "reached every"
+   ],
+   "recipe": "Map journey: the camera follows the route line/arc as it draws (deck.gl viewState path or camera wrapper following a vector route)",
+   "status": "have"
+  },
+  {
+   "build": "camera wrapper push / deck.gl zoom lerp",
+   "group": "Camera language (director's choice)",
+   "id": "camera-zoom",
+   "keywords": [
+    "zoom",
+    "closer",
+    "one detail",
+    "a single",
+    "look closely"
+   ],
+   "recipe": "Drone-style push: slow push-in toward the one detail the next line reads; never zoom into empty space",
+   "status": "have"
+  },
+  {
+   "build": "view(t) bearing / parallax layers (frame functions) layers",
+   "group": "Camera language (director's choice)",
+   "id": "camera-orbit",
+   "keywords": [
+    "orbit",
+    "around it",
+    "from above",
+    "aerial",
+    "the whole picture",
+    "overview"
+   ],
+   "recipe": "Slow orbit/bearing drift around the held subject (deck.gl bearing drift; vector: parallax layers shifting at different rates)",
+   "status": "have"
+  }
+ ],
+ "fallback": {
+  "build": "hold + kinetic type",
+  "id": "abstract-hold",
+  "recipe": "No keyword matched: keep the previous beat's subject on screen, alive (ambient motion, breathing scale), and put the beat's key words in kinetic type. Never cut to an empty background."
+ },
+ "version": 1
+}

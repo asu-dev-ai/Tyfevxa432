@@ -1,0 +1,112 @@
+{
+ "events": [
+  {
+   "t": 0.05,
+   "event": "scene_in",
+   "file": "../../public/sfx/earshot/pro_whoosh_big__long.wav",
+   "gain": 0.22,
+   "scene": "S1",
+   "note": "scene_in",
+   "duck": true
+  },
+  {
+   "t": 3.6,
+   "event": "monarch_glow",
+   "file": "../../public/sfx_raw/sparkle.wav",
+   "gain": 0.28,
+   "scene": "S1",
+   "note": "monarch_glow",
+   "duck": true
+  },
+  {
+   "t": 7.27,
+   "event": "stats_in",
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.3,
+   "scene": "S2",
+   "note": "stats_in",
+   "duck": true
+  },
+  {
+   "t": 9.2,
+   "event": "power_sealed",
+   "file": "../../public/sfx_raw/error.wav",
+   "gain": 0.26,
+   "scene": "S2",
+   "note": "power_sealed",
+   "duck": true
+  },
+  {
+   "t": 11.55,
+   "event": "gates_open",
+   "file": "../../public/sfx/earshot/impact__blast.wav",
+   "gain": 0.34,
+   "scene": "S3",
+   "note": "gates_open",
+   "duck": true
+  },
+  {
+   "t": 13.17,
+   "event": "system_chosen",
+   "file": "../../public/sfx_raw/notification.wav",
+   "gain": 0.3,
+   "scene": "S3",
+   "note": "system_chosen",
+   "duck": true
+  },
+  {
+   "t": 16.41,
+   "event": "jung_start",
+   "file": "../../public/sfx/earshot/whoosh_fast__heavy.wav",
+   "gain": 0.3,
+   "scene": "S4",
+   "note": "jung_start",
+   "duck": true
+  },
+  {
+   "t": 19.0,
+   "event": "level_up",
+   "file": "../../public/sfx_raw/success_blip.wav",
+   "gain": 0.28,
+   "scene": "S4",
+   "note": "level_up",
+   "duck": true
+  },
+  {
+   "t": 21.33,
+   "event": "dushman_in",
+   "file": "../../public/sfx/earshot/pro_impact__rumble.wav",
+   "gain": 0.32,
+   "scene": "S5",
+   "note": "dushman_in",
+   "duck": true
+  },
+  {
+   "t": 23.4,
+   "event": "waqt_alert",
+   "file": "../../public/sfx_raw/notification.wav",
+   "gain": 0.34,
+   "scene": "S5",
+   "note": "waqt_tick",
+   "duck": true
+  },
+  {
+   "t": 25.14,
+   "event": "cliff_reveal",
+   "file": "../../public/sfx/earshot/impact__deep.wav",
+   "gain": 0.34,
+   "scene": "S6",
+   "note": "cliff_reveal",
+   "duck": true
+  },
+  {
+   "t": 27.67,
+   "event": "cliff_stamp",
+   "file": "../../public/sfx_raw/stamp_thud.wav",
+   "gain": 0.32,
+   "scene": "S6",
+   "note": "cliff_stamp",
+   "duck": true
+  }
+ ]
+}

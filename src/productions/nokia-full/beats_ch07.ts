@@ -1,0 +1,33 @@
+import type {Beat} from './beats';
+
+// CH7 — every animated story element, impact-keyed (chapter-local seconds).
+export const BEATS_CH07: Beat[] = [
+  {t: 2.1, element: 'production scene fade-in (conveyor + counter block)', file: 'synth/whoosh.wav', gain: 0.35},
+  {t: 1.7, element: 'conveyor belt phones stream continuously (1.7–8.95)', file: null, gain: 0, silentReason: 'continuous conveyor motion with no impact frame; ambience-class movement under the counter cue'},
+  {t: 3.0, element: 'devices counter 0→468 MILLION (3.0–8.2)', file: 'synth/count_up2.wav', gain: 0.55, atempo: 0.308, note: 'lands 8.2'},
+  {t: 8.05, element: '"THE HIGHEST EVER" chip slam landed', file: 'synth/pop.wav', gain: 0.5},
+  {t: 8.95, element: 'production scene exit up', file: 'synth/whoosh.wav', gain: 0.3},
+  {t: 9.4, element: 'share direction chart bends down (9.4–11.5)', file: 'synth/chart_down2.wav', gain: 0.55, atempo: 0.69, note: 'lands 11.5; dot travels with the line — same physical event'},
+  {t: 11.15, element: '"THE" (ground line) landed', file: 'synth/card_in.wav', gain: 0.4},
+  {t: 11.24, element: '"GROUND" landed', file: 'synth/card_in.wav', gain: 0.4},
+  {t: 11.33, element: '"WAS" landed', file: 'synth/card_in.wav', gain: 0.35},
+  {t: 11.42, element: '"MOVING." landed', file: 'synth/card_in.wav', gain: 0.55},
+  {t: 11.5, element: 'bend chart dot lands at the bottom', file: 'synth/impact_soft.wav', gain: 0.45},
+  {t: 11.8, element: 'bend scene fade-out', file: 'synth/whoosh.wav', gain: 0.3},
+  {t: 12.75, element: 'ANDROID rival panel slide-in landed', file: 'synth/whoosh.wav', gain: 0.45},
+  {t: 14.15, element: 'SAMSUNG rival panel slide-in landed', file: 'synth/whoosh.wav', gain: 0.45},
+  {t: 16.1, element: 'rivals scene exit up', file: 'synth/whoosh.wav', gain: 0.3},
+  {t: 16.8, element: 'share slide scene fade-in', file: 'synth/whoosh.wav', gain: 0.3},
+  {t: 17.2, element: 'share counter 38%→28% (17.2–20.8)', file: 'synth/count_down2.wav', gain: 0.55, atempo: 0.444, note: 'lands 20.8'},
+  {t: 17.2, element: 'share bar shrinks with the counter (17.2–20.8)', file: null, gain: 0, silentReason: 'same impact as the share counter cue at the same frames — the bar is the counter rendered as a bar'},
+  {t: 21.9, element: 'profits bar thins down (21.9–23.3)', file: 'synth/chart_down2.wav', gain: 0.45, atempo: 1.036, note: 'lands 23.3'},
+  {t: 22.9, element: '"THINNING…" label faded in', file: 'synth/card_in.wav', gain: 0.35},
+  {t: 23.05, element: 'share slide scene fade-out', file: 'synth/whoosh.wav', gain: 0.3},
+  {t: 23.8, element: 'Elop doorway scene fade-in', file: 'synth/whoosh.wav', gain: 0.3},
+  {t: 26.3, element: 'double doors slide open', file: 'synth/whoosh.wav', gain: 0.5, note: 'action:door — doors open to reveal Elop'},
+  {t: 27.5, element: 'Stephen Elop bust rise-in landed', file: 'synth/impact_soft.wav', gain: 0.5},
+  {t: 31.35, element: '"STEPHEN" (name kinetic) landed', file: 'synth/card_in.wav', gain: 0.5},
+  {t: 31.48, element: '"ELOP" landed', file: 'synth/card_in.wav', gain: 0.55},
+  {t: 32.15, element: '"FIRST NON-FINN CEO · FORMERLY MICROSOFT" subline landed', file: 'synth/card_in.wav', gain: 0.4},
+  {t: 33.7, element: 'chapter exit push (shell)', file: 'synth/whoosh.wav', gain: 0.5},
+];

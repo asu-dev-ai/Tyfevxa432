@@ -1,0 +1,14 @@
+[
+ {
+  "start": 0.7,
+  "end": 2.3,
+  "type": "count",
+  "label": "counter roll 0->250K (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "start": 17.0,
+  "end": 18.15,
+  "type": "chart",
+  "label": "retention chart_up v1 ONCE"
+ }
+]

@@ -1,0 +1,556 @@
+<!-- V6 PORT REFERENCE — givemotion chapter 13 (part E). CSS = the part stylesheet (shared). -->
+<style>  :root {
+    --bg: #0B0F19; --ink: #F5EFE0; --red: #E50914; --amber: #FFC46B;
+    --loss: #FF6B4A; --green: #3ED598; --muted: #9AA3B5; --card: #111A2C; --card2: #0E1626;
+  }
+  body { background: var(--bg); color: var(--ink); font-family: Nunito, sans-serif; margin: 0; overflow: hidden; }
+  .scene { position: absolute; inset: 0; overflow: hidden; }
+  .chapter { position: absolute; inset: 0; overflow: hidden; }
+
+  /* ---------- living background ---------- */
+  #dotgrid { position: absolute; inset: -90px; opacity: .07;
+    background: radial-gradient(circle, #8FA3C8 1.6px, transparent 1.7px) 0 0 / 46px 46px;
+    mask-image: radial-gradient(ellipse 65% 62% at 50% 46%, #000 25%, transparent 100%); }
+  .orb { position: absolute; border-radius: 50%; pointer-events: none; }
+  #orb1 { width: 1250px; height: 1250px; left: -420px; top: -560px; opacity: .16;
+    background: radial-gradient(closest-side, #E50914, transparent); }
+  #orb2 { width: 1050px; height: 1050px; left: 1180px; top: 420px; opacity: .17;
+    background: radial-gradient(closest-side, #27407A, transparent); }
+  #orb3 { width: 820px; height: 820px; left: 620px; top: -460px; opacity: .10;
+    background: radial-gradient(closest-side, #FFC46B, transparent); }
+  #dots { position: absolute; inset: 0; }
+  #dots i { position: absolute; width: 5px; height: 5px; border-radius: 50%; background: #C9D6F2; }
+  #grain { position: absolute; inset: 0; opacity: .045; mix-blend-mode: overlay; pointer-events: none;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E"); }
+  #vig { position: absolute; inset: 0; pointer-events: none;
+    background: radial-gradient(ellipse 90% 88% at 50% 46%, transparent 62%, rgba(2,4,9,.5) 100%); }
+
+  /* ---------- progress timeline ---------- */
+  #tl { position: absolute; left: 0; right: 0; bottom: 0; height: 64px; z-index: 40; pointer-events: none; }
+  #tlTrack { position: absolute; left: 140px; top: 40px; width: 1640px; height: 4px; border-radius: 3px; background: rgba(245,239,224,.14); }
+  #tlFill { position: absolute; left: 0; top: 0; height: 100%; width: 100%; border-radius: 3px; transform-origin: left; transform: scaleX(0);
+    background: linear-gradient(90deg, var(--red), var(--amber)); box-shadow: 0 0 14px rgba(255,196,107,.5); }
+  .tlMark { position: absolute; top: 35px; width: 13px; height: 13px; margin-left: -6px; border-radius: 50%;
+    background: #2A3852; border: 2px solid rgba(245,239,224,.35); }
+  .tlMark.lit { background: var(--amber); border-color: var(--amber); box-shadow: 0 0 12px rgba(255,196,107,.8); }
+  .tlLab { position: absolute; top: 2px; font-size: 21px; font-weight: 800; letter-spacing: .14em; color: var(--muted); transform: translateX(-50%); }
+  #tlYear { position: absolute; top: -6px; font-size: 30px; font-weight: 900; color: var(--amber);
+    transform: translateX(-50%); text-shadow: 0 0 18px rgba(255,196,107,.55); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  #tlHead { position: absolute; top: 33px; width: 19px; height: 19px; margin-left: -9px; border-radius: 50%;
+    background: var(--amber); box-shadow: 0 0 22px 6px rgba(255,196,107,.55); }
+
+  /* ---------- chapter card ---------- */
+  .chcard { position: absolute; inset: 0; z-index: 30; overflow: hidden; }
+  .chcard .plate { position: absolute; inset: 0; background: linear-gradient(115deg, #0D1322 55%, #131E36); }
+  .chcard .ghost { position: absolute; right: 30px; top: 40px; font-size: 560px; font-weight: 900; line-height: .8;
+    color: transparent; -webkit-text-stroke: 3px rgba(245,239,224,.13); }
+  .chcard .kick { position: absolute; left: 150px; top: 300px; font-size: 34px; font-weight: 800;
+    letter-spacing: .42em; color: var(--red); }
+  .chcard .ttl { position: absolute; left: 146px; top: 356px; width: 1560px; font-size: 108px; font-weight: 900;
+    line-height: 1.04; letter-spacing: -.01em; }
+  .chcard .ttl .w { display: inline-block; }
+  .chcard .ttl .acc { color: var(--amber); }
+  .chcard .rule { position: absolute; left: 150px; top: 640px; width: 560px; height: 8px; border-radius: 4px;
+    background: var(--red); transform-origin: left; box-shadow: 0 0 24px rgba(229,9,20,.6); }
+  .chcard .era { position: absolute; left: 150px; top: 678px; font-size: 40px; font-weight: 800;
+    letter-spacing: .3em; color: var(--muted); }
+  .streak { position: absolute; top: 0; width: 340px; height: 100%; pointer-events: none;
+    background: linear-gradient(100deg, transparent, rgba(245,239,224,.13), transparent); }
+
+  /* ---------- shared components ---------- */
+  .kicker { position: absolute; left: 0; width: 1920px; top: 96px; text-align: center;
+    font-size: 50px; font-weight: 800; letter-spacing: .34em; text-indent: .34em; color: var(--ink); }
+  .kicker .gm-char { display: inline-block; }
+  .card { position: absolute; border-radius: 22px; background: var(--card); padding: 40px 50px;
+    box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  .card .sub { font-size: 27px; font-weight: 800; letter-spacing: .2em; margin-top: 14px; color: var(--muted); }
+  .wm { font-weight: 900; line-height: 1.05; white-space: nowrap; }
+  .heroNum { font-weight: 900; line-height: 1.02; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .lab { font-size: 30px; font-weight: 800; letter-spacing: .3em; text-indent: .3em; color: var(--muted); }
+  .stamp { position: absolute; padding: 12px 38px 18px; border: 7px solid var(--red); border-radius: 14px;
+    color: var(--red); font-weight: 900; letter-spacing: .04em; background: rgba(11,15,25,.4); opacity: 0; white-space: nowrap; }
+  .kline { position: absolute; left: 0; width: 1920px; text-align: center; font-weight: 900; letter-spacing: .02em; opacity: 0; }
+  .kline .w { display: inline-block; }
+  .amb { color: var(--amber); } .rd { color: var(--red); } .grn { color: var(--green); } .org { color: var(--loss); }
+  .tag { position: absolute; padding: 16px 34px; border-radius: 16px; background: var(--card);
+    font-weight: 900; box-shadow: 0 18px 44px rgba(0,0,0,.4); white-space: nowrap; }
+  .chartBox { position: absolute; }
+  .chartBox .gm-chart-line { stroke-width: 7px; }
+  .chartBox .gm-chart-label { font-family: Nunito, sans-serif; font-weight: 800; fill: var(--muted); font-size: 25px; }
+  .chartBox .gm-chart-tick { font-family: Nunito, sans-serif; font-weight: 800; fill: var(--muted); font-size: 24px; }
+  .rider { font-size: 34px; font-weight: 900; color: var(--ink); white-space: nowrap;
+    text-shadow: 0 2px 14px rgba(0,0,0,.7); }
+  .rider b { color: var(--amber); }
+
+  /* ---------- captions ---------- */
+  .cap { position: absolute; left: 110px; width: 1700px; bottom: 92px; text-align: center; z-index: 45;
+    font-size: 44px; font-weight: 800; line-height: 1.3; opacity: 0; }
+  .cap .line { display: inline-block; background: rgba(7,11,20,.66); border-radius: 24px; padding: 14px 34px 18px; text-wrap: balance; }
+  .cap .acc { color: var(--amber); }
+
+  /* part A specifics */
+  #bbCard1 { left: 120px; top: 252px; width: 860px; border: 3px solid var(--amber); }
+  .crackSvg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+  #nfCard1 { left: 1170px; top: 252px; width: 560px; border: 3px solid var(--red); }
+  #offer1 { position: absolute; left: 1120px; top: 520px; width: 660px; text-align: center; }
+  #stamp1 { left: 1185px; top: 512px; transform: rotate(-12deg); }
+  #tenYears1 { position: absolute; left: 0; width: 1920px; top: 420px; text-align: center; font-size: 118px; font-weight: 900; letter-spacing: .04em; opacity: 0; z-index: 6; }
+  #flashDim1 { position: absolute; inset: 0; background: var(--bg); opacity: 0; z-index: 5; }
+  #bankrupt1 { position: absolute; left: 110px; top: 640px; width: 900px; opacity: 0; }
+  #bankrupt1 .who { font-size: 36px; font-weight: 900; color: var(--amber); letter-spacing: .14em; text-decoration: line-through; text-decoration-thickness: 5px; }
+  #bankrupt1 .big { font-size: 84px; font-weight: 900; color: var(--red); line-height: 1.05; white-space: nowrap; text-shadow: 0 0 44px rgba(229,9,20,.45); }
+  .mini2 { position: absolute; width: 300px; height: 380px; background: var(--ink); border-radius: 8px; opacity: 0;
+    box-shadow: 0 16px 44px rgba(0,0,0,.45); }
+  #receipt2 { position: absolute; left: 690px; top: 176px; width: 540px; box-sizing: border-box; background: var(--ink); color: #1B1B24;
+    border-radius: 10px; padding: 38px 44px 30px; transform: rotate(-3deg); box-shadow: 0 30px 80px rgba(0,0,0,.5); }
+  #receipt2 .rhead { text-align: center; font-size: 36px; font-weight: 900; letter-spacing: .18em; }
+  #receipt2 .rsub { text-align: center; font-size: 21px; font-weight: 800; letter-spacing: .3em; color: #6B6B78; margin-top: 4px; }
+  #receipt2 .dash { border-top: 3px dashed #B9B3A4; margin: 22px 0; }
+  #receipt2 .row { display: flex; justify-content: space-between; font-size: 28px; font-weight: 800; margin: 10px 0; }
+  #receipt2 .row .k { color: #6B6B78; }
+  #receipt2 .feeRow { display: flex; justify-content: space-between; align-items: baseline; margin-top: 6px; }
+  #receipt2 .feeLab { font-size: 34px; font-weight: 900; letter-spacing: .08em; }
+  #feeNum2 { font-size: 88px; font-weight: 900; color: var(--red); font-variant-numeric: tabular-nums; }
+  #receipt2 .rfoot { text-align: center; font-size: 20px; font-weight: 800; letter-spacing: .3em; color: #6B6B78; margin-top: 14px; }
+  #lateStamp2 { position: absolute; right: 26px; top: 118px; padding: 4px 18px 8px; border: 5px solid var(--red); border-radius: 10px;
+    color: var(--red); font-size: 40px; font-weight: 900; transform: rotate(10deg); opacity: 0; }
+  #polishTag { opacity: 0; border: 2px solid rgba(255,196,107,.5); }
+  #angerLine { position: absolute; left: 0; width: 1920px; top: 856px; text-align: center; font-size: 46px; font-weight: 900;
+    color: var(--loss); letter-spacing: .06em; opacity: 0; }
+  #wallGroup2 { position: absolute; left: 520px; top: 268px; width: 1340px; text-align: center; opacity: 0; }
+  #wallNum2 { font-size: 196px; font-weight: 900; color: var(--red); line-height: 1.1; font-variant-numeric: tabular-nums; text-shadow: 0 0 54px rgba(229,9,20,.35); }
+  #bizLine2 { font-size: 42px; font-weight: 900; color: var(--amber); letter-spacing: .1em; margin-top: 34px; opacity: 0; }
+  #dateGroup2 { position: absolute; left: 0; width: 1920px; top: 0; text-align: center; opacity: 0; }
+  #bigDate2 { margin-top: 238px; font-size: 128px; font-weight: 900; letter-spacing: .02em; line-height: 1; }
+  #bigDate2 .gm-char { display: inline-block; }
+  #locLine2 { margin-top: 30px; font-size: 42px; font-weight: 800; letter-spacing: .34em; text-indent: .34em; color: var(--muted); opacity: 0; }
+  #founders2 { margin-top: 92px; font-size: 78px; font-weight: 900; white-space: nowrap; }
+  #founders2 .fname { display: inline-block; }
+  #founders2 .plus { color: var(--red); margin: 0 30px; }
+  #envWrap2 { position: absolute; left: 650px; top: 218px; width: 620px; height: 400px; opacity: 0; }
+  #killLine2 { position: absolute; left: 0; width: 1920px; top: 706px; text-align: center; font-size: 74px; font-weight: 900; letter-spacing: .02em; opacity: 0; }
+  #killLine2 .w { display: inline-block; } #killLine2 .rd { color: var(--red); }
+  #dvdWrap { position: absolute; left: 745px; top: 235px; width: 430px; text-align: center; opacity: 0; }
+  #dvdLab { margin-top: 18px; font-size: 40px; font-weight: 900; letter-spacing: .3em; text-indent: .3em; color: var(--ink); }
+  .trait { opacity: 0; }
+  #openGroup { position: absolute; left: 0; width: 1920px; top: 0; text-align: center; opacity: 0; }
+  #openDate { margin-top: 150px; font-size: 104px; font-weight: 900; line-height: 1; }
+  #openDate .gm-char { display: inline-block; }
+  #openSite { margin-top: 26px; font-size: 44px; font-weight: 900; letter-spacing: .26em; text-indent: .26em; color: var(--red); opacity: 0; }
+  #openNums { margin-top: 84px; display: flex; justify-content: center; gap: 190px; }
+  #calWrap { position: absolute; left: 660px; top: 300px; width: 600px; height: 420px; opacity: 0; }
+  .calPage { position: absolute; inset: 0; background: var(--card); border: 3px solid #2A3852; border-radius: 20px;
+    display: grid; place-items: center; font-size: 64px; font-weight: 900; letter-spacing: .06em; transform-origin: top center;
+    box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  #calFinal { background: #182540; border-color: var(--red); display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  #calFinal .mo { font-size: 84px; color: var(--ink); } #calFinal .yr { font-size: 120px; color: var(--red); line-height: 1; }
+  #priceGroup { position: absolute; left: 0; width: 1920px; top: 330px; text-align: center; opacity: 0; }
+  #oldPrice { position: relative; display: inline-block; font-size: 84px; font-weight: 900; color: var(--muted); }
+  #strike { position: absolute; left: -14px; top: 52%; width: calc(100% + 28px); height: 9px; background: var(--loss); border-radius: 5px;
+    transform-origin: left; transform: scaleX(0); }
+  #newPrice { margin-top: 56px; font-size: 96px; font-weight: 900; opacity: 0; }
+  .noslam { opacity: 0; border: 3px solid var(--red); color: var(--ink); }
+  #everWord { position: absolute; left: 0; width: 1920px; top: 380px; text-align: center; font-size: 210px; font-weight: 900;
+    color: var(--red); opacity: 0; text-shadow: 0 0 70px rgba(229,9,20,.5); }
+  #routeSvg { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; }
+  .envS { position: absolute; width: 120px; opacity: 0; filter: drop-shadow(0 14px 24px rgba(0,0,0,.5)); }
+  #envS1 { left: 130px; top: 760px; } #envS2 { left: 900px; top: 800px; } #envS3 { left: 1640px; top: 730px; }
+
+  /* part B specifics */
+  #cashBox { position: absolute; left: 0; width: 1920px; top: 300px; text-align: center; opacity: 0; }
+  #cashSub { font-size: 34px; font-weight: 800; letter-spacing: .3em; text-indent: .3em; color: var(--muted); margin-top: 10px; }
+  #dallasCard { left: 480px; top: 240px; width: 960px; border: 3px solid var(--amber); text-align: center; opacity: 0; }
+  #haGroup { position: absolute; left: 0; width: 1920px; top: 720px; text-align: center; }
+  .ha { display: inline-block; font-weight: 900; color: var(--amber); opacity: 0; margin: 0 26px; }
+  #ha1 { font-size: 70px; } #ha2 { font-size: 100px; } #ha3 { font-size: 140px; color: var(--loss); }
+  .cutchip { opacity: 0; }
+  #staffBox { position: absolute; left: 1060px; top: 300px; width: 560px; opacity: 0; }
+  #staffBarWrap { margin-top: 26px; width: 560px; height: 54px; border-radius: 12px; background: rgba(245,239,224,.12); overflow: hidden; }
+  #staffBar { width: 100%; height: 100%; background: var(--amber); transform-origin: left; }
+  #envB1 { left: 180px; top: 800px; } #envB2 { left: 880px; top: 800px; } #envB3 { left: 1560px; top: 800px; }
+  #ipoGroup { position: absolute; left: 0; width: 1920px; top: 0; text-align: center; opacity: 0; }
+  #ipoDate { margin-top: 130px; font-size: 104px; font-weight: 900; line-height: 1; }
+  #ipoDate .gm-char { display: inline-block; }
+  #ipoNums { margin-top: 70px; display: flex; justify-content: center; gap: 190px; }
+  #subBox { position: absolute; left: 0; width: 1920px; top: 240px; text-align: center; opacity: 0; }
+  #subRing { position: absolute; left: 50%; top: 46%; width: 700px; height: 700px; margin: -350px;
+    border: 5px solid var(--red); border-radius: 50%; opacity: 0; }
+  #profitBox { position: absolute; left: 560px; top: 620px; width: 800px; opacity: 0; }
+  #profitFace { background: var(--card); border-radius: 20px; padding: 30px 44px; text-align: center; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  #pinsBox { position: absolute; left: 0; width: 1920px; top: 200px; text-align: center; opacity: 0; }
+  #pins { display: flex; flex-wrap: wrap; gap: 16px; width: 1050px; margin: 0 auto; justify-content: center; }
+  .pin { width: 58px; height: 58px; border-radius: 12px; background: var(--amber); opacity: 0;
+    box-shadow: 0 0 18px rgba(255,196,107,.35); }
+  #pinsLab { margin-top: 44px; font-size: 44px; font-weight: 900; letter-spacing: .18em; color: var(--amber); }
+  #lateTag { position: relative; display: inline-block; margin-top: 36px; opacity: 0; }
+  #billionBox { position: absolute; left: 330px; top: 330px; display: flex; align-items: center; gap: 70px; opacity: 0; }
+  #destroyGroup { position: absolute; left: 0; width: 1920px; top: 380px; text-align: center; opacity: 0; }
+  #destroySmall { font-size: 48px; font-weight: 800; letter-spacing: .14em; color: var(--muted); }
+  #destroyBig { margin-top: 30px; font-size: 130px; font-weight: 900; }
+  #morphBox { position: absolute; left: 790px; top: 210px; width: 340px; height: 340px; opacity: 0; }
+  #playBtn { position: absolute; inset: 0; margin: auto; width: 300px; height: 300px; border-radius: 50%;
+    background: var(--red); box-shadow: 0 0 90px rgba(229,9,20,.55); opacity: 0; }
+  #playTri { position: absolute; left: 112px; top: 88px; border-left: 105px solid #F5EFE0;
+    border-top: 62px solid transparent; border-bottom: 62px solid transparent; }
+  .pring { position: absolute; inset: 0; border: 5px solid rgba(229,9,20,.7); border-radius: 50%; opacity: 0; }
+  #streamWord { position: absolute; left: 0; width: 1920px; top: 620px; text-align: center; font-size: 120px;
+    font-weight: 900; letter-spacing: .06em; color: var(--ink); opacity: 0; }
+  #streamWord .gm-char { display: inline-block; }
+  .flawchip { opacity: 0; border: 2px solid rgba(255,107,74,.55); }
+  #criticCard { left: 360px; top: 570px; width: 1200px; text-align: center; opacity: 0; border: 2px solid #2A3852; }
+  #criticTxt { margin-top: 22px; font-size: 62px; font-weight: 900; line-height: 1.25; }
+  #criticTxt .w { display: inline-block; }
+  #dieLine { position: absolute; left: 0; width: 1920px; top: 850px; text-align: center; font-size: 54px;
+    font-weight: 900; letter-spacing: .08em; opacity: 0; }
+
+  /* part C specifics */
+  #date7, #date9 { position: absolute; left: 0; width: 1920px; top: 120px; text-align: center; font-size: 92px; font-weight: 900; line-height: 1; }
+  #date7 .gm-char, #date9 .gm-char { display: inline-block; }
+  #bbFall { position: absolute; left: 510px; top: 300px; width: 900px; text-align: center; opacity: 0; }
+  #bbFallWm { font-size: 96px; color: var(--amber); }
+  #bbFallSub { margin-top: 14px; font-size: 30px; font-weight: 800; letter-spacing: .22em; color: var(--muted); }
+  #bankrupt7 { position: absolute; left: 0; width: 1920px; top: 420px; text-align: center; font-size: 150px; font-weight: 900;
+    color: var(--red); opacity: 0; text-shadow: 0 0 60px rgba(229,9,20,.5); }
+  #storeBox { position: absolute; left: 0; width: 1920px; top: 300px; text-align: center; opacity: 0; }
+  #mapBox7 { position: absolute; left: 360px; top: 215px; width: 1200px; opacity: 0; }
+  .mdot { fill: #22314F; opacity: .18; }
+  .m7-usa { fill: #E50914; } .m7-can { fill: #FFC46B; }
+  #mapLab7 { margin-top: 16px; text-align: center; font-size: 42px; font-weight: 900; letter-spacing: .2em; }
+  #mapCan { opacity: 0; margin-left: 26px; }
+  #fiftyCard { position: absolute; left: 520px; top: 856px; width: 880px; text-align: center; padding: 18px 0 22px;
+    background: var(--card); border-radius: 16px; font-size: 38px; font-weight: 900; opacity: 0; box-shadow: 0 18px 44px rgba(0,0,0,.4); }
+  #fiftyCard .fcCheck { color: var(--green); margin-left: 20px; }
+  #priceTag8 { position: absolute; left: 460px; top: 290px; width: 1000px; text-align: center; background: var(--card);
+    border-radius: 22px; padding: 44px 0 40px; opacity: 0; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  #priceRow { margin-top: 20px; font-size: 108px; font-weight: 900; font-variant-numeric: tabular-nums; }
+  #priceOld { color: var(--muted); } #priceArrow { color: var(--muted); margin: 0 28px; font-size: 80px; }
+  #priceNew { color: var(--red); opacity: 0; }
+  #pricePct { margin-top: 8px; font-size: 118px; font-weight: 900; color: var(--loss); opacity: 0; }
+  #splitBox { position: absolute; left: 260px; top: 330px; width: 1400px; height: 320px; opacity: 0; }
+  .splitHalf { position: absolute; top: 0; width: 640px; background: var(--card); border-radius: 20px; padding: 36px 0 30px;
+    box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  #splitL { left: 280px; text-align: right; } #splitL .wm { margin-right: 6px; }
+  #splitR { left: 1000px; text-align: left; } #splitR .wm { margin-left: 6px; }
+  .splitHalf .sub { font-size: 26px; font-weight: 800; letter-spacing: .22em; margin-top: 12px; color: var(--muted); }
+  #splitL .sub { text-align: right; margin-right: 10px; } #splitR .sub { text-align: left; margin-left: 10px; }
+  #qwikName { position: absolute; left: -260px; top: 92px; width: 1920px; text-align: center; font-size: 96px; font-weight: 900;
+    color: var(--loss); letter-spacing: .05em; opacity: 0; text-shadow: 0 0 40px rgba(255,107,74,.4); }
+  #twoGroup { position: absolute; left: 0; width: 1920px; top: 360px; text-align: center; }
+  .twoTag { position: relative; display: inline-block; margin: 0 16px; opacity: 0; }
+  #revoltLine { margin-top: 64px; font-size: 84px; font-weight: 900; color: var(--red); opacity: 0; letter-spacing: .03em; }
+  #bleedBox, #stockBox8, #daysBox { position: absolute; left: 0; width: 1920px; top: 310px; text-align: center; opacity: 0; }
+  #date9 { top: 110px; }
+  #hocTitle { position: absolute; left: 0; width: 1920px; top: 300px; text-align: center; font-size: 132px; font-weight: 900; opacity: 0; }
+  #hocTitle .w { display: inline-block; }
+  #bidBox { position: absolute; left: 210px; top: 290px; width: 1500px; display: flex; gap: 44px; justify-content: center; align-items: stretch; opacity: 0; }
+  .bidCard { background: var(--card); border-radius: 20px; padding: 38px 48px 34px; text-align: center; width: 580px; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  .bidCard .sub { font-size: 25px; font-weight: 800; letter-spacing: .18em; margin-top: 12px; color: var(--muted); }
+  #bidVs { align-self: center; font-size: 62px; font-weight: 900; color: var(--amber); opacity: 0; }
+  #dataBox { position: absolute; left: 510px; top: 235px; width: 900px; opacity: 0; }
+  .dnode { fill: var(--amber); } .dlink { stroke: #3A4E7A; stroke-width: 3; fill: none; }
+  #dataTags { margin-top: 24px; text-align: center; }
+  .dtag { position: relative; display: inline-block; margin: 0 10px; opacity: 0; }
+  #dataLab { text-align: center; margin-top: 30px; font-size: 37px; font-weight: 800; letter-spacing: .18em; color: var(--muted); opacity: 0; }
+  #tilesBox { position: absolute; left: 310px; top: 290px; width: 1300px; text-align: center; opacity: 0; }
+  #tiles { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; width: 1150px; margin: 0 auto; }
+  .tile { width: 150px; height: 100px; background: var(--card); border: 2px solid #2A3852; border-radius: 12px;
+    display: grid; place-items: center; font-size: 30px; font-weight: 900; color: var(--muted); }
+  #tilesLab { margin-top: 34px; font-size: 44px; font-weight: 900; letter-spacing: .2em; opacity: 0; }
+  #studioBox { position: absolute; left: 0; width: 1920px; top: 370px; text-align: center; }
+  #delivLine { font-size: 62px; font-weight: 900; opacity: 0; }
+  #studioStamp { display: inline-block; margin-top: 38px; transform: rotate(-8deg); }
+
+  /* part D specifics */
+  #mapBox10 { position: absolute; left: 360px; top: 225px; width: 1200px; opacity: 0; }
+  .mdot10 { fill: #E50914; opacity: .13; }
+  #k10 { top: 84px; }
+  #bigBtn { position: absolute; left: 810px; top: 330px; width: 300px; height: 300px; opacity: 0; }
+  #btnCore { position: absolute; inset: 0; border-radius: 50%; background: radial-gradient(circle at 36% 30%, #FF4D55, #B00610);
+    box-shadow: 0 24px 70px rgba(229,9,20,.45), inset 0 -14px 30px rgba(0,0,0,.35); }
+  .bring { position: absolute; inset: 0; border: 5px solid rgba(229,9,20,.75); border-radius: 50%; opacity: 0; }
+  #countBox10 { position: absolute; left: 0; width: 1920px; top: 300px; text-align: center; opacity: 0; }
+  .cityTag { position: absolute; padding: 14px 30px; border-radius: 14px; background: rgba(17,26,44,.92); border: 2px solid var(--amber);
+    font-size: 42px; font-weight: 900; letter-spacing: .12em; color: var(--amber); opacity: 0; box-shadow: 0 16px 40px rgba(0,0,0,.45); }
+  #doorBox { position: absolute; left: 660px; top: 130px; width: 600px; height: 800px; opacity: 0; }
+  #doorPanel { position: absolute; inset: 0; background: linear-gradient(120deg, #1A2742, #111A2C); border: 4px solid #2A3852;
+    border-radius: 14px; box-shadow: 0 30px 80px rgba(0,0,0,.55); }
+  #doorKnob { position: absolute; right: 44px; top: 400px; width: 34px; height: 34px; border-radius: 50%; background: var(--amber); }
+  #doorStamp { position: absolute; left: 70px; top: 300px; padding: 12px 30px 16px; border: 6px solid var(--loss); border-radius: 12px;
+    color: var(--loss); font-size: 54px; font-weight: 900; transform: rotate(-9deg); opacity: 0; letter-spacing: .03em; }
+  #surgeTag { opacity: 0; border: 2px solid rgba(62,213,152,.55); }
+  #odoBox { position: absolute; left: 0; width: 1920px; top: 330px; text-align: center; opacity: 0; }
+  #billCard { position: absolute; left: 690px; top: 190px; width: 540px; box-sizing: border-box; background: var(--ink); color: #1B1B24;
+    border-radius: 10px; padding: 38px 44px 30px; transform: rotate(2deg); box-shadow: 0 30px 80px rgba(0,0,0,.5); opacity: 0; }
+  #billCard .rhead { text-align: center; font-size: 38px; font-weight: 900; letter-spacing: .2em; color: var(--red); }
+  #billCard .dash { border-top: 3px dashed #B9B3A4; margin: 22px 0; }
+  #billCard .row { display: flex; justify-content: space-between; font-size: 28px; font-weight: 800; margin: 12px 0; }
+  #billCard .row .k { color: #6B6B78; }
+  #billCard .rfoot { text-align: center; font-size: 20px; font-weight: 800; letter-spacing: .3em; color: #6B6B78; margin-top: 14px; }
+  #billLine { position: absolute; left: 0; width: 1920px; top: 800px; text-align: center; font-size: 72px; font-weight: 900; opacity: 0; }
+  #mktBox { position: absolute; left: 0; width: 1920px; top: 300px; text-align: center; opacity: 0; }
+  .rivalCard { position: absolute; width: 520px; padding: 30px 0 34px; text-align: center; background: var(--card);
+    border: 3px solid #2A3852; border-radius: 18px; font-size: 58px; font-weight: 900; letter-spacing: .06em;
+    opacity: 0; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  #pwBox { position: absolute; left: 0; width: 1920px; top: 330px; text-align: center; opacity: 0; }
+  #pwField { display: inline-flex; align-items: center; gap: 30px; background: var(--card); border: 3px solid #2A3852;
+    border-radius: 16px; padding: 30px 44px; }
+  #pwLab { font-size: 36px; font-weight: 800; letter-spacing: .26em; color: var(--muted); }
+  #pwDots { font-size: 44px; letter-spacing: .18em; color: var(--ink); min-width: 340px; text-align: left; }
+  #pwLine { margin-top: 48px; font-size: 58px; font-weight: 900; }
+  .obitCard { position: absolute; width: 480px; background: #EDE6D6; color: #1B1B24; border-radius: 6px; padding: 28px 34px 32px;
+    opacity: 0; box-shadow: 0 24px 60px rgba(0,0,0,.5); }
+  .obitHead { font-size: 24px; font-weight: 900; letter-spacing: .3em; color: #6B6B78; border-bottom: 3px solid #1B1B24; padding-bottom: 12px; }
+  .obitTxt { margin-top: 18px; font-size: 46px; font-weight: 900; line-height: 1.15; }
+  #neverLine { position: absolute; left: 0; width: 1920px; top: 420px; text-align: center; font-size: 110px; font-weight: 900; opacity: 0; }
+  #neverRing { position: absolute; left: 50%; top: 475px; width: 640px; height: 640px; margin: -320px;
+    border: 5px solid var(--red); border-radius: 50%; opacity: 0; }
+
+  /* part E specifics */
+  #pwBox13 { position: absolute; left: 0; width: 1920px; top: 300px; text-align: center; opacity: 0; }
+  #pwField13 { display: inline-flex; align-items: center; gap: 30px; background: var(--card); border: 3px solid #2A3852;
+    border-radius: 16px; padding: 30px 44px; position: relative; }
+  #pwLab13 { font-size: 36px; font-weight: 800; letter-spacing: .26em; color: var(--muted); }
+  #pwDots13 { font-size: 44px; letter-spacing: .18em; color: var(--ink); }
+  #pwX { font-size: 120px; font-weight: 900; color: var(--red); line-height: .8; opacity: 0;
+    text-shadow: 0 0 40px rgba(229,9,20,.6); }
+  #paidTag { position: relative; display: inline-block; margin-top: 44px; opacity: 0; }
+  #adsCard { left: 460px; top: 560px; width: 1000px; text-align: center; opacity: 0; border: 2px solid rgba(255,196,107,.5); }
+  #disasterLine { position: absolute; left: 0; width: 1920px; top: 430px; text-align: center; font-size: 84px;
+    font-weight: 900; color: var(--muted); opacity: 0; }
+  #disasterStrike { position: absolute; left: 50%; top: 54%; width: 1240px; height: 10px; margin-left: -620px;
+    background: var(--loss); border-radius: 5px; transform-origin: left; transform: scaleX(0); }
+  #envWrap13 { position: absolute; left: 650px; top: 190px; width: 620px; height: 400px; opacity: 0; }
+  #postmark { position: absolute; right: -30px; top: 24px; padding: 8px 22px 11px; border: 5px solid var(--amber); border-radius: 10px;
+    color: var(--amber); font-size: 36px; font-weight: 900; transform: rotate(9deg); opacity: 0; background: rgba(11,15,25,.35); }
+  #envLab13 { position: absolute; left: 0; width: 1920px; top: 612px; text-align: center; font-size: 54px; font-weight: 900;
+    letter-spacing: .14em; opacity: 0; }
+  #discBox { position: absolute; left: 0; width: 1920px; top: 678px; text-align: center; opacity: 0; }
+  #sankey { position: absolute; left: 180px; top: 486px; width: 1560px; opacity: 0; }
+  #sankeyHead { font-size: 33px; font-weight: 900; letter-spacing: .22em; color: var(--muted); margin-bottom: 6px; }
+  #sankeyHead b { color: var(--ink); }
+  .skFlow { opacity: 0; }
+  .skBar { opacity: 0; }
+  .skLab { opacity: 0; font-family: Nunito, sans-serif; font-weight: 800; fill: #F5EFE0; }
+  #finalNums { position: absolute; left: 0; width: 1920px; top: 210px; display: flex; justify-content: center; gap: 210px; opacity: 0; }
+  .eventCard { position: absolute; width: 580px; padding: 28px 0 32px; text-align: center; background: var(--card);
+    border: 3px solid var(--amber); border-radius: 18px; font-size: 46px; font-weight: 900; letter-spacing: .05em;
+    opacity: 0; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  #newsBanner { position: absolute; left: 0; top: 120px; width: 1920px; text-align: center; opacity: 0; }
+  #newsTag { background: var(--red); color: var(--ink); font-size: 40px; font-weight: 900; letter-spacing: .2em;
+    padding: 12px 30px 15px; border-radius: 10px; margin-right: 28px; }
+  #newsDate { font-size: 54px; font-weight: 900; letter-spacing: .14em; }
+  #wbStage { position: absolute; left: 0; width: 1920px; top: 170px; text-align: center; opacity: 0; }
+  #wbNf { font-size: 96px; color: var(--red); text-shadow: 0 0 60px rgba(229,9,20,.45); }
+  #wbCards { margin-top: 28px; display: flex; justify-content: center; align-items: center; gap: 30px; }
+  .wbCard { background: var(--card); border: 3px solid var(--amber); border-radius: 18px; padding: 26px 46px 30px;
+    font-size: 58px; font-weight: 900; color: var(--amber); letter-spacing: .04em; opacity: 0; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  .wbPlus { font-size: 58px; font-weight: 900; color: var(--ink); opacity: 0; }
+  #wbNum { margin-top: 26px; }
+  #wbLine { margin-top: 20px; font-size: 42px; font-weight: 900; letter-spacing: .22em; color: var(--muted); opacity: 0; }
+  #wbCards .wbCard { font-size: 50px; padding: 22px 36px 26px; }
+  #discCard { display: inline-block; margin-top: 18px; background: var(--card); border: 3px dashed #5A6478; border-radius: 18px;
+    padding: 16px 34px 19px; font-size: 38px; font-weight: 900; color: var(--muted); letter-spacing: .06em; opacity: 0; }
+  #dealTerms { position: absolute; left: 0; width: 1920px; top: 616px; font-size: 30px; font-weight: 900; letter-spacing: .06em; color: var(--ink); opacity: 0; }
+  #dealTerms b { color: var(--amber); }
+  #miniOffer { position: absolute; left: 0; width: 1920px; top: 330px; text-align: center; opacity: 0; }
+  #miniOffer .moOld { display: inline-block; font-size: 54px; font-weight: 900; color: var(--muted);
+    text-decoration: line-through; text-decoration-color: var(--loss); text-decoration-thickness: 6px; }
+  #miniOffer .moArrow { font-size: 70px; color: var(--amber); margin: 26px 0; }
+  #miniOffer .moNew { font-size: 68px; font-weight: 900; }
+  #fullTl { position: absolute; left: 200px; top: 470px; width: 1520px; opacity: 0; }
+  #fullTlBar { position: relative; width: 1520px; height: 8px; border-radius: 4px; transform-origin: left; transform: scaleX(0);
+    background: linear-gradient(90deg, var(--red), var(--amber)); box-shadow: 0 0 24px rgba(255,196,107,.55); }
+  #fullTlHead { position: absolute; top: -11px; left: 0; width: 30px; height: 30px; border-radius: 50%;
+    background: var(--amber); box-shadow: 0 0 30px 10px rgba(255,196,107,.65); }
+  .ftLab { position: absolute; top: 30px; font-size: 30px; font-weight: 800; color: var(--muted); letter-spacing: .12em; }
+  #finalStack { position: absolute; left: 0; width: 1920px; top: 210px; text-align: center; opacity: 0; }
+  #crownBox { position: absolute; left: 0; width: 1920px; top: 300px; text-align: center; opacity: 0; }
+  #crownLine { margin-top: 26px; font-size: 66px; font-weight: 900; }
+  #envWrap14 { position: absolute; left: 680px; top: 330px; width: 560px; height: 362px; opacity: 0; }
+  #endCard { position: absolute; left: 0; width: 1920px; top: 300px; text-align: center; opacity: 0; }
+  #endSub { margin-top: 24px; font-size: 40px; font-weight: 800; letter-spacing: .3em; text-indent: .3em; color: var(--muted); }
+  #subTag { position: relative; display: inline-block; margin-top: 52px; border: 3px solid var(--red); }
+  /* ===== V3 environments ===== */
+  #flood13, #studio14 { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+  .spark { position: absolute; color: var(--amber); opacity: 0; font-size: 36px; line-height: 1; }
+  #envGlow14 { position: absolute; left: 560px; top: 210px; width: 800px; height: 600px; border-radius: 50%; background: radial-gradient(circle, rgba(229,9,20,.35), rgba(229,9,20,0) 65%); opacity: 0; }
+</style>
+
+<!-- ===== CHAPTER HTML ===== -->
+<div class="chapter" id="ch13" data-start="0" data-duration="38.8">
+    <div class="chWrap">
+      <div id="pwBox13">
+        <div id="pwField13"><span id="pwLab13">PASSWORD</span><span id="pwDots13">••••••••</span><span id="pwX">✕</span></div>
+        <div class="tag" id="paidTag" style="font-size:44px;color:var(--red)">PAID SHARING</div>
+      </div>
+      <div class="card" id="adsCard">
+        <div class="lab" style="color:var(--amber)">NEW · CHEAPER PLAN</div>
+        <div class="wm" style="font-size:72px;margin-top:10px">NETFLIX <span class="amb">WITH ADS</span></div>
+      </div>
+      <div id="disasterLine">EVERYONE PREDICTED DISASTER.<div id="disasterStrike"></div></div>
+      <div class="kline" id="roarLine" style="top:430px;font-size:92px"><span class="w">GROWTH</span> <span class="w grn">ROARED</span> <span class="w grn">BACK.</span></div>
+      <div class="kline" id="septLine" style="top:104px;font-size:62px"><span class="w">SEPTEMBER</span> <span class="w amb">·</span> <span class="w amb">2023</span></div>
+      <div id="envWrap13">
+        <svg width="620" height="400" viewBox="0 0 620 400">
+          <path id="envFill13" d="M16,84 L310,282 L604,84 L604,368 Q604,386 586,386 L34,386 Q16,386 16,368 Z" fill="#E50914" opacity="0"/>
+          <rect id="envBody13" x="16" y="70" width="588" height="316" rx="16" fill="none" stroke="#F5EFE0" stroke-width="7"/>
+          <path id="envFlap13" d="M16,84 L310,282 L604,84" fill="none" stroke="#F5EFE0" stroke-width="7"/>
+        </svg>
+        <div id="postmark">SEPT 29 · 2023</div>
+      </div>
+      <div id="envLab13">THE LAST RED ENVELOPE</div>
+      <div id="discBox">
+        <div class="heroNum" id="discNum" style="font-size:88px;color:var(--amber)">0.0</div>
+        <div class="lab" style="font-size:36px">BILLION DISCS · 25 YEARS</div>
+      </div>
+      <svg id="flood13" viewBox="0 0 1920 1080" opacity="0">
+        <polygon points="60,294 168,294 260,700 -30,700" fill="#FFC46B" opacity="0.07"/>
+        <rect x="106" y="300" width="8" height="360" fill="#22355E"/>
+        <rect x="60" y="268" width="108" height="26" rx="6" fill="#22355E" stroke="#31456E" stroke-width="2"/>
+        <circle cx="78" cy="281" r="6" fill="#FFC46B"/><circle cx="100" cy="281" r="6" fill="#FFC46B"/><circle cx="122" cy="281" r="6" fill="#FFC46B"/><circle cx="144" cy="281" r="6" fill="#FFC46B"/>
+        <polygon points="1752,294 1860,294 1950,700 1660,700" fill="#FFC46B" opacity="0.07"/>
+        <rect x="1806" y="300" width="8" height="360" fill="#22355E"/>
+        <rect x="1752" y="268" width="108" height="26" rx="6" fill="#22355E" stroke="#31456E" stroke-width="2"/>
+        <circle cx="1770" cy="281" r="6" fill="#FFC46B"/><circle cx="1792" cy="281" r="6" fill="#FFC46B"/><circle cx="1814" cy="281" r="6" fill="#FFC46B"/><circle cx="1836" cy="281" r="6" fill="#FFC46B"/>
+      </svg>
+      <div id="finalNums">
+        <div class="onum"><div class="heroNum" id="memNum" style="font-size:140px;color:var(--red)">0</div><div class="lab">MILLION MEMBERS</div></div>
+        <div class="onum"><div class="heroNum" id="revNum" style="font-size:140px;color:var(--green)">$0B</div><div class="lab">REVENUE · 2024</div></div>
+      </div>
+      <div class="eventCard" id="evNfl" style="left:330px;top:296px">NFL · CHRISTMAS DAY</div>
+      <div class="eventCard" id="evWwe" style="left:1010px;top:296px">WWE RAW · $5 BILLION</div>
+      <div id="sankey">
+        <div id="sankeyHead">Q3 2024 · <b>WHERE THE MONEY FLOWED</b></div>
+        <svg id="sankeySvg" viewBox="-256 -38 1816 268" width="1560" height="268">
+          <rect class="skBar" x="30" y="6" width="26" height="82" fill="#FFC46B"/>
+          <rect class="skBar" x="30" y="96" width="26" height="59" fill="#9AA3B5"/>
+          <rect class="skBar" x="30" y="163" width="26" height="23" fill="#FF8A5C"/>
+          <rect class="skBar" x="30" y="194" width="26" height="21" fill="#7FB2F0"/>
+          <rect class="skBar" x="700" y="6" width="26" height="186" fill="#F5EFE0"/>
+          <rect class="skBar" x="1030" y="6" width="26" height="89" fill="#3ED598"/>
+          <rect class="skBar" x="1030" y="95" width="26" height="97" fill="#FF6B4A"/>
+          <rect class="skBar" x="1330" y="6" width="26" height="55" fill="#3ED598"/>
+          <rect class="skBar" x="1330" y="75" width="26" height="34" fill="#FF6B4A"/>
+          <rect class="skBar" x="1500" y="6" width="26" height="46" fill="#3ED598"/>
+          <rect class="skBar" x="1500" y="60" width="26" height="10" fill="#FF6B4A"/>
+          <path class="skFlow" fill="#FFC46B" d="M56,6 C 380,6 380,6 700,6 L700,88 C 380,88 380,88 56,88 Z"/>
+          <path class="skFlow" fill="#9AA3B5" d="M56,96 C 380,96 380,88 700,88 L700,147 C 380,147 380,155 56,155 Z"/>
+          <path class="skFlow" fill="#FF8A5C" d="M56,163 C 380,163 380,147 700,147 L700,170 C 380,170 380,186 56,186 Z"/>
+          <path class="skFlow" fill="#7FB2F0" d="M56,194 C 380,194 380,170 700,170 L700,191 C 380,191 380,215 56,215 Z"/>
+          <path class="skFlow" fill="#3ED598" d="M726,6 C 880,6 880,6 1030,6 L1030,95 C 880,95 880,95 726,95 Z"/>
+          <path class="skFlow" fill="#FF6B4A" d="M726,95 C 880,95 880,95 1030,95 L1030,192 C 880,192 880,192 726,192 Z"/>
+          <path class="skFlow" fill="#3ED598" d="M1056,6 C 1190,6 1190,6 1330,6 L1330,61 C 1190,61 1190,61 1056,61 Z"/>
+          <path class="skFlow" fill="#FF6B4A" d="M1056,61 C 1190,61 1190,75 1330,75 L1330,109 C 1190,109 1190,95 1056,95 Z"/>
+          <path class="skFlow" fill="#3ED598" d="M1356,6 C 1420,6 1420,6 1500,6 L1500,52 C 1420,52 1420,52 1356,52 Z"/>
+          <path class="skFlow" fill="#FF6B4A" d="M1356,52 C 1420,52 1420,60 1500,60 L1500,70 C 1420,70 1420,61 1356,61 Z"/>
+          <text class="skLab" x="-8" y="52" text-anchor="end" font-size="27">N. AMERICA $4.3B</text>
+          <text class="skLab" x="-8" y="131" text-anchor="end" font-size="27">EMEA $3.1B</text>
+          <text class="skLab" x="-8" y="180" text-anchor="end" font-size="27">LATAM $1.2B</text>
+          <text class="skLab" x="-8" y="210" text-anchor="end" font-size="27">APAC $1.1B</text>
+          <text class="skLab" x="713" y="-10" text-anchor="middle" font-size="26">REVENUE $9.8B</text>
+          <text class="skLab" x="1043" y="-10" text-anchor="middle" font-size="26">GROSS PROFIT $4.7B</text>
+          <text class="skLab" x="1043" y="220" text-anchor="middle" font-size="26">COGS $5.1B</text>
+          <text class="skLab" x="1308" y="-10" text-anchor="middle" font-size="26">OPERATING $2.9B</text>
+          <text class="skLab" x="1343" y="134" text-anchor="middle" font-size="25">COSTS $1.8B</text>
+          <text class="skLab" x="1556" y="-10" text-anchor="end" font-size="26">NET $2.4B</text>
+          <text class="skLab" x="1556" y="94" text-anchor="end" font-size="22">TAX + OTHER $0.5B</text>
+        </svg>
+      </div>
+      <div class="kline" id="biggerLine" style="top:420px;font-size:100px"><span class="w">BIGGER</span> <span class="w">THAN</span> <span class="w rd">EVER.</span></div>
+    </div>
+    <div class="chcard"><div class="plate"></div><div class="ghost">13</div><div class="kick">CHAPTER 13</div>
+      <div class="ttl"><span class="w">THE</span> <span class="w acc">COMEBACK</span></div>
+      <div class="rule"></div><div class="era">2023 – 2024</div><div class="streak"></div></div>
+  </div>
+
+<!-- ===== SHARED JS HELPERS (chapterCard / chapterExit / counters) ===== -->
+<script>
+/* chapter card: variant wipe | zoom | slide. Local times; beats start ~1.5. */
+  function chapterCard(scope, variant) {
+    const tl = gm.timeline(scope);
+    const plate = scope + ' .chcard .plate', card = scope + ' .chcard';
+    if (variant === 'wipe') {
+      tl.fromTo(plate, { clipPath: 'inset(0 100% 0 0)' }, { clipPath: 'inset(0 0% 0 0)', duration: .5, ease: 'power3.inOut' }, 0)
+        .to(plate, { clipPath: 'inset(0 0 0 100%)', duration: .5, ease: 'power3.inOut' }, 1.55);
+    } else if (variant === 'zoom') {
+      tl.fromTo(card, { scale: 1.28, filter: 'blur(16px)', opacity: 0 }, { scale: 1, filter: 'blur(0px)', opacity: 1, duration: .5, ease: 'power3.out' }, 0)
+        .to(card, { scale: .9, filter: 'blur(10px)', opacity: 0, duration: .45, ease: 'power2.in' }, 1.6);
+    } else { /* slide */
+      tl.fromTo(card, { y: -1120 }, { y: 0, duration: .5, ease: 'power3.out' }, 0)
+        .to(card, { y: 1120, duration: .5, ease: 'power3.in' }, 1.55);
+    }
+    tl.fromTo(scope + ' .chcard .kick', { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: .4, ease: 'expo.out' }, .3)
+      .from(scope + ' .chcard .ttl .w', { y: 90, opacity: 0, filter: 'blur(10px)', duration: .5, ease: 'expo.out', stagger: .07 }, .42)
+      .fromTo(scope + ' .chcard .rule', { scaleX: 0 }, { scaleX: 1, duration: .55, ease: 'expo.out' }, .85)
+      .fromTo(scope + ' .chcard .era', { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: .4, ease: 'expo.out' }, 1.0)
+      .fromTo(scope + ' .chcard .ghost', { opacity: 0, x: 120 }, { opacity: 1, x: 0, duration: .8, ease: 'power2.out' }, .2)
+      .fromTo(scope + ' .chcard .streak', { x: -420 }, { x: 2100, duration: .9, ease: 'power2.inOut' }, .55)
+      .set(card, { visibility: 'hidden' }, 2.15);
+    return tl;
+  }
+  /* chapter exit: push | whip | zoomout, at local time `at` */
+  function chapterExit(scope, kind, at) {
+    const tl = gm.timeline(scope), w = scope + ' .chWrap';
+    if (kind === 'push') tl.to(w, { y: -140, opacity: 0, duration: .65, ease: 'power2.in' }, at);
+    else if (kind === 'whip') tl.to(w, { x: -420, opacity: 0, filter: 'blur(8px)', duration: .5, ease: 'power3.in' }, at);
+    else tl.to(w, { scale: .9, opacity: 0, filter: 'blur(6px)', duration: .6, ease: 'power2.in' }, at);
+  }
+
+  /* captions: whole-unit fades on the absolute (scene) clock */
+  const ct = gm.timeline('#stage');
+  (window.CAPS || []).forEach(([sel, a, b]) => {
+    ct.fromTo(sel, { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: .25, ease: 'sine.out' }, a)
+      .to(sel, { opacity: 0, y: -12, duration: .3, ease: 'power1.in' }, Math.max(b - .3, a + .3));
+  });
+
+  
+</script>
+
+<!-- ===== CHAPTER JS TIMELINE (local seconds) ===== -->
+<script>
+/* ================= CH 13 (local 0-38.8) ================= */
+  chapterCard('#ch13', 'wipe');
+  const t13 = gm.timeline('#ch13');
+  t13.fromTo('#pwBox13', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: .5, ease: 'expo.out' }, 1.6)
+    .fromTo('#pwX', { opacity: 0, scale: 2.3 }, { opacity: 1, scale: 1, duration: .24, ease: 'power4.in' }, 2.0)
+    .fromTo('#paidTag', { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: .45, ease: 'back.out(1.8)' }, 3.3)
+    .fromTo('#adsCard', { opacity: 0, x: 90 }, { opacity: 1, x: 0, duration: .55, ease: 'expo.out' }, 5.3)
+    .to(['#pwBox13', '#adsCard'], { opacity: 0, y: -40, duration: .4, ease: 'power2.in' }, 7.7)
+    .fromTo('#disasterLine', { opacity: 0 }, { opacity: 1, duration: .35 }, 8.0)
+    .fromTo('#disasterStrike', { scaleX: 0 }, { scaleX: 1, duration: .45, ease: 'power3.inOut' }, 8.95)
+    .to('#disasterLine', { opacity: 0, y: -30, duration: .35, ease: 'power2.in' }, 9.25)
+    .fromTo('#roarLine', { opacity: 0 }, { opacity: 1, duration: .2 }, 9.45)
+    .from('#roarLine .w', { y: 56, opacity: 0, filter: 'blur(8px)', duration: .45, ease: 'expo.out', stagger: .1 }, 9.45)
+    .to('#roarLine', { opacity: 0, y: -34, duration: .3, ease: 'power2.in' }, 10.35)
+    .fromTo('#septLine', { opacity: 0 }, { opacity: 1, duration: .2 }, 10.5)
+    .from('#septLine .w', { y: 44, opacity: 0, filter: 'blur(8px)', duration: .4, ease: 'expo.out', stagger: .09 }, 10.5)
+    .to('#septLine', { opacity: 0, y: -26, duration: .3, ease: 'power2.in' }, 13.1)
+    .fromTo('#envWrap13', { opacity: 0 }, { opacity: 1, duration: .25 }, 10.7)
+    .fromTo('#envBody13', { draw: 0 }, { draw: 1, duration: 1.0, ease: 'power2.inOut' }, 10.8)
+    .fromTo('#envFlap13', { draw: 0 }, { draw: 1, duration: .75, ease: 'power2.inOut' }, 11.55)
+    .to('#envFill13', { opacity: 1, duration: .55, ease: 'sine.inOut' }, 12.35)
+    .fromTo('#postmark', { opacity: 0, scale: 2.1 }, { opacity: 1, scale: 1, duration: .24, ease: 'power4.in' }, 13.4)
+    .fromTo('#envLab13', { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: .5, ease: 'expo.out' }, 14.2)
+    .fromTo('#discBox', { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: .5, ease: 'expo.out' }, 15.0)
+    .to(['#envWrap13', '#envLab13', '#discBox'], { opacity: 0, duration: .55, ease: 'sine.inOut' }, 19.5)
+    .fromTo('#finalNums', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: .5, ease: 'expo.out' }, 20.1)
+    .to('#finalNums', { scale: .84, y: -105, duration: .7, ease: 'power3.inOut' }, 28.5)
+    .fromTo('#evNfl', { opacity: 0, y: 56 }, { opacity: 1, y: 0, duration: .5, ease: 'back.out(1.6)' }, 28.7)
+    .fromTo('#evWwe', { opacity: 0, y: 56 }, { opacity: 1, y: 0, duration: .5, ease: 'back.out(1.6)' }, 30.6)
+    .fromTo('#sankey', { opacity: 0, y: 36 }, { opacity: 1, y: 0, duration: .5, ease: 'expo.out' }, 28.6)
+    .fromTo('#ch13 .skBar', { opacity: 0 }, { opacity: 1, duration: .4, stagger: .05 }, 28.85)
+    .fromTo('#ch13 .skFlow', { opacity: 0 }, { opacity: .55, duration: .6, stagger: .08 }, 29.15)
+    .fromTo('#ch13 .skLab', { opacity: 0 }, { opacity: 1, duration: .4, stagger: .05 }, 29.7)
+    .to(['#finalNums', '#evNfl', '#evWwe', '#sankey', '#flood13'], { opacity: 0, duration: .4, ease: 'power2.in' }, 35.6)
+    .fromTo('#biggerLine', { opacity: 0 }, { opacity: 1, duration: .2 }, 36.05)
+    .from('#biggerLine .w', { y: 58, opacity: 0, filter: 'blur(8px)', duration: .45, ease: 'expo.out', stagger: .09 }, 36.05);
+  /* ===== V3 Ch13: stadium floodlights frame the scale finale ===== */
+  t13.fromTo('#flood13', { opacity: 0 }, { opacity: 1, duration: .7, ease: 'sine.out' }, 28.5);
+  shake(t13, '#ch13 .chWrap', 2.24, 8);
+  counter('#ch13', '#discNum', 15.2, 18.6, 0, 5, v => v.toFixed(1));
+  counter('#ch13', '#memNum', 20.3, 24.2, 0, 302, fmtInt);
+  counter('#ch13', '#revNum', 24.6, 28.2, 0, 39, v => '$' + Math.round(v) + 'B');
+  chapterExit('#ch13', 'push', 38.1);
+
+  
+</script>

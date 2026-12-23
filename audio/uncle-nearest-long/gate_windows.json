@@ -1,0 +1,164 @@
+[
+ {
+  "start": 11.7,
+  "end": 13.5,
+  "type": "count",
+  "label": "$1.1B counter"
+ },
+ {
+  "start": 23.62,
+  "end": 25.42,
+  "type": "count",
+  "label": "alleged $250M counter"
+ },
+ {
+  "start": 44.46,
+  "end": 46.06,
+  "type": "count",
+  "label": "2016 counter"
+ },
+ {
+  "start": 61.39,
+  "end": 63.19,
+  "type": "count",
+  "label": "$100M counter"
+ },
+ {
+  "start": 72.95,
+  "end": 74.75,
+  "type": "count",
+  "label": "$1.1B Forbes counter"
+ },
+ {
+  "start": 94.76,
+  "end": 96.36,
+  "type": "count",
+  "label": "2018 counter"
+ },
+ {
+  "start": 112.31,
+  "end": 114.01,
+  "type": "count",
+  "label": "$77M told counter"
+ },
+ {
+  "start": 114.71,
+  "end": 116.31,
+  "type": "count",
+  "label": "$25M internal counter"
+ },
+ {
+  "start": 121.69,
+  "end": 123.39,
+  "type": "count",
+  "label": "$81M reported counter"
+ },
+ {
+  "start": 124.29,
+  "end": 125.89,
+  "type": "count",
+  "label": "$35M actual counter"
+ },
+ {
+  "start": 130.97,
+  "end": 132.77,
+  "type": "count",
+  "label": "$275.7M counter"
+ },
+ {
+  "start": 133.77,
+  "end": 135.57,
+  "type": "count",
+  "label": "$131.4M counter"
+ },
+ {
+  "start": 143.24,
+  "end": 145.04,
+  "type": "count",
+  "label": "$66.8M counter"
+ },
+ {
+  "start": 192.16,
+  "end": 193.96,
+  "type": "count",
+  "label": "2,400 barrels counter"
+ },
+ {
+  "start": 194.16,
+  "end": 195.76,
+  "type": "count",
+  "label": "$4.3M counter"
+ },
+ {
+  "start": 196.96,
+  "end": 198.56,
+  "type": "count",
+  "label": "$4.55M counter"
+ },
+ {
+  "start": 216.73,
+  "end": 218.53,
+  "type": "count",
+  "label": "21,000 barrels counter"
+ },
+ {
+  "start": 218.33,
+  "end": 220.03,
+  "type": "count",
+  "label": "$37.8M counter"
+ },
+ {
+  "start": 245.1,
+  "end": 246.9,
+  "type": "count",
+  "label": "$136M counter"
+ },
+ {
+  "start": 246.5,
+  "end": 248.1,
+  "type": "count",
+  "label": "65 investors counter"
+ },
+ {
+  "start": 253.88,
+  "end": 255.58,
+  "type": "count",
+  "label": "$45M counter"
+ },
+ {
+  "start": 262.48,
+  "end": 264.08,
+  "type": "count",
+  "label": "$1.6M counter"
+ },
+ {
+  "start": 271.44,
+  "end": 273.14,
+  "type": "count",
+  "label": "$20M counter"
+ },
+ {
+  "start": 310.95,
+  "end": 312.65,
+  "type": "count",
+  "label": "$100M+ default counter"
+ },
+ {
+  "start": 316.63,
+  "end": 318.33,
+  "type": "count",
+  "label": "$200M+ debts counter"
+ },
+ {
+  "start": 350.09,
+  "end": 351.69,
+  "type": "count",
+  "label": "30 years counter"
+ },
+ {
+  "start": 352.29,
+  "end": 353.89,
+  "type": "count",
+  "label": "20 years counter"
+ }
+]

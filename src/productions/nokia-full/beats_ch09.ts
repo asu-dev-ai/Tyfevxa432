@@ -1,0 +1,41 @@
+import type {Beat} from './beats';
+
+// CH9 — every animated story element, impact-keyed (chapter-local seconds).
+// Reference: givemotion partC t9 timeline + its gm.onFrame counters.
+// The three crash counters land in sequence — EACH gets its own cue.
+export const BEATS_CH09: Beat[] = [
+  {t: 2.4, element: 'NOKIA side panel slid in', file: 'synth/card_in.wav', gain: 0.5},
+  {t: 2.55, element: 'SAMSUNG side panel slid in', file: 'synth/card_in.wav', gain: 0.5},
+  {t: 3.4, element: 'crown lifts off NOKIA and arcs toward SAMSUNG (3.4–4.9)', file: 'synth/whoosh_up.wav', gain: 0.45, note: 'action:handover — crown hand-over begins'},
+  {t: 4.2, element: 'crown arc apex (mid-flight keyframe)', file: null, gain: 0, silentReason: 'same motion as the hand-over cue at 3.4 and the landing sparkle at 4.9; no separate impact'},
+  {t: 4.9, element: 'crown lands on SAMSUNG — the crown is taken', file: 'synth/sparkle.wav', gain: 0.65, note: 'action:handover — metallic/sparkle landing of the crown'},
+  {t: 4.95, element: 'crown landing weight on the Samsung panel', file: 'synth/impact_soft.wav', gain: 0.35},
+  {t: 5.6, element: 'NOKIA panel dims to 45% — reign over', file: 'synth/trend_down.wav', gain: 0.35},
+  {t: 5.6, element: 'SAMSUNG panel gold glow rises', file: 'synth/sparkle.wav', gain: 0.3, note: 'highlight cue for the new king panel glow'},
+  {t: 6.8, element: '"APRIL 2012 · 14-YEAR REIGN ENDS" chip landed', file: 'synth/card_in.wav', gain: 0.45},
+  {t: 8.85, element: 'crown scene fade-out', file: 'synth/whoosh.wav', gain: 0.3},
+  {t: 9.1, element: 'kline word "THE" landed', file: 'synth/card_in.wav', gain: 0.45},
+  {t: 9.21, element: 'kline word "NUMBERS" landed', file: 'synth/card_in.wav', gain: 0.45},
+  {t: 9.32, element: 'kline word "LOOK" landed', file: 'synth/card_in.wav', gain: 0.45},
+  {t: 9.43, element: 'kline word "IMPOSSIBLE." landed', file: 'synth/card_in.wav', gain: 0.55},
+  {t: 11.5, element: 'kline exits upward', file: 'synth/whoosh.wav', gain: 0.25},
+  {t: 11.9, element: 'REVENUE row slid in', file: 'synth/card_in.wav', gain: 0.45},
+  {t: 12.05, element: 'PROFITS row slid in', file: 'synth/card_in.wav', gain: 0.45},
+  {t: 12.2, element: 'SMARTPHONE SHARE row slid in', file: 'synth/card_in.wav', gain: 0.45},
+  {t: 11.7, element: 'REVENUE bar counter falls to −40% (11.7–12.8)', file: 'synth/count_down2.wav', gain: 0.55, atempo: 1.455, note: 'lands 12.8 — crash counter 1 of 3, own cue'},
+  {t: 12.87, element: 'REVENUE −40% loss reaction', file: 'synth/error.wav', gain: 0.35},
+  {t: 13.15, element: 'PROFITS bar counter falls to −95% (13.15–14.65)', file: 'synth/count_down2.wav', gain: 0.55, atempo: 1.067, note: 'lands 14.65 — crash counter 2 of 3, own cue'},
+  {t: 14.72, element: 'PROFITS −95% loss reaction', file: 'synth/error.wav', gain: 0.35},
+  {t: 15.1, element: 'SHARE counter 34% → 3.4% (15.1–18.4, bar + number)', file: 'synth/count_down2.wav', gain: 0.55, atempo: 0.485, note: 'lands 18.4 — crash counter 3 of 3, own cue'},
+  {t: 18.47, element: 'SHARE 3.4% loss reaction', file: 'synth/error.wav', gain: 0.35},
+  {t: 18.95, element: '"CREDIT RATING:" row fades in', file: 'synth/pop.wav', gain: 0.3},
+  {t: 19.09, element: 'JUNK stamp slams (18.85–19.09)', file: 'synth/stamp_thud.wav', gain: 0.85, note: 'action:stamp'},
+  {t: 19.09, element: 'JUNK stamp hero layer', file: 'kenney/impact_soft_heavy.ogg', gain: 0.6, note: 'action:stamp — heavy layer under the thud'},
+  {t: 19.05, element: 'frame shake on the JUNK impact', file: null, gain: 0, silentReason: 'same-impact reaction to the JUNK stamp landing at 19.09; the stamp cues carry the impact'},
+  {t: 20.1, element: 'metrics scene fade-out', file: 'synth/whoosh.wav', gain: 0.3},
+  {t: 20.25, element: 'market value block fades in at €303 BILLION', file: 'synth/whoosh.wav', gain: 0.35},
+  {t: 20.2, element: 'market value counter €303B → €5B completes its fall (20.2–26.6)', file: 'synth/count_down2.wav', gain: 0.6, atempo: 0.25, note: 'lands 26.6'},
+  {t: 27.4, element: '"−98% · GONE IN TWELVE YEARS" tag landed', file: 'synth/card_in.wav', gain: 0.55},
+  {t: 27.47, element: '−98% loss reaction', file: 'synth/error.wav', gain: 0.4},
+  {t: 31.0, element: 'value block fade-out', file: 'synth/whoosh.wav', gain: 0.3},
+];

@@ -1,0 +1,38 @@
+[
+ {
+  "start": 0.4,
+  "end": 1.8,
+  "type": "count",
+  "label": "0->84 (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "start": 3.65,
+  "end": 5.05,
+  "type": "count",
+  "label": "0->10 closing (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "start": 15.77,
+  "end": 17.17,
+  "type": "count",
+  "label": "0->75 KFC (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "start": 17.07,
+  "end": 18.47,
+  "type": "count",
+  "label": "0->9 combos (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "start": 19.47,
+  "end": 20.87,
+  "type": "count",
+  "label": "0->10 closed (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "start": 39.43,
+  "end": 40.83,
+  "type": "count",
+  "label": "0->70 leases (ONE continuous stretch, no tiling, no riser)"
+ }
+]

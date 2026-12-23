@@ -1,0 +1,43 @@
+import type {Beat} from './beats';
+
+// CH8 — every animated story element, impact-keyed (chapter-local seconds).
+// Reference: givemotion partC t8 timeline. The shipped film had NO SFX;
+// this registry is the chapter's complete sound design.
+export const BEATS_CH08: Beat[] = [
+  {t: 2.5, element: 'memo card flip-in landed (rotateX 62°→0, 1.8–2.5)', file: 'synth/flip.wav', gain: 0.55, note: 'action:flip — the memo card flips up onto screen'},
+  {t: 3.1, element: '"BURNING PLATFORM" chars type in one by one (3.1–4.42)', file: 'synth/typing.wav', gain: 0.5, note: 'action:typing — the memo headline types itself'},
+  {t: 4.42, element: '"BURNING PLATFORM" fully typed — the words ignite', file: 'synth/fire_whoosh.wav', gain: 0.6, note: 'action:fire — ignition as the headline completes'},
+  {t: 5.6, element: 'red burn line draws under the headline (4.9–5.6)', file: 'synth/fire_whoosh.wav', gain: 0.35, note: 'action:fire — the scorch line burns across'},
+  {t: 7.4, element: 'memo card shrink-out', file: 'synth/whoosh.wav', gain: 0.3},
+  {t: 7.3, element: 'burning platform scene push-in begins (7.3–11.5)', file: 'synth/whoosh_big.wav', gain: 0.4},
+  {t: 8.2, element: 'flame A ignites and flickers at the platform edge', file: 'synth/fire_whoosh.wav', gain: 0.5, note: 'action:fire'},
+  {t: 8.5, element: 'flame B ignites', file: 'synth/fire_whoosh.wav', gain: 0.45, note: 'action:fire'},
+  {t: 8.8, element: 'flame C ignites', file: 'synth/fire_whoosh.wav', gain: 0.4, note: 'action:fire'},
+  {t: 10.1, element: 'flames settle into continuous flicker (micro-motion loop)', file: null, gain: 0, silentReason: 'ambience-class: continuous flame flicker after the three ignition cues; no further impacts'},
+  {t: 12.25, element: 'burning platform scene fade-out', file: 'synth/whoosh.wav', gain: 0.3},
+  {t: 12.65, element: 'SYMBIAN card landed', file: 'synth/card_in.wav', gain: 0.5},
+  {t: 15.85, element: 'WINDOWS PHONE card landed (back.out drop)', file: 'synth/card_in.wav', gain: 0.55},
+  {t: 15.9, element: '"?" badge on the Windows Phone card pops', file: 'synth/pop.wav', gain: 0.4},
+  {t: 16.4, element: 'crack 1 draws across the SYMBIAN card (16.4–17.2)', file: 'kenney/impact_wood.ogg', gain: 0.5, note: 'action:crack'},
+  {t: 16.6, element: 'crack 2 draws across the SYMBIAN card (16.6–17.4)', file: 'kenney/impact_wood.ogg', gain: 0.4, note: 'action:crack'},
+  {t: 17.3, element: 'SYMBIAN card burns away — dims to 38%, tilts, sinks (17.3–18.1)', file: 'synth/fire_whoosh.wav', gain: 0.45, note: 'action:fire — the abandoned system card burns/dies'},
+  {t: 21.8, element: 'platform cards fade-out', file: 'synth/whoosh.wav', gain: 0.3},
+  {t: 22.2, element: 'verdict word "THE" landed', file: 'synth/card_in.wav', gain: 0.4},
+  {t: 22.29, element: 'verdict word "VERDICT:" landed', file: 'synth/card_in.wav', gain: 0.4},
+  {t: 22.38, element: 'verdict word "INSTANT." landed', file: 'synth/card_in.wav', gain: 0.5},
+  {t: 22.47, element: 'verdict word "BRUTAL." landed', file: 'synth/card_in.wav', gain: 0.55},
+  {t: 22.3, element: 'share-price slide line draws, gentle decline (22.3–24.0)', file: 'synth/chart_down2.wav', gain: 0.5, atempo: 0.853, note: 'chart family (never counter family); lands 24.0'},
+  {t: 24.35, element: 'share-price CLIFF drop draws off the edge (24.35–26.25)', file: 'synth/chart_down2.wav', gain: 0.6, atempo: 0.763, note: 'chart family; lands 26.25'},
+  {t: 25.6, element: 'customer phone 1 pops in', file: 'synth/pop.wav', gain: 0.3},
+  {t: 25.9, element: 'customer phone 2 pops in', file: 'synth/pop.wav', gain: 0.3},
+  {t: 26.2, element: 'customer phone 3 pops in', file: 'synth/pop.wav', gain: 0.3},
+  {t: 26.5, element: 'customer phone 4 pops in', file: 'synth/pop.wav', gain: 0.3},
+  {t: 26.8, element: 'customer phone 5 pops in', file: 'synth/pop.wav', gain: 0.3},
+  {t: 27.1, element: 'customer phone 6 pops in', file: 'synth/pop.wav', gain: 0.3},
+  {t: 28.1, element: 'customer phone 1 greys out — customer leaves', file: 'synth/trend_down.wav', gain: 0.25},
+  {t: 28.38, element: 'customer phone 2 greys out', file: 'synth/trend_down.wav', gain: 0.25},
+  {t: 28.66, element: 'customer phone 3 greys out', file: 'synth/trend_down.wav', gain: 0.25},
+  {t: 28.94, element: 'customer phone 4 greys out', file: 'synth/trend_down.wav', gain: 0.25},
+  {t: 29.22, element: 'customer phone 5 greys out', file: 'synth/trend_down.wav', gain: 0.25},
+  {t: 29.5, element: 'customer phone 6 greys out', file: 'synth/trend_down.wav', gain: 0.25},
+];

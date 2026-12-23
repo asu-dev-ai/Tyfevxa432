@@ -1,0 +1,387 @@
+[
+ {
+  "time": 0.0,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 0.15,
+  "type": "card_slide",
+  "label": "hacker card"
+ },
+ {
+  "time": 1.2,
+  "type": "counter_99",
+  "label": "0->9.9M drained (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "time": 2.8,
+  "type": "stamp_drained",
+  "label": "drained stamp"
+ },
+ {
+  "time": 6.21,
+  "type": "counter_fees268",
+  "label": "0->2.68M fees (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "time": 7.41,
+  "type": "chip_fees",
+  "label": "fees chip"
+ },
+ {
+  "time": 9.0,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 9.2,
+  "type": "card_slide",
+  "label": "hylo card"
+ },
+ {
+  "time": 11.2,
+  "type": "chip_solana",
+  "label": "solana chip"
+ },
+ {
+  "time": 12.97,
+  "type": "chip_12s",
+  "label": "12 seconds chip"
+ },
+ {
+  "time": 13.77,
+  "type": "counter_78",
+  "label": "0->78% (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "time": 14.97,
+  "type": "stamp_destroyed",
+  "label": "destroyed stamp"
+ },
+ {
+  "time": 15.57,
+  "type": "chip_gone",
+  "label": "78 gone chip"
+ },
+ {
+  "time": 16.55,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 16.75,
+  "type": "card_slide",
+  "label": "pool card"
+ },
+ {
+  "time": 18.15,
+  "type": "kinetic",
+  "label": "deposit earn yield"
+ },
+ {
+  "time": 19.35,
+  "type": "chip_stable",
+  "label": "stablecoins chip"
+ },
+ {
+  "time": 21.19,
+  "type": "chip_risk",
+  "label": "rebalance chip"
+ },
+ {
+  "time": 22.39,
+  "type": "stamp_losses",
+  "label": "losses stamp"
+ },
+ {
+  "time": 23.39,
+  "type": "chip_deal",
+  "label": "deal chip"
+ },
+ {
+  "time": 24.85,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 25.05,
+  "type": "card_slide",
+  "label": "token card"
+ },
+ {
+  "time": 26.45,
+  "type": "stamp_valuation",
+  "label": "valuation stamp"
+ },
+ {
+  "time": 28.5,
+  "type": "chip_overpaid",
+  "label": "overpaid chip"
+ },
+ {
+  "time": 29.5,
+  "type": "chip_gap",
+  "label": "gap chip"
+ },
+ {
+  "time": 30.1,
+  "type": "kinetic_burned",
+  "label": "stablecoins burned"
+ },
+ {
+  "time": 31.1,
+  "type": "alert",
+  "label": "exploit alert"
+ },
+ {
+  "time": 31.26,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 32.06,
+  "type": "counter_986",
+  "label": "0->9.86M burned (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "time": 33.46,
+  "type": "chip_burned",
+  "label": "burned chip"
+ },
+ {
+  "time": 33.86,
+  "type": "panel_pop",
+  "label": "chart panel"
+ },
+ {
+  "time": 34.06,
+  "type": "chart_down",
+  "label": "pool collapsing chart_down v1 ONCE"
+ },
+ {
+  "time": 36.12,
+  "type": "counter_519",
+  "label": "0->5.19M taken (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "time": 37.32,
+  "type": "stamp_walked",
+  "label": "walked away stamp"
+ },
+ {
+  "time": 37.92,
+  "type": "chip_kept",
+  "label": "kept chip"
+ },
+ {
+  "time": 39.15,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 39.35,
+  "type": "card_slide",
+  "label": "fees card"
+ },
+ {
+  "time": 39.95,
+  "type": "chip_twist",
+  "label": "twist chip"
+ },
+ {
+  "time": 42.06,
+  "type": "counter_268",
+  "label": "0->2.68M fees (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "time": 43.06,
+  "type": "kinetic_fees",
+  "label": "fees from the hack"
+ },
+ {
+  "time": 43.86,
+  "type": "chip_trades",
+  "label": "trades chip"
+ },
+ {
+  "time": 44.46,
+  "type": "stamp_paid",
+  "label": "protocol paid stamp"
+ },
+ {
+  "time": 45.94,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 46.14,
+  "type": "card_slide",
+  "label": "holders card"
+ },
+ {
+  "time": 46.84,
+  "type": "card_slide2",
+  "label": "costs card"
+ },
+ {
+  "time": 47.54,
+  "type": "counter_161",
+  "label": "0->1.61M holders (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "time": 48.74,
+  "type": "chip_holders",
+  "label": "holders chip"
+ },
+ {
+  "time": 50.56,
+  "type": "chip_costs",
+  "label": "costs chip"
+ },
+ {
+  "time": 51.16,
+  "type": "counter_380k",
+  "label": "0->380K costs (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "time": 52.36,
+  "type": "chip_split",
+  "label": "split chip"
+ },
+ {
+  "time": 52.41,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 52.61,
+  "type": "card_slide",
+  "label": "crash card"
+ },
+ {
+  "time": 54.2,
+  "type": "stamp_paused",
+  "label": "paused stamp"
+ },
+ {
+  "time": 54.81,
+  "type": "chip_13min",
+  "label": "13 min chip"
+ },
+ {
+  "time": 57.02,
+  "type": "panel_pop",
+  "label": "chart panel"
+ },
+ {
+  "time": 57.32,
+  "type": "chart_down",
+  "label": "peg lost chart_down v1 ONCE"
+ },
+ {
+  "time": 58.42,
+  "type": "chip_58c",
+  "label": "58 cents chip"
+ },
+ {
+  "time": 60.83,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 61.63,
+  "type": "chip_feesback",
+  "label": "fees back chip"
+ },
+ {
+  "time": 61.83,
+  "type": "card_slide",
+  "label": "depositors card"
+ },
+ {
+  "time": 63.43,
+  "type": "counter_25short",
+  "label": "0->2.5M short (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "time": 64.63,
+  "type": "chip_short",
+  "label": "still short chip"
+ },
+ {
+  "time": 67.72,
+  "type": "stamp_pay",
+  "label": "depositors pay stamp"
+ },
+ {
+  "time": 68.72,
+  "type": "chip_hole",
+  "label": "hole chip"
+ },
+ {
+  "time": 69.43,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 69.63,
+  "type": "card_slide",
+  "label": "bounty card"
+ },
+ {
+  "time": 70.63,
+  "type": "counter_10bounty",
+  "label": "0->10% bounty (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "time": 72.26,
+  "type": "chip_return90",
+  "label": "return 90 chip"
+ },
+ {
+  "time": 73.06,
+  "type": "chip_48h",
+  "label": "48 hours chip"
+ },
+ {
+  "time": 73.86,
+  "type": "stamp_noaction",
+  "label": "no action stamp"
+ },
+ {
+  "time": 74.66,
+  "type": "chip_keep10",
+  "label": "keep 10 chip"
+ },
+ {
+  "time": 76.19,
+  "type": "scene_in",
+  "label": "scene in"
+ },
+ {
+  "time": 76.39,
+  "type": "card_pop",
+  "label": "question card"
+ },
+ {
+  "time": 76.99,
+  "type": "question_rise",
+  "label": "question rise"
+ },
+ {
+  "time": 78.79,
+  "type": "chip_comment",
+  "label": "comment chip"
+ },
+ {
+  "time": 80.71,
+  "type": "subscribe_bell",
+  "label": "subscribe + bell"
+ },
+ {
+  "time": 81.01,
+  "type": "click_sub",
+  "label": "subscribe click"
+ }
+]

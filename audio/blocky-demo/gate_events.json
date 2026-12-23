@@ -1,0 +1,67 @@
+[
+ {
+  "time": 0.0,
+  "type": "scene_in",
+  "label": "scene_in"
+ },
+ {
+  "time": 0.7,
+  "type": "pop_every",
+  "label": "pop_every"
+ },
+ {
+  "time": 1.9,
+  "type": "pop_north",
+  "label": "pop_north"
+ },
+ {
+  "time": 2.95,
+  "type": "cut_except",
+  "label": "cut_except"
+ },
+ {
+  "time": 3.5,
+  "type": "arrow_swipe",
+  "label": "arrow_swipe"
+ },
+ {
+  "time": 4.15,
+  "type": "scene3_in",
+  "label": "scene3_in"
+ },
+ {
+  "time": 5.65,
+  "type": "pop_old",
+  "label": "pop_old"
+ },
+ {
+  "time": 6.3,
+  "type": "stamp_door",
+  "label": "stamp_door"
+ },
+ {
+  "time": 7.48,
+  "type": "scene4_in",
+  "label": "scene4_in"
+ },
+ {
+  "time": 8.68,
+  "type": "alert_wave",
+  "label": "alert_wave"
+ },
+ {
+  "time": 9.55,
+  "type": "hus1",
+  "label": "hus1"
+ },
+ {
+  "time": 9.7,
+  "type": "hus2",
+  "label": "hus2"
+ },
+ {
+  "time": 9.85,
+  "type": "hus3",
+  "label": "hus3"
+ }
+]

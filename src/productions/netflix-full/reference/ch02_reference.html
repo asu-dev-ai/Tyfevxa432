@@ -1,0 +1,449 @@
+<!-- V6 PORT REFERENCE — givemotion chapter 2 (part A). CSS = the part stylesheet (shared). -->
+<style>  :root {
+    --bg: #0B0F19; --ink: #F5EFE0; --red: #E50914; --amber: #FFC46B;
+    --loss: #FF6B4A; --green: #3ED598; --muted: #9AA3B5; --card: #111A2C; --card2: #0E1626;
+  }
+  body { background: var(--bg); color: var(--ink); font-family: Nunito, sans-serif; margin: 0; overflow: hidden; }
+  .scene { position: absolute; inset: 0; overflow: hidden; }
+  .chapter { position: absolute; inset: 0; overflow: hidden; }
+
+  /* ---------- living background ---------- */
+  #dotgrid { position: absolute; inset: -90px; opacity: .07;
+    background: radial-gradient(circle, #8FA3C8 1.6px, transparent 1.7px) 0 0 / 46px 46px;
+    mask-image: radial-gradient(ellipse 65% 62% at 50% 46%, #000 25%, transparent 100%); }
+  .orb { position: absolute; border-radius: 50%; pointer-events: none; }
+  #orb1 { width: 1250px; height: 1250px; left: -420px; top: -560px; opacity: .16;
+    background: radial-gradient(closest-side, #E50914, transparent); }
+  #orb2 { width: 1050px; height: 1050px; left: 1180px; top: 420px; opacity: .17;
+    background: radial-gradient(closest-side, #27407A, transparent); }
+  #orb3 { width: 820px; height: 820px; left: 620px; top: -460px; opacity: .10;
+    background: radial-gradient(closest-side, #FFC46B, transparent); }
+  #dots { position: absolute; inset: 0; }
+  #dots i { position: absolute; width: 5px; height: 5px; border-radius: 50%; background: #C9D6F2; }
+  #grain { position: absolute; inset: 0; opacity: .045; mix-blend-mode: overlay; pointer-events: none;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E"); }
+  #vig { position: absolute; inset: 0; pointer-events: none;
+    background: radial-gradient(ellipse 90% 88% at 50% 46%, transparent 62%, rgba(2,4,9,.5) 100%); }
+
+  /* ---------- progress timeline ---------- */
+  #tl { position: absolute; left: 0; right: 0; bottom: 0; height: 64px; z-index: 40; pointer-events: none; }
+  #tlTrack { position: absolute; left: 140px; top: 40px; width: 1640px; height: 4px; border-radius: 3px; background: rgba(245,239,224,.14); }
+  #tlFill { position: absolute; left: 0; top: 0; height: 100%; width: 100%; border-radius: 3px; transform-origin: left; transform: scaleX(0);
+    background: linear-gradient(90deg, var(--red), var(--amber)); box-shadow: 0 0 14px rgba(255,196,107,.5); }
+  .tlMark { position: absolute; top: 35px; width: 13px; height: 13px; margin-left: -6px; border-radius: 50%;
+    background: #2A3852; border: 2px solid rgba(245,239,224,.35); }
+  .tlMark.lit { background: var(--amber); border-color: var(--amber); box-shadow: 0 0 12px rgba(255,196,107,.8); }
+  .tlLab { position: absolute; top: 2px; font-size: 21px; font-weight: 800; letter-spacing: .14em; color: var(--muted); transform: translateX(-50%); }
+  #tlYear { position: absolute; top: -6px; font-size: 30px; font-weight: 900; color: var(--amber);
+    transform: translateX(-50%); text-shadow: 0 0 18px rgba(255,196,107,.55); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  #tlHead { position: absolute; top: 33px; width: 19px; height: 19px; margin-left: -9px; border-radius: 50%;
+    background: var(--amber); box-shadow: 0 0 22px 6px rgba(255,196,107,.55); }
+
+  /* ---------- chapter card ---------- */
+  .chcard { position: absolute; inset: 0; z-index: 30; overflow: hidden; }
+  .chcard .plate { position: absolute; inset: 0; background: linear-gradient(115deg, #0D1322 55%, #131E36); }
+  .chcard .ghost { position: absolute; right: 30px; top: 40px; font-size: 560px; font-weight: 900; line-height: .8;
+    color: transparent; -webkit-text-stroke: 3px rgba(245,239,224,.13); }
+  .chcard .kick { position: absolute; left: 150px; top: 300px; font-size: 34px; font-weight: 800;
+    letter-spacing: .42em; color: var(--red); }
+  .chcard .ttl { position: absolute; left: 146px; top: 356px; width: 1560px; font-size: 108px; font-weight: 900;
+    line-height: 1.04; letter-spacing: -.01em; }
+  .chcard .ttl .w { display: inline-block; }
+  .chcard .ttl .acc { color: var(--amber); }
+  .chcard .rule { position: absolute; left: 150px; top: 640px; width: 560px; height: 8px; border-radius: 4px;
+    background: var(--red); transform-origin: left; box-shadow: 0 0 24px rgba(229,9,20,.6); }
+  .chcard .era { position: absolute; left: 150px; top: 678px; font-size: 40px; font-weight: 800;
+    letter-spacing: .3em; color: var(--muted); }
+  .streak { position: absolute; top: 0; width: 340px; height: 100%; pointer-events: none;
+    background: linear-gradient(100deg, transparent, rgba(245,239,224,.13), transparent); }
+
+  /* ---------- shared components ---------- */
+  .kicker { position: absolute; left: 0; width: 1920px; top: 96px; text-align: center;
+    font-size: 50px; font-weight: 800; letter-spacing: .34em; text-indent: .34em; color: var(--ink); }
+  .kicker .gm-char { display: inline-block; }
+  .card { position: absolute; border-radius: 22px; background: var(--card); padding: 40px 50px;
+    box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  .card .sub { font-size: 27px; font-weight: 800; letter-spacing: .2em; margin-top: 14px; color: var(--muted); }
+  .wm { font-weight: 900; line-height: 1.05; white-space: nowrap; }
+  .heroNum { font-weight: 900; line-height: 1.02; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .lab { font-size: 30px; font-weight: 800; letter-spacing: .3em; text-indent: .3em; color: var(--muted); }
+  .stamp { position: absolute; padding: 12px 38px 18px; border: 7px solid var(--red); border-radius: 14px;
+    color: var(--red); font-weight: 900; letter-spacing: .04em; background: rgba(11,15,25,.4); opacity: 0; white-space: nowrap; }
+  .kline { position: absolute; left: 0; width: 1920px; text-align: center; font-weight: 900; letter-spacing: .02em; opacity: 0; }
+  .kline .w { display: inline-block; }
+  .amb { color: var(--amber); } .rd { color: var(--red); } .grn { color: var(--green); } .org { color: var(--loss); }
+  .tag { position: absolute; padding: 16px 34px; border-radius: 16px; background: var(--card);
+    font-weight: 900; box-shadow: 0 18px 44px rgba(0,0,0,.4); white-space: nowrap; }
+  .chartBox { position: absolute; }
+  .chartBox .gm-chart-line { stroke-width: 7px; }
+  .chartBox .gm-chart-label { font-family: Nunito, sans-serif; font-weight: 800; fill: var(--muted); font-size: 25px; }
+  .chartBox .gm-chart-tick { font-family: Nunito, sans-serif; font-weight: 800; fill: var(--muted); font-size: 24px; }
+  .rider { font-size: 34px; font-weight: 900; color: var(--ink); white-space: nowrap;
+    text-shadow: 0 2px 14px rgba(0,0,0,.7); }
+  .rider b { color: var(--amber); }
+
+  /* ---------- captions ---------- */
+  .cap { position: absolute; left: 110px; width: 1700px; bottom: 92px; text-align: center; z-index: 45;
+    font-size: 44px; font-weight: 800; line-height: 1.3; opacity: 0; }
+  .cap .line { display: inline-block; background: rgba(7,11,20,.66); border-radius: 24px; padding: 14px 34px 18px; text-wrap: balance; }
+  .cap .acc { color: var(--amber); }
+
+  /* part A specifics */
+  #bbCard1 { left: 120px; top: 252px; width: 860px; border: 3px solid var(--amber); }
+  .crackSvg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+  #nfCard1 { left: 1170px; top: 252px; width: 560px; border: 3px solid var(--red); }
+  #offer1 { position: absolute; left: 1120px; top: 520px; width: 660px; text-align: center; }
+  #stamp1 { left: 1185px; top: 512px; transform: rotate(-12deg); }
+  #tenYears1 { position: absolute; left: 0; width: 1920px; top: 420px; text-align: center; font-size: 118px; font-weight: 900; letter-spacing: .04em; opacity: 0; z-index: 6; }
+  #flashDim1 { position: absolute; inset: 0; background: var(--bg); opacity: 0; z-index: 5; }
+  #bankrupt1 { position: absolute; left: 110px; top: 640px; width: 900px; opacity: 0; }
+  #bankrupt1 .who { font-size: 36px; font-weight: 900; color: var(--amber); letter-spacing: .14em; text-decoration: line-through; text-decoration-thickness: 5px; }
+  #bankrupt1 .big { font-size: 84px; font-weight: 900; color: var(--red); line-height: 1.05; white-space: nowrap; text-shadow: 0 0 44px rgba(229,9,20,.45); }
+  .mini2 { position: absolute; width: 300px; height: 380px; border-radius: 8px; opacity: 0;
+    background:
+      repeating-linear-gradient(180deg, transparent 0 44px, rgba(11,15,25,.22) 44px 48px),
+      linear-gradient(180deg, rgba(229,9,20,.65) 0 52px, rgba(229,9,20,0) 52px),
+      linear-gradient(180deg, #F5EFE0, #D9D2BE);
+    box-shadow: 0 14px 34px rgba(0,0,0,.45);
+    box-shadow: 0 16px 44px rgba(0,0,0,.45); }
+  #receipt2 { position: absolute; left: 690px; top: 176px; width: 540px; box-sizing: border-box; background: var(--ink); color: #1B1B24;
+    border-radius: 10px; padding: 38px 44px 30px; transform: rotate(-3deg); box-shadow: 0 30px 80px rgba(0,0,0,.5); }
+  #receipt2 .rhead { text-align: center; font-size: 36px; font-weight: 900; letter-spacing: .18em; }
+  #receipt2 .rsub { text-align: center; font-size: 21px; font-weight: 800; letter-spacing: .3em; color: #6B6B78; margin-top: 4px; }
+  #receipt2 .dash { border-top: 3px dashed #B9B3A4; margin: 22px 0; }
+  #receipt2 .row { display: flex; justify-content: space-between; font-size: 28px; font-weight: 800; margin: 10px 0; }
+  #receipt2 .row .k { color: #6B6B78; }
+  #receipt2 .feeRow { display: flex; justify-content: space-between; align-items: baseline; margin-top: 6px; }
+  #receipt2 .feeLab { font-size: 34px; font-weight: 900; letter-spacing: .08em; }
+  #feeNum2 { font-size: 88px; font-weight: 900; color: var(--red); font-variant-numeric: tabular-nums; }
+  #receipt2 .rfoot { text-align: center; font-size: 20px; font-weight: 800; letter-spacing: .3em; color: #6B6B78; margin-top: 14px; }
+  #lateStamp2 { position: absolute; right: 26px; top: 118px; padding: 4px 18px 8px; border: 5px solid var(--red); border-radius: 10px;
+    color: var(--red); font-size: 40px; font-weight: 900; transform: rotate(10deg); opacity: 0; }
+  #polishTag { opacity: 0; border: 2px solid rgba(255,196,107,.5); }
+  #angerLine { position: absolute; left: 0; width: 1920px; top: 856px; text-align: center; font-size: 46px; font-weight: 900;
+    color: var(--loss); letter-spacing: .06em; opacity: 0; }
+  #wallGroup2 { position: absolute; left: 520px; top: 268px; width: 1340px; text-align: center; opacity: 0; }
+  #wallNum2 { font-size: 104px; font-weight: 900; color: var(--red); line-height: 1.12; letter-spacing: .01em; text-shadow: 0 0 54px rgba(229,9,20,.35); }
+  #bizLine2 { font-size: 42px; font-weight: 900; color: var(--amber); letter-spacing: .1em; margin-top: 34px; opacity: 0; }
+  #dateGroup2 { position: absolute; left: 0; width: 1920px; top: 0; text-align: center; opacity: 0; }
+  #bigDate2 { margin-top: 238px; font-size: 128px; font-weight: 900; letter-spacing: .02em; line-height: 1; }
+  #bigDate2 .gm-char { display: inline-block; }
+  #locLine2 { margin-top: 30px; font-size: 42px; font-weight: 800; letter-spacing: .34em; text-indent: .34em; color: var(--muted); opacity: 0; }
+  #founders2 { margin-top: 92px; font-size: 78px; font-weight: 900; white-space: nowrap; }
+  #founders2 .fname { display: inline-block; }
+  #founders2 .plus { color: var(--red); margin: 0 30px; }
+  #envWrap2 { position: absolute; left: 650px; top: 218px; width: 620px; height: 400px; opacity: 0; }
+  #killLine2 { position: absolute; left: 0; width: 1920px; top: 706px; text-align: center; font-size: 74px; font-weight: 900; letter-spacing: .02em; opacity: 0; }
+  #killLine2 .w { display: inline-block; } #killLine2 .rd { color: var(--red); }
+  #dvdWrap { position: absolute; left: 745px; top: 235px; width: 430px; text-align: center; opacity: 0; }
+  #dvdLab { margin-top: 18px; font-size: 40px; font-weight: 900; letter-spacing: .3em; text-indent: .3em; color: var(--ink); }
+  .trait { opacity: 0; }
+  #openGroup { position: absolute; left: 0; width: 1920px; top: 0; text-align: center; opacity: 0; }
+  #openDate { margin-top: 150px; font-size: 104px; font-weight: 900; line-height: 1; }
+  #openDate .gm-char { display: inline-block; }
+  #openSite { margin-top: 26px; font-size: 44px; font-weight: 900; letter-spacing: .26em; text-indent: .26em; color: var(--red); opacity: 0; }
+  #openNums { margin-top: 84px; display: flex; justify-content: center; gap: 190px; }
+  #calWrap { position: absolute; left: 660px; top: 300px; width: 600px; height: 420px; opacity: 0; }
+  .calPage { position: absolute; inset: 0; background: var(--card); border: 3px solid #2A3852; border-radius: 20px;
+    display: grid; place-items: center; font-size: 64px; font-weight: 900; letter-spacing: .06em; transform-origin: top center;
+    box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  #calFinal { background: #182540; border-color: var(--red); display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  #calFinal .mo { font-size: 84px; color: var(--ink); } #calFinal .yr { font-size: 120px; color: var(--red); line-height: 1; }
+  #priceGroup { position: absolute; left: 0; width: 1920px; top: 330px; text-align: center; opacity: 0; }
+  #oldPrice { position: relative; display: inline-block; font-size: 84px; font-weight: 900; color: var(--muted); }
+  #strike { position: absolute; left: -14px; top: 52%; width: calc(100% + 28px); height: 9px; background: var(--loss); border-radius: 5px;
+    transform-origin: left; transform: scaleX(0); }
+  #newPrice { margin-top: 56px; font-size: 96px; font-weight: 900; opacity: 0; }
+  .noslam { opacity: 0; border: 3px solid var(--red); color: var(--ink); }
+  #everWord { position: absolute; left: 0; width: 1920px; top: 380px; text-align: center; font-size: 210px; font-weight: 900;
+    color: var(--red); opacity: 0; text-shadow: 0 0 70px rgba(229,9,20,.5); }
+  #routeSvg { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; }
+  .envS { position: absolute; width: 120px; opacity: 0; filter: drop-shadow(0 14px 24px rgba(0,0,0,.5)); }
+  #envS1 { left: 130px; top: 760px; } #envS2 { left: 900px; top: 800px; } #envS3 { left: 1640px; top: 730px; }
+
+  /* part B specifics */
+  #cashBox { position: absolute; left: 0; width: 1920px; top: 300px; text-align: center; opacity: 0; }
+  #cashSub { font-size: 34px; font-weight: 800; letter-spacing: .3em; text-indent: .3em; color: var(--muted); margin-top: 10px; }
+  #dallasCard { left: 480px; top: 240px; width: 960px; border: 3px solid var(--amber); text-align: center; opacity: 0; }
+  #haGroup { position: absolute; left: 0; width: 1920px; top: 720px; text-align: center; }
+  .ha { display: inline-block; font-weight: 900; color: var(--amber); opacity: 0; margin: 0 26px; }
+  #ha1 { font-size: 70px; } #ha2 { font-size: 100px; } #ha3 { font-size: 140px; color: var(--loss); }
+  .cutchip { opacity: 0; }
+  #staffBox { position: absolute; left: 1060px; top: 300px; width: 560px; opacity: 0; }
+  #staffBarWrap { margin-top: 26px; width: 560px; height: 54px; border-radius: 12px; background: rgba(245,239,224,.12); overflow: hidden; }
+  #staffBar { width: 100%; height: 100%; background: var(--amber); transform-origin: left; }
+  #envB1 { left: 180px; top: 800px; } #envB2 { left: 880px; top: 800px; } #envB3 { left: 1560px; top: 800px; }
+  #ipoGroup { position: absolute; left: 0; width: 1920px; top: 0; text-align: center; opacity: 0; }
+  #ipoDate { margin-top: 130px; font-size: 104px; font-weight: 900; line-height: 1; }
+  #ipoDate .gm-char { display: inline-block; }
+  #ipoNums { margin-top: 70px; display: flex; justify-content: center; gap: 190px; }
+  #subBox { position: absolute; left: 0; width: 1920px; top: 240px; text-align: center; opacity: 0; }
+  #subRing { position: absolute; left: 50%; top: 46%; width: 700px; height: 700px; margin: -350px;
+    border: 5px solid var(--red); border-radius: 50%; opacity: 0; }
+  #profitBox { position: absolute; left: 560px; top: 620px; width: 800px; opacity: 0; }
+  #profitFace { background: var(--card); border-radius: 20px; padding: 30px 44px; text-align: center; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  #pinsBox { position: absolute; left: 0; width: 1920px; top: 200px; text-align: center; opacity: 0; }
+  #pins { display: flex; flex-wrap: wrap; gap: 16px; width: 1050px; margin: 0 auto; justify-content: center; }
+  .pin { width: 58px; height: 58px; border-radius: 12px; background: var(--amber); opacity: 0;
+    box-shadow: 0 0 18px rgba(255,196,107,.35); }
+  #pinsLab { margin-top: 44px; font-size: 44px; font-weight: 900; letter-spacing: .18em; color: var(--amber); }
+  #lateTag { position: relative; display: inline-block; margin-top: 36px; opacity: 0; }
+  #billionBox { position: absolute; left: 330px; top: 330px; display: flex; align-items: center; gap: 70px; opacity: 0; }
+  #destroyGroup { position: absolute; left: 0; width: 1920px; top: 380px; text-align: center; opacity: 0; }
+  #destroySmall { font-size: 48px; font-weight: 800; letter-spacing: .14em; color: var(--muted); }
+  #destroyBig { margin-top: 30px; font-size: 130px; font-weight: 900; }
+  #morphBox { position: absolute; left: 790px; top: 210px; width: 340px; height: 340px; opacity: 0; }
+  #playBtn { position: absolute; inset: 0; margin: auto; width: 300px; height: 300px; border-radius: 50%;
+    background: var(--red); box-shadow: 0 0 90px rgba(229,9,20,.55); opacity: 0; }
+  #playTri { position: absolute; left: 112px; top: 88px; border-left: 105px solid #F5EFE0;
+    border-top: 62px solid transparent; border-bottom: 62px solid transparent; }
+  .pring { position: absolute; inset: 0; border: 5px solid rgba(229,9,20,.7); border-radius: 50%; opacity: 0; }
+  #streamWord { position: absolute; left: 0; width: 1920px; top: 620px; text-align: center; font-size: 120px;
+    font-weight: 900; letter-spacing: .06em; color: var(--ink); opacity: 0; }
+  #streamWord .gm-char { display: inline-block; }
+  .flawchip { opacity: 0; border: 2px solid rgba(255,107,74,.55); }
+  #criticCard { left: 360px; top: 570px; width: 1200px; text-align: center; opacity: 0; border: 2px solid #2A3852; }
+  #criticTxt { margin-top: 22px; font-size: 62px; font-weight: 900; line-height: 1.25; }
+  #criticTxt .w { display: inline-block; }
+  #dieLine { position: absolute; left: 0; width: 1920px; top: 850px; text-align: center; font-size: 54px;
+    font-weight: 900; letter-spacing: .08em; opacity: 0; }
+
+  /* ===== V3 environments ===== */
+  .envLayer { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+  /* Ch1: Dallas skyline + boardroom + deal flow */
+  #sky1 { position: absolute; left: 0; top: 596px; width: 1920px; height: 484px; opacity: 0; }
+  .bld { position: absolute; bottom: 0; background: linear-gradient(180deg, #1B2947, #101A2E);
+    border: 2px solid #26355A; border-bottom: none; border-radius: 6px 6px 0 0; }
+  .bld .winL { position: absolute; inset: 12px 12px; opacity: .8;
+    background: radial-gradient(circle, #FFC46B 2.2px, transparent 2.9px) 0 0 / 26px 30px; }
+  .bld .signB { position: absolute; top: 16px; left: 0; width: 100%; text-align: center; font-size: 24px;
+    font-weight: 900; letter-spacing: .22em; color: var(--amber); }
+  #board1 { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; opacity: 0; }
+  #board1 .bTable { position: absolute; left: 250px; top: 918px; width: 1420px; height: 30px; border-radius: 10px;
+    background: #22355E; box-shadow: 0 18px 40px rgba(0,0,0,.5); }
+  .bHead { position: absolute; width: 46px; height: 46px; border-radius: 50%; background: #2A4066; }
+  .bShould { position: absolute; width: 96px; height: 52px; border-radius: 44px 44px 0 0;
+    background: linear-gradient(180deg, #2A4066, #1A2947); }
+  #dealFlow1 { position: absolute; left: 330px; top: 688px; width: 1260px; height: 96px; opacity: 0; }
+  .dfChip { position: absolute; top: 12px; padding: 14px 26px 17px; border-radius: 14px; background: var(--card);
+    font-size: 34px; font-weight: 900; letter-spacing: .06em; box-shadow: 0 16px 40px rgba(0,0,0,.45); white-space: nowrap; }
+  #dfNf { left: 0; border: 3px solid var(--red); color: var(--red); }
+  #dfMid { left: 472px; border: 3px solid var(--amber); color: var(--amber); }
+  #dfBb { right: 0; border: 3px solid var(--amber); color: var(--amber); }
+  .dfLine { position: absolute; top: 44px; height: 6px; border-radius: 3px; background: var(--amber);
+    transform-origin: left; transform: scaleX(0); }
+  #dfL1 { left: 196px; width: 276px; } #dfL2 { left: 800px; width: 218px; }
+  #dfX { position: absolute; left: 592px; top: -6px; font-size: 96px; font-weight: 900; color: var(--red);
+    opacity: 0; text-shadow: 0 0 34px rgba(229,9,20,.6); }
+  /* Ch2: 1990s rental store */
+  #store2 { opacity: 0; }
+  .shelfU { position: absolute; width: 430px; }
+  .shelfSign { text-align: center; font-size: 23px; font-weight: 900; letter-spacing: .3em; text-indent: .3em;
+    color: var(--amber); margin-bottom: 12px; }
+  .spines { position: relative; height: 96px; }
+  .spines i { position: absolute; bottom: 4px; border-radius: 2px; opacity: .78;
+    box-shadow: inset 0 0 0 1px rgba(0,0,0,.3), inset 0 -14px 0 rgba(0,0,0,.22); }
+  .shelfBoard { height: 12px; background: #2A3852; border-radius: 3px; margin: 2px 0 14px;
+    box-shadow: 0 10px 20px rgba(0,0,0,.45); }
+  .counterB { position: absolute; width: 430px; height: 118px; background: linear-gradient(180deg, #22355E, #141F38);
+    border-radius: 10px 10px 0 0; box-shadow: 0 -6px 30px rgba(0,0,0,.35); }
+  .counterB .reg { position: absolute; top: -34px; width: 74px; height: 40px; background: #2A3852; border-radius: 6px; }
+  .regLight { position: absolute; top: -26px; width: 16px; height: 16px; border-radius: 50%; background: var(--amber);
+    opacity: .25; box-shadow: 0 0 18px rgba(255,196,107,.9); }
+  .fig { position: absolute; width: 64px; }
+  .fig .fHead { width: 30px; height: 30px; border-radius: 50%; background: #2A4066; margin: 0 auto; }
+  .fig .fBody { width: 64px; height: 112px; border-radius: 30px 30px 10px 10px; margin-top: 4px;
+    background: linear-gradient(180deg, #2A4066, #1A2947); }
+  .fig .fTape { position: absolute; left: 44px; top: 62px; width: 40px; height: 26px; border-radius: 3px;
+    background: #0E1626; border: 2px solid #7FB2F0; }
+  #feeDays2 { position: absolute; left: 0; right: 0; top: 784px; display: flex; justify-content: center; align-items: center; gap: 18px; opacity: 0; }
+  #feeDays2 .fdLab { font-size: 21px; font-weight: 800; letter-spacing: .3em; color: var(--muted); }
+  #feeDays2 .fdRow { display: flex; gap: 10px; width: 420px; }
+  .fdTick { flex: 1; height: 16px; border-radius: 4px; background: #22314F; }
+  /* Ch3: fulfillment stages + hero envelope */
+  #stages3 { position: absolute; left: 210px; top: 92px; width: 1500px; height: 88px; opacity: 0; }
+  #stages3 .stLine { position: absolute; left: 150px; top: 40px; width: 1200px; height: 5px; border-radius: 3px;
+    background: rgba(245,239,224,.22); }
+  .stChip { position: absolute; top: 6px; width: 272px; padding: 13px 0 16px; text-align: center; border-radius: 14px;
+    background: var(--card); border: 3px solid #2A3852; font-size: 29px; font-weight: 900; letter-spacing: .14em; color: var(--muted); }
+  .stChip.lit { border-color: var(--amber); color: var(--ink); box-shadow: 0 0 34px rgba(255,196,107,.35); }
+  #tok3 { position: absolute; left: 120px; top: 30px; width: 34px; height: 34px; border-radius: 50%;
+    background: radial-gradient(circle at 38% 34%, #E8EDF7, #5E718F); opacity: 0; box-shadow: 0 8px 20px rgba(0,0,0,.5); }
+  #heroEnv3 { position: absolute; left: 650px; top: 176px; width: 620px; height: 400px; opacity: 0; }
+  #heroDisc3 { position: absolute; left: 240px; top: 300px; width: 150px; height: 150px; opacity: 0;
+    filter: drop-shadow(0 14px 24px rgba(0,0,0,.5)); }
+</style>
+
+<!-- ===== CHAPTER HTML ===== -->
+<div class="chapter" id="ch2" data-start="32.68" data-duration="32.96">
+    <div class="chWrap">
+      <div class="envLayer" id="store2">
+        <div class="shelfU" style="left:36px;top:148px">
+          <div class="shelfSign">NEW RELEASES</div>
+          <div class="spines"></div><div class="shelfBoard"></div>
+          <div class="spines"></div><div class="shelfBoard"></div>
+          <div class="spines"></div><div class="shelfBoard"></div>
+          <div class="spines"></div><div class="shelfBoard"></div>
+        </div>
+        <div class="shelfU" style="left:1454px;top:148px">
+          <div class="shelfSign">CLASSICS</div>
+          <div class="spines"></div><div class="shelfBoard"></div>
+          <div class="spines"></div><div class="shelfBoard"></div>
+          <div class="spines"></div><div class="shelfBoard"></div>
+          <div class="spines"></div><div class="shelfBoard"></div>
+        </div>
+        <div class="fig" id="figBrowse2" style="left:512px;top:706px"><div class="fHead"></div><div class="fBody"></div></div>
+        <div class="fig" id="figWalk2" style="left:580px;top:716px"><div class="fHead"></div><div class="fBody"></div><div class="fTape"></div></div>
+        <div class="fig" id="figClerk2" style="left:1330px;top:700px"><div class="fHead"></div><div class="fBody"></div></div>
+        <div class="counterB" style="left:36px;top:962px"><div class="reg" style="left:60px"></div><div class="regLight" id="regLightL" style="left:88px"></div></div>
+        <div class="counterB" style="left:1454px;top:962px"><div class="reg" style="right:60px"></div><div class="regLight" id="regLightR" style="right:88px"></div></div>
+      </div>
+      <div id="feeDays2"><div class="fdLab">DAYS LATE</div><div class="fdRow"><div class="fdTick"></div><div class="fdTick"></div><div class="fdTick"></div><div class="fdTick"></div><div class="fdTick"></div><div class="fdTick"></div></div></div>
+      <div class="mini2" style="left:520px;top:104px;transform:rotate(2deg)"></div>
+      <div class="mini2" style="left:884px;top:92px;transform:rotate(-2deg)"></div>
+      <div class="mini2" style="left:1248px;top:110px;transform:rotate(3deg)"></div>
+      <div class="mini2" style="left:1584px;top:96px;transform:rotate(-3deg)"></div>
+      <div class="mini2" style="left:540px;top:600px;transform:rotate(-2deg)"></div>
+      <div class="mini2" style="left:900px;top:614px;transform:rotate(2deg)"></div>
+      <div class="mini2" style="left:1260px;top:596px;transform:rotate(-2deg)"></div>
+      <div class="mini2" style="left:1600px;top:610px;transform:rotate(3deg)"></div>
+      <div id="receipt2">
+        <div class="rhead">BLOCKBUSTER VIDEO</div>
+        <div class="rsub">RENTAL RECEIPT</div>
+        <div class="dash"></div>
+        <div class="row"><span class="k">MOVIE</span><span>APOLLO 13</span></div>
+        <div class="row"><span class="k">DUE BACK</span><span>TUESDAY</span></div>
+        <div class="row"><span class="k">RETURNED</span><span>FRIDAY — LATE</span></div>
+        <div class="dash"></div>
+        <div class="feeRow"><span class="feeLab">LATE FEE</span><span id="feeNum2">$0</span></div>
+        <div class="rfoot">THANK YOU</div>
+        <div id="lateStamp2">LATE!</div>
+      </div>
+      <div class="tag" id="polishTag" style="left:1180px;top:300px;font-size:36px;color:var(--amber)">“POLISHED FOR THE CAMERAS”</div>
+      <div id="angerLine">BUT THE ANGER BEHIND IT WAS REAL.</div>
+      <div id="wallGroup2">
+        <div class="lab" style="font-size:52px;color:var(--ink)">LATE-FEE INCOME</div>
+        <div id="wallNum2">HUNDREDS OF<br>MILLIONS</div>
+        <div style="font-size:46px;font-weight:800;letter-spacing:.24em;text-indent:.24em;color:var(--muted)">EVERY YEAR</div>
+        <div id="bizLine2">A BUSINESS MODEL.</div>
+      </div>
+      <div id="dateGroup2">
+        <div id="bigDate2" data-split="chars">AUGUST 29 · 1997</div>
+        <div id="locLine2">SCOTTS VALLEY, CALIFORNIA</div>
+        <div id="founders2"><span class="fname" id="fNameA">REED HASTINGS</span><span class="plus">+</span><span class="fname" id="fNameB">MARC RANDOLPH</span></div>
+      </div>
+      <div id="envWrap2">
+        <svg width="620" height="400" viewBox="0 0 620 400">
+          <path id="envFill2" d="M16,84 L310,282 L604,84 L604,368 Q604,386 586,386 L34,386 Q16,386 16,368 Z" fill="#E50914" opacity="0"/>
+          <rect id="envBody2" x="16" y="70" width="588" height="316" rx="16" fill="none" stroke="#F5EFE0" stroke-width="7"/>
+          <path id="envFlap2" d="M16,84 L310,282 L604,84" fill="none" stroke="#F5EFE0" stroke-width="7"/>
+        </svg>
+      </div>
+      <div id="killLine2"><span class="w">KILL</span> <span class="w">THE</span> <span class="w rd">LATE</span> <span class="w rd">FEE.</span> <span class="w">FOREVER.</span></div>
+    </div>
+    <div class="chcard"><div class="plate"></div><div class="ghost">02</div><div class="kick">CHAPTER 02</div>
+      <div class="ttl"><span class="w">A</span> <span class="w acc">FORTY-DOLLAR</span> <span class="w">LATE</span> <span class="w">FEE</span></div>
+      <div class="rule"></div><div class="era">1997 · SCOTTS VALLEY</div><div class="streak"></div></div>
+  </div>
+
+<!-- ===== SHARED JS HELPERS (chapterCard / chapterExit / counters) ===== -->
+<script>
+/* chapter card: variant wipe | zoom | slide. Local times; beats start ~1.5. */
+  function chapterCard(scope, variant) {
+    const tl = gm.timeline(scope);
+    const plate = scope + ' .chcard .plate', card = scope + ' .chcard';
+    if (variant === 'wipe') {
+      tl.fromTo(plate, { clipPath: 'inset(0 100% 0 0)' }, { clipPath: 'inset(0 0% 0 0)', duration: .5, ease: 'power3.inOut' }, 0)
+        .to(plate, { clipPath: 'inset(0 0 0 100%)', duration: .5, ease: 'power3.inOut' }, 1.55);
+    } else if (variant === 'zoom') {
+      tl.fromTo(card, { scale: 1.28, filter: 'blur(16px)', opacity: 0 }, { scale: 1, filter: 'blur(0px)', opacity: 1, duration: .5, ease: 'power3.out' }, 0)
+        .to(card, { scale: .9, filter: 'blur(10px)', opacity: 0, duration: .45, ease: 'power2.in' }, 1.6);
+    } else { /* slide */
+      tl.fromTo(card, { y: -1120 }, { y: 0, duration: .5, ease: 'power3.out' }, 0)
+        .to(card, { y: 1120, duration: .5, ease: 'power3.in' }, 1.55);
+    }
+    tl.fromTo(scope + ' .chcard .kick', { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: .4, ease: 'expo.out' }, .3)
+      .from(scope + ' .chcard .ttl .w', { y: 90, opacity: 0, filter: 'blur(10px)', duration: .5, ease: 'expo.out', stagger: .07 }, .42)
+      .fromTo(scope + ' .chcard .rule', { scaleX: 0 }, { scaleX: 1, duration: .55, ease: 'expo.out' }, .85)
+      .fromTo(scope + ' .chcard .era', { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: .4, ease: 'expo.out' }, 1.0)
+      .fromTo(scope + ' .chcard .ghost', { opacity: 0, x: 120 }, { opacity: 1, x: 0, duration: .8, ease: 'power2.out' }, .2)
+      .fromTo(scope + ' .chcard .streak', { x: -420 }, { x: 2100, duration: .9, ease: 'power2.inOut' }, .55)
+      .set(card, { visibility: 'hidden' }, 2.15);
+    return tl;
+  }
+  /* chapter exit: push | whip | zoomout, at local time `at` */
+  function chapterExit(scope, kind, at) {
+    const tl = gm.timeline(scope), w = scope + ' .chWrap';
+    if (kind === 'push') tl.to(w, { y: -140, opacity: 0, duration: .65, ease: 'power2.in' }, at);
+    else if (kind === 'whip') tl.to(w, { x: -420, opacity: 0, filter: 'blur(8px)', duration: .5, ease: 'power3.in' }, at);
+    else tl.to(w, { scale: .9, opacity: 0, filter: 'blur(6px)', duration: .6, ease: 'power2.in' }, at);
+  }
+
+  /* captions: whole-unit fades on the absolute (scene) clock */
+  const ct = gm.timeline('#stage');
+  (window.CAPS || []).forEach(([sel, a, b]) => {
+    ct.fromTo(sel, { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: .25, ease: 'sine.out' }, a)
+      .to(sel, { opacity: 0, y: -12, duration: .3, ease: 'power1.in' }, Math.max(b - .3, a + .3));
+  });
+
+  
+</script>
+
+<!-- ===== CHAPTER JS TIMELINE (local seconds) ===== -->
+<script>
+/* ================= CH 2 (local 0-32.96) ================= */
+  chapterCard('#ch2', 'zoom');
+  const t2 = gm.timeline('#ch2');
+  t2.fromTo('#receipt2', { rotateY: 88, opacity: 0 }, { rotateY: 0, opacity: 1, duration: .65, ease: 'power3.out' }, 1.6)
+    .to('#receipt2', { keyframes: [{ y: -11, duration: 2.1, ease: 'sine.inOut' }, { y: 0, duration: 2.1, ease: 'sine.inOut' }, { y: -11, duration: 2.1, ease: 'sine.inOut' }, { y: 0, duration: 2.1, ease: 'sine.inOut' }] }, 2.4)
+    .to('#lateStamp2', { keyframes: [{ opacity: 0, scale: 2.1 }, { opacity: 1, scale: 1, duration: .22, ease: 'power4.in' }] }, 9.55)
+    .fromTo('#polishTag', { opacity: 0, x: 70 }, { opacity: 1, x: 0, duration: .5, ease: 'expo.out' }, 11.2)
+    .fromTo('#angerLine', { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: .5, ease: 'expo.out' }, 15.6)
+    .to(['#polishTag', '#angerLine'], { opacity: 0, duration: .4, ease: 'power2.in' }, 17.3)
+    .to('#receipt2', { x: -580, y: -46, scale: .6, rotate: -6, duration: 1.0, ease: 'power3.inOut' }, 17.9)
+    .to('#ch2 .mini2', { opacity: .3, duration: .7, ease: 'sine.out', stagger: .09 }, 18.7)
+    .fromTo('#wallGroup2', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: .6, ease: 'expo.out' }, 18.0)
+    .fromTo('#bizLine2', { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: .45, ease: 'expo.out' }, 18.6)
+    .to(['#wallGroup2', '#receipt2'], { opacity: 0, duration: .6, ease: 'sine.inOut' }, 24.0)
+    .to('#ch2 .mini2', { opacity: .08, duration: .6, ease: 'sine.inOut' }, 24.0)
+    .fromTo('#dateGroup2', { opacity: 0 }, { opacity: 1, duration: .25 }, 24.3)
+    .from('#bigDate2 .gm-char', { y: 120, opacity: 0, filter: 'blur(12px)', duration: .5, ease: 'expo.out', stagger: .04 }, 24.4)
+    .fromTo('#locLine2', { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: .55, ease: 'expo.out' }, 25.9)
+    .fromTo('#fNameA', { x: -700, opacity: 0 }, { x: 0, opacity: 1, duration: .55, ease: 'expo.out' }, 27.7)
+    .fromTo('#fNameB', { x: 700, opacity: 0 }, { x: 0, opacity: 1, duration: .55, ease: 'expo.out' }, 27.85)
+    .fromTo('#founders2 .plus', { opacity: 0, scale: 1.8 }, { opacity: 1, scale: 1, duration: .35, ease: 'back.out(2)' }, 28.3)
+    .to(['#dateGroup2'], { opacity: 0, y: -60, duration: .55, ease: 'power2.in' }, 29.9)
+    .to('#ch2 .mini2', { opacity: 0, duration: .55, ease: 'power2.in' }, 29.9)
+    .fromTo('#envWrap2', { opacity: 0 }, { opacity: 1, duration: .25 }, 30.1)
+    .fromTo('#envBody2', { draw: 0 }, { draw: 1, duration: 1.0, ease: 'power2.inOut' }, 30.2)
+    .fromTo('#envFlap2', { draw: 0 }, { draw: 1, duration: .75, ease: 'power2.inOut' }, 30.9)
+    .to('#envFill2', { opacity: 1, duration: .55, ease: 'sine.inOut' }, 31.5)
+    .to('#envWrap2', { keyframes: [{ scale: 1 }, { scale: 1.07, duration: .24, ease: 'sine.out' }, { scale: 1, duration: .3, ease: 'sine.inOut' }] }, 32.15)
+    .fromTo('#killLine2', { opacity: 0 }, { opacity: 1, duration: .2 }, 31.0)
+    .from('#killLine2 .w', { y: 54, opacity: 0, filter: 'blur(8px)', duration: .45, ease: 'expo.out', stagger: .1 }, 31.0);
+  /* ===== V3 Ch2: rental-store environment ===== */
+  (() => { /* deterministic VHS spines */
+    const cols = ['#C8553D', '#3E6FA8', '#C9A227', '#4E7A51', '#7A4E8C', '#B5BDC9', '#31567A', '#8C3B4E'];
+    document.querySelectorAll('#store2 .spines').forEach((box, bi) => {
+      let x = 0, i = 0;
+      while (x < 398) { const w = 15 + ((i * 29 + bi * 47) % 13); const s = document.createElement('i');
+        s.style.cssText = `left:${x}px;width:${w - 3}px;height:${i % 4 === 0 ? 72 : 88}px;background:${cols[(i * 5 + bi * 3) % cols.length]}`;
+        box.append(s); x += w; i++; }
+    });
+  })();
+  t2.fromTo('#store2', { opacity: 0 }, { opacity: .92, duration: .9, ease: 'sine.out' }, 1.1)
+    .fromTo('#figWalk2', { x: 0 }, { x: 742, duration: 5.0, ease: 'sine.inOut' }, 3.4)
+    .to('#figWalk2', { keyframes: [{ y: -7, duration: .31, ease: 'sine.inOut' }, { y: 0, duration: .31, ease: 'sine.inOut' }, { y: -7, duration: .31, ease: 'sine.inOut' }, { y: 0, duration: .31, ease: 'sine.inOut' }, { y: -7, duration: .31, ease: 'sine.inOut' }, { y: 0, duration: .31, ease: 'sine.inOut' }, { y: -7, duration: .31, ease: 'sine.inOut' }, { y: 0, duration: .31, ease: 'sine.inOut' }] }, 3.4)
+    .fromTo('#regLightR', { opacity: .25 }, { keyframes: [{ opacity: 1, duration: .12 }, { opacity: .3, duration: .14 }, { opacity: 1, duration: .12 }, { opacity: .45, duration: .3 }] }, 9.35)
+    .fromTo('#feeDays2', { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: .45, ease: 'expo.out' }, 5.9)
+    .to('#feeDays2 .fdTick', { backgroundColor: '#FF6B4A', duration: .3, ease: 'sine.out', stagger: .5 }, 6.2)
+    .to('#feeDays2', { opacity: 0, duration: .35, ease: 'power2.in' }, 17.2)
+    .to('#store2', { opacity: .3, duration: .6, ease: 'sine.inOut' }, 24.0)
+    .to('#store2', { opacity: 0, duration: .55, ease: 'power2.in' }, 29.9);
+  gm.to('#figBrowse2', { rotate: 1.8, duration: 1.7, ease: 'sine.inOut', repeat: -1, yoyo: true });
+  counter('#ch2', '#feeNum2', 6.0, 9.3, 0, 40, v => '$' + Math.round(v));
+  t2.fromTo('#wallNum2', { scale: .8, filter: 'blur(8px)' }, { scale: 1, filter: 'blur(0px)', duration: 1.15, ease: 'expo.out' }, 20.2);
+  chapterExit('#ch2', 'whip', 32.35);
+
+  
+</script>

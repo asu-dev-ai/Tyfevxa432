@@ -1,0 +1,511 @@
+<style>  :root {
+    --bg: #0A0D13; --ink: #F2F1EA; --blue: #3D7BFF; --blue2: #124191; --sky: #8FB4FF;
+    --amber: #FFC46B; --red: #E5484D; --muted: #97A3B6; --card: #12161F; --card2: #0E131C;
+  }
+  body { background: var(--bg); color: var(--ink); font-family: Nunito, sans-serif; margin: 0; overflow: hidden; }
+  .scene { position: absolute; inset: 0; overflow: hidden; }
+  .chapter { position: absolute; inset: 0; overflow: hidden; }
+  .bebas { font-family: 'Bebas Neue', Nunito, sans-serif; }
+
+  /* ---------- living background ---------- */
+  #dotgrid { position: absolute; inset: -90px; opacity: .06;
+    background: radial-gradient(circle, #7E9CD8 1.6px, transparent 1.7px) 0 0 / 46px 46px;
+    mask-image: radial-gradient(ellipse 65% 62% at 50% 46%, #000 25%, transparent 100%); }
+  .orb { position: absolute; border-radius: 50%; pointer-events: none; }
+  #orb1 { width: 1250px; height: 1250px; left: -420px; top: -560px; opacity: .17;
+    background: radial-gradient(closest-side, #124191, transparent); }
+  #orb2 { width: 1050px; height: 1050px; left: 1180px; top: 420px; opacity: .16;
+    background: radial-gradient(closest-side, #1D3A6E, transparent); }
+  #orb3 { width: 820px; height: 820px; left: 620px; top: -460px; opacity: .08;
+    background: radial-gradient(closest-side, #FFC46B, transparent); }
+  #dots { position: absolute; inset: 0; }
+  #dots i { position: absolute; width: 5px; height: 5px; border-radius: 50%; background: #B9CCF2; }
+  #grain { position: absolute; inset: 0; opacity: .045; mix-blend-mode: overlay; pointer-events: none;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E"); }
+  #vig { position: absolute; inset: 0; pointer-events: none; z-index: 3;
+    background: radial-gradient(ellipse 90% 88% at 50% 46%, transparent 62%, rgba(2,4,9,.5) 100%); }
+
+  /* ---------- progress timeline ---------- */
+  #tl { position: absolute; left: 0; right: 0; bottom: 0; height: 64px; z-index: 40; pointer-events: none; }
+  #tlTrack { position: absolute; left: 140px; top: 40px; width: 1640px; height: 4px; border-radius: 3px; background: rgba(242,241,234,.14); }
+  #tlFill { position: absolute; left: 0; top: 0; height: 100%; width: 100%; border-radius: 3px; transform-origin: left; transform: scaleX(0);
+    background: linear-gradient(90deg, var(--blue), var(--amber)); box-shadow: 0 0 14px rgba(255,196,107,.5); }
+  .tlMark { position: absolute; top: 35px; width: 13px; height: 13px; margin-left: -6px; border-radius: 50%;
+    background: #26314A; border: 2px solid rgba(242,241,234,.35); }
+  .tlMark.lit { background: var(--amber); border-color: var(--amber); box-shadow: 0 0 12px rgba(255,196,107,.8); }
+  .tlLab { position: absolute; top: 2px; font-size: 24px; font-weight: 800; letter-spacing: .14em; color: var(--muted); transform: translateX(-50%); }
+  #tlYear { position: absolute; top: -6px; font-size: 30px; font-weight: 900; color: var(--amber);
+    transform: translateX(-50%); text-shadow: 0 0 18px rgba(255,196,107,.55); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  #tlHead { position: absolute; top: 33px; width: 19px; height: 19px; margin-left: -9px; border-radius: 50%;
+    background: var(--amber); box-shadow: 0 0 22px 6px rgba(255,196,107,.55); }
+
+  /* ---------- chapter card ---------- */
+  .chcard { position: absolute; inset: 0; z-index: 30; overflow: hidden; }
+  .chcard .plate { position: absolute; inset: 0; background: linear-gradient(115deg, #0B0F16 55%, #101A2E); }
+  .chcard .ghost { position: absolute; right: 30px; top: 30px; font-family: 'Bebas Neue', Nunito, sans-serif; font-size: 600px; line-height: .8;
+    color: transparent; -webkit-text-stroke: 3px rgba(242,241,234,.12); }
+  .chcard .kick { position: absolute; left: 150px; top: 292px; font-size: 34px; font-weight: 800;
+    letter-spacing: .42em; color: var(--blue); }
+  .chcard .ttl { position: absolute; left: 146px; top: 340px; width: 1620px; font-family: 'Bebas Neue', Nunito, sans-serif;
+    font-size: 148px; line-height: 1.0; letter-spacing: .012em; }
+  .chcard .ttl .w { display: inline-block; }
+  .chcard .ttl .acc { color: var(--blue); }
+  .chcard .rule { position: absolute; left: 150px; top: 660px; width: 560px; height: 8px; border-radius: 4px;
+    background: var(--blue); transform-origin: left; box-shadow: 0 0 24px rgba(61,123,255,.6); }
+  .chcard .era { position: absolute; left: 150px; top: 696px; font-size: 40px; font-weight: 800;
+    letter-spacing: .3em; color: var(--muted); }
+  .streak { position: absolute; top: 0; width: 340px; height: 100%; pointer-events: none;
+    background: linear-gradient(100deg, transparent, rgba(242,241,234,.13), transparent); }
+
+  /* ---------- shared components ---------- */
+  .kicker { position: absolute; left: 0; width: 1920px; top: 92px; text-align: center;
+    font-family: 'Bebas Neue', Nunito, sans-serif; font-size: 62px; letter-spacing: .3em; text-indent: .3em; color: var(--ink); }
+  .kicker .gm-char { display: inline-block; }
+  .card { position: absolute; border-radius: 22px; background: var(--card); padding: 40px 50px;
+    box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  .card .sub { font-size: 27px; font-weight: 800; letter-spacing: .2em; margin-top: 14px; color: var(--muted); }
+  .wm { font-weight: 900; line-height: 1.05; white-space: nowrap; }
+  .heroNum { font-weight: 900; line-height: 1.02; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .lab { font-size: 30px; font-weight: 800; letter-spacing: .3em; text-indent: .3em; color: var(--muted); }
+  .stamp { position: absolute; padding: 12px 38px 18px; border: 7px solid var(--red); border-radius: 14px;
+    color: var(--red); font-weight: 900; letter-spacing: .04em; background: rgba(10,13,19,.4); opacity: 0; white-space: nowrap; }
+  .kline { position: absolute; left: 0; width: 1920px; text-align: center; font-weight: 900; letter-spacing: .02em; opacity: 0; }
+  .kline .w { display: inline-block; }
+  .amb { color: var(--amber); } .blu { color: var(--blue); } .sky { color: var(--sky); } .rd { color: var(--red); } .grn { color: #3ED598; }
+  .tag { position: absolute; padding: 16px 34px; border-radius: 16px; background: var(--card);
+    font-weight: 900; box-shadow: 0 18px 44px rgba(0,0,0,.4); white-space: nowrap; }
+  .chip { position: absolute; padding: 14px 30px; border-radius: 999px; font-weight: 900; letter-spacing: .18em;
+    background: rgba(10,13,19,.72); border: 2px solid rgba(255,196,107,.55); color: var(--amber); white-space: nowrap; opacity: 0; }
+  .rider { font-size: 34px; font-weight: 900; color: var(--ink); white-space: nowrap;
+    text-shadow: 0 2px 14px rgba(0,0,0,.7); }
+  .rider b { color: var(--amber); }
+
+  /* ---------- captions ---------- */
+  .cap { position: absolute; left: 110px; width: 1700px; bottom: 92px; text-align: center; z-index: 45;
+    font-size: 44px; font-weight: 800; line-height: 1.3; opacity: 0; }
+  .cap .line { display: inline-block; background: rgba(6,9,15,.66); border-radius: 24px; padding: 14px 34px 18px; text-wrap: balance; }
+  .cap .acc { color: var(--amber); }
+
+  /* part C specifics (shared chart/conveyor classes reused from part B design) */
+  .barLab { font-size: 34px; font-weight: 900; letter-spacing: .14em; }
+  .barTrack { position: absolute; height: 92px; border-radius: 14px; background: rgba(242,241,234,.07); }
+  .barFill { position: absolute; left: 0; top: 0; height: 100%; border-radius: 14px; transform-origin: left; }
+  .hs4 { position: absolute; width: 74px; height: 118px; border-radius: 10px; background: #182136; border: 2px solid rgba(143,180,255,.3); }
+  .hs4 i { position: absolute; left: 10px; right: 10px; top: 12px; height: 34px; border-radius: 3px; background: rgba(143,180,255,.35); }
+  .hs4 b { position: absolute; left: 10px; right: 10px; top: 58px; bottom: 10px; border-radius: 3px;
+    background: repeating-linear-gradient(180deg, rgba(242,241,234,.16) 0 6px, transparent 6px 13px); }
+  .hs4.hl { background: #17356E; border-color: var(--amber); box-shadow: 0 0 34px rgba(255,196,107,.55); }
+  #prod7 { position: absolute; inset: 0; opacity: 0; }
+  #belt7 { position: absolute; left: 0; top: 640px; width: 1920px; height: 26px; background: #1A2436; }
+  #bend7 { position: absolute; inset: 0; opacity: 0; }
+  #riv7 { position: absolute; inset: 0; opacity: 0; }
+  .rivPanel { position: absolute; top: 300px; width: 640px; border-radius: 22px; background: var(--card); padding: 40px;
+    text-align: center; box-shadow: 0 24px 60px rgba(0,0,0,.45); opacity: 0; box-sizing: border-box; }
+  .rivPanel .rh { font-family: 'Bebas Neue', Nunito, sans-serif; font-size: 66px; letter-spacing: .08em; }
+  #shr7 { position: absolute; inset: 0; opacity: 0; }
+  #elop7 { position: absolute; inset: 0; opacity: 0; }
+  .door7 { position: absolute; top: 190px; width: 240px; height: 560px; background: linear-gradient(90deg, #141C2E, #0E141F); border: 3px solid #26314A; }
+  #memo8 { position: absolute; left: 550px; top: 210px; width: 820px; height: 600px; border-radius: 14px;
+    background: #EDEBE2; color: #22242E; padding: 54px 64px; box-sizing: border-box; box-shadow: 0 34px 90px rgba(0,0,0,.55); opacity: 0; }
+  #memo8 .mh { font-size: 26px; font-weight: 900; letter-spacing: .3em; color: #6B6B78; }
+  #memo8 .mline { height: 17px; border-radius: 8px; background: #C9C5B8; margin-top: 30px; }
+  #burn8 { font-family: 'Bebas Neue', Nunito, sans-serif; font-size: 96px; letter-spacing: .04em; color: #C22F33; margin-top: 42px; }
+  #burn8 .gm-char { display: inline-block; }
+  #plat8 { position: absolute; inset: 0; opacity: 0; }
+  .flame8 { position: absolute; transform-origin: 50% 100%; }
+  #cards8 { position: absolute; inset: 0; opacity: 0; }
+  .platCard { position: absolute; top: 300px; width: 600px; height: 400px; border-radius: 22px; background: var(--card);
+    box-shadow: 0 24px 60px rgba(0,0,0,.45); text-align: center; padding-top: 56px; box-sizing: border-box; }
+  .platCard .ph { font-family: 'Bebas Neue', Nunito, sans-serif; font-size: 76px; letter-spacing: .06em; }
+  #verd8 { position: absolute; inset: 0; opacity: 0; }
+  .cust8 { position: absolute; width: 54px; height: 88px; border-radius: 9px; background: #182136; border: 2px solid rgba(143,180,255,.35); }
+  .cust8 i { position: absolute; left: 8px; right: 8px; top: 9px; height: 24px; border-radius: 3px; background: rgba(143,180,255,.4); }
+  #crown9 { position: absolute; inset: 0; opacity: 0; }
+  .sidePanel { position: absolute; top: 330px; width: 560px; height: 330px; border-radius: 22px; background: var(--card);
+    box-shadow: 0 24px 60px rgba(0,0,0,.45); text-align: center; padding-top: 96px; box-sizing: border-box; }
+  .sidePanel .sh { font-family: 'Bebas Neue', Nunito, sans-serif; font-size: 84px; letter-spacing: .08em; }
+  #met9 { position: absolute; inset: 0; opacity: 0; }
+  .mrow9 { position: absolute; left: 210px; width: 1500px; opacity: 0; }
+  .mrow9 .mlab { font-size: 32px; font-weight: 900; letter-spacing: .16em; width: 300px; position: absolute; left: 0; top: 22px; }
+  .mrow9 .mtrack { position: absolute; left: 330px; top: 8px; width: 830px; height: 74px; border-radius: 12px; background: rgba(242,241,234,.07); }
+  .mrow9 .mfill { position: absolute; left: 0; top: 0; height: 100%; border-radius: 12px; transform-origin: left; }
+  .mrow9 .mval { position: absolute; left: 1210px; top: 2px; font-size: 76px; font-weight: 900; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  #val9 { position: absolute; inset: 0; opacity: 0; }
+  #valNum9 { position: absolute; left: 0; width: 1920px; top: 330px; text-align: center; font-size: 200px; }
+
+</style>
+<!-- ===== CH 8 ===== -->
+  <div class="chapter" id="ch8" data-start="34.40" data-duration="30.52">
+    <div class="chWrap">
+      <div id="memo8">
+        <div class="mh">INTERNAL MEMO · FEBRUARY 2011</div>
+        <div class="mline" style="width:88%"></div>
+        <div class="mline" style="width:96%"></div>
+        <div class="mline" style="width:80%"></div>
+        <div id="burn8" data-split="chars">BURNING PLATFORM</div>
+        <div style="height:9px;background:#C22F33;border-radius:5px;margin-top:16px;transform-origin:left" id="burnLine8"></div>
+        <div class="mline" style="width:92%"></div>
+        <div class="mline" style="width:70%"></div>
+      </div>
+      <div id="plat8">
+        <svg width="1920" height="1080" viewBox="0 0 1920 1080">
+          <path d="M0,900 Q480,860 960,895 T1920,885 L1920,1080 L0,1080 Z" fill="#0D2B57"/>
+          <path d="M760,600 L1160,600 L1120,900 L800,900 Z" fill="#141C2E"/>
+          <rect x="700" y="560" width="520" height="44" rx="8" fill="#1E2A44"/>
+          <path d="M790,604 L760,900 M1130,604 L1160,900" stroke="#26314A" stroke-width="12"/>
+        </svg>
+        <svg width="200" height="300" viewBox="0 0 200 300" style="position:absolute;left:860px;top:270px">
+          <rect x="45" y="60" width="110" height="220" rx="18" fill="#1B2436" stroke="#46587E" stroke-width="4"/>
+          <rect x="66" y="88" width="68" height="52" rx="6" fill="#A8BF97" opacity=".85"/>
+          <g fill="#33456B"><circle cx="82" cy="176" r="9"/><circle cx="100" cy="176" r="9"/><circle cx="118" cy="176" r="9"/><circle cx="82" cy="204" r="9"/><circle cx="100" cy="204" r="9"/><circle cx="118" cy="204" r="9"/></g>
+        </svg>
+        <svg class="flame8" id="fl8a" width="90" height="120" viewBox="0 0 90 120" style="left:712px;top:492px"><path d="M45,4 C60,34 78,52 78,80 A33,34 0 1 1 12,80 C12,52 30,34 45,4 Z" fill="#E5484D" opacity=".85"/></svg>
+        <svg class="flame8" id="fl8b" width="70" height="96" viewBox="0 0 90 120" style="left:1150px;top:508px"><path d="M45,4 C60,34 78,52 78,80 A33,34 0 1 1 12,80 C12,52 30,34 45,4 Z" fill="#FF8A3D" opacity=".85"/></svg>
+        <svg class="flame8" id="fl8c" width="60" height="80" viewBox="0 0 90 120" style="left:920px;top:520px"><path d="M45,4 C60,34 78,52 78,80 A33,34 0 1 1 12,80 C12,52 30,34 45,4 Z" fill="#E5484D" opacity=".7"/></svg>
+        <div class="lab" style="position:absolute;left:0;width:1920px;top:150px;text-align:center;color:var(--red)">STANDING ON A BURNING PLATFORM</div>
+      </div>
+      <div id="cards8">
+        <div class="platCard" id="symbian8" style="left:200px">
+          <svg width="500" height="230" viewBox="0 0 500 230" style="position:absolute;left:50px;top:20px">
+            <path class="symCrk" d="M40,20 L180,90 L150,210" fill="none" stroke="#0A0D13" stroke-width="6"/>
+            <path class="symCrk" d="M180,90 L330,60 L460,150" fill="none" stroke="#0A0D13" stroke-width="6"/>
+          </svg>
+          <div class="ph" style="color:var(--muted)">SYMBIAN</div>
+          <div style="font-size:28px;font-weight:800;letter-spacing:.18em;color:var(--muted);margin-top:16px">NOKIA'S OWN SYSTEM</div>
+          <div class="tag" style="position:static;display:inline-block;font-size:26px;margin-top:26px;color:var(--red)">ABANDONED</div>
+        </div>
+        <div class="platCard" id="winph8" style="left:1120px;opacity:0">
+          <div class="ph">WINDOWS PHONE</div>
+          <div style="font-size:28px;font-weight:800;letter-spacing:.18em;color:var(--muted);margin-top:16px">MICROSOFT'S PLATFORM</div>
+          <div style="width:84px;height:84px;border-radius:50%;background:var(--amber);color:#14100A;font-size:56px;font-weight:900;display:flex;align-items:center;justify-content:center;margin:28px auto 0">?</div>
+          <div style="font-size:24px;font-weight:800;letter-spacing:.14em;color:var(--muted);margin-top:18px">ALMOST NOBODY WAS USING IT</div>
+        </div>
+      </div>
+      <div id="verd8">
+        <div class="kline" id="verdict8" style="top:170px;font-size:58px"><span class="w">THE</span> <span class="w">VERDICT:</span> <span class="w rd">INSTANT.</span> <span class="w rd">BRUTAL.</span></div>
+        <div class="lab" style="position:absolute;left:0;width:1920px;top:300px;text-align:center">MARKET REACTION · FEBRUARY 2011 · SCHEMATIC</div>
+        <svg width="1240" height="400" viewBox="0 0 1240 400" style="position:absolute;left:340px;top:360px">
+          <path d="M10,390 L10,10 M10,390 L1230,390" stroke="#33456B" stroke-width="4"/>
+          <path id="slide8" d="M20,60 C300,80 520,120 760,170" fill="none" stroke="#FFC46B" stroke-width="8" stroke-linecap="round"/>
+          <path id="cliff8" d="M760,170 C900,200 1010,300 1215,372" fill="none" stroke="#E5484D" stroke-width="8" stroke-linecap="round"/>
+        </svg>
+        <div id="custRow8"></div>
+      </div>
+    </div>
+    <div class="chcard"><div class="plate"></div><div class="ghost">08</div><div class="kick">CHAPTER 08</div>
+      <div class="ttl" style="font-size:118px"><span class="w">THE</span> <span class="w acc">BURNING</span> <span class="w acc">PLATFORM</span></div>
+      <div class="rule"></div><div class="era">FEBRUARY 2011</div><div class="streak"></div></div>
+  </div>
+
+  
+<script>
+
+/* ================= V2 ambient fill ================= */
+(function () {
+  const host = document.getElementById('ambNK');
+  const sm = [];
+  for (let i = 0; i < 14; i++) {
+    const d = document.createElement('i'); d.className = 'ambSM'; host.append(d);
+    const o = { d, x: gm.random('nk2sx' + i) * 1920, y: gm.random('nk2sy' + i) * 1080,
+      v: 6 + gm.random('nk2sv' + i) * 14, s: .5 + gm.random('nk2ss' + i) * 1.1, ph: i * 2.39 };
+    d.style.background = ['#3D7BFF', '#FFC46B', '#8FB4FF'][i % 3];
+    sm.push(o);
+  }
+  const srings = [];
+  [['12%', '30%'], ['86%', '24%'], ['78%', '66%']].forEach(([l, tp], i) => {
+    const r = document.createElement('i'); r.className = 'ambSR'; r.style.left = l; r.style.top = tp; host.append(r);
+    srings.push({ r, ph: i * .37 + .05 });
+  });
+  gm.onFrame(t => {
+    for (const p of sm) {
+      p.d.style.transform = `translate(${p.x + Math.sin(t * .22 + p.ph) * 36}px, ${gm.wrap(p.y - t * p.v, -30, 1110)}px) scale(${p.s})`;
+      p.d.style.opacity = .05 + .09 * (0.5 + 0.5 * Math.sin(t * .5 + p.ph * 2));
+    }
+    for (const g of srings) {
+      const ph = ((t * .07 + g.ph) % 1);
+      g.r.style.transform = `translate(-50%,-50%) scale(${.35 + ph * 1.5})`;
+      g.r.style.opacity = .13 * (1 - ph);
+    }
+  });
+  const ROUTES = [
+    'M -60 760 C 420 640, 760 860, 1140 720 S 1780 620, 1980 700',
+    'M -60 300 C 480 420, 820 220, 1220 340 S 1760 430, 1980 330',
+    'M -60 560 C 520 470, 900 640, 1300 520 S 1780 470, 1980 540'
+  ];
+  window.ambChapter = function (scope, cfg) {
+    const wrap = document.querySelector(scope + ' .chWrap');
+    if (!wrap) return;
+    const seed = cfg.seed || scope;
+    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('class', 'ambRoute'); svg.setAttribute('viewBox', '0 0 1920 1080');
+    svg.innerHTML = `<path d="${ROUTES[cfg.route || 0]}" fill="none" stroke="${cfg.c1}" stroke-width="3" stroke-dasharray="2 14" stroke-linecap="round" opacity=".5"/>`;
+    wrap.prepend(svg);
+    const path = svg.querySelector('path'); const L = path.getTotalLength();
+    const dot = document.createElement('i'); dot.className = 'ambDot'; dot.style.background = cfg.c1; wrap.prepend(dot);
+    const rings = [];
+    (cfg.rings || []).forEach(([l, tp], i) => {
+      const r = document.createElement('i'); r.className = 'ambRing'; r.style.left = l + 'px'; r.style.top = tp + 'px'; r.style.borderColor = cfg.c2; wrap.prepend(r); rings.push({ r, ph: i * .37 + .1 });
+    });
+    const motes = [];
+    for (let i = 0; i < (cfg.motes || 10); i++) {
+      const d = document.createElement('i'); d.className = 'ambMote';
+      d.style.background = i % 3 === 0 ? cfg.c2 : cfg.c1; wrap.prepend(d);
+      motes.push({ d, x: gm.random(seed + 'mx' + i) * 1920, y: gm.random(seed + 'my' + i) * 1080,
+        v: (cfg.dir || 1) * (8 + gm.random(seed + 'mv' + i) * 18), s: .5 + gm.random(seed + 'ms' + i) * .9, ph: i * 1.93 });
+    }
+    const phs = [];
+    if (cfg.ph) for (let i = 0; i < 4; i++) {
+      const e = document.createElement('i'); e.className = 'ambPh'; wrap.prepend(e);
+      phs.push({ e, x: 140 + gm.random(seed + 'ex' + i) * 1640, off: gm.random(seed + 'eo' + i) * 1080, v: 14 + gm.random(seed + 'ev' + i) * 16, ph: i * 1.31, sc: .7 + gm.random(seed + 'es' + i) * .7 });
+    }
+    gm.onFrame(scope, t => {
+      const u = (t * .028 + (cfg.phase || 0)) % 1;
+      const pt = path.getPointAtLength(u * L);
+      dot.style.transform = `translate(${pt.x - 7}px, ${pt.y - 7}px)`;
+      dot.style.opacity = .25 + .45 * Math.sin(u * Math.PI);
+      for (const g of rings) {
+        const ph = ((t * .07 + g.ph) % 1);
+        g.r.style.transform = `translate(-50%,-50%) scale(${.3 + ph * 1.6})`;
+        g.r.style.opacity = .16 * (1 - ph);
+      }
+      for (const p of motes) {
+        p.d.style.transform = `translate(${p.x + Math.sin(t * .3 + p.ph) * 28}px, ${gm.wrap(p.y - t * p.v, -24, 1104)}px) scale(${p.s})`;
+        p.d.style.opacity = .10 + .22 * (0.5 + 0.5 * Math.sin(t * .6 + p.ph * 2.7));
+      }
+      for (const q of phs) {
+        const y = gm.wrap(q.off - t * q.v, -90, 1170);
+        q.e.style.transform = `translate(${q.x + Math.sin(t * .4 + q.ph) * 20}px, ${y}px) rotate(${-6 + 5 * Math.sin(t * .3 + q.ph)}deg) scale(${q.sc})`;
+        q.e.style.opacity = .30 + .25 * Math.sin(t * .5 + q.ph * 2);
+      }
+    });
+  };
+})();
+
+/* ================= V2 subject scenes ================= */
+const SCENE_SVG = {
+  skyline: `<svg viewBox="0 0 600 400">
+    <g class="px" data-d="4"><rect x="20" y="150" width="46" height="190" fill="#0D1526"/><rect x="88" y="118" width="38" height="222" fill="#0D1526"/><rect x="478" y="128" width="44" height="212" fill="#0D1526"/><rect x="542" y="160" width="40" height="180" fill="#0D1526"/></g>
+    <g class="px" data-d="8">
+      <rect x="150" y="170" width="60" height="170" fill="#13203A" stroke="#33456B" stroke-width="3"/>
+      <rect x="238" y="138" width="52" height="202" fill="#13203A" stroke="#33456B" stroke-width="3"/>
+      <rect x="322" y="232" width="128" height="108" fill="#13203A" stroke="#33456B" stroke-width="3"/>
+      <path d="M322,232 Q386,158 450,232 Z" fill="#1A2745" stroke="#33456B" stroke-width="3"/>
+      <rect x="380" y="128" width="10" height="36" fill="#1A2745"/>
+      <rect x="468" y="186" width="48" height="154" fill="#13203A" stroke="#33456B" stroke-width="3"/>
+      <rect class="win" x="164" y="190" width="14" height="18" fill="#FFC46B" opacity=".6"/><rect class="win" x="186" y="226" width="14" height="18" fill="#8FB4FF" opacity=".5"/><rect class="win" x="164" y="262" width="14" height="18" fill="#8FB4FF" opacity=".5"/>
+      <rect class="win" x="254" y="160" width="13" height="17" fill="#FFC46B" opacity=".6"/><rect class="win" x="254" y="200" width="13" height="17" fill="#8FB4FF" opacity=".45"/>
+      <rect class="win" x="352" y="262" width="15" height="19" fill="#FFC46B" opacity=".55"/><rect class="win" x="404" y="262" width="15" height="19" fill="#8FB4FF" opacity=".5"/>
+      <rect class="win" x="480" y="206" width="12" height="16" fill="#FFC46B" opacity=".55"/><rect class="win" x="480" y="246" width="12" height="16" fill="#8FB4FF" opacity=".45"/>
+    </g>
+    <g class="px" data-d="13"><rect x="30" y="342" width="540" height="12" rx="6" fill="#070B12"/><line x1="110" y1="342" x2="110" y2="312" stroke="#26314A" stroke-width="5"/><circle cx="110" cy="306" r="6" fill="#FFC46B" opacity=".8"/><line x1="492" y1="342" x2="492" y2="312" stroke="#26314A" stroke-width="5"/><circle cx="492" cy="306" r="6" fill="#FFC46B" opacity=".8"/></g>
+  </svg>`,
+  millWide: `<svg viewBox="0 0 600 400">
+    <g class="px" data-d="4"><path d="M0,302 L120,242 L262,292 L402,232 L600,288 L600,400 L0,400 Z" fill="#0B1120"/></g>
+    <g class="px" data-d="8">
+      <rect x="150" y="192" width="242" height="128" fill="#13203A" stroke="#33456B" stroke-width="3"/>
+      <polygon points="140,192 402,192 372,156 170,156" fill="#1A2745"/>
+      <rect x="182" y="112" width="34" height="88" fill="#13203A" stroke="#33456B" stroke-width="3"/>
+      <rect x="330" y="96" width="34" height="104" fill="#13203A" stroke="#33456B" stroke-width="3"/>
+      <circle class="win" cx="200" cy="88" r="17" fill="#97A3B6" opacity=".3"/><circle class="win" cx="216" cy="58" r="23" fill="#97A3B6" opacity=".22"/>
+      <circle class="win" cx="350" cy="70" r="19" fill="#97A3B6" opacity=".28"/>
+      <rect class="win" x="240" y="238" width="30" height="36" fill="#FFC46B" opacity=".55"/><rect class="win" x="292" y="238" width="30" height="36" fill="#8FB4FF" opacity=".45"/>
+      <g class="sway"><circle cx="472" cy="288" r="45" fill="none" stroke="#3D7BFF" stroke-width="7"/><circle cx="472" cy="288" r="10" fill="#3D7BFF"/><line x1="472" y1="243" x2="472" y2="333" stroke="#3D7BFF" stroke-width="6"/><line x1="427" y1="288" x2="517" y2="288" stroke="#3D7BFF" stroke-width="6"/><line x1="440" y1="256" x2="504" y2="320" stroke="#3D7BFF" stroke-width="6"/><line x1="504" y1="256" x2="440" y2="320" stroke="#3D7BFF" stroke-width="6"/></g>
+    </g>
+    <g class="px" data-d="13"><rect x="0" y="346" width="600" height="42" fill="#0E2A52" opacity=".55"/><line x1="20" y1="362" x2="580" y2="362" stroke="#8FB4FF" stroke-width="3" stroke-dasharray="26 20" opacity=".35"/><line x1="60" y1="378" x2="540" y2="378" stroke="#8FB4FF" stroke-width="3" stroke-dasharray="20 26" opacity=".25"/></g>
+  </svg>`,
+  carSide: `<svg viewBox="0 0 600 400">
+    <g class="px" data-d="4"><line x1="80" y1="130" x2="80" y2="300" stroke="#26314A" stroke-width="5"/><line x1="300" y1="118" x2="300" y2="300" stroke="#26314A" stroke-width="5"/><line x1="520" y1="130" x2="520" y2="300" stroke="#26314A" stroke-width="5"/><path d="M0,108 Q300,150 600,102" fill="none" stroke="#26314A" stroke-width="4"/><rect x="60" y="316" width="70" height="7" fill="#97A3B6" opacity=".3"/><rect x="265" y="316" width="70" height="7" fill="#97A3B6" opacity=".3"/><rect x="470" y="316" width="70" height="7" fill="#97A3B6" opacity=".3"/></g>
+    <g class="px" data-d="9">
+      <path d="M110,300 L130,242 Q142,216 192,209 L252,205 Q302,160 382,158 Q452,160 482,206 L522,213 Q546,219 549,246 L551,300 Z" fill="#13203A" stroke="#33456B" stroke-width="3"/>
+      <path d="M268,201 Q306,168 372,167 L392,201 Z" fill="#8FB4FF" opacity=".5"/>
+      <path d="M196,207 L244,204 L246,238 L182,240 Q186,218 196,207 Z" fill="#8FB4FF" opacity=".35"/>
+      <rect class="win" x="500" y="248" width="26" height="13" rx="4" fill="#FFC46B" opacity=".7"/>
+      <line x1="516" y1="206" x2="540" y2="150" stroke="#33456B" stroke-width="4"/>
+      <rect x="532" y="118" width="17" height="33" rx="4" fill="#182136" stroke="#3D7BFF" stroke-width="2.5"/>
+      <g class="sway"><circle cx="192" cy="300" r="31" fill="#0A0D13" stroke="#3D7BFF" stroke-width="6"/><circle cx="192" cy="300" r="8" fill="#3D7BFF"/><line x1="192" y1="272" x2="192" y2="328" stroke="#3D7BFF" stroke-width="4"/><line x1="164" y1="300" x2="220" y2="300" stroke="#3D7BFF" stroke-width="4"/></g>
+      <g class="sway"><circle cx="458" cy="300" r="31" fill="#0A0D13" stroke="#3D7BFF" stroke-width="6"/><circle cx="458" cy="300" r="8" fill="#3D7BFF"/><line x1="458" y1="272" x2="458" y2="328" stroke="#3D7BFF" stroke-width="4"/><line x1="430" y1="300" x2="486" y2="300" stroke="#3D7BFF" stroke-width="4"/></g>
+    </g>
+    <g class="px" data-d="14"><rect x="20" y="334" width="560" height="11" rx="5" fill="#070B12"/></g>
+  </svg>`,
+  gsmTower: `<svg viewBox="0 0 600 400">
+    <g class="px" data-d="4"><path d="M0,318 L150,268 L320,306 L470,262 L600,300 L600,400 L0,400 Z" fill="#0B1120"/></g>
+    <g class="px" data-d="9">
+      <line x1="252" y1="342" x2="292" y2="96" stroke="#33456B" stroke-width="6"/><line x1="348" y1="342" x2="308" y2="96" stroke="#33456B" stroke-width="6"/>
+      <line x1="266" y1="262" x2="334" y2="262" stroke="#33456B" stroke-width="5"/><line x1="276" y1="196" x2="324" y2="196" stroke="#33456B" stroke-width="5"/><line x1="286" y1="140" x2="314" y2="140" stroke="#33456B" stroke-width="5"/>
+      <line x1="266" y1="262" x2="324" y2="196" stroke="#26314A" stroke-width="4"/><line x1="334" y1="262" x2="276" y2="196" stroke="#26314A" stroke-width="4"/>
+      <circle cx="300" cy="86" r="15" fill="#13203A" stroke="#3D7BFF" stroke-width="3.5"/>
+      <circle class="spark" cx="300" cy="86" r="30" fill="none" stroke="#FFC46B" stroke-width="3" opacity=".5"/>
+      <circle class="spark" cx="300" cy="86" r="52" fill="none" stroke="#FFC46B" stroke-width="2.5" opacity=".35"/>
+      <circle class="spark" cx="300" cy="86" r="76" fill="none" stroke="#3D7BFF" stroke-width="2" opacity=".25"/>
+    </g>
+    <g class="px" data-d="13">
+      <rect x="0" y="344" width="600" height="11" fill="#070B12"/>
+      <g transform="translate(84,238)"><rect x="0" y="0" width="56" height="100" rx="11" fill="#182136" stroke="#33456B" stroke-width="3"/><rect class="win" x="10" y="13" width="36" height="27" fill="#A8BF97" opacity=".8"/><circle cx="17" cy="56" r="4.5" fill="#33456B"/><circle cx="28" cy="56" r="4.5" fill="#33456B"/><circle cx="39" cy="56" r="4.5" fill="#33456B"/><circle cx="17" cy="70" r="4.5" fill="#33456B"/><circle cx="28" cy="70" r="4.5" fill="#33456B"/><circle cx="39" cy="70" r="4.5" fill="#33456B"/><circle cx="17" cy="84" r="4.5" fill="#33456B"/><circle cx="28" cy="84" r="4.5" fill="#33456B"/><circle cx="39" cy="84" r="4.5" fill="#33456B"/></g>
+    </g>
+  </svg>`,
+  shelfRow: `<svg viewBox="0 0 600 400">
+    <g class="px" data-d="4"><rect x="40" y="46" width="520" height="304" fill="#0D1526"/></g>
+    <g class="px" data-d="8">
+      <rect x="70" y="128" width="460" height="10" fill="#26314A"/><rect x="70" y="218" width="460" height="10" fill="#26314A"/><rect x="70" y="308" width="460" height="10" fill="#26314A"/>
+      <g fill="#182136" stroke="#33456B" stroke-width="2.5">
+        <rect x="96" y="76" width="31" height="52" rx="6"/><rect x="152" y="76" width="31" height="52" rx="6"/><rect x="208" y="76" width="31" height="52" rx="6"/><rect x="330" y="76" width="31" height="52" rx="6"/><rect x="420" y="76" width="31" height="52" rx="6"/><rect x="472" y="76" width="31" height="52" rx="6"/>
+        <rect x="118" y="166" width="31" height="52" rx="6"/><rect x="238" y="166" width="31" height="52" rx="6"/><rect x="300" y="166" width="31" height="52" rx="6"/><rect x="392" y="166" width="31" height="52" rx="6"/><rect x="452" y="166" width="31" height="52" rx="6"/>
+        <rect x="92" y="256" width="31" height="52" rx="6"/><rect x="180" y="256" width="31" height="52" rx="6"/><rect x="268" y="256" width="31" height="52" rx="6"/><rect x="356" y="256" width="31" height="52" rx="6"/><rect x="444" y="256" width="31" height="52" rx="6"/>
+      </g>
+      <rect class="win" x="103" y="83" width="17" height="13" fill="#8FB4FF" opacity=".6"/><rect class="win" x="215" y="83" width="17" height="13" fill="#A8BF97" opacity=".6"/><rect class="win" x="427" y="83" width="17" height="13" fill="#8FB4FF" opacity=".55"/>
+      <rect class="win" x="125" y="173" width="17" height="13" fill="#A8BF97" opacity=".55"/><rect class="win" x="307" y="173" width="17" height="13" fill="#8FB4FF" opacity=".6"/><rect class="win" x="459" y="173" width="17" height="13" fill="#8FB4FF" opacity=".5"/>
+      <rect class="win" x="99" y="263" width="17" height="13" fill="#8FB4FF" opacity=".55"/><rect class="win" x="275" y="263" width="17" height="13" fill="#A8BF97" opacity=".6"/><rect class="win" x="451" y="263" width="17" height="13" fill="#8FB4FF" opacity=".55"/>
+    </g>
+    <g class="px" data-d="13"><rect x="50" y="350" width="500" height="13" rx="5" fill="#070B12"/><rect class="sway" x="150" y="318" width="27" height="19" rx="3" fill="#FFC46B" opacity=".75"/><rect class="sway" x="330" y="318" width="27" height="19" rx="3" fill="#FFC46B" opacity=".6"/><rect class="sway" x="468" y="318" width="27" height="19" rx="3" fill="#FFC46B" opacity=".7"/></g>
+  </svg>`,
+  conveyor: `<svg viewBox="0 0 600 400">
+    <g class="px" data-d="4"><rect x="30" y="56" width="540" height="244" fill="#0D1526"/><rect class="win" x="70" y="86" width="42" height="30" fill="#8FB4FF" opacity=".35"/><rect class="win" x="140" y="86" width="42" height="30" fill="#FFC46B" opacity=".3"/><rect class="win" x="420" y="86" width="42" height="30" fill="#8FB4FF" opacity=".35"/><rect class="win" x="490" y="86" width="42" height="30" fill="#8FB4FF" opacity=".28"/></g>
+    <g class="px" data-d="9">
+      <rect x="118" y="202" width="54" height="46" fill="#13203A" stroke="#33456B" stroke-width="3"/><line x1="118" y1="225" x2="172" y2="225" stroke="#33456B" stroke-width="3"/>
+      <rect x="302" y="202" width="54" height="46" fill="#13203A" stroke="#33456B" stroke-width="3"/><line x1="302" y1="225" x2="356" y2="225" stroke="#33456B" stroke-width="3"/>
+      <rect x="452" y="202" width="54" height="46" fill="#13203A" stroke="#33456B" stroke-width="3"/><line x1="452" y1="225" x2="506" y2="225" stroke="#33456B" stroke-width="3"/>
+      <rect x="208" y="192" width="31" height="56" rx="6" fill="#182136" stroke="#3D7BFF" stroke-width="3"/><rect class="win" x="215" y="199" width="17" height="14" fill="#8FB4FF" opacity=".7"/>
+      <rect x="40" y="250" width="520" height="27" rx="12" fill="#141B2A" stroke="#33456B" stroke-width="3"/>
+      <circle class="sway" cx="92" cy="263" r="9" fill="#26314A" stroke="#3D7BFF" stroke-width="2.5"/><circle class="sway" cx="152" cy="263" r="9" fill="#26314A" stroke="#3D7BFF" stroke-width="2.5"/><circle class="sway" cx="212" cy="263" r="9" fill="#26314A" stroke="#3D7BFF" stroke-width="2.5"/><circle class="sway" cx="272" cy="263" r="9" fill="#26314A" stroke="#3D7BFF" stroke-width="2.5"/><circle class="sway" cx="332" cy="263" r="9" fill="#26314A" stroke="#3D7BFF" stroke-width="2.5"/><circle class="sway" cx="392" cy="263" r="9" fill="#26314A" stroke="#3D7BFF" stroke-width="2.5"/><circle class="sway" cx="452" cy="263" r="9" fill="#26314A" stroke="#3D7BFF" stroke-width="2.5"/><circle class="sway" cx="512" cy="263" r="9" fill="#26314A" stroke="#3D7BFF" stroke-width="2.5"/>
+      <line x1="90" y1="277" x2="90" y2="330" stroke="#26314A" stroke-width="6"/><line x1="510" y1="277" x2="510" y2="330" stroke="#26314A" stroke-width="6"/>
+    </g>
+    <g class="px" data-d="14"><rect x="20" y="332" width="560" height="12" rx="5" fill="#070B12"/></g>
+  </svg>`,
+  storeFront: `<svg viewBox="0 0 600 400">
+    <g class="px" data-d="4"><rect x="6" y="120" width="70" height="220" fill="#0D1526"/><rect x="524" y="98" width="70" height="242" fill="#0D1526"/><rect x="94" y="152" width="50" height="188" fill="#0B1120"/><rect x="456" y="152" width="50" height="188" fill="#0B1120"/></g>
+    <g class="px" data-d="8">
+      <rect x="86" y="150" width="428" height="192" rx="6" fill="#13203A" stroke="#33456B" stroke-width="3"/>
+      <polygon points="86,150 514,150 482,206 118,206" fill="#124191" opacity=".9"/>
+      <polygon points="166,150 212,150 194,206 148,206" fill="#3D7BFF" opacity=".55"/><polygon points="300,150 346,150 328,206 282,206" fill="#3D7BFF" opacity=".55"/><polygon points="434,150 480,150 462,206 416,206" fill="#3D7BFF" opacity=".55"/>
+      <rect x="176" y="90" width="248" height="50" rx="9" fill="#0E1626" stroke="#3D7BFF" stroke-width="3"/>
+      <circle cx="216" cy="115" r="7" fill="#3D7BFF"/><circle cx="256" cy="115" r="7" fill="#3D7BFF"/><circle cx="296" cy="115" r="7" fill="#3D7BFF"/><circle cx="336" cy="115" r="7" fill="#3D7BFF"/><circle cx="376" cy="115" r="7" fill="#FFC46B"/>
+      <rect class="win" x="112" y="230" width="82" height="84" rx="4" fill="#FFC46B" opacity=".5"/>
+      <rect class="win" x="214" y="230" width="82" height="84" rx="4" fill="#8FB4FF" opacity=".4"/>
+      <rect class="win" x="316" y="230" width="82" height="84" rx="4" fill="#FFC46B" opacity=".5"/>
+      <rect x="424" y="230" width="62" height="112" fill="#0A0F1A"/><circle cx="478" cy="288" r="4" fill="#FFC46B"/>
+    </g>
+    <g class="px" data-d="13"><rect x="40" y="342" width="520" height="12" rx="6" fill="#070B12"/></g>
+  </svg>`,
+  fallChart: `<svg viewBox="0 0 600 400">
+    <g class="px" data-d="4">
+      <line x1="40" y1="40" x2="40" y2="340" stroke="#97A3B6" stroke-width="2" opacity=".35"/><line x1="40" y1="340" x2="570" y2="340" stroke="#97A3B6" stroke-width="2" opacity=".35"/>
+      <line x1="40" y1="130" x2="570" y2="130" stroke="#97A3B6" stroke-width="1.5" stroke-dasharray="4 9" opacity=".2"/><line x1="40" y1="230" x2="570" y2="230" stroke="#97A3B6" stroke-width="1.5" stroke-dasharray="4 9" opacity=".2"/>
+      <polygon points="40,58 150,92 260,80 370,176 480,152 560,306 560,340 40,340" fill="#E5484D" opacity=".08"/>
+    </g>
+    <g class="px" data-d="8">
+      <path class="headPath" d="M 40 58 L 150 92 L 260 80 L 370 176 L 480 152 L 560 306" fill="none" stroke="#E5484D" stroke-width="5" stroke-linejoin="round"/>
+      <circle class="headDot" r="9" fill="#E5484D" stroke="#F2F1EA" stroke-width="2.5"/>
+    </g>
+  </svg>`,
+  officeDesk: `<svg viewBox="0 0 600 400">
+    <g class="px" data-d="4">
+      <rect x="60" y="48" width="480" height="262" fill="#0D1526" stroke="#26314A" stroke-width="3"/>
+      <line x1="180" y1="48" x2="180" y2="310" stroke="#26314A" stroke-width="3"/><line x1="300" y1="48" x2="300" y2="310" stroke="#26314A" stroke-width="3"/><line x1="420" y1="48" x2="420" y2="310" stroke="#26314A" stroke-width="3"/>
+      <path d="M60,310 L60,262 L110,262 L110,238 L160,238 L160,310 Z" fill="#101A2E"/><path d="M420,310 L420,246 L470,246 L470,222 L520,222 L520,310 Z" fill="#101A2E"/>
+      <rect class="win" x="86" y="80" width="20" height="26" fill="#FFC46B" opacity=".5"/><rect class="win" x="330" y="96" width="20" height="26" fill="#8FB4FF" opacity=".45"/><rect class="win" x="452" y="70" width="20" height="26" fill="#FFC46B" opacity=".4"/>
+    </g>
+    <g class="px" data-d="9">
+      <rect x="318" y="200" width="124" height="82" rx="7" fill="#0A1220" stroke="#33456B" stroke-width="3"/>
+      <polyline points="330,258 352,238 372,246 394,222 416,212 432,196" fill="none" stroke="#3D7BFF" stroke-width="4" stroke-linejoin="round"/>
+      <rect x="372" y="282" width="16" height="18" fill="#26314A"/><rect x="346" y="300" width="68" height="8" rx="4" fill="#26314A"/>
+      <rect x="140" y="238" width="56" height="74" rx="11" fill="#13203A" stroke="#33456B" stroke-width="3"/>
+      <rect x="152" y="312" width="32" height="30" fill="#13203A"/>
+      <rect x="118" y="282" width="370" height="15" rx="5" fill="#1A2745"/>
+      <line x1="140" y1="297" x2="140" y2="338" stroke="#26314A" stroke-width="6"/><line x1="466" y1="297" x2="466" y2="338" stroke="#26314A" stroke-width="6"/>
+      <rect class="win" x="222" y="252" width="52" height="30" rx="4" fill="#F2F1EA" opacity=".16"/>
+    </g>
+    <g class="px" data-d="13"><rect x="40" y="342" width="520" height="12" rx="6" fill="#070B12"/></g>
+  </svg>`,
+  towerBlock: `<svg viewBox="0 0 600 400">
+    <g class="px" data-d="4"><rect x="26" y="180" width="66" height="160" fill="#0D1526"/><rect x="500" y="150" width="72" height="190" fill="#0D1526"/><rect x="106" y="216" width="52" height="124" fill="#0B1120"/><rect x="446" y="222" width="46" height="118" fill="#0B1120"/></g>
+    <g class="px" data-d="9">
+      <rect x="216" y="72" width="168" height="268" fill="#13203A" stroke="#33456B" stroke-width="3"/>
+      <g fill="#1D3A6E" opacity=".75">
+        <rect x="234" y="94" width="24" height="17"/><rect x="272" y="94" width="24" height="17"/><rect x="310" y="94" width="24" height="17"/><rect x="348" y="94" width="24" height="17"/>
+        <rect x="234" y="126" width="24" height="17"/><rect x="272" y="126" width="24" height="17"/><rect x="310" y="126" width="24" height="17"/><rect x="348" y="126" width="24" height="17"/>
+        <rect x="234" y="158" width="24" height="17"/><rect x="272" y="158" width="24" height="17"/><rect x="310" y="158" width="24" height="17"/><rect x="348" y="158" width="24" height="17"/>
+        <rect x="234" y="190" width="24" height="17"/><rect x="272" y="190" width="24" height="17"/><rect x="310" y="190" width="24" height="17"/><rect x="348" y="190" width="24" height="17"/>
+        <rect x="234" y="222" width="24" height="17"/><rect x="272" y="222" width="24" height="17"/><rect x="310" y="222" width="24" height="17"/><rect x="348" y="222" width="24" height="17"/>
+        <rect x="234" y="254" width="24" height="17"/><rect x="272" y="254" width="24" height="17"/><rect x="310" y="254" width="24" height="17"/><rect x="348" y="254" width="24" height="17"/>
+        <rect x="234" y="286" width="24" height="17"/><rect x="272" y="286" width="24" height="17"/><rect x="310" y="286" width="24" height="17"/><rect x="348" y="286" width="24" height="17"/>
+      </g>
+      <rect class="win" x="234" y="94" width="24" height="17" fill="#FFC46B" opacity=".65"/><rect class="win" x="310" y="126" width="24" height="17" fill="#8FB4FF" opacity=".6"/><rect class="win" x="272" y="190" width="24" height="17" fill="#FFC46B" opacity=".55"/><rect class="win" x="348" y="222" width="24" height="17" fill="#8FB4FF" opacity=".55"/><rect class="win" x="234" y="286" width="24" height="17" fill="#FFC46B" opacity=".5"/><rect class="win" x="310" y="286" width="24" height="17" fill="#8FB4FF" opacity=".5"/>
+      <line x1="300" y1="72" x2="300" y2="38" stroke="#33456B" stroke-width="4"/>
+      <polygon class="sway" points="300,38 338,47 300,56" fill="#3D7BFF"/>
+    </g>
+    <g class="px" data-d="13"><rect x="60" y="342" width="480" height="12" rx="6" fill="#070B12"/><circle cx="140" cy="322" r="17" fill="#0F2E22"/><rect x="137" y="322" width="6" height="20" fill="#0F2E22"/><circle cx="462" cy="322" r="17" fill="#0F2E22"/><rect x="459" y="322" width="6" height="20" fill="#0F2E22"/></g>
+  </svg>`,
+  edgeTowers: `<svg viewBox="0 0 600 400">
+    <g class="px" data-d="5">
+      <line x1="18" y1="348" x2="46" y2="96" stroke="#33456B" stroke-width="6"/><line x1="76" y1="348" x2="48" y2="96" stroke="#33456B" stroke-width="6"/>
+      <line x1="28" y1="262" x2="66" y2="262" stroke="#33456B" stroke-width="5"/><line x1="34" y1="196" x2="60" y2="196" stroke="#33456B" stroke-width="5"/>
+      <circle cx="47" cy="86" r="12" fill="#13203A" stroke="#3D7BFF" stroke-width="3"/>
+      <circle class="spark" cx="47" cy="86" r="24" fill="none" stroke="#3D7BFF" stroke-width="2.5" opacity=".45"/>
+      <circle class="spark" cx="47" cy="86" r="42" fill="none" stroke="#FFC46B" stroke-width="2" opacity=".3"/>
+      <line x1="524" y1="348" x2="552" y2="96" stroke="#33456B" stroke-width="6"/><line x1="582" y1="348" x2="554" y2="96" stroke="#33456B" stroke-width="6"/>
+      <line x1="534" y1="262" x2="572" y2="262" stroke="#33456B" stroke-width="5"/><line x1="540" y1="196" x2="566" y2="196" stroke="#33456B" stroke-width="5"/>
+      <circle cx="553" cy="86" r="12" fill="#13203A" stroke="#3D7BFF" stroke-width="3"/>
+      <circle class="spark" cx="553" cy="86" r="24" fill="none" stroke="#3D7BFF" stroke-width="2.5" opacity=".45"/>
+      <circle class="spark" cx="553" cy="86" r="42" fill="none" stroke="#FFC46B" stroke-width="2" opacity=".3"/>
+    </g>
+    <g class="px" data-d="11"><rect x="0" y="348" width="600" height="12" fill="#070B12"/></g>
+  </svg>`
+};
+window.ambScene = function (scope, cfg) {
+  const wrap = document.querySelector(scope + ' .chWrap');
+  if (!wrap || !SCENE_SVG[cfg.type]) return;
+  const root = document.createElement('div');
+  root.className = 'ambScene';
+  root.style.left = cfg.x + 'px'; root.style.top = cfg.y + 'px';
+  root.style.width = cfg.w + 'px'; root.style.height = cfg.h + 'px';
+  root.innerHTML = SCENE_SVG[cfg.type];
+  wrap.prepend(root);
+  const layers = Array.from(root.querySelectorAll('.px')).map(el => ({ el, d: +el.dataset.d || 6 }));
+  const wins = Array.from(root.querySelectorAll('.win'));
+  const headPath = root.querySelector('.headPath');
+  const headDot = root.querySelector('.headDot');
+  const headL = headPath ? headPath.getTotalLength() : 0;
+  const sparks = Array.from(root.querySelectorAll('.spark'));
+  const beams = Array.from(root.querySelectorAll('.beam'));
+  const sways = Array.from(root.querySelectorAll('.sway'));
+  const maxOp = cfg.op != null ? cfg.op : .92;
+  gm.onFrame(scope, t => {
+    const fin = Math.min(Math.max((t - cfg.a) / .8, 0), 1);
+    const fout = Math.min(Math.max((cfg.b - t) / .8, 0), 1);
+    const o = Math.min(fin, fout) * maxOp;
+    root.style.opacity = o.toFixed(3);
+    root.style.display = o <= 0.003 ? 'none' : 'block';
+    if (o <= 0.003) return;
+    for (let i = 0; i < layers.length; i++) {
+      const L = layers[i];
+      L.el.style.transform = `translate(${Math.sin(t * .24 + i * 1.7) * L.d}px, ${Math.cos(t * .19 + i * 2.3) * L.d * .6}px)`;
+    }
+    for (let i = 0; i < wins.length; i++) wins[i].style.opacity = .3 + .5 * (0.5 + 0.5 * Math.sin(t * 1.9 + i * 2.2));
+    if (headPath && headDot) {
+      const u = (t * .11 + (cfg.phase || 0)) % 1;
+      const pt = headPath.getPointAtLength(u * headL);
+      headDot.setAttribute('cx', pt.x); headDot.setAttribute('cy', pt.y);
+      headDot.style.opacity = .45 + .55 * Math.sin(u * Math.PI);
+    }
+    for (let i = 0; i < sparks.length; i++) {
+      const s = .7 + .45 * Math.sin(t * 2.2 + i * 2.1);
+      sparks[i].style.transform = `scale(${s})`;
+      sparks[i].style.opacity = .45 + .5 * (0.5 + 0.5 * Math.sin(t * 2.2 + i * 2.1));
+      sparks[i].style.transformBox = 'fill-box'; sparks[i].style.transformOrigin = '50% 50%';
+    }
+    for (let i = 0; i < beams.length; i++) beams[i].style.transform = `rotate(${3.2 * Math.sin(t * .3 + i * 2.4)}deg)`;
+    for (let i = 0; i < sways.length; i++) sways[i].style.transform = `rotate(${1.1 * Math.sin(t * .5 + i)}deg)`;
+  });
+};
+
+/* ===== Part C fills ===== */
+ambChapter('#ch7', { seed: 'n7', c1: '#8FB4FF', c2: '#E5484D', route: 0, rings: [[420, 300], [1580, 740]], motes: 12, dir: -1, phase: 0 });
+ambChapter('#ch8', { seed: 'n8', c1: '#E5484D', c2: '#FFC46B', route: 1, rings: [[300, 720], [1620, 300]], motes: 12, dir: -1, phase: .33 });
+ambChapter('#ch9', { seed: 'n9', c1: '#E5484D', c2: '#97A3B6', route: 2, rings: [[1560, 720], [300, 300]], motes: 12, dir: -1, phase: .66 });
+ambScene('#ch7', { type: 'conveyor', x: 510, y: 600, w: 900, h: 210, a: 2.4, b: 9.4, op: .88 });
+ambScene('#ch8', { type: 'officeDesk', x: 70, y: 450, w: 580, h: 330, a: 0.3, b: 7.2, op: .92 });
+ambScene('#ch9', { type: 'skyline', x: 60, y: 560, w: 560, h: 260, a: 17.5, b: 28.5, op: .85 });
+ambScene('#ch9', { type: 'skyline', x: 1300, y: 560, w: 560, h: 260, a: 17.5, b: 28.5, op: .85, phase: .5 });
+
+
+</script>

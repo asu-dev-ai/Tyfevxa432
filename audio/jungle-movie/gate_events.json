@@ -1,0 +1,337 @@
+[
+ {
+  "time": 0.4,
+  "type": "title_in",
+  "label": "title whoosh in"
+ },
+ {
+  "time": 2.6,
+  "type": "milo_trumpet",
+  "label": "Milo happy trumpet"
+ },
+ {
+  "time": 6.0,
+  "type": "momo_chatter",
+  "label": "Momo laughing chatter"
+ },
+ {
+  "time": 10.5,
+  "type": "run_thuds",
+  "label": "Milo running footsteps"
+ },
+ {
+  "time": 15.0,
+  "type": "branch_swing",
+  "label": "Momo swings branch to branch"
+ },
+ {
+  "time": 20.0,
+  "type": "river_splash",
+  "label": "Milo reaches river splash"
+ },
+ {
+  "time": 24.5,
+  "type": "momo_chatter2",
+  "label": "Momo giggles"
+ },
+ {
+  "time": 31.0,
+  "type": "kiki_squawk",
+  "label": "Kiki flies in squawk"
+ },
+ {
+  "time": 35.5,
+  "type": "splash_play",
+  "label": "friends splashing"
+ },
+ {
+  "time": 40.0,
+  "type": "trunk_spray",
+  "label": "Milo trunk spray fountain"
+ },
+ {
+  "time": 44.5,
+  "type": "momo_jump",
+  "label": "Momo jumps"
+ },
+ {
+  "time": 48.5,
+  "type": "tula_chime",
+  "label": "Tula wise smile chime"
+ },
+ {
+  "time": 54.5,
+  "type": "dry_wind",
+  "label": "dry wind, river gone quiet"
+ },
+ {
+  "time": 59.0,
+  "type": "mud_squelch",
+  "label": "Milo trunk in warm mud"
+ },
+ {
+  "time": 64.0,
+  "type": "fish_flop",
+  "label": "fish gasping in puddle"
+ },
+ {
+  "time": 69.0,
+  "type": "worry_chime",
+  "label": "worry alert"
+ },
+ {
+  "time": 74.0,
+  "type": "tula_speaks",
+  "label": "Tula warns the jungle"
+ },
+ {
+  "time": 82.0,
+  "type": "kiki_takeoff",
+  "label": "Kiki spreads wings, takes off"
+ },
+ {
+  "time": 87.0,
+  "type": "kiki_squawk2",
+  "label": "Kiki sees the dam"
+ },
+ {
+  "time": 92.0,
+  "type": "dam_reveal",
+  "label": "fallen tree dam reveal"
+ },
+ {
+  "time": 97.0,
+  "type": "lake_sparkle",
+  "label": "trapped water sparkling"
+ },
+ {
+  "time": 101.0,
+  "type": "kiki_return",
+  "label": "Kiki races back"
+ },
+ {
+  "time": 107.0,
+  "type": "milo_stomp",
+  "label": "Milo stomps bravely"
+ },
+ {
+  "time": 111.5,
+  "type": "milo_trumpet2",
+  "label": "Milo declares the plan"
+ },
+ {
+  "time": 116.0,
+  "type": "momo_think",
+  "label": "Momo scratches head"
+ },
+ {
+  "time": 121.0,
+  "type": "tula_wisdom",
+  "label": "Tula wise plan"
+ },
+ {
+  "time": 125.5,
+  "type": "set_off",
+  "label": "friends set off"
+ },
+ {
+  "time": 130.0,
+  "type": "journey_steps",
+  "label": "journey footsteps"
+ },
+ {
+  "time": 135.0,
+  "type": "butterfly_chirp",
+  "label": "butterflies around Milo ears"
+ },
+ {
+  "time": 139.5,
+  "type": "momo_captain",
+  "label": "Momo rides like a captain"
+ },
+ {
+  "time": 144.0,
+  "type": "kiki_guide",
+  "label": "Kiki calls directions"
+ },
+ {
+  "time": 147.5,
+  "type": "mango_shake",
+  "label": "Milo shakes mango tree"
+ },
+ {
+  "time": 150.0,
+  "type": "mango_fall",
+  "label": "mangoes fall"
+ },
+ {
+  "time": 154.0,
+  "type": "gorge_wind",
+  "label": "gorge wind"
+ },
+ {
+  "time": 158.5,
+  "type": "momo_cross",
+  "label": "Momo jumps across log"
+ },
+ {
+  "time": 163.0,
+  "type": "kiki_cross",
+  "label": "Kiki flies across"
+ },
+ {
+  "time": 167.5,
+  "type": "log_creak",
+  "label": "log creaks under Milo"
+ },
+ {
+  "time": 172.0,
+  "type": "milo_tiptoe",
+  "label": "Milo tiptoes, ears wide"
+ },
+ {
+  "time": 176.5,
+  "type": "tula_brave",
+  "label": "Tula one slow step"
+ },
+ {
+  "time": 180.0,
+  "type": "crossed_chime",
+  "label": "together they crossed"
+ },
+ {
+  "time": 184.0,
+  "type": "dam_arrive",
+  "label": "the giant fallen tree"
+ },
+ {
+  "time": 188.5,
+  "type": "push_strain",
+  "label": "Milo pushes, tree groans"
+ },
+ {
+  "time": 193.0,
+  "type": "push_again",
+  "label": "Milo pushes harder"
+ },
+ {
+  "time": 197.5,
+  "type": "slip_splash",
+  "label": "Milo slips in the mud"
+ },
+ {
+  "time": 202.0,
+  "type": "milo_pant",
+  "label": "Milo cannot do it alone"
+ },
+ {
+  "time": 208.5,
+  "type": "plan_begins",
+  "label": "the plan begins"
+ },
+ {
+  "time": 212.5,
+  "type": "momo_climb",
+  "label": "Momo climbs into branches"
+ },
+ {
+  "time": 217.0,
+  "type": "vine_untie",
+  "label": "Momo unties thick vines"
+ },
+ {
+  "time": 221.5,
+  "type": "tula_dig",
+  "label": "Tula digs the channel"
+ },
+ {
+  "time": 226.0,
+  "type": "kiki_calls",
+  "label": "Kiki: a little to the left"
+ },
+ {
+  "time": 230.0,
+  "type": "milo_pushes",
+  "label": "Milo pushes where told"
+ },
+ {
+  "time": 233.5,
+  "type": "vines_snap",
+  "label": "the vines snapped"
+ },
+ {
+  "time": 237.0,
+  "type": "tree_rolls",
+  "label": "great tree shivers and rolls"
+ },
+ {
+  "time": 240.5,
+  "type": "river_bursts",
+  "label": "river bursts free"
+ },
+ {
+  "time": 245.0,
+  "type": "ride_foam",
+  "label": "riding the foam home"
+ },
+ {
+  "time": 249.0,
+  "type": "fountain_spray",
+  "label": "Milo fountain celebration"
+ },
+ {
+  "time": 252.5,
+  "type": "trumpet_joy",
+  "label": "joy trumpet"
+ },
+ {
+  "time": 256.5,
+  "type": "sunset_chime",
+  "label": "sunset, river singing"
+ },
+ {
+  "time": 261.0,
+  "type": "fish_leap",
+  "label": "fish leaping"
+ },
+ {
+  "time": 266.0,
+  "type": "animals_drink",
+  "label": "animals come to drink"
+ },
+ {
+  "time": 270.5,
+  "type": "momo_we_did_it",
+  "label": "Momo: we did it"
+ },
+ {
+  "time": 275.0,
+  "type": "tula_mighty",
+  "label": "small parts became mighty"
+ },
+ {
+  "time": 280.0,
+  "type": "moral_bell",
+  "label": "remember the four friends"
+ },
+ {
+  "time": 285.0,
+  "type": "group_chatter",
+  "label": "friends together"
+ },
+ {
+  "time": 290.0,
+  "type": "moral_chime",
+  "label": "nobody too small to help"
+ },
+ {
+  "time": 295.0,
+  "type": "wave_trumpet",
+  "label": "Milo waves trunk"
+ },
+ {
+  "time": 299.5,
+  "type": "subscribe_bell",
+  "label": "subscribe plate + bell"
+ }
+]
