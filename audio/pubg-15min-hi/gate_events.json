@@ -1,0 +1,907 @@
+[
+ {
+  "time": 2.2,
+  "type": "stamp-ban",
+  "label": "s001"
+ },
+ {
+  "time": 4.8,
+  "type": "spotlight",
+  "label": "s002"
+ },
+ {
+  "time": 9.43,
+  "type": "counter",
+  "label": "s003"
+ },
+ {
+  "time": 13.97,
+  "type": "chart",
+  "label": "s004"
+ },
+ {
+  "time": 18.67,
+  "type": "evidence-board",
+  "label": "s005"
+ },
+ {
+  "time": 24.2,
+  "type": "stamp-ban",
+  "label": "s006"
+ },
+ {
+  "time": 26.77,
+  "type": "chapter-card",
+  "label": "s007"
+ },
+ {
+  "time": 35.8,
+  "type": "document",
+  "label": "s009"
+ },
+ {
+  "time": 44.17,
+  "type": "spotlight",
+  "label": "s011"
+ },
+ {
+  "time": 48.1,
+  "type": "document",
+  "label": "s012"
+ },
+ {
+  "time": 52.3,
+  "type": "map-zoom",
+  "label": "s013"
+ },
+ {
+  "time": 57.0,
+  "type": "timeline",
+  "label": "s014"
+ },
+ {
+  "time": 61.83,
+  "type": "evidence-board",
+  "label": "s015"
+ },
+ {
+  "time": 68.83,
+  "type": "evidence-board",
+  "label": "s017"
+ },
+ {
+  "time": 71.53,
+  "type": "newspaper-collage",
+  "label": "s018"
+ },
+ {
+  "time": 76.97,
+  "type": "split-comparison",
+  "label": "s019"
+ },
+ {
+  "time": 81.1,
+  "type": "newspaper-collage",
+  "label": "s020"
+ },
+ {
+  "time": 84.87,
+  "type": "counter",
+  "label": "s021"
+ },
+ {
+  "time": 88.57,
+  "type": "map-zoom",
+  "label": "s022"
+ },
+ {
+  "time": 94.57,
+  "type": "split-comparison",
+  "label": "s023"
+ },
+ {
+  "time": 100.7,
+  "type": "map-zoom",
+  "label": "s025"
+ },
+ {
+  "time": 105.67,
+  "type": "chapter-card",
+  "label": "s026"
+ },
+ {
+  "time": 110.07,
+  "type": "evidence-board",
+  "label": "s027"
+ },
+ {
+  "time": 119.07,
+  "type": "newspaper-collage",
+  "label": "s029"
+ },
+ {
+  "time": 122.0,
+  "type": "spotlight",
+  "label": "s030"
+ },
+ {
+  "time": 126.23,
+  "type": "newspaper-collage",
+  "label": "s031"
+ },
+ {
+  "time": 131.07,
+  "type": "document",
+  "label": "s032"
+ },
+ {
+  "time": 137.5,
+  "type": "map-zoom",
+  "label": "s034"
+ },
+ {
+  "time": 142.57,
+  "type": "document",
+  "label": "s035"
+ },
+ {
+  "time": 145.8,
+  "type": "counter",
+  "label": "s036"
+ },
+ {
+  "time": 149.87,
+  "type": "chapter-card",
+  "label": "s037"
+ },
+ {
+  "time": 155.2,
+  "type": "document",
+  "label": "s038"
+ },
+ {
+  "time": 159.0,
+  "type": "counter",
+  "label": "s039"
+ },
+ {
+  "time": 162.8,
+  "type": "map-zoom",
+  "label": "s040"
+ },
+ {
+  "time": 168.2,
+  "type": "evidence-board",
+  "label": "s041"
+ },
+ {
+  "time": 172.23,
+  "type": "chapter-card",
+  "label": "s042"
+ },
+ {
+  "time": 177.1,
+  "type": "counter",
+  "label": "s043"
+ },
+ {
+  "time": 180.67,
+  "type": "map-zoom",
+  "label": "s044"
+ },
+ {
+  "time": 185.27,
+  "type": "counter",
+  "label": "s045"
+ },
+ {
+  "time": 190.7,
+  "type": "document",
+  "label": "s046"
+ },
+ {
+  "time": 201.77,
+  "type": "stamp-ban",
+  "label": "s048"
+ },
+ {
+  "time": 205.2,
+  "type": "map-zoom",
+  "label": "s049"
+ },
+ {
+  "time": 209.0,
+  "type": "document",
+  "label": "s050"
+ },
+ {
+  "time": 212.73,
+  "type": "evidence-board",
+  "label": "s051"
+ },
+ {
+  "time": 215.9,
+  "type": "chapter-card",
+  "label": "s052"
+ },
+ {
+  "time": 221.37,
+  "type": "evidence-board",
+  "label": "s053"
+ },
+ {
+  "time": 226.07,
+  "type": "counter",
+  "label": "s054"
+ },
+ {
+  "time": 231.17,
+  "type": "map-zoom",
+  "label": "s055"
+ },
+ {
+  "time": 236.87,
+  "type": "newspaper-collage",
+  "label": "s056"
+ },
+ {
+  "time": 242.2,
+  "type": "document",
+  "label": "s057"
+ },
+ {
+  "time": 252.97,
+  "type": "split-comparison",
+  "label": "s059"
+ },
+ {
+  "time": 256.87,
+  "type": "document",
+  "label": "s060"
+ },
+ {
+  "time": 261.17,
+  "type": "counter",
+  "label": "s061"
+ },
+ {
+  "time": 266.37,
+  "type": "map-zoom",
+  "label": "s062"
+ },
+ {
+  "time": 270.97,
+  "type": "paper-tear",
+  "label": "s063"
+ },
+ {
+  "time": 275.67,
+  "type": "chapter-card",
+  "label": "s064"
+ },
+ {
+  "time": 284.3,
+  "type": "phone-ui",
+  "label": "s066"
+ },
+ {
+  "time": 287.3,
+  "type": "spotlight",
+  "label": "s067"
+ },
+ {
+  "time": 292.27,
+  "type": "chart",
+  "label": "s068"
+ },
+ {
+  "time": 301.23,
+  "type": "timeline",
+  "label": "s070"
+ },
+ {
+  "time": 305.87,
+  "type": "evidence-board",
+  "label": "s071"
+ },
+ {
+  "time": 310.07,
+  "type": "split-comparison",
+  "label": "s072"
+ },
+ {
+  "time": 316.83,
+  "type": "newspaper-collage",
+  "label": "s074"
+ },
+ {
+  "time": 322.03,
+  "type": "phone-ui",
+  "label": "s075"
+ },
+ {
+  "time": 325.3,
+  "type": "document",
+  "label": "s076"
+ },
+ {
+  "time": 331.27,
+  "type": "evidence-board",
+  "label": "s077"
+ },
+ {
+  "time": 335.0,
+  "type": "newspaper-collage",
+  "label": "s078"
+ },
+ {
+  "time": 341.43,
+  "type": "phone-ui",
+  "label": "s079"
+ },
+ {
+  "time": 345.0,
+  "type": "newspaper-collage",
+  "label": "s080"
+ },
+ {
+  "time": 351.8,
+  "type": "counter",
+  "label": "s081"
+ },
+ {
+  "time": 356.2,
+  "type": "document",
+  "label": "s082"
+ },
+ {
+  "time": 360.03,
+  "type": "split-comparison",
+  "label": "s083"
+ },
+ {
+  "time": 364.23,
+  "type": "counter",
+  "label": "s084"
+ },
+ {
+  "time": 369.6,
+  "type": "map-zoom",
+  "label": "s085"
+ },
+ {
+  "time": 375.87,
+  "type": "counter",
+  "label": "s086"
+ },
+ {
+  "time": 380.37,
+  "type": "document",
+  "label": "s087"
+ },
+ {
+  "time": 383.57,
+  "type": "map-zoom",
+  "label": "s088"
+ },
+ {
+  "time": 386.93,
+  "type": "chapter-card",
+  "label": "s089"
+ },
+ {
+  "time": 391.93,
+  "type": "counter",
+  "label": "s090"
+ },
+ {
+  "time": 396.5,
+  "type": "chart",
+  "label": "s091"
+ },
+ {
+  "time": 399.73,
+  "type": "chapter-card",
+  "label": "s092"
+ },
+ {
+  "time": 403.4,
+  "type": "counter",
+  "label": "s093"
+ },
+ {
+  "time": 407.93,
+  "type": "stamp-ban",
+  "label": "s094"
+ },
+ {
+  "time": 410.8,
+  "type": "paper-tear",
+  "label": "s095"
+ },
+ {
+  "time": 415.53,
+  "type": "phone-ui",
+  "label": "s096"
+ },
+ {
+  "time": 418.27,
+  "type": "spotlight",
+  "label": "s097"
+ },
+ {
+  "time": 423.43,
+  "type": "document",
+  "label": "s098"
+ },
+ {
+  "time": 427.77,
+  "type": "chart",
+  "label": "s099"
+ },
+ {
+  "time": 432.2,
+  "type": "chapter-card",
+  "label": "s100"
+ },
+ {
+  "time": 440.6,
+  "type": "newspaper-collage",
+  "label": "s102"
+ },
+ {
+  "time": 445.53,
+  "type": "split-comparison",
+  "label": "s103"
+ },
+ {
+  "time": 449.47,
+  "type": "newspaper-collage",
+  "label": "s104"
+ },
+ {
+  "time": 453.87,
+  "type": "counter",
+  "label": "s105"
+ },
+ {
+  "time": 457.73,
+  "type": "map-zoom",
+  "label": "s106"
+ },
+ {
+  "time": 461.53,
+  "type": "document",
+  "label": "s107"
+ },
+ {
+  "time": 468.47,
+  "type": "document",
+  "label": "s109"
+ },
+ {
+  "time": 478.13,
+  "type": "evidence-board",
+  "label": "s111"
+ },
+ {
+  "time": 482.17,
+  "type": "spotlight",
+  "label": "s112"
+ },
+ {
+  "time": 488.4,
+  "type": "chapter-card",
+  "label": "s113"
+ },
+ {
+  "time": 498.43,
+  "type": "split-comparison",
+  "label": "s115"
+ },
+ {
+  "time": 501.93,
+  "type": "newspaper-collage",
+  "label": "s116"
+ },
+ {
+  "time": 511.03,
+  "type": "chart",
+  "label": "s118"
+ },
+ {
+  "time": 517.23,
+  "type": "phone-ui",
+  "label": "s119"
+ },
+ {
+  "time": 521.67,
+  "type": "chart",
+  "label": "s120"
+ },
+ {
+  "time": 526.57,
+  "type": "document",
+  "label": "s121"
+ },
+ {
+  "time": 535.5,
+  "type": "evidence-board",
+  "label": "s123"
+ },
+ {
+  "time": 544.03,
+  "type": "evidence-board",
+  "label": "s125"
+ },
+ {
+  "time": 548.1,
+  "type": "stamp-ban",
+  "label": "s126"
+ },
+ {
+  "time": 550.5,
+  "type": "timeline",
+  "label": "s127"
+ },
+ {
+  "time": 555.73,
+  "type": "evidence-board",
+  "label": "s128"
+ },
+ {
+  "time": 560.73,
+  "type": "split-comparison",
+  "label": "s129"
+ },
+ {
+  "time": 569.07,
+  "type": "newspaper-collage",
+  "label": "s131"
+ },
+ {
+  "time": 573.5,
+  "type": "document",
+  "label": "s132"
+ },
+ {
+  "time": 577.0,
+  "type": "chapter-card",
+  "label": "s133"
+ },
+ {
+  "time": 581.6,
+  "type": "stamp-ban",
+  "label": "s134"
+ },
+ {
+  "time": 585.27,
+  "type": "evidence-board",
+  "label": "s135"
+ },
+ {
+  "time": 594.13,
+  "type": "evidence-board",
+  "label": "s137"
+ },
+ {
+  "time": 596.47,
+  "type": "newspaper-collage",
+  "label": "s138"
+ },
+ {
+  "time": 602.03,
+  "type": "split-comparison",
+  "label": "s139"
+ },
+ {
+  "time": 606.33,
+  "type": "document",
+  "label": "s140"
+ },
+ {
+  "time": 615.03,
+  "type": "evidence-board",
+  "label": "s142"
+ },
+ {
+  "time": 618.73,
+  "type": "map-zoom",
+  "label": "s143"
+ },
+ {
+  "time": 624.7,
+  "type": "stamp-ban",
+  "label": "s144"
+ },
+ {
+  "time": 628.5,
+  "type": "counter",
+  "label": "s145"
+ },
+ {
+  "time": 633.33,
+  "type": "document",
+  "label": "s146"
+ },
+ {
+  "time": 638.03,
+  "type": "evidence-board",
+  "label": "s147"
+ },
+ {
+  "time": 647.97,
+  "type": "evidence-board",
+  "label": "s149"
+ },
+ {
+  "time": 651.87,
+  "type": "newspaper-collage",
+  "label": "s150"
+ },
+ {
+  "time": 657.6,
+  "type": "split-comparison",
+  "label": "s151"
+ },
+ {
+  "time": 661.77,
+  "type": "phone-ui",
+  "label": "s152"
+ },
+ {
+  "time": 665.87,
+  "type": "document",
+  "label": "s153"
+ },
+ {
+  "time": 671.57,
+  "type": "chapter-card",
+  "label": "s154"
+ },
+ {
+  "time": 675.87,
+  "type": "counter",
+  "label": "s155"
+ },
+ {
+  "time": 680.27,
+  "type": "document",
+  "label": "s156"
+ },
+ {
+  "time": 684.53,
+  "type": "chapter-card",
+  "label": "s157"
+ },
+ {
+  "time": 694.43,
+  "type": "evidence-board",
+  "label": "s159"
+ },
+ {
+  "time": 696.83,
+  "type": "spotlight",
+  "label": "s160"
+ },
+ {
+  "time": 703.43,
+  "type": "evidence-board",
+  "label": "s161"
+ },
+ {
+  "time": 709.07,
+  "type": "stamp-ban",
+  "label": "s162"
+ },
+ {
+  "time": 710.9,
+  "type": "paper-tear",
+  "label": "s163"
+ },
+ {
+  "time": 715.53,
+  "type": "phone-ui",
+  "label": "s164"
+ },
+ {
+  "time": 719.33,
+  "type": "stamp-ban",
+  "label": "s165"
+ },
+ {
+  "time": 724.03,
+  "type": "document",
+  "label": "s166"
+ },
+ {
+  "time": 731.87,
+  "type": "document",
+  "label": "s168"
+ },
+ {
+  "time": 737.0,
+  "type": "timeline",
+  "label": "s169"
+ },
+ {
+  "time": 741.23,
+  "type": "chapter-card",
+  "label": "s170"
+ },
+ {
+  "time": 746.37,
+  "type": "evidence-board",
+  "label": "s171"
+ },
+ {
+  "time": 754.33,
+  "type": "document",
+  "label": "s173"
+ },
+ {
+  "time": 760.7,
+  "type": "split-comparison",
+  "label": "s174"
+ },
+ {
+  "time": 764.43,
+  "type": "newspaper-collage",
+  "label": "s175"
+ },
+ {
+  "time": 768.27,
+  "type": "timeline",
+  "label": "s176"
+ },
+ {
+  "time": 772.43,
+  "type": "document",
+  "label": "s177"
+ },
+ {
+  "time": 776.47,
+  "type": "chart",
+  "label": "s178"
+ },
+ {
+  "time": 782.37,
+  "type": "document",
+  "label": "s179"
+ },
+ {
+  "time": 789.57,
+  "type": "document",
+  "label": "s181"
+ },
+ {
+  "time": 799.5,
+  "type": "evidence-board",
+  "label": "s183"
+ },
+ {
+  "time": 808.73,
+  "type": "evidence-board",
+  "label": "s185"
+ },
+ {
+  "time": 811.87,
+  "type": "newspaper-collage",
+  "label": "s186"
+ },
+ {
+  "time": 816.73,
+  "type": "split-comparison",
+  "label": "s187"
+ },
+ {
+  "time": 820.6,
+  "type": "counter",
+  "label": "s188"
+ },
+ {
+  "time": 825.87,
+  "type": "document",
+  "label": "s189"
+ },
+ {
+  "time": 831.6,
+  "type": "counter",
+  "label": "s190"
+ },
+ {
+  "time": 835.73,
+  "type": "map-zoom",
+  "label": "s191"
+ },
+ {
+  "time": 840.33,
+  "type": "chapter-card",
+  "label": "s192"
+ },
+ {
+  "time": 843.97,
+  "type": "document",
+  "label": "s193"
+ },
+ {
+  "time": 847.27,
+  "type": "map-zoom",
+  "label": "s194"
+ },
+ {
+  "time": 851.9,
+  "type": "evidence-board",
+  "label": "s195"
+ },
+ {
+  "time": 856.2,
+  "type": "chart",
+  "label": "s196"
+ },
+ {
+  "time": 862.47,
+  "type": "evidence-board",
+  "label": "s197"
+ },
+ {
+  "time": 865.57,
+  "type": "counter",
+  "label": "s198"
+ },
+ {
+  "time": 871.43,
+  "type": "newspaper-collage",
+  "label": "s199"
+ },
+ {
+  "time": 876.73,
+  "type": "counter",
+  "label": "s200"
+ },
+ {
+  "time": 882.37,
+  "type": "document",
+  "label": "s201"
+ },
+ {
+  "time": 889.27,
+  "type": "chart",
+  "label": "s202"
+ },
+ {
+  "time": 893.63,
+  "type": "chapter-card",
+  "label": "s203"
+ },
+ {
+  "time": 896.73,
+  "type": "spotlight",
+  "label": "s204"
+ },
+ {
+  "time": 901.5,
+  "type": "timeline",
+  "label": "s205"
+ },
+ {
+  "time": 904.87,
+  "type": "chart",
+  "label": "s206"
+ },
+ {
+  "time": 913.67,
+  "type": "split-comparison",
+  "label": "s208"
+ },
+ {
+  "time": 917.2,
+  "type": "phone-ui",
+  "label": "s209"
+ },
+ {
+  "time": 922.63,
+  "type": "stamp-ban",
+  "label": "s210"
+ }
+]
