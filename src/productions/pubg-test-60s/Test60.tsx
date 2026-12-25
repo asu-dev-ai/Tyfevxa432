@@ -107,7 +107,7 @@ const Scenes:React.FC[]=[
  //4 paper tear + timeline + early access
  ()=><Arc dir={-1} depth={1.0} bg="01_pubg_early_access_menu_2017.jpg"><Card src="01_pubg_early_access_menu_2017.jpg" w={950} x={485} y={150}/><Big text="2017" color="#ffd200" size={130} top={40}/><Timeline/><Trans kind="tear"/></Arc>,
  //5 counter record + chart up + steamcharts card side, slide
- ()=><Arc dir={1} depth={0.85} bg="02_steamcharts_pubg_peak_3236027.png"><Card src="02_steamcharts_pubg_peak_3236027.png" w={640} x={90} y={430} rot={-3}/><Counter to={3236027} label="EK SAATH ONLINE — RECORD"/><ChartLine/><Trans kind="slide"/></Arc>,
+ ()=><Arc dir={1} depth={0.85} bg="02_steamcharts_pubg_peak_3236027.png"><Card src="02_steamcharts_pubg_peak_3236027.png" w={600} x={180} y={430} rot={-3}/><Counter to={3236027} label="EK SAATH ONLINE — RECORD"/><ChartLine/><Trans kind="slide"/></Arc>,
  //6 fight clip + kill counter down + shatter
  ()=><Arc dir={-1} depth={1.15} bg="14_pubg_parachute_drop.jpg"><Clip src="fight_5s.mp4" w={1240} x={340} y={130}/><Counter to={1} from={100} label="KHILADI BACHA"/><Trans kind="shatter"/></Arc>,
  //7 mobile split + 1B counter + morph
@@ -115,9 +115,9 @@ const Scenes:React.FC[]=[
  //8 india doc headline line + BANNED stamp
  ()=><Arc dir={-1} depth={0.8} bg="15_doc_india_ban_news18.png"><Card src="15_doc_india_ban_news18.png" w={980} x={470} y={120}/><HeadlineLine/><Stamp text="BANNED"/><Trans kind="stampin"/></Arc>,
  //9 evidence board dhaga + smoke, two docs
- ()=><Arc dir={1} depth={1.05} bg="16_doc_pakistan_ban_dawn.png"><Card src="16_doc_pakistan_ban_dawn.png" w={680} x={170} y={230} rot={-4}/><Card src="06_india_ban_twitter_reactions.webp" w={680} x={1070} y={320} rot={3}/><Dhaga/><Big text="BAN... PHIR WAPSI" size={84} top={60}/><Trans kind="smoke"/></Arc>,
+ ()=><Arc dir={1} depth={1.05} bg="16_doc_pakistan_ban_dawn.png"><Card src="16_doc_pakistan_ban_dawn.png" w={620} x={240} y={230} rot={-4}/><Card src="06_india_ban_twitter_reactions.webp" w={680} x={1070} y={320} rot={3}/><Dhaga/><Big text="BAN... PHIR WAPSI" size={84} top={60}/><Trans kind="smoke"/></Arc>,
  //10 fortnite split + chart down + rgb
- ()=><Arc dir={-1} depth={1.1} bg="13_fortnite_key_art.webp"><Card src="13_fortnite_key_art.webp" w={740} x={140} y={220} rot={-3}/><Card src="03_pubg_steam_players_rise_fall_chart.jpg" w={740} x={1040} y={220} rot={3}/><Big text="FORTNITE FREE!" color="#3fa9ff" size={96} top={60}/><ChartLine down/><Trans kind="rgb"/></Arc>,
+ ()=><Arc dir={-1} depth={1.1} bg="13_fortnite_key_art.webp"><Card src="13_fortnite_key_art.webp" w={740} x={140} y={220} rot={-3}/><Card src="03_pubg_steam_players_rise_fall_chart.jpg" w={740} x={1040} y={220} rot={3}/><Big text="FORTNITE FREE!" color="#3fa9ff" size={96} top={60}/><Trans kind="rgb"/></Arc>,
  //11 chicken dinner clip + bgmi doc inset + fire
  ()=><Arc dir={1} depth={1.2} bg="17_doc_bgmi_krafton.png"><Clip src="chicken_dinner_5s.mp4" w={1100} x={270} y={170}/><Card src="17_doc_bgmi_krafton.png" w={520} x={1280} y={430} rot={4}/><Big text="WAPSI!" color="#2ee66b" size={120} top={40}/><Trans kind="fire"/></Arc>,
  //12 logo arc deep + ink wipe + sawal
