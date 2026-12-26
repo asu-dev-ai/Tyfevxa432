@@ -453,10 +453,10 @@
    "duck": true
   },
   {
-   "t": 43.42,
+   "t": 43.55,
    "event": "e50",
-   "file": "../../public/sfx_raw/stamp_thud.wav",
-   "gain": 0.95,
+   "file": "../../public/sfx/earshot/pro_impact__deep.wav",
+   "gain": 0.85,
    "scene": "S",
    "note": "e50",
    "duck": true
@@ -507,10 +507,10 @@
    "duck": true
   },
   {
-   "t": 49.07,
+   "t": 49.2,
    "event": "e56",
-   "file": "../../public/sfx/earshot/pro_pop__boop.wav",
-   "gain": 0.95,
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.85,
    "scene": "S",
    "note": "e56",
    "duck": true
