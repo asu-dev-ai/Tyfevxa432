@@ -345,8 +345,8 @@
   {
    "t": 34.4,
    "event": "e38",
-   "file": "../../public/sfx/earshot/pop__2.wav",
-   "gain": 0.45,
+   "file": "../../public/sfx/earshot/pro_pop__thup.wav",
+   "gain": 0.85,
    "scene": "S",
    "note": "e38",
    "duck": true
@@ -379,7 +379,7 @@
    "duck": true
   },
   {
-   "t": 39.95,
+   "t": 39.65,
    "event": "e42",
    "file": "../../public/sfx/earshot/pro_click__mouse.wav",
    "gain": 0.55,
@@ -388,7 +388,7 @@
    "duck": true
   },
   {
-   "t": 40.35,
+   "t": 40.05,
    "event": "e43",
    "file": "../../public/sfx_raw/done_chime.wav",
    "gain": 0.5,

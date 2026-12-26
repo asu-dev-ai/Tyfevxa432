@@ -81,6 +81,7 @@ export const FreeEditingTools:React.FC=()=>{const f=useCurrentFrame();const{fps}
     <Icon src="free-editing-tools/davinci.png" size={sent===3?300:190} lt={slt}/>
     {sent===3&&<div style={{fontFamily:FB,fontSize:96,color:'#fff',lineHeight:.95}}>DAVINCI<br/><span style={{color:'#7DD3FC'}}>RESOLVE</span></div>}
    </div>
+   {sent===3&&<div style={{position:'absolute',left:140,width:800,top:1050}}><Timeline lt={lt} dur={SENT_DUR[2]} width={800}/></div>}
    {sent>=4&&<div style={{position:'absolute',left:76,width:928,top:730,background:'rgba(255,255,255,.97)',borderRadius:36,padding:26,boxSizing:'border-box',transform:`translateY(${(1-ease(lt*2))*120}px)`,opacity:ease(lt*2.4),boxShadow:'0 34px 75px rgba(0,0,0,.5)'}}>
      <div style={{display:'flex',gap:10,marginBottom:18}}>{['#EF4444','#F59E0B','#22C55E'].map((c,i)=><div key={i} style={{width:26,height:26,borderRadius:13,background:c}}/>) }<div style={{marginLeft:14,fontWeight:900,fontSize:32,color:'#334155'}}>DaVinci Resolve — Edit Page</div></div>
      <div style={{height:230,borderRadius:22,background:'linear-gradient(140deg,#0EA5E9,#1E3A8A 60%,#F59E0B)',display:'flex',alignItems:'center',justifyContent:'center',gap:26}}>
@@ -105,8 +106,9 @@ export const FreeEditingTools:React.FC=()=>{const f=useCurrentFrame();const{fps}
   {scene===2&&<>
    <div style={{position:'absolute',left:0,right:0,top:500,display:'flex',justifyContent:'center',alignItems:'center',gap:30}}>
     <Icon src="free-editing-tools/descript.png" size={sent===6?300:190} lt={slt}/>
-    {sent===6&&<div style={{fontFamily:FB,fontSize:110,color:'#fff'}}>DESCRIPT</div>}
+    {sent===6&&<div style={{fontFamily:FB,fontSize:110,color:'#fff',transform:`translateY(${Math.sin(f/8)*14}px)`}}>DESCRIPT</div>}
    </div>
+   {sent===6&&<><div style={{position:'absolute',left:0,right:0,top:980,textAlign:'center',fontSize:120,transform:`translateY(${Math.sin(f/7)*22}px)`}}>📝 ➡️ 🎬</div><div style={{position:'absolute',left:140,width:800,top:1250}}><Timeline lt={lt} dur={SENT_DUR[5]} width={800} tracks={[['#A78BFA','#F472B6','#8B5CF6'],['#22C55E','#4ADE80'],['#FACC15','#FDE047']]}/></div></>}
    {sent>=7&&<div style={{position:'absolute',left:76,width:928,top:730,display:'flex',gap:26}}>
      <div style={{flex:1,background:'#111827',borderRadius:32,padding:22,boxSizing:'border-box',transform:`translateX(${(1-ease(lt*2.2))*-420}px)`,opacity:ease(lt*2.5),boxShadow:'0 30px 65px rgba(0,0,0,.45)'}}>
       <div style={{height:300,borderRadius:22,background:'linear-gradient(150deg,#7C3AED,#DB2777)',display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center',gap:8}}>
@@ -150,7 +152,7 @@ export const FreeEditingTools:React.FC=()=>{const f=useCurrentFrame();const{fps}
      {lt<4.4?<Label lt={lt} delay={2.6} text="EASY TRANSITIONS" color="#14B8A6"/>:<Label lt={lt} delay={4.4} text="PERFECT FOR CREATORS" color="#F59E0B"/>}
     </div>
    </>}
-   {sent===9&&<div style={{position:'absolute',left:0,right:0,top:1050,textAlign:'center',fontSize:150,transform:`scale(${pop(lt*2)})`}}>📱✨</div>}
+   {sent===9&&<><div style={{position:'absolute',left:0,right:0,top:980,textAlign:'center',fontSize:150,transform:`scale(${pop(lt*2)}) translateY(${Math.sin(f/7)*18}px)`}}>📱✨</div><div style={{position:'absolute',left:140,width:800,top:1250}}><Timeline lt={lt} dur={SENT_DUR[8]} width={800} tracks={[['#22C55E','#4ADE80','#16A34A'],['#FACC15','#FDE047'],['#38BDF8','#818CF8']]}/></div></>}
   </>}
 
   {scene===4&&<>

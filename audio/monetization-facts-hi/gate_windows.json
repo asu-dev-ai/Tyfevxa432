@@ -1,0 +1,14 @@
+[
+ {
+  "start": 6.84,
+  "end": 8.44,
+  "type": "count",
+  "label": "0->1000 subscribers (ONE continuous stretch, no tiling, no riser)"
+ },
+ {
+  "start": 29.39,
+  "end": 31.09,
+  "type": "count",
+  "label": "4000->3200 watch hours (ONE continuous stretch, no tiling, no riser)"
+ }
+]
