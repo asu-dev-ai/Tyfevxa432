@@ -248,7 +248,7 @@
    "t": 22.91,
    "event": "e27",
    "file": "../../public/sfx/earshot/drip__bloop.wav",
-   "gain": 0.5,
+   "gain": 0.95,
    "scene": "S",
    "note": "e27",
    "duck": true
@@ -456,7 +456,7 @@
    "t": 43.42,
    "event": "e50",
    "file": "../../public/sfx_raw/stamp_thud.wav",
-   "gain": 0.55,
+   "gain": 0.95,
    "scene": "S",
    "note": "e50",
    "duck": true
@@ -510,7 +510,7 @@
    "t": 49.07,
    "event": "e56",
    "file": "../../public/sfx/earshot/pro_pop__boop.wav",
-   "gain": 0.45,
+   "gain": 0.95,
    "scene": "S",
    "note": "e56",
    "duck": true
