@@ -111,8 +111,8 @@
   {
    "t": 13.05,
    "event": "e12",
-   "file": "../../public/sfx/earshot/knock__wood.wav",
-   "gain": 0.9,
+   "file": "../../public/sfx/earshot/glitch__chirp.wav",
+   "gain": 0.8,
    "scene": "S",
    "note": "video B card",
    "duck": true
