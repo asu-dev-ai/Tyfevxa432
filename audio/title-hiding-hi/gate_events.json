@@ -1,0 +1,97 @@
+[
+ {
+  "time": 0.1,
+  "type": "e0",
+  "label": "hook phone pop"
+ },
+ {
+  "time": 0.7,
+  "type": "e1",
+  "label": "question mark"
+ },
+ {
+  "time": 1.5,
+  "type": "e2",
+  "label": "chhup gayi stamp"
+ },
+ {
+  "time": 3.14,
+  "type": "e3",
+  "label": "scene phone"
+ },
+ {
+  "time": 3.84,
+  "type": "e4",
+  "label": "highlight box"
+ },
+ {
+  "time": 4.44,
+  "type": "e5",
+  "label": "sirf yehi label"
+ },
+ {
+  "time": 5.95,
+  "type": "e6",
+  "label": "scene faida aakhir"
+ },
+ {
+  "time": 6.6,
+  "type": "e7",
+  "label": "strikethrough benefit"
+ },
+ {
+  "time": 6.95,
+  "type": "e8",
+  "label": "viewer scroll pass"
+ },
+ {
+  "time": 7.85,
+  "type": "e9",
+  "label": "viewer nikal gaya stamp"
+ },
+ {
+  "time": 9.49,
+  "type": "e10",
+  "label": "scene shuru mein"
+ },
+ {
+  "time": 10.09,
+  "type": "e11",
+  "label": "benefit chip slide"
+ },
+ {
+  "time": 11.29,
+  "type": "e12",
+  "label": "green tick"
+ },
+ {
+  "time": 12.01,
+  "type": "e13",
+  "label": "scene title video"
+ },
+ {
+  "time": 12.71,
+  "type": "e14",
+  "label": "equals sign"
+ },
+ {
+  "time": 13.51,
+  "type": "e15",
+  "label": "wohi dikhao stamp"
+ },
+ {
+  "time": 14.78,
+  "type": "e16",
+  "label": "scene scroll ruka"
+ },
+ {
+  "time": 15.78,
+  "type": "e17",
+  "label": "subscribe pop"
+ },
+ {
+  "time": 16.58,
+  "type": "e18",
+  "label": "subscribe click"
+ }
+]
