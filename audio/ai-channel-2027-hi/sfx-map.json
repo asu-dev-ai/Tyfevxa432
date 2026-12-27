@@ -111,8 +111,8 @@
   {
    "t": 13.05,
    "event": "e12",
-   "file": "../../public/sfx/earshot/pro_pop_in__round.wav",
-   "gain": 0.85,
+   "file": "../../public/sfx/earshot/ui_pop__blip.wav",
+   "gain": 0.7,
    "scene": "S",
    "note": "video B card",
    "duck": true
