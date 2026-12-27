@@ -1,0 +1,132 @@
+[
+ {
+  "time": 0.1,
+  "type": "e0",
+  "label": "hook robot pop"
+ },
+ {
+  "time": 1.0,
+  "type": "e1",
+  "label": "number 1"
+ },
+ {
+  "time": 1.35,
+  "type": "e2",
+  "label": "number 2"
+ },
+ {
+  "time": 1.7,
+  "type": "e3",
+  "label": "number 3"
+ },
+ {
+  "time": 3.2,
+  "type": "e4",
+  "label": "monetize nahi stamp"
+ },
+ {
+  "time": 5.4,
+  "type": "e5",
+  "label": "scene galti 1"
+ },
+ {
+  "time": 6.5,
+  "type": "e6",
+  "label": "label chip"
+ },
+ {
+  "time": 7.2,
+  "type": "e7",
+  "label": "hide emoji"
+ },
+ {
+  "time": 8.66,
+  "type": "e8",
+  "label": "label paisa label"
+ },
+ {
+  "time": 10.46,
+  "type": "e9",
+  "label": "suspension stamp"
+ },
+ {
+  "time": 12.55,
+  "type": "e10",
+  "label": "scene galti 2"
+ },
+ {
+  "time": 12.75,
+  "type": "e11",
+  "label": "video A card"
+ },
+ {
+  "time": 13.05,
+  "type": "e12",
+  "label": "video B card"
+ },
+ {
+  "time": 13.35,
+  "type": "e13",
+  "label": "video C card"
+ },
+ {
+  "time": 15.75,
+  "type": "e14",
+  "label": "sirf naam label"
+ },
+ {
+  "time": 17.95,
+  "type": "e15",
+  "label": "mass-produced stamp"
+ },
+ {
+  "time": 20.55,
+  "type": "e16",
+  "label": "scene galti 3"
+ },
+ {
+  "time": 20.85,
+  "type": "e17",
+  "label": "calendar card"
+ },
+ {
+  "time": 25.47,
+  "type": "e18",
+  "label": "accept click"
+ },
+ {
+  "time": 26.47,
+  "type": "e19",
+  "label": "earning stamp"
+ },
+ {
+  "time": 27.94,
+  "type": "e20",
+  "label": "idea bulb"
+ },
+ {
+  "time": 28.84,
+  "type": "e21",
+  "label": "ai chip"
+ },
+ {
+  "time": 29.24,
+  "type": "e22",
+  "label": "soch chip"
+ },
+ {
+  "time": 29.64,
+  "type": "e23",
+  "label": "naya chip"
+ },
+ {
+  "time": 30.24,
+  "type": "e24",
+  "label": "subscribe pop"
+ },
+ {
+  "time": 31.04,
+  "type": "e25",
+  "label": "subscribe click"
+ }
+]
