@@ -1,0 +1,202 @@
+{
+ "events": [
+  {
+   "t": 0.1,
+   "event": "e0",
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.5,
+   "scene": "S",
+   "note": "description card pop",
+   "duck": true
+  },
+  {
+   "t": 0.45,
+   "event": "e1",
+   "file": "../../public/sfx/earshot/pro_hover_tick__ping.wav",
+   "gain": 0.4,
+   "scene": "S",
+   "note": "hashtag chips crowd",
+   "duck": true
+  },
+  {
+   "t": 1.15,
+   "event": "e2",
+   "file": "../../public/sfx/earshot/pro_impact__short.wav",
+   "gain": 0.5,
+   "scene": "S",
+   "note": "30 counter land",
+   "duck": true
+  },
+  {
+   "t": 1.9,
+   "event": "e3",
+   "file": "../../public/sfx/earshot/impact__classic.wav",
+   "gain": 0.55,
+   "scene": "S",
+   "note": "wahi ki wahi stamp",
+   "duck": true
+  },
+  {
+   "t": 3.2,
+   "event": "e4",
+   "file": "../../public/sfx/earshot/whoosh_fast__crisp.wav",
+   "gain": 0.4,
+   "scene": "S",
+   "note": "scene label",
+   "duck": true
+  },
+  {
+   "t": 3.55,
+   "event": "e5",
+   "file": "../../public/sfx/earshot/ui_pop__soft.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "topic label card",
+   "duck": true
+  },
+  {
+   "t": 4.3,
+   "event": "e6",
+   "file": "../../public/sfx/earshot/glitch__chirp.wav",
+   "gain": 0.55,
+   "scene": "S",
+   "note": "rocket cross",
+   "duck": true
+  },
+  {
+   "t": 5.1,
+   "event": "e7",
+   "file": "../../public/sfx/earshot/impact__deep.wav",
+   "gain": 0.55,
+   "scene": "S",
+   "note": "nahi chalata stamp",
+   "duck": true
+  },
+  {
+   "t": 6.8,
+   "event": "e8",
+   "file": "../../public/sfx/earshot/whoosh_fast__whip.wav",
+   "gain": 0.4,
+   "scene": "S",
+   "note": "scene clean tags",
+   "duck": true
+  },
+  {
+   "t": 7.3,
+   "event": "e9",
+   "file": "../../public/sfx/earshot/pro_pop__tink.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "matched chip 1",
+   "duck": true
+  },
+  {
+   "t": 7.65,
+   "event": "e10",
+   "file": "../../public/sfx/earshot/pro_pop__bloop.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "matched chip 2",
+   "duck": true
+  },
+  {
+   "t": 8.0,
+   "event": "e11",
+   "file": "../../public/sfx/earshot/pop__1.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "matched chip 3",
+   "duck": true
+  },
+  {
+   "t": 8.35,
+   "event": "e12",
+   "file": "../../public/sfx/earshot/drip__plink.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "matched chip 4",
+   "duck": true
+  },
+  {
+   "t": 9.4,
+   "event": "e13",
+   "file": "../../public/sfx/earshot/pro_notify__ding_1822.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "bheed khatam stamp",
+   "duck": true
+  },
+  {
+   "t": 10.71,
+   "event": "e14",
+   "file": "../../public/sfx/earshot/whoosh_big__gust.wav",
+   "gain": 0.4,
+   "scene": "S",
+   "note": "scene hook title",
+   "duck": true
+  },
+  {
+   "t": 11.05,
+   "event": "e15",
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.5,
+   "scene": "S",
+   "note": "hook card",
+   "duck": true
+  },
+  {
+   "t": 11.4,
+   "event": "e16",
+   "file": "../../public/sfx/earshot/fit__whoosh.short__bamboo_swish.wav",
+   "gain": 0.55,
+   "scene": "S",
+   "note": "title card slide",
+   "duck": true
+  },
+  {
+   "t": 12.51,
+   "event": "e17",
+   "file": "../../public/sfx/earshot/impact__punch.wav",
+   "gain": 0.55,
+   "scene": "S",
+   "note": "asal kaam stamp",
+   "duck": true
+  },
+  {
+   "t": 13.89,
+   "event": "e18",
+   "file": "../../public/sfx/earshot/whoosh_fast__tight.wav",
+   "gain": 0.4,
+   "scene": "S",
+   "note": "scene viewer ruka",
+   "duck": true
+  },
+  {
+   "t": 14.35,
+   "event": "e19",
+   "file": "../../public/sfx/earshot/knock__wood.wav",
+   "gain": 0.5,
+   "scene": "S",
+   "note": "scroll stop knock",
+   "duck": true
+  },
+  {
+   "t": 15.09,
+   "event": "e20",
+   "file": "../../public/sfx/earshot/pro_pop_in__round.wav",
+   "gain": 0.5,
+   "scene": "S",
+   "note": "subscribe pop",
+   "duck": true
+  },
+  {
+   "t": 15.89,
+   "event": "e21",
+   "file": "../../public/sfx/earshot/click__snap.wav",
+   "gain": 0.55,
+   "scene": "S",
+   "note": "subscribe click",
+   "duck": true
+  }
+ ]
+}

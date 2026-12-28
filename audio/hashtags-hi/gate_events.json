@@ -1,0 +1,112 @@
+[
+ {
+  "time": 0.1,
+  "type": "e0",
+  "label": "description card pop"
+ },
+ {
+  "time": 0.45,
+  "type": "e1",
+  "label": "hashtag chips crowd"
+ },
+ {
+  "time": 1.15,
+  "type": "e2",
+  "label": "30 counter land"
+ },
+ {
+  "time": 1.9,
+  "type": "e3",
+  "label": "wahi ki wahi stamp"
+ },
+ {
+  "time": 3.2,
+  "type": "e4",
+  "label": "scene label"
+ },
+ {
+  "time": 3.55,
+  "type": "e5",
+  "label": "topic label card"
+ },
+ {
+  "time": 4.3,
+  "type": "e6",
+  "label": "rocket cross"
+ },
+ {
+  "time": 5.1,
+  "type": "e7",
+  "label": "nahi chalata stamp"
+ },
+ {
+  "time": 6.8,
+  "type": "e8",
+  "label": "scene clean tags"
+ },
+ {
+  "time": 7.3,
+  "type": "e9",
+  "label": "matched chip 1"
+ },
+ {
+  "time": 7.65,
+  "type": "e10",
+  "label": "matched chip 2"
+ },
+ {
+  "time": 8.0,
+  "type": "e11",
+  "label": "matched chip 3"
+ },
+ {
+  "time": 8.35,
+  "type": "e12",
+  "label": "matched chip 4"
+ },
+ {
+  "time": 9.4,
+  "type": "e13",
+  "label": "bheed khatam stamp"
+ },
+ {
+  "time": 10.71,
+  "type": "e14",
+  "label": "scene hook title"
+ },
+ {
+  "time": 11.05,
+  "type": "e15",
+  "label": "hook card"
+ },
+ {
+  "time": 11.4,
+  "type": "e16",
+  "label": "title card slide"
+ },
+ {
+  "time": 12.51,
+  "type": "e17",
+  "label": "asal kaam stamp"
+ },
+ {
+  "time": 13.89,
+  "type": "e18",
+  "label": "scene viewer ruka"
+ },
+ {
+  "time": 14.35,
+  "type": "e19",
+  "label": "scroll stop knock"
+ },
+ {
+  "time": 15.09,
+  "type": "e20",
+  "label": "subscribe pop"
+ },
+ {
+  "time": 15.89,
+  "type": "e21",
+  "label": "subscribe click"
+ }
+]
