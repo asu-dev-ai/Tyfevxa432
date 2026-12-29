@@ -66,8 +66,8 @@
   {
    "t": 8.2,
    "event": "e7",
-   "file": "../../public/sfx/earshot/click__soft.wav",
-   "gain": 0.48,
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.95,
    "scene": "S",
    "note": "description chip",
    "duck": true
