@@ -1,0 +1,127 @@
+[
+ {
+  "time": 0.1,
+  "type": "e0",
+  "label": "prompt bar"
+ },
+ {
+  "time": 0.8,
+  "type": "e1",
+  "label": "lamp model rotate in"
+ },
+ {
+  "time": 2.2,
+  "type": "e2",
+  "label": "model ready"
+ },
+ {
+  "time": 3.16,
+  "type": "e3",
+  "label": "scene official"
+ },
+ {
+  "time": 4.3,
+  "type": "e4",
+  "label": "anthropic chip"
+ },
+ {
+  "time": 4.9,
+  "type": "e5",
+  "label": "beta chip"
+ },
+ {
+  "time": 6.58,
+  "type": "e6",
+  "label": "scene robot"
+ },
+ {
+  "time": 8.2,
+  "type": "e7",
+  "label": "description chip"
+ },
+ {
+  "time": 8.8,
+  "type": "e8",
+  "label": "photo chip"
+ },
+ {
+  "time": 9.4,
+  "type": "e9",
+  "label": "sketch chip"
+ },
+ {
+  "time": 11.85,
+  "type": "e10",
+  "label": "scene stress"
+ },
+ {
+  "time": 13.0,
+  "type": "e11",
+  "label": "stress meter"
+ },
+ {
+  "time": 15.2,
+  "type": "e12",
+  "label": "break warning"
+ },
+ {
+  "time": 16.23,
+  "type": "e13",
+  "label": "scene printer"
+ },
+ {
+  "time": 17.6,
+  "type": "e14",
+  "label": "stl chip"
+ },
+ {
+  "time": 18.2,
+  "type": "e15",
+  "label": "3mf chip"
+ },
+ {
+  "time": 18.8,
+  "type": "e16",
+  "label": "step chip"
+ },
+ {
+  "time": 21.52,
+  "type": "e17",
+  "label": "scene paid"
+ },
+ {
+  "time": 22.0,
+  "type": "e18",
+  "label": "pro card"
+ },
+ {
+  "time": 22.5,
+  "type": "e19",
+  "label": "max card"
+ },
+ {
+  "time": 23.0,
+  "type": "e20",
+  "label": "ultra card"
+ },
+ {
+  "time": 23.7,
+  "type": "e21",
+  "label": "free nahi stamp"
+ },
+ {
+  "time": 25.72,
+  "type": "e22",
+  "label": "scene sawal"
+ },
+ {
+  "time": 27.5,
+  "type": "e23",
+  "label": "kya banayenge"
+ },
+ {
+  "time": 28.6,
+  "type": "e24",
+  "label": "comment"
+ }
+]
