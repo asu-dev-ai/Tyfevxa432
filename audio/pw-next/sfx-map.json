@@ -39,8 +39,8 @@
   {
    "t": 2.3,
    "event": "e4",
-   "file": "../../public/sfx/earshot/pro_pop__tink.wav",
-   "gain": 0.9,
+   "file": "../../public/sfx/earshot/impact__swell.wav",
+   "gain": 1.4,
    "scene": "S",
    "note": "dar emoji ping",
    "duck": true
