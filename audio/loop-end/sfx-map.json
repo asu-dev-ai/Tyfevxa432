@@ -64,10 +64,10 @@
    "duck": true
   },
   {
-   "t": 5.35,
+   "t": 5.94,
    "event": "e7",
-   "file": "../../public/sfx/earshot/whoosh_big__swell.wav",
-   "gain": 0.7,
+   "file": "../../public/sfx/earshot/impact__punch.wav",
+   "gain": 0.55,
    "scene": "S",
    "note": "loop stamp",
    "duck": true
@@ -94,7 +94,7 @@
    "t": 7.45,
    "event": "e10",
    "file": "../../public/sfx/earshot/whoosh_fast__crisp.wav",
-   "gain": 0.7,
+   "gain": 0.6,
    "scene": "S",
    "note": "arrow down",
    "duck": true

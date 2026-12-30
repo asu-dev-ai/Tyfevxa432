@@ -79,7 +79,7 @@ export const LoopEnd:React.FC=()=>{const f=useCurrentFrame();const{fps}=useVideo
      <div style={{marginTop:18,fontWeight:900,fontSize:48,color:'#111827'}}>video khud loop hogi</div>
     </Card>
    </div>
-   <Stamp lt={lt} delay={1.75} text="LOOP KHUD CHALEGA ⟳" color="#0F766E" top={1460}/>
+   <Stamp lt={lt} delay={2.45} text="LOOP KHUD CHALEGA ⟳" color="#0F766E" top={1460}/>
   </>}
 
   {scene===2&&<>
