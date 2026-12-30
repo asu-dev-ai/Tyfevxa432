@@ -1,0 +1,127 @@
+[
+ {
+  "time": 0.1,
+  "type": "e0",
+  "label": "title card"
+ },
+ {
+  "time": 0.45,
+  "type": "e1",
+  "label": "thumbnail card"
+ },
+ {
+  "time": 0.75,
+  "type": "e2",
+  "label": "vs hit"
+ },
+ {
+  "time": 2.6,
+  "type": "e3",
+  "label": "galat order stamp"
+ },
+ {
+  "time": 3.8,
+  "type": "e4",
+  "label": "scene thumbnail"
+ },
+ {
+  "time": 3.9,
+  "type": "e5",
+  "label": "thumbnail pop"
+ },
+ {
+  "time": 5.15,
+  "type": "e6",
+  "label": "eyes ding"
+ },
+ {
+  "time": 5.9,
+  "type": "e7",
+  "label": "viewer stamp"
+ },
+ {
+  "time": 6.95,
+  "type": "e8",
+  "label": "scene words"
+ },
+ {
+  "time": 7.15,
+  "type": "e9",
+  "label": "word1"
+ },
+ {
+  "time": 7.6,
+  "type": "e10",
+  "label": "word2"
+ },
+ {
+  "time": 8.05,
+  "type": "e11",
+  "label": "word3"
+ },
+ {
+  "time": 9.05,
+  "type": "e12",
+  "label": "words stamp"
+ },
+ {
+  "time": 10.1,
+  "type": "e13",
+  "label": "scene title"
+ },
+ {
+  "time": 10.2,
+  "type": "e14",
+  "label": "sawaal card"
+ },
+ {
+  "time": 11.4,
+  "type": "e15",
+  "label": "arrow down"
+ },
+ {
+  "time": 11.75,
+  "type": "e16",
+  "label": "jawab card"
+ },
+ {
+  "time": 12.2,
+  "type": "e17",
+  "label": "repeat x"
+ },
+ {
+  "time": 13.15,
+  "type": "e18",
+  "label": "scene graph"
+ },
+ {
+  "time": 13.25,
+  "type": "e19",
+  "label": "graph card"
+ },
+ {
+  "time": 13.55,
+  "type": "e20",
+  "label": "graph up counter"
+ },
+ {
+  "time": 15.15,
+  "type": "e21",
+  "label": "views stamp"
+ },
+ {
+  "time": 16.0,
+  "type": "e22",
+  "label": "scene sawal"
+ },
+ {
+  "time": 16.85,
+  "type": "e23",
+  "label": "comment pop"
+ },
+ {
+  "time": 17.9,
+  "type": "e24",
+  "label": "subscribe click"
+ }
+]
