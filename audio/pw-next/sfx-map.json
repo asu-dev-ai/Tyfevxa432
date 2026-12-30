@@ -37,10 +37,10 @@
    "duck": true
   },
   {
-   "t": 2.3,
+   "t": 2.65,
    "event": "e4",
-   "file": "../../public/sfx/earshot/impact__swell.wav",
-   "gain": 1.4,
+   "file": "../../public/sfx/earshot/impact__blast.wav",
+   "gain": 1.8,
    "scene": "S",
    "note": "dar emoji ping",
    "duck": true
