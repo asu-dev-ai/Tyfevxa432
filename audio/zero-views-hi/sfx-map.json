@@ -1,0 +1,203 @@
+{
+ "events": [
+  {
+   "t": 0.1,
+   "event": "e0",
+   "file": "../../public/sfx/earshot/pro_pop__bloop.wav",
+   "gain": 0.5,
+   "scene": "S",
+   "note": "short card pop",
+   "duck": true
+  },
+  {
+   "t": 1.45,
+   "event": "e1",
+   "file": "../../public/sfx/earshot/impact__deep.wav",
+   "gain": 0.55,
+   "scene": "S",
+   "note": "zero views hit",
+   "duck": true
+  },
+  {
+   "t": 2.2,
+   "event": "e2",
+   "file": "../../public/sfx/earshot/knock__plastic.wav",
+   "gain": 0.5,
+   "scene": "S",
+   "note": "ruko stamp",
+   "duck": true
+  },
+  {
+   "t": 3.75,
+   "event": "e3",
+   "file": "../../public/sfx/earshot/whoosh_fast__sleeve.wav",
+   "gain": 0.4,
+   "scene": "S",
+   "note": "scene youtube mana",
+   "duck": true
+  },
+  {
+   "t": 5.1,
+   "event": "e4",
+   "file": "../../public/sfx/earshot/glitch__hit.wav",
+   "gain": 0.5,
+   "scene": "S",
+   "note": "warning glitch",
+   "duck": true
+  },
+  {
+   "t": 6.05,
+   "event": "e5",
+   "file": "../../public/sfx/earshot/impact__classic.wav",
+   "gain": 0.55,
+   "scene": "S",
+   "note": "khud mana stamp",
+   "duck": true
+  },
+  {
+   "t": 7.23,
+   "event": "e6",
+   "file": "../../public/sfx/earshot/whoosh_big__cape.wav",
+   "gain": 0.4,
+   "scene": "S",
+   "note": "scene graph",
+   "duck": true
+  },
+  {
+   "t": 8.6,
+   "event": "e7",
+   "file": "../../public/sfx/earshot/ui_pop__fall.wav",
+   "gain": 0.5,
+   "scene": "S",
+   "note": "views girna",
+   "duck": true
+  },
+  {
+   "t": 9.53,
+   "event": "e8",
+   "file": "../../public/sfx/earshot/impact__punch.wav",
+   "gain": 0.55,
+   "scene": "S",
+   "note": "gir gaye stamp",
+   "duck": true
+  },
+  {
+   "t": 10.77,
+   "event": "e9",
+   "file": "../../public/sfx/earshot/whoosh_fast__heavy.wav",
+   "gain": 0.4,
+   "scene": "S",
+   "note": "scene fix",
+   "duck": true
+  },
+  {
+   "t": 11.22,
+   "event": "chart_up_zero_fix",
+   "file": "../../public/sfx_raw/chart_up.wav",
+   "gain": 0.5,
+   "scene": "S4",
+   "note": "analytics graph zero se upar, chart_up v1 ONCE",
+   "duck": true
+  },
+  {
+   "t": 11.22,
+   "event": "counter_views_fill",
+   "file": "../../public/sfx_raw/count_up.wav",
+   "gain": 0.39,
+   "scene": "S4",
+   "note": "views 0->12480 graph ke saath sync, ONE continuous stretch",
+   "duck": true,
+   "atempo": 0.737
+  },
+  {
+   "t": 13.12,
+   "event": "e11",
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.5,
+   "scene": "S",
+   "note": "counts wapas stamp",
+   "duck": true
+  },
+  {
+   "t": 13.88,
+   "event": "e12",
+   "file": "../../public/sfx/earshot/whoosh_fast__tight.wav",
+   "gain": 0.4,
+   "scene": "S",
+   "note": "scene studio check",
+   "duck": true
+  },
+  {
+   "t": 14.43,
+   "event": "e13",
+   "file": "../../public/sfx/earshot/ui_pop__blip.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "check 1",
+   "duck": true
+  },
+  {
+   "t": 14.98,
+   "event": "e14",
+   "file": "../../public/sfx/earshot/drip__bubble.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "check 2",
+   "duck": true
+  },
+  {
+   "t": 15.53,
+   "event": "e15",
+   "file": "../../public/sfx/earshot/pro_pop__boop.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "check 3",
+   "duck": true
+  },
+  {
+   "t": 16.38,
+   "event": "e16",
+   "file": "../../public/sfx/earshot/pro_notify__ding_2045.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "faisla stamp",
+   "duck": true
+  },
+  {
+   "t": 17.49,
+   "event": "e17",
+   "file": "../../public/sfx/earshot/whoosh_big__deep.wav",
+   "gain": 0.4,
+   "scene": "S",
+   "note": "scene sawal",
+   "duck": true
+  },
+  {
+   "t": 18.6,
+   "event": "e18",
+   "file": "../../public/sfx/earshot/pop__2.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "comment batao",
+   "duck": true
+  },
+  {
+   "t": 19.2,
+   "event": "e19",
+   "file": "../../public/sfx/earshot/pro_pop_in__knock.wav",
+   "gain": 0.5,
+   "scene": "S",
+   "note": "subscribe pop",
+   "duck": true
+  },
+  {
+   "t": 19.95,
+   "event": "e20",
+   "file": "../../public/sfx/earshot/click__soft.wav",
+   "gain": 0.55,
+   "scene": "S",
+   "note": "subscribe click",
+   "duck": true
+  }
+ ]
+}
