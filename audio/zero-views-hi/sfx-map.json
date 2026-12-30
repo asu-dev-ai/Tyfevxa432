@@ -66,8 +66,8 @@
   {
    "t": 8.6,
    "event": "e7",
-   "file": "../../public/sfx/earshot/ui_pop__fall.wav",
-   "gain": 0.95,
+   "file": "../../public/sfx/earshot/downlifter__synth_fall.wav",
+   "gain": 0.7,
    "scene": "S",
    "note": "views girna",
    "duck": true
@@ -184,8 +184,8 @@
   {
    "t": 19.2,
    "event": "e19",
-   "file": "../../public/sfx/earshot/pro_pop_in__knock.wav",
-   "gain": 0.9,
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.7,
    "scene": "S",
    "note": "subscribe pop",
    "duck": true
