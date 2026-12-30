@@ -1,0 +1,117 @@
+[
+ {
+  "time": 0.1,
+  "type": "e0",
+  "label": "phone pop"
+ },
+ {
+  "time": 1.55,
+  "type": "e1",
+  "label": "end hit"
+ },
+ {
+  "time": 2.05,
+  "type": "e2",
+  "label": "swipe up"
+ },
+ {
+  "time": 2.85,
+  "type": "e3",
+  "label": "swipe stamp"
+ },
+ {
+  "time": 3.6,
+  "type": "e4",
+  "label": "scene loop"
+ },
+ {
+  "time": 4.2,
+  "type": "e5",
+  "label": "end start card"
+ },
+ {
+  "time": 4.95,
+  "type": "e6",
+  "label": "loop spin"
+ },
+ {
+  "time": 5.35,
+  "type": "e7",
+  "label": "loop stamp"
+ },
+ {
+  "time": 6.2,
+  "type": "e8",
+  "label": "scene script"
+ },
+ {
+  "time": 6.7,
+  "type": "e9",
+  "label": "aakhri line"
+ },
+ {
+  "time": 7.45,
+  "type": "e10",
+  "label": "arrow down"
+ },
+ {
+  "time": 7.95,
+  "type": "e11",
+  "label": "pehli line"
+ },
+ {
+  "time": 8.85,
+  "type": "e12",
+  "label": "baat poori stamp"
+ },
+ {
+  "time": 9.7,
+  "type": "e13",
+  "label": "scene graph"
+ },
+ {
+  "time": 10.15,
+  "type": "e14",
+  "label": "graph card"
+ },
+ {
+  "time": 12.25,
+  "type": "e15",
+  "label": "views stamp"
+ },
+ {
+  "time": 12.95,
+  "type": "e16",
+  "label": "scene natural"
+ },
+ {
+  "time": 13.35,
+  "type": "e17",
+  "label": "zabardasti x"
+ },
+ {
+  "time": 14.25,
+  "type": "e18",
+  "label": "natural check"
+ },
+ {
+  "time": 14.95,
+  "type": "e19",
+  "label": "natural stamp"
+ },
+ {
+  "time": 15.82,
+  "type": "e20",
+  "label": "scene sawal"
+ },
+ {
+  "time": 16.65,
+  "type": "e21",
+  "label": "comment pop"
+ },
+ {
+  "time": 17.25,
+  "type": "e22",
+  "label": "subscribe click"
+ }
+]

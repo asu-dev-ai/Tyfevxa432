@@ -1,0 +1,211 @@
+{
+ "events": [
+  {
+   "t": 0.1,
+   "event": "e0",
+   "file": "../../public/sfx/earshot/pro_pop__bloop.wav",
+   "gain": 0.5,
+   "scene": "S",
+   "note": "phone pop",
+   "duck": true
+  },
+  {
+   "t": 1.55,
+   "event": "e1",
+   "file": "../../public/sfx/earshot/impact__deep.wav",
+   "gain": 0.55,
+   "scene": "S",
+   "note": "end hit",
+   "duck": true
+  },
+  {
+   "t": 2.05,
+   "event": "e2",
+   "file": "../../public/sfx/earshot/whoosh_fast__whip.wav",
+   "gain": 0.5,
+   "scene": "S",
+   "note": "swipe up",
+   "duck": true
+  },
+  {
+   "t": 2.85,
+   "event": "e3",
+   "file": "../../public/sfx/earshot/knock__plastic.wav",
+   "gain": 0.5,
+   "scene": "S",
+   "note": "swipe stamp",
+   "duck": true
+  },
+  {
+   "t": 3.6,
+   "event": "e4",
+   "file": "../../public/sfx/earshot/whoosh_big__cape.wav",
+   "gain": 0.4,
+   "scene": "S",
+   "note": "scene loop",
+   "duck": true
+  },
+  {
+   "t": 4.2,
+   "event": "e5",
+   "file": "../../public/sfx/earshot/pro_pop__chirp.wav",
+   "gain": 0.5,
+   "scene": "S",
+   "note": "end start card",
+   "duck": true
+  },
+  {
+   "t": 4.95,
+   "event": "e6",
+   "file": "../../public/sfx/earshot/logo_sting__zip_ping.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "loop spin",
+   "duck": true
+  },
+  {
+   "t": 5.35,
+   "event": "e7",
+   "file": "../../public/sfx/earshot/pro_notify__ding_1930.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "loop stamp",
+   "duck": true
+  },
+  {
+   "t": 6.2,
+   "event": "e8",
+   "file": "../../public/sfx/earshot/whoosh_fast__sleeve.wav",
+   "gain": 0.4,
+   "scene": "S",
+   "note": "scene script",
+   "duck": true
+  },
+  {
+   "t": 6.7,
+   "event": "e9",
+   "file": "../../public/sfx/earshot/ui_pop__blip.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "aakhri line",
+   "duck": true
+  },
+  {
+   "t": 7.45,
+   "event": "e10",
+   "file": "../../public/sfx/earshot/drip__bubble.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "arrow down",
+   "duck": true
+  },
+  {
+   "t": 7.95,
+   "event": "e11",
+   "file": "../../public/sfx/earshot/pro_pop__double.wav",
+   "gain": 0.5,
+   "scene": "S",
+   "note": "pehli line",
+   "duck": true
+  },
+  {
+   "t": 8.85,
+   "event": "e12",
+   "file": "../../public/sfx/earshot/impact__classic.wav",
+   "gain": 0.55,
+   "scene": "S",
+   "note": "baat poori stamp",
+   "duck": true
+  },
+  {
+   "t": 9.7,
+   "event": "e13",
+   "file": "../../public/sfx/earshot/whoosh_big__deep.wav",
+   "gain": 0.4,
+   "scene": "S",
+   "note": "scene graph",
+   "duck": true
+  },
+  {
+   "t": 10.15,
+   "event": "e14",
+   "file": "../../public/sfx/earshot/pro_pop__boop.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "graph card",
+   "duck": true
+  },
+  {
+   "t": 12.25,
+   "event": "e15",
+   "file": "../../public/sfx/earshot/pro_notify__ding_2045.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "views stamp",
+   "duck": true
+  },
+  {
+   "t": 12.95,
+   "event": "e16",
+   "file": "../../public/sfx/earshot/whoosh_fast__tight.wav",
+   "gain": 0.4,
+   "scene": "S",
+   "note": "scene natural",
+   "duck": true
+  },
+  {
+   "t": 13.35,
+   "event": "e17",
+   "file": "../../public/sfx/earshot/glitch__hit.wav",
+   "gain": 0.5,
+   "scene": "S",
+   "note": "zabardasti x",
+   "duck": true
+  },
+  {
+   "t": 14.25,
+   "event": "e18",
+   "file": "../../public/sfx/earshot/pop__2.wav",
+   "gain": 0.45,
+   "scene": "S",
+   "note": "natural check",
+   "duck": true
+  },
+  {
+   "t": 14.95,
+   "event": "e19",
+   "file": "../../public/sfx/earshot/knock__wood.wav",
+   "gain": 0.5,
+   "scene": "S",
+   "note": "natural stamp",
+   "duck": true
+  },
+  {
+   "t": 15.82,
+   "event": "e20",
+   "file": "../../public/sfx/earshot/whoosh_big__gust.wav",
+   "gain": 0.4,
+   "scene": "S",
+   "note": "scene sawal",
+   "duck": true
+  },
+  {
+   "t": 16.65,
+   "event": "e21",
+   "file": "../../public/sfx/earshot/pro_pop_in__knock.wav",
+   "gain": 0.5,
+   "scene": "S",
+   "note": "comment pop",
+   "duck": true
+  },
+  {
+   "t": 17.25,
+   "event": "e22",
+   "file": "../../public/sfx/earshot/click__soft.wav",
+   "gain": 0.55,
+   "scene": "S",
+   "note": "subscribe click",
+   "duck": true
+  }
+ ]
+}
