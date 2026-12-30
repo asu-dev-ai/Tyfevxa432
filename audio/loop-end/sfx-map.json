@@ -66,8 +66,8 @@
   {
    "t": 5.35,
    "event": "e7",
-   "file": "../../public/sfx/earshot/impact__punch.wav",
-   "gain": 0.6,
+   "file": "../../public/sfx/earshot/whoosh_big__swell.wav",
+   "gain": 0.7,
    "scene": "S",
    "note": "loop stamp",
    "duck": true
@@ -93,8 +93,8 @@
   {
    "t": 7.45,
    "event": "e10",
-   "file": "../../public/sfx/earshot/pro_pop__tink.wav",
-   "gain": 0.6,
+   "file": "../../public/sfx/earshot/whoosh_fast__crisp.wav",
+   "gain": 0.7,
    "scene": "S",
    "note": "arrow down",
    "duck": true
