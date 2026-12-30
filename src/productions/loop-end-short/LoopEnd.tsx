@@ -56,7 +56,7 @@ export const LoopEnd:React.FC=()=>{const f=useCurrentFrame();const{fps}=useVideo
   </div>
 
   {scene===0&&<>
-   <div style={{position:'absolute',left:240,width:600,top:560-swipe*420,zIndex:10,opacity:1-swipe*.25,transform:`rotate(${-swipe*7}deg)`}}>
+   <div style={{position:'absolute',left:240,width:600,top:560-swipe*240,zIndex:10,opacity:1-swipe*.25,transform:`rotate(${-swipe*7}deg)`}}>
     <div style={{background:'#111827',borderRadius:52,padding:26,boxShadow:'0 34px 70px rgba(0,0,0,.55)'}}>
      <div style={{background:'#DC2626',borderRadius:38,height:780,display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center',gap:22}}>
       <YT size={170}/><div style={{fontFamily:FB,fontSize:120,color:'#fff',lineHeight:.95,textAlign:'center'}}>THE<br/>END</div>
@@ -79,7 +79,7 @@ export const LoopEnd:React.FC=()=>{const f=useCurrentFrame();const{fps}=useVideo
      <div style={{marginTop:18,fontWeight:900,fontSize:48,color:'#111827'}}>video khud loop hogi</div>
     </Card>
    </div>
-   <Stamp lt={lt} delay={2.45} text="LOOP KHUD CHALEGA ⟳" color="#0F766E" top={1460}/>
+   <Stamp lt={lt} delay={2.20} text="LOOP KHUD CHALEGA ⟳" color="#0F766E" top={1460}/>
   </>}
 
   {scene===2&&<>
