@@ -55,26 +55,34 @@ export const TitleThumb:React.FC=()=>{const f=useCurrentFrame();const{fps}=useVi
   </div>
 
   {scene===0&&<>
-   <div style={{position:'absolute',left:SAFE,width:W,top:640,zIndex:10,display:'flex',gap:26,alignItems:'stretch'}}>
-    <div style={{flex:1,transform:`translateX(${(1-ease(lt*2.2))*-120}px)`,opacity:cl(lt*3)}}>
-     <div style={{background:'#fff',borderRadius:40,padding:'44px 30px',textAlign:'center',boxShadow:'0 30px 65px rgba(0,0,0,.45)',height:560,boxSizing:'border-box'}}>
-      <div style={{fontSize:110}}>📝</div>
-      <div style={{fontFamily:FB,fontSize:92,color:'#6D28D9',lineHeight:1}}>TITLE</div>
-      <div style={{marginTop:22,height:34,borderRadius:17,background:'#DDD6FE'}}/>
-      <div style={{marginTop:16,height:34,width:'70%',borderRadius:17,background:'#EDE9FE'}}/>
+   <div style={{position:'absolute',left:SAFE,width:W,top:500,zIndex:10,transform:`translateY(${(1-ease(lt*2.4))*70}px) scale(${pop(lt*2.2)})`,opacity:cl(lt*3)}}>
+    <div style={{background:'#fff',borderRadius:40,padding:'26px 30px 30px',boxShadow:'0 30px 65px rgba(0,0,0,.5)',boxSizing:'border-box'}}>
+     <div style={{display:'flex',alignItems:'center',gap:16,marginBottom:16}}>
+      <YT size={64}/>
+      <span style={{fontWeight:900,fontSize:38,color:'#111827',letterSpacing:2}}>VIEWER KA COMMENT 👇</span>
+     </div>
+     <Img src={staticFile('title-thumbnail/comment.png')} style={{width:'100%',borderRadius:24,display:'block'}}/>
+     <div style={{marginTop:20,background:'#FFD60A',borderRadius:24,padding:'18px 10px',textAlign:'center',fontWeight:900,fontSize:56,color:'#111827'}}>“Title pehle ya thumbail?”</div>
+    </div>
+   </div>
+   <div style={{position:'absolute',left:SAFE,width:W,top:1230,zIndex:10,display:'flex',gap:26,alignItems:'stretch'}}>
+    <div style={{flex:1,transform:`translateX(${(1-ease((lt-1.5)*2.2))*-120}px)`,opacity:cl((lt-1.5)*3)}}>
+     <div style={{background:'#fff',borderRadius:36,padding:'28px 24px',textAlign:'center',boxShadow:'0 30px 65px rgba(0,0,0,.45)',height:300,boxSizing:'border-box'}}>
+      <div style={{fontSize:72}}>📝</div>
+      <div style={{fontFamily:FB,fontSize:80,color:'#6D28D9',lineHeight:1}}>TITLE</div>
      </div>
     </div>
-    <div style={{alignSelf:'center',fontFamily:FB,fontSize:96,color:'#FFD60A',transform:`scale(${pop((lt-.7)*2.6)})`,opacity:cl((lt-.7)*3),textShadow:'0 10px 30px rgba(0,0,0,.5)'}}>VS</div>
-    <div style={{flex:1,transform:`translateX(${(1-ease((lt-.35)*2.2))*120}px)`,opacity:cl((lt-.35)*3)}}>
-     <div style={{background:'#111827',borderRadius:40,padding:24,boxShadow:'0 30px 65px rgba(0,0,0,.45)',height:560,boxSizing:'border-box'}}>
-      <div style={{background:'#DC2626',borderRadius:30,height:'100%',display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center',gap:18}}>
-       <YT size={150}/>
-       <div style={{fontFamily:FB,fontSize:74,color:'#fff',lineHeight:.95,textAlign:'center'}}>THUMB<br/>NAIL</div>
+    <div style={{alignSelf:'center',fontFamily:FB,fontSize:84,color:'#FFD60A',transform:`scale(${pop((lt-1.9)*2.6)})`,opacity:cl((lt-1.9)*3),textShadow:'0 10px 30px rgba(0,0,0,.5)'}}>VS</div>
+    <div style={{flex:1,transform:`translateX(${(1-ease((lt-1.7)*2.2))*120}px)`,opacity:cl((lt-1.7)*3)}}>
+     <div style={{background:'#111827',borderRadius:36,padding:20,boxShadow:'0 30px 65px rgba(0,0,0,.45)',height:300,boxSizing:'border-box'}}>
+      <div style={{background:'#DC2626',borderRadius:28,height:'100%',display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center',gap:10}}>
+       <YT size={110}/>
+       <div style={{fontFamily:FB,fontSize:64,color:'#fff',lineHeight:.95,textAlign:'center'}}>THUMBNAIL</div>
       </div>
      </div>
     </div>
    </div>
-   <Stamp lt={lt} delay={2.55} text="GALAT ORDER = VIEWS RUKTE! 🛑" color="#6D28D9" top={1460}/>
+   <Stamp lt={lt} delay={2.55} text="GALAT ORDER = VIEWS RUKTE! 🛑" color="#6D28D9" top={1600}/>
   </>}
 
   {scene===1&&<>
