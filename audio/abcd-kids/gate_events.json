@@ -1,1 +1,47 @@
-[]
+[
+ {
+  "time": 0.05,
+  "type": "e0",
+  "label": "letter pop 0"
+ },
+ {
+  "time": 2.0,
+  "type": "e1",
+  "label": "letter pop 1"
+ },
+ {
+  "time": 5.5,
+  "type": "e2",
+  "label": "letter pop 2"
+ },
+ {
+  "time": 9.0,
+  "type": "e3",
+  "label": "letter pop 3"
+ },
+ {
+  "time": 12.5,
+  "type": "e4",
+  "label": "letter pop 4"
+ },
+ {
+  "time": 16.0,
+  "type": "e5",
+  "label": "letter pop 5"
+ },
+ {
+  "time": 19.5,
+  "type": "e6",
+  "label": "letter pop 6"
+ },
+ {
+  "time": 23.0,
+  "type": "e7",
+  "label": "letter pop 7"
+ },
+ {
+  "time": 26.5,
+  "type": "e8",
+  "label": "letter pop 8"
+ }
+]
