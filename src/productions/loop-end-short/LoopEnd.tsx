@@ -56,9 +56,9 @@ export const LoopEnd:React.FC=()=>{const f=useCurrentFrame();const{fps}=useVideo
   </div>
 
   {scene===0&&<>
-   <div style={{position:'absolute',left:290,width:500,top:590-swipe*420,zIndex:10,opacity:1-swipe*.25,transform:`rotate(${-swipe*7}deg)`}}>
+   <div style={{position:'absolute',left:240,width:600,top:560-swipe*420,zIndex:10,opacity:1-swipe*.25,transform:`rotate(${-swipe*7}deg)`}}>
     <div style={{background:'#111827',borderRadius:52,padding:26,boxShadow:'0 34px 70px rgba(0,0,0,.55)'}}>
-     <div style={{background:'#DC2626',borderRadius:38,height:640,display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center',gap:22}}>
+     <div style={{background:'#DC2626',borderRadius:38,height:780,display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center',gap:22}}>
       <YT size={170}/><div style={{fontFamily:FB,fontSize:120,color:'#fff',lineHeight:.95,textAlign:'center'}}>THE<br/>END</div>
      </div>
     </div>
@@ -68,8 +68,8 @@ export const LoopEnd:React.FC=()=>{const f=useCurrentFrame();const{fps}=useVideo
   </>}
 
   {scene===1&&<>
-   <div style={{position:'absolute',left:SAFE,width:W,top:600,zIndex:10}}>
-    <Card lt={lt} delay={0} style={{textAlign:'center'}}>
+   <div style={{position:'absolute',left:SAFE,width:W,top:720,zIndex:10}}>
+    <Card lt={lt} delay={0} style={{textAlign:'center',padding:'60px 38px'}}>
      <div style={{display:'flex',alignItems:'center',justifyContent:'center',gap:26}}>
       <div style={{background:'#0F766E',color:'#fff',borderRadius:30,padding:'24px 40px',fontFamily:FB,fontSize:86}}>END</div>
       <div style={{fontSize:92,color:'#0F766E',transform:`rotate(${ease((lt-.5)/1.2)*360}deg)`}}>⟳</div>
@@ -134,11 +134,11 @@ export const LoopEnd:React.FC=()=>{const f=useCurrentFrame();const{fps}=useVideo
   </>;})()}
 
   {scene===4&&<>
-   <div style={{position:'absolute',left:SAFE,width:W,top:610,zIndex:10,display:'flex',flexDirection:'column',gap:28}}>
-    <Card lt={lt} delay={0} style={{display:'flex',alignItems:'center',gap:26}}>
+   <div style={{position:'absolute',left:SAFE,width:W,top:700,zIndex:10,display:'flex',flexDirection:'column',gap:36}}>
+    <Card lt={lt} delay={0} style={{display:'flex',alignItems:'center',gap:26,padding:'54px 38px'}}>
      <div style={{fontSize:92}}>❌</div><div><div style={{fontWeight:900,fontSize:52,color:'#111827'}}>Zabardasti loop</div><div style={{fontWeight:700,fontSize:40,color:'#6B7280'}}>viewer ko pata chal jata hai</div></div>
     </Card>
-    <Card lt={lt} delay={1.15} style={{display:'flex',alignItems:'center',gap:26}}>
+    <Card lt={lt} delay={1.15} style={{display:'flex',alignItems:'center',gap:26,padding:'54px 38px'}}>
      <div style={{fontSize:92}}>✅</div><div><div style={{fontWeight:900,fontSize:52,color:'#111827'}}>Natural baat</div><div style={{fontWeight:700,fontSize:40,color:'#6B7280'}}>end start se khud jud jaye</div></div>
     </Card>
    </div>
