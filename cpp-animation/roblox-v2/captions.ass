@@ -1,0 +1,54 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,54,&H0000E5FF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,2,2,36,36,120,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.70,0:00:03.25,Cap,,0,0,0,,{\k34}Every {\k34}morning, {\k34}Milo {\k34}walked {\k34}into {\k34}school {\k34}with
+Dialogue: 0,0:00:03.10,0:00:05.64,Cap,,0,0,0,,{\k34}his {\k34}head {\k34}down. {\k34}The {\k34}other {\k34}boys {\k34}laughed
+Dialogue: 0,0:00:05.49,0:00:08.04,Cap,,0,0,0,,{\k34}at {\k34}his {\k34}torn {\k34}shoes, {\k34}and {\k34}nobody {\k34}ever
+Dialogue: 0,0:00:07.89,0:00:10.09,Cap,,0,0,0,,{\k34}asked {\k34}why {\k34}he {\k34}stayed {\k34}so {\k34}quiet.
+Dialogue: 0,0:00:12.70,0:00:15.14,Cap,,0,0,0,,{\k32}That {\k32}evening, {\k32}the {\k32}rain {\k32}came {\k32}hard. {\k32}Milo
+Dialogue: 0,0:00:14.99,0:00:17.43,Cap,,0,0,0,,{\k32}waited {\k32}alone {\k32}at {\k32}the {\k32}bus {\k32}stop, {\k32}while
+Dialogue: 0,0:00:17.28,0:00:19.72,Cap,,0,0,0,,{\k32}the {\k32}same {\k32}boys {\k32}threw {\k32}paper {\k32}at {\k32}him
+Dialogue: 0,0:00:19.57,0:00:22.01,Cap,,0,0,0,,{\k32}and {\k32}ran {\k32}away {\k32}laughing {\k32}into {\k32}the {\k32}dark.
+Dialogue: 0,0:00:24.70,0:00:27.63,Cap,,0,0,0,,{\k39}Then {\k39}the {\k39}street {\k39}lights {\k39}died. {\k39}Behind {\k39}the
+Dialogue: 0,0:00:27.48,0:00:30.41,Cap,,0,0,0,,{\k39}bus, {\k39}a {\k39}tall {\k39}shadow {\k39}stood {\k39}watching {\k39}him.
+Dialogue: 0,0:00:30.26,0:00:33.18,Cap,,0,0,0,,{\k39}Milo's {\k39}hands {\k39}shook. {\k39}The {\k39}shadow {\k39}whispered {\k39}his
+Dialogue: 0,0:00:33.03,0:00:34.77,Cap,,0,0,0,,{\k39}name, {\k39}again {\k39}and {\k39}again.
+Dialogue: 0,0:00:36.70,0:00:39.24,Cap,,0,0,0,,{\k34}He {\k34}ran {\k34}through {\k34}the {\k34}alley {\k34}as {\k34}fast
+Dialogue: 0,0:00:39.09,0:00:41.64,Cap,,0,0,0,,{\k34}as {\k34}he {\k34}could. {\k34}The {\k34}shadows {\k34}chased {\k34}him
+Dialogue: 0,0:00:41.49,0:00:44.03,Cap,,0,0,0,,{\k34}over {\k34}boxes {\k34}and {\k34}through {\k34}the {\k34}rain, {\k34}and
+Dialogue: 0,0:00:43.88,0:00:46.43,Cap,,0,0,0,,{\k34}every {\k34}door {\k34}he {\k34}passed {\k34}slammed {\k34}shut {\k34}by
+Dialogue: 0,0:00:46.28,0:00:46.77,Cap,,0,0,0,,{\k34}itself.
+Dialogue: 0,0:00:48.70,0:00:51.34,Cap,,0,0,0,,{\k35}In {\k35}the {\k35}empty {\k35}park, {\k35}Milo {\k35}fell {\k35}to
+Dialogue: 0,0:00:51.19,0:00:53.83,Cap,,0,0,0,,{\k35}his {\k35}knees. {\k35}The {\k35}ground {\k35}cracked {\k35}with {\k35}golden
+Dialogue: 0,0:00:53.68,0:00:56.32,Cap,,0,0,0,,{\k35}light, {\k35}and {\k35}a {\k35}voice {\k35}said, {\k35}the {\k35}fire
+Dialogue: 0,0:00:56.17,0:00:58.81,Cap,,0,0,0,,{\k35}was {\k35}never {\k35}gone. {\k35}It {\k35}was {\k35}waiting {\k35}for
+Dialogue: 0,0:00:58.66,0:00:59.17,Cap,,0,0,0,,{\k35}you.
+Dialogue: 0,0:01:00.70,0:01:03.31,Cap,,0,0,0,,{\k35}The {\k35}aura {\k35}exploded {\k35}around {\k35}him {\k35}like {\k35}a
+Dialogue: 0,0:01:03.16,0:01:05.77,Cap,,0,0,0,,{\k35}burning {\k35}sun. {\k35}The {\k35}boys {\k35}who {\k35}laughed {\k35}at
+Dialogue: 0,0:01:05.62,0:01:08.22,Cap,,0,0,0,,{\k35}him {\k35}stepped {\k35}back {\k35}in {\k35}fear, {\k35}because {\k35}the
+Dialogue: 0,0:01:08.07,0:01:10.33,Cap,,0,0,0,,{\k35}quiet {\k35}boy {\k35}was {\k35}glowing {\k35}with {\k35}power.
+Dialogue: 0,0:01:12.70,0:01:15.41,Cap,,0,0,0,,{\k36}The {\k36}shadow {\k36}creatures {\k36}attacked {\k36}from {\k36}every {\k36}side.
+Dialogue: 0,0:01:15.26,0:01:17.97,Cap,,0,0,0,,{\k36}Milo {\k36}punched {\k36}the {\k36}air, {\k36}and {\k36}a {\k36}shockwave
+Dialogue: 0,0:01:17.82,0:01:20.53,Cap,,0,0,0,,{\k36}of {\k36}fire {\k36}threw {\k36}them {\k36}back. {\k36}For {\k36}the
+Dialogue: 0,0:01:20.38,0:01:22.73,Cap,,0,0,0,,{\k36}first {\k36}time, {\k36}he {\k36}was {\k36}not {\k36}afraid.
+Dialogue: 0,0:01:24.70,0:01:27.26,Cap,,0,0,0,,{\k34}Then {\k34}a {\k34}bus {\k34}came {\k34}speeding {\k34}toward {\k34}his
+Dialogue: 0,0:01:27.11,0:01:29.67,Cap,,0,0,0,,{\k34}friend. {\k34}Milo {\k34}dashed {\k34}through {\k34}the {\k34}rain {\k34}and
+Dialogue: 0,0:01:29.52,0:01:32.07,Cap,,0,0,0,,{\k34}stopped {\k34}it {\k34}with {\k34}one {\k34}burning {\k34}hand. {\k34}The
+Dialogue: 0,0:01:31.92,0:01:33.45,Cap,,0,0,0,,{\k34}whole {\k34}street {\k34}went {\k34}silent.
+Dialogue: 0,0:01:36.70,0:01:39.55,Cap,,0,0,0,,{\k38}The {\k38}giant {\k38}shadow {\k38}rose {\k38}above {\k38}the {\k38}buildings
+Dialogue: 0,0:01:39.40,0:01:42.26,Cap,,0,0,0,,{\k38}and {\k38}roared. {\k38}Milo {\k38}leaped {\k38}into {\k38}the {\k38}sky,
+Dialogue: 0,0:01:42.11,0:01:44.96,Cap,,0,0,0,,{\k38}gathered {\k38}all {\k38}his {\k38}fire, {\k38}and {\k38}blasted {\k38}the
+Dialogue: 0,0:01:44.81,0:01:46.89,Cap,,0,0,0,,{\k38}darkness {\k38}apart {\k38}in {\k38}one {\k38}strike.
+Dialogue: 0,0:01:48.70,0:01:51.49,Cap,,0,0,0,,{\k37}Next {\k37}morning, {\k37}the {\k37}boys {\k37}bowed {\k37}their {\k37}heads
+Dialogue: 0,0:01:51.34,0:01:54.13,Cap,,0,0,0,,{\k37}and {\k37}said {\k37}sorry. {\k37}Milo {\k37}smiled {\k37}and {\k37}waved.
+Dialogue: 0,0:01:53.98,0:01:56.77,Cap,,0,0,0,,{\k37}He {\k37}was {\k37}still {\k37}quiet, {\k37}but {\k37}now {\k37}everyone
+Dialogue: 0,0:01:56.62,0:01:59.41,Cap,,0,0,0,,{\k37}knew, {\k37}never {\k37}laugh {\k37}at {\k37}a {\k37}hidden {\k37}fire.
