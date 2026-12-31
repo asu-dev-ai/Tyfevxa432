@@ -1,0 +1,19 @@
+name: x5
+on:
+  workflow_dispatch:
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: render
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core g++ python3-pip
+          pip install -q --break-system-packages edge-tts
+          bash cpp-animation/demo2/render.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: demo2
+          path: cpp-animation/demo2/out/demo.mp4
+          retention-days: 1
