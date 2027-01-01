@@ -1,0 +1,47 @@
+name: x-town
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        required: true
+        default: preview
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: setup
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq blender ffmpeg > /dev/null
+          blender --version | head -1
+          git clone --depth 1 https://github.com/CocajolaOffical/town-story-engine engine
+          pip install -q numpy scipy pillow opencv-python-headless soundfile pocketsphinx edge-tts
+      - name: build
+        run: |
+          cd engine
+          cat > settings.json <<'JSON'
+          {"voice": {"provider": "edge", "speed": 1.0, "edge_voice": "en-US-ChristopherNeural", "kokoro_voice": "am_puck", "elevenlabs_voice": "TX3LPaxmHKxFdv7VOQHJ"}, "blender": "", "render_jobs": 4}
+          JSON
+          python3 make_video.py new milo --text "$(cat ../cpp-animation/town-story/script.txt)"
+          cp ../cpp-animation/town-story/plan.json bounce/clips/milo/plan.json
+          cp ../cpp-animation/town-story/script.txt bounce/clips/milo/script.txt
+          mkdir -p bounce/clips/milo/audio
+          cp ../cpp-animation/town-story/music.py . && python3 music.py && mv music.wav bounce/clips/milo/audio/music.wav
+          python3 make_video.py voice milo --target 118
+          python3 make_video.py check milo || true
+      - name: render
+        run: |
+          cd engine
+          if [ "${{ inputs.mode }}" = "final" ]; then python3 make_video.py final milo; else python3 make_video.py preview milo; fi
+          ls -la bounce/clips/milo/
+          ffprobe -v error -show_entries format=duration -of csv=p=0 bounce/clips/milo/out.mp4 || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: town-${{ inputs.mode }}
+          path: |
+            engine/bounce/clips/milo/out.mp4
+            engine/bounce/clips/milo/*.jpg
+            engine/bounce/clips/milo/**/*.jpg
+          retention-days: 3
